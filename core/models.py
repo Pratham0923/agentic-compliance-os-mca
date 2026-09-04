@@ -29,7 +29,7 @@ class DocumentRecord:
     document_type: str
 
     file_name: Optional[str] = None
-
+    file_path: Optional[str] = None
     required: bool = False
     applicable: bool = True
     uploaded: bool = False
