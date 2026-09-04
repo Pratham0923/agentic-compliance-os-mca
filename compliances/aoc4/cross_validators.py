@@ -1,6 +1,7 @@
+import re
 from typing import List, Optional
 
-from core.models import Finding, DocumentRecord, ExtractedField
+from core.models import Finding, DocumentRecord
 from compliances.aoc4.schema import AOC4Context
 
 
@@ -135,8 +136,8 @@ def validate_financial_statement_company_name(
     if document is None or not document.uploaded:
         return create_finding(
             rule_id=rule_id,
-            status=NOT_APPLICABLE,
-            severity=INFO,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
             title="Financial statement identity check unavailable",
             message="Financial Statements are not available for cross-validation."
         )
@@ -239,8 +240,8 @@ def validate_financial_statement_year(
     if document is None or not document.uploaded:
         return create_finding(
             rule_id=rule_id,
-            status=NOT_APPLICABLE,
-            severity=INFO,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
             title="Financial year check unavailable",
             message="Financial Statements are unavailable."
         )
@@ -260,6 +261,23 @@ def validate_financial_statement_year(
                 "The financial year could not be reliably identified "
                 "from the Financial Statements."
             ),
+            confidence=confidence
+        )
+
+    if confidence < 0.70:
+        return create_finding(
+            rule_id=rule_id,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="Low-confidence financial year extraction",
+            message=(
+                "A financial year was extracted from the Financial "
+                "Statements, but confidence is too low for automatic "
+                "comparison."
+            ),
+            evidence={
+                "extracted_financial_year_end": extracted_year
+            },
             confidence=confidence
         )
 
@@ -323,8 +341,8 @@ def validate_financial_statement_signatories(
     if document is None or not document.uploaded:
         return create_finding(
             rule_id=rule_id,
-            status=NOT_APPLICABLE,
-            severity=INFO,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
             title="Financial Statement signatory check unavailable",
             message="Financial Statements are unavailable."
         )
@@ -426,8 +444,8 @@ def validate_board_report_signatories(
     if document is None or not document.uploaded:
         return create_finding(
             rule_id=rule_id,
-            status=NOT_APPLICABLE,
-            severity=INFO,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
             title="Board's Report signatory check unavailable",
             message="Board's Report is unavailable."
         )
@@ -539,8 +557,8 @@ def validate_auditor_name(
     if document is None or not document.uploaded:
         return create_finding(
             rule_id=rule_id,
-            status=NOT_APPLICABLE,
-            severity=INFO,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
             title="Auditor cross-check unavailable",
             message="Auditor's Report is unavailable."
         )
@@ -601,6 +619,140 @@ def validate_auditor_name(
     )
 
 
+def _normalize_identifier(value):
+    if value is None:
+        return None
+    return "".join(
+        character
+        for character in str(value).upper()
+        if character.isalnum()
+    )
+
+
+def _validate_auditor_identifier(
+    context: AOC4Context,
+    field_name: str,
+    declared_value,
+    rule_id: str,
+    display_name: str
+) -> Finding:
+    if context.auditor is None or not declared_value:
+        return create_finding(
+            rule_id=rule_id,
+            status=NOT_APPLICABLE,
+            severity=INFO,
+            title=f"Auditor {display_name} comparison not applicable",
+            message=(
+                f"No auditor {display_name} was declared "
+                "for comparison."
+            )
+        )
+
+    document = get_document(context, "AUDITORS_REPORT")
+    if document is None or not document.uploaded:
+        return create_finding(
+            rule_id=rule_id,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title=f"Auditor {display_name} check unavailable",
+            message="Auditor's Report is unavailable."
+        )
+
+    extracted, confidence = get_extracted_value(
+        document,
+        field_name
+    )
+    if extracted is None or confidence < 0.70:
+        return create_finding(
+            rule_id=rule_id,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title=f"Auditor {display_name} requires review",
+            message=(
+                f"The auditor {display_name} could not be extracted "
+                "with sufficient confidence."
+            ),
+            evidence={
+                "expected": declared_value,
+                "extracted": extracted
+            },
+            confidence=confidence
+        )
+
+    if _normalize_identifier(extracted) != _normalize_identifier(
+        declared_value
+    ):
+        return create_finding(
+            rule_id=rule_id,
+            status=FAIL,
+            severity=ERROR,
+            title=f"Auditor {display_name} mismatch",
+            message=(
+                f"The auditor {display_name} in the Auditor's Report "
+                "does not match the AOC-4 auditor declaration."
+            ),
+            evidence={
+                "expected": declared_value,
+                "extracted": extracted
+            },
+            remediation=(
+                f"Verify the declared auditor {display_name} and "
+                "the uploaded Auditor's Report."
+            ),
+            confidence=confidence
+        )
+
+    return create_finding(
+        rule_id=rule_id,
+        status=PASS,
+        severity=INFO,
+        title=f"Auditor {display_name} verified",
+        message=(
+            f"The auditor {display_name} matches the "
+            "AOC-4 auditor declaration."
+        ),
+        evidence={
+            "verified_value": extracted
+        },
+        confidence=confidence
+    )
+
+
+def validate_auditor_frn(
+    context: AOC4Context
+) -> Finding:
+    declared = (
+        context.auditor.firm_registration_number
+        if context.auditor
+        else None
+    )
+    return _validate_auditor_identifier(
+        context=context,
+        field_name="firm_registration_number",
+        declared_value=declared,
+        rule_id="AOC4-XVAL-AUD-FRN-001",
+        display_name="firm registration number"
+    )
+
+
+def validate_auditor_membership_number(
+    context: AOC4Context
+) -> Finding:
+    declared = None
+    if context.auditor:
+        declared = (
+            context.auditor.signing_member_membership_number
+            or context.auditor.membership_number
+        )
+    return _validate_auditor_identifier(
+        context=context,
+        field_name="membership_number",
+        declared_value=declared,
+        rule_id="AOC4-XVAL-AUD-MEMBERSHIP-001",
+        display_name="membership number"
+    )
+
+
 # ---------------------------------------------------------
 # AUDITOR QUALIFICATION
 # ---------------------------------------------------------
@@ -619,16 +771,64 @@ def validate_auditor_qualification(
     if document is None or not document.uploaded:
         return create_finding(
             rule_id=rule_id,
-            status=NOT_APPLICABLE,
-            severity=INFO,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
             title="Audit qualification check unavailable",
             message="Auditor's Report is unavailable."
         )
 
-    extracted_value, confidence = get_extracted_value(
+    opinion, opinion_confidence = get_extracted_value(
         document,
-        "qualification_present"
+        "auditor_opinion"
     )
+
+    modified_opinions = {
+        "QUALIFIED",
+        "ADVERSE",
+        "DISCLAIMER"
+    }
+
+    if opinion is not None:
+        confidence = opinion_confidence
+        if opinion == "UNKNOWN" or confidence < 0.70:
+            return create_finding(
+                rule_id=rule_id,
+                status=REVIEW,
+                severity=REVIEW_SEVERITY,
+                title="Auditor opinion requires review",
+                message=(
+                    "The auditor opinion could not be classified "
+                    "with sufficient confidence."
+                ),
+                evidence={
+                    "auditor_opinion": opinion
+                },
+                confidence=confidence
+            )
+        if opinion == "UNMODIFIED":
+            extracted_value = False
+        elif opinion in modified_opinions:
+            extracted_value = True
+        else:
+            return create_finding(
+                rule_id=rule_id,
+                status=REVIEW,
+                severity=REVIEW_SEVERITY,
+                title="Unsupported auditor opinion classification",
+                message=(
+                    "The extracted auditor opinion is not a recognized "
+                    "AOC-4 opinion classification."
+                ),
+                evidence={
+                    "auditor_opinion": opinion
+                },
+                confidence=confidence
+            )
+    else:
+        extracted_value, confidence = get_extracted_value(
+            document,
+            "qualification_present"
+        )
 
     if extracted_value is None or confidence < 0.70:
         return create_finding(
@@ -658,6 +858,7 @@ def validate_auditor_qualification(
                 "AOC-4 qualification declaration is unavailable."
             ),
             evidence={
+                "auditor_opinion": opinion,
                 "qualification_detected": extracted_value
             }
         )
@@ -673,6 +874,7 @@ def validate_auditor_qualification(
                 "match the qualification status declared for AOC-4."
             ),
             evidence={
+                "auditor_opinion": opinion,
                 "auditor_report": extracted_value,
                 "aoc4_declared": declared_value
             },
@@ -689,9 +891,13 @@ def validate_auditor_qualification(
         severity=INFO,
         title="Auditor qualification disclosure verified",
         message=(
-            "The Auditor's Report qualification status matches "
-            "the AOC-4 declaration."
+            "The Auditor's Report opinion is consistent with "
+            "the backward-compatible AOC-4 qualification declaration."
         ),
+        evidence={
+            "auditor_opinion": opinion,
+            "qualification_detected": extracted_value
+        },
         confidence=confidence
     )
 
@@ -705,33 +911,84 @@ def validate_board_response_to_auditor_qualification(
 
     rule_id = "AOC4-XVAL-AUD-BR-001"
 
-    if context.reporting.auditor_has_qualification is False:
+    auditor_report = get_document(
+        context,
+        "AUDITORS_REPORT"
+    )
+    opinion = None
+    opinion_confidence = 0.0
+    if auditor_report is not None and auditor_report.uploaded:
+        opinion, opinion_confidence = get_extracted_value(
+            auditor_report,
+            "auditor_opinion"
+        )
+
+    if (
+        opinion == "UNMODIFIED"
+        and opinion_confidence >= 0.70
+    ):
 
         return create_finding(
             rule_id=rule_id,
             status=NOT_APPLICABLE,
             severity=INFO,
-            title="Auditor qualification response not applicable",
+            title="Board response to modified opinion not applicable",
             message=(
-                "No auditor qualification has been declared, "
-                "so a corresponding Board response check "
-                "is not required."
-            )
+                "The Auditor's Report contains an unmodified opinion."
+            ),
+            evidence={
+                "auditor_opinion": opinion
+            }
         )
 
-    if context.reporting.auditor_has_qualification is None:
+    modified_opinions = {
+        "QUALIFIED",
+        "ADVERSE",
+        "DISCLAIMER"
+    }
+    if opinion is not None and (
+        opinion == "UNKNOWN"
+        or opinion_confidence < 0.70
+        or opinion not in modified_opinions
+    ):
 
         return create_finding(
             rule_id=rule_id,
             status=REVIEW,
             severity=REVIEW_SEVERITY,
-            title="Auditor qualification status unknown",
+            title="Auditor opinion requires review",
             message=(
-                "The system cannot determine whether a "
-                "Board response to an auditor qualification "
-                "should be required."
-            )
+                "The system cannot determine whether a Board response "
+                "to a modified auditor opinion is required."
+            ),
+            evidence={
+                "auditor_opinion": opinion
+            },
+            confidence=opinion_confidence
         )
+
+    if opinion is None:
+        if context.reporting.auditor_has_qualification is False:
+            return create_finding(
+                rule_id=rule_id,
+                status=NOT_APPLICABLE,
+                severity=INFO,
+                title="Auditor qualification response not applicable",
+                message=(
+                    "No modified opinion has been identified or declared."
+                )
+            )
+        if context.reporting.auditor_has_qualification is None:
+            return create_finding(
+                rule_id=rule_id,
+                status=REVIEW,
+                severity=REVIEW_SEVERITY,
+                title="Auditor opinion status unknown",
+                message=(
+                    "The system cannot determine whether a Board response "
+                    "to a modified auditor opinion is required."
+                )
+            )
 
     board_report = get_document(
         context,
@@ -746,7 +1003,7 @@ def validate_board_response_to_auditor_qualification(
             severity=ERROR,
             title="Board's Report unavailable",
             message=(
-                "An auditor qualification exists, but "
+                "A modified auditor opinion exists, but "
                 "the Board's Report is unavailable for "
                 "checking the directors' response."
             )
@@ -754,6 +1011,10 @@ def validate_board_response_to_auditor_qualification(
 
     response_present, confidence = get_extracted_value(
         board_report,
+        "auditor_qualification_response_present"
+    )
+
+    response_field = board_report.extracted_fields.get(
         "auditor_qualification_response_present"
     )
 
@@ -767,8 +1028,21 @@ def validate_board_response_to_auditor_qualification(
             message=(
                 "The system could not confidently determine "
                 "whether the Board's Report contains a response "
-                "to the auditor's qualification."
+                "to the modified auditor opinion."
             ),
+            evidence={
+                "auditor_opinion": opinion,
+                "page_number": (
+                    response_field.page_number
+                    if response_field
+                    else None
+                ),
+                "raw_text": (
+                    response_field.raw_text
+                    if response_field
+                    else None
+                )
+            },
             confidence=confidence
         )
 
@@ -780,14 +1054,19 @@ def validate_board_response_to_auditor_qualification(
             severity=ERROR,
             title="Directors' response to auditor qualification missing",
             message=(
-                "An auditor qualification has been declared, "
+                "A modified auditor opinion has been identified, "
                 "but no corresponding directors' response "
                 "was identified in the Board's Report."
             ),
             remediation=(
                 "Review the Board's Report and the response "
-                "to the auditor's qualification."
+                "to the auditor's findings."
             ),
+            evidence={
+                "auditor_opinion": opinion,
+                "page_number": response_field.page_number,
+                "raw_text": response_field.raw_text
+            },
             confidence=confidence
         )
 
@@ -798,9 +1077,300 @@ def validate_board_response_to_auditor_qualification(
         title="Directors' response to auditor qualification identified",
         message=(
             "The Board's Report contains a response "
-            "corresponding to the auditor qualification."
+            "corresponding to the modified auditor opinion."
         ),
+        evidence={
+            "auditor_opinion": opinion,
+            "page_number": response_field.page_number,
+            "raw_text": response_field.raw_text
+        },
         confidence=confidence
+    )
+
+
+_LINKAGE_STOP_WORDS = {
+    "about",
+    "after",
+    "against",
+    "auditor",
+    "auditors",
+    "board",
+    "company",
+    "directors",
+    "during",
+    "explanation",
+    "financial",
+    "from",
+    "have",
+    "opinion",
+    "qualification",
+    "report",
+    "response",
+    "statements",
+    "that",
+    "their",
+    "there",
+    "these",
+    "this",
+    "were",
+    "with"
+}
+
+
+def _linkage_tokens(value):
+    return {
+        token
+        for token in re.findall(
+            r"[a-z0-9]+",
+            normalize_text(value) or ""
+        )
+        if len(token) >= 4
+        and token not in _LINKAGE_STOP_WORDS
+    }
+
+
+def _issues_link(
+    issue,
+    response
+) -> bool:
+    issue_tokens = _linkage_tokens(issue)
+    response_tokens = _linkage_tokens(response)
+    if not issue_tokens or not response_tokens:
+        return False
+    overlap = issue_tokens.intersection(response_tokens)
+    return (
+        len(overlap) >= 2
+        and len(overlap) / min(
+            len(issue_tokens),
+            len(response_tokens)
+        ) >= 0.35
+    )
+
+
+def validate_auditor_board_issue_linkage(
+    context: AOC4Context
+) -> Finding:
+    rule_id = "AOC4-XVAL-AUD-BR-ISSUE-001"
+    auditor_report = get_document(context, "AUDITORS_REPORT")
+    if auditor_report is None or not auditor_report.uploaded:
+        return create_finding(
+            rule_id=rule_id,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="Auditor-Board issue linkage unavailable",
+            message="Auditor's Report is unavailable."
+        )
+
+    opinion_field = auditor_report.extracted_fields.get(
+        "auditor_opinion"
+    )
+    if (
+        opinion_field
+        and opinion_field.value == "UNMODIFIED"
+        and opinion_field.confidence >= 0.70
+    ):
+        return create_finding(
+            rule_id=rule_id,
+            status=NOT_APPLICABLE,
+            severity=INFO,
+            title="Auditor-Board issue linkage not applicable",
+            message=(
+                "The Auditor's Report contains an unmodified opinion."
+            ),
+            evidence={
+                "auditor_opinion": opinion_field.value
+            }
+        )
+
+    if (
+        opinion_field is None
+        or opinion_field.value not in {
+            "QUALIFIED",
+            "ADVERSE",
+            "DISCLAIMER"
+        }
+        or opinion_field.confidence < 0.70
+    ):
+        return create_finding(
+            rule_id=rule_id,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="Auditor opinion issue linkage requires review",
+            message=(
+                "A modified auditor opinion could not be confirmed "
+                "with sufficient confidence."
+            ),
+            confidence=(
+                opinion_field.confidence
+                if opinion_field
+                else 0.0
+            )
+        )
+
+    issue_field = auditor_report.extracted_fields.get(
+        "modified_opinion_issues"
+    )
+    if (
+        issue_field is None
+        or not issue_field.value
+        or issue_field.confidence < 0.70
+    ):
+        return create_finding(
+            rule_id=rule_id,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="Modified-opinion issues require review",
+            message=(
+                "Clear issue-level observations could not be extracted "
+                "from the modified Auditor's Report."
+            ),
+            confidence=(
+                issue_field.confidence
+                if issue_field
+                else 0.0
+            )
+        )
+
+    board_report = get_document(context, "BOARD_REPORT")
+    if board_report is None or not board_report.uploaded:
+        return create_finding(
+            rule_id=rule_id,
+            status=FAIL,
+            severity=ERROR,
+            title="Board response unavailable for auditor issues",
+            message=(
+                "A modified auditor opinion contains clear issues, "
+                "but the Board's Report is unavailable."
+            )
+        )
+
+    presence_field = board_report.extracted_fields.get(
+        "auditor_qualification_response_present"
+    )
+    response_field = board_report.extracted_fields.get(
+        "board_issue_responses"
+    )
+    explicitly_missing = (
+        presence_field is not None
+        and presence_field.value is False
+        and presence_field.confidence >= 0.70
+    ) or (
+        response_field is not None
+        and response_field.extraction_method
+        == "explicit_missing_board_issue_response"
+        and response_field.confidence >= 0.70
+    )
+    if explicitly_missing:
+        return create_finding(
+            rule_id=rule_id,
+            status=FAIL,
+            severity=ERROR,
+            title="Board response to auditor issues explicitly missing",
+            message=(
+                "The Board's Report explicitly indicates that no "
+                "response or explanation was provided."
+            ),
+            evidence={
+                "auditor_opinion": opinion_field.value,
+                "auditor_issues": issue_field.candidate_values,
+                "board_response": (
+                    response_field.candidate_values
+                    if response_field
+                    else presence_field.candidate_values
+                )
+            },
+            confidence=(
+                response_field.confidence
+                if response_field
+                else presence_field.confidence
+            )
+        )
+
+    if (
+        response_field is None
+        or not response_field.value
+        or response_field.confidence < 0.70
+    ):
+        return create_finding(
+            rule_id=rule_id,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="Board issue responses require review",
+            message=(
+                "Board responses could not be extracted with "
+                "sufficient confidence for issue-level linkage."
+            ),
+            confidence=(
+                response_field.confidence
+                if response_field
+                else 0.0
+            )
+        )
+
+    linked = []
+    unlinked = []
+    for issue in issue_field.value:
+        matching_response = next(
+            (
+                response
+                for response in response_field.value
+                if _issues_link(issue, response)
+            ),
+            None
+        )
+        if matching_response:
+            linked.append({
+                "issue": issue,
+                "response": matching_response
+            })
+        else:
+            unlinked.append(issue)
+
+    if unlinked:
+        return create_finding(
+            rule_id=rule_id,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="Auditor-Board issue linkage requires review",
+            message=(
+                "One or more auditor issues could not be linked "
+                "deterministically to a Board response."
+            ),
+            evidence={
+                "linked": linked,
+                "unlinked_issues": unlinked,
+                "auditor_issue_candidates": (
+                    issue_field.candidate_values
+                ),
+                "board_response_candidates": (
+                    response_field.candidate_values
+                )
+            },
+            confidence=min(
+                issue_field.confidence,
+                response_field.confidence
+            )
+        )
+
+    return create_finding(
+        rule_id=rule_id,
+        status=PASS,
+        severity=INFO,
+        title="Auditor issues linked to Board responses",
+        message=(
+            "Each clear modified-opinion issue was linked "
+            "to a Board response."
+        ),
+        evidence={
+            "auditor_opinion": opinion_field.value,
+            "linked": linked,
+            "auditor_issue_candidates": issue_field.candidate_values,
+            "board_response_candidates": response_field.candidate_values
+        },
+        confidence=min(
+            issue_field.confidence,
+            response_field.confidence
+        )
     )
 
 # ---------------------------------------------------------
@@ -820,7 +1390,10 @@ def validate_aoc4_cross_checks(
         validate_board_report_signatories(context),
 
         validate_auditor_name(context),
+        validate_auditor_frn(context),
+        validate_auditor_membership_number(context),
         validate_auditor_qualification(context),
 
-        validate_board_response_to_auditor_qualification(context)
+        validate_board_response_to_auditor_qualification(context),
+        validate_auditor_board_issue_linkage(context)
     ]

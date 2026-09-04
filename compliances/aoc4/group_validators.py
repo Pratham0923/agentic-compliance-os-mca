@@ -1,4 +1,6 @@
-from typing import List, Optional
+import re
+from datetime import datetime
+from typing import List
 
 from core.models import Finding
 from compliances.aoc4.schema import AOC4Context
@@ -300,6 +302,354 @@ def get_expected_group_entities(
     return entities
 
 
+def validate_aoc1_parent_company(
+    context: AOC4Context
+) -> Finding:
+    rule_id = "AOC4-XVAL-AOC1-PARENT-001"
+    if context.group_structure.aoc1_required is not True:
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=NOT_APPLICABLE,
+            severity=INFO,
+            title="AOC-1 parent-company validation not applicable",
+            message="AOC-1 is not marked as required."
+        )
+
+    document = get_document(context, "AOC_1")
+    if document is None or not document.uploaded:
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="AOC-1 parent-company validation unavailable",
+            message="AOC-1 has not been uploaded."
+        )
+
+    field = document.extracted_fields.get("parent_company_name")
+    if (
+        field is None
+        or field.value is None
+        or field.confidence < 0.70
+    ):
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="AOC-1 parent company requires review",
+            message=(
+                "The parent/company name could not be extracted "
+                "from AOC-1 with sufficient confidence."
+            ),
+            confidence=field.confidence if field else 0.0
+        )
+
+    expected = context.company.company_name
+    if normalize_text(field.value) != normalize_text(expected):
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=FAIL,
+            severity=ERROR,
+            title="AOC-1 parent-company mismatch",
+            message=(
+                "The parent/company name in AOC-1 does not match "
+                "the AOC-4 filing company."
+            ),
+            evidence={
+                "expected": expected,
+                "extracted": field.value,
+                "page_number": field.page_number
+            },
+            remediation=(
+                "Verify that AOC-1 belongs to the filing company."
+            ),
+            confidence=field.confidence
+        )
+
+    return create_finding(
+        rule_id=rule_id,
+        rule_type="CROSS_VALIDATION_RULE",
+        status=PASS,
+        severity=INFO,
+        title="AOC-1 parent company verified",
+        message=(
+            "The AOC-1 parent/company name matches the "
+            "AOC-4 filing company."
+        ),
+        evidence={
+            "company_name": field.value,
+            "page_number": field.page_number
+        },
+        confidence=field.confidence
+    )
+
+
+def _normalize_date(value):
+    if not value:
+        return None
+    text = re.sub(
+        r"(\d{1,2})(?:st|nd|rd|th)",
+        r"\1",
+        str(value).strip(),
+        flags=re.IGNORECASE
+    )
+    for date_format in (
+        "%Y-%m-%d",
+        "%d/%m/%Y",
+        "%d-%m-%Y",
+        "%d %B %Y",
+        "%B %d, %Y"
+    ):
+        try:
+            return datetime.strptime(
+                text,
+                date_format
+            ).date().isoformat()
+        except ValueError:
+            continue
+    return None
+
+
+def validate_aoc1_financial_year(
+    context: AOC4Context
+) -> Finding:
+    rule_id = "AOC4-XVAL-AOC1-FY-001"
+    if context.group_structure.aoc1_required is not True:
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=NOT_APPLICABLE,
+            severity=INFO,
+            title="AOC-1 financial-year validation not applicable",
+            message="AOC-1 is not marked as required."
+        )
+
+    document = get_document(context, "AOC_1")
+    if document is None or not document.uploaded:
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="AOC-1 financial-year validation unavailable",
+            message="AOC-1 has not been uploaded."
+        )
+
+    field = document.extracted_fields.get("financial_year_end")
+    extracted = _normalize_date(field.value) if field else None
+    expected = (
+        _normalize_date(context.company.financial_year.end_date)
+        if context.company.financial_year
+        else None
+    )
+    if (
+        field is None
+        or extracted is None
+        or field.confidence < 0.70
+        or expected is None
+    ):
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="AOC-1 financial year requires review",
+            message=(
+                "The AOC-1 financial year or filing financial year "
+                "is missing, ambiguous, or low confidence."
+            ),
+            evidence={
+                "expected": expected,
+                "extracted": extracted
+            },
+            confidence=field.confidence if field else 0.0
+        )
+
+    if extracted != expected:
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=FAIL,
+            severity=ERROR,
+            title="AOC-1 financial-year mismatch",
+            message=(
+                "The financial year in AOC-1 does not match "
+                "the AOC-4 filing financial year."
+            ),
+            evidence={
+                "expected": expected,
+                "extracted": extracted,
+                "page_number": field.page_number
+            },
+            remediation=(
+                "Provide AOC-1 for the correct financial year."
+            ),
+            confidence=field.confidence
+        )
+
+    return create_finding(
+        rule_id=rule_id,
+        rule_type="CROSS_VALIDATION_RULE",
+        status=PASS,
+        severity=INFO,
+        title="AOC-1 financial year verified",
+        message=(
+            "The AOC-1 financial year matches the AOC-4 filing year."
+        ),
+        evidence={
+            "financial_year_end": extracted,
+            "page_number": field.page_number
+        },
+        confidence=field.confidence
+    )
+
+
+def _expected_relationships(context: AOC4Context):
+    relationships = {}
+    for relationship_type, entities in (
+        ("SUBSIDIARY", context.group_structure.subsidiaries),
+        ("ASSOCIATE", context.group_structure.associates),
+        ("JOINT_VENTURE", context.group_structure.joint_ventures)
+    ):
+        for entity in entities:
+            if entity.name:
+                relationships[
+                    normalize_text(entity.name)
+                ] = relationship_type
+    return relationships
+
+
+def validate_aoc1_relationship_types(
+    context: AOC4Context
+) -> Finding:
+    rule_id = "AOC4-XVAL-AOC1-RELATIONSHIP-001"
+    if context.group_structure.aoc1_required is not True:
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=NOT_APPLICABLE,
+            severity=INFO,
+            title="AOC-1 relationship validation not applicable",
+            message="AOC-1 is not marked as required."
+        )
+
+    document = get_document(context, "AOC_1")
+    if document is None or not document.uploaded:
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="AOC-1 relationship validation unavailable",
+            message="AOC-1 has not been uploaded."
+        )
+
+    field = document.extracted_fields.get("group_entity_names")
+    if field is None or field.confidence < 0.70:
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="AOC-1 relationships require review",
+            message=(
+                "AOC-1 relationship types could not be extracted "
+                "with sufficient confidence."
+            ),
+            confidence=field.confidence if field else 0.0
+        )
+
+    extracted = {}
+    ambiguous = []
+    for candidate in field.candidate_values:
+        name = candidate.get("value")
+        relationship = candidate.get("relationship_type")
+        confidence = candidate.get(
+            "confidence",
+            field.confidence
+        )
+        if not name:
+            continue
+        if not relationship or confidence < 0.70:
+            ambiguous.append(name)
+            continue
+        extracted[normalize_text(name)] = relationship
+
+    expected = _expected_relationships(context)
+    mismatches = []
+    for name, expected_type in expected.items():
+        extracted_type = extracted.get(name)
+        if extracted_type and extracted_type != expected_type:
+            mismatches.append({
+                "entity": name,
+                "expected": expected_type,
+                "extracted": extracted_type
+            })
+
+    if mismatches:
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=FAIL,
+            severity=ERROR,
+            title="AOC-1 relationship-type mismatch",
+            message=(
+                "One or more AOC-1 entities have a relationship type "
+                "that conflicts with the declared group structure."
+            ),
+            evidence={
+                "mismatches": mismatches
+            },
+            remediation=(
+                "Reconcile the AOC-1 relationship classifications "
+                "with the declared group structure."
+            ),
+            confidence=field.confidence
+        )
+
+    missing_classifications = [
+        name
+        for name in expected
+        if name not in extracted
+    ]
+    if ambiguous or missing_classifications:
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="CROSS_VALIDATION_RULE",
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="AOC-1 relationship classification requires review",
+            message=(
+                "One or more declared entities do not have a clear "
+                "AOC-1 relationship classification."
+            ),
+            evidence={
+                "ambiguous_entities": ambiguous,
+                "missing_classifications": missing_classifications
+            },
+            confidence=field.confidence
+        )
+
+    return create_finding(
+        rule_id=rule_id,
+        rule_type="CROSS_VALIDATION_RULE",
+        status=PASS,
+        severity=INFO,
+        title="AOC-1 relationship types verified",
+        message=(
+            "AOC-1 relationship types match the declared "
+            "group structure."
+        ),
+        evidence={
+            "verified_relationships": extracted
+        },
+        confidence=field.confidence
+    )
+
+
 def validate_aoc1_entities(
     context: AOC4Context
 ) -> Finding:
@@ -327,8 +677,8 @@ def validate_aoc1_entities(
         return create_finding(
             rule_id=rule_id,
             rule_type="CROSS_VALIDATION_RULE",
-            status=NOT_APPLICABLE,
-            severity=INFO,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
             title="AOC-1 entity validation unavailable",
             message="AOC-1 has not been uploaded."
         )
@@ -458,5 +808,8 @@ def validate_aoc4_group_rules(
     return [
         validate_group_reporting_applicability(context),
         validate_aoc1_document_requirement(context),
-        validate_aoc1_entities(context)
+        validate_aoc1_entities(context),
+        validate_aoc1_parent_company(context),
+        validate_aoc1_financial_year(context),
+        validate_aoc1_relationship_types(context)
     ]

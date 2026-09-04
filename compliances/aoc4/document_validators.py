@@ -74,8 +74,8 @@ def validate_financial_statement_structure(
     if document is None or not document.uploaded:
         return create_finding(
             rule_id=rule_id,
-            status=NOT_APPLICABLE,
-            severity=INFO,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
             title="Financial Statement structure check unavailable",
             message="Financial Statements are unavailable."
         )
@@ -178,8 +178,8 @@ def validate_board_report_structure(
     if document is None or not document.uploaded:
         return create_finding(
             rule_id=rule_id,
-            status=NOT_APPLICABLE,
-            severity=INFO,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
             title="Board's Report structure check unavailable",
             message="Board's Report is unavailable."
         )
@@ -268,8 +268,8 @@ def validate_auditors_report_structure(
     if document is None or not document.uploaded:
         return create_finding(
             rule_id=rule_id,
-            status=NOT_APPLICABLE,
-            severity=INFO,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
             title="Auditor's Report structure check unavailable",
             message="Auditor's Report is unavailable."
         )

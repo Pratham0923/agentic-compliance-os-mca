@@ -17,6 +17,8 @@ class ExtractedField:
 
     page_number: Optional[int] = None
     raw_text: Optional[str] = None
+    extraction_method: Optional[str] = None
+    candidate_values: List[Any] = field(default_factory=list)
 
 
 @dataclass
