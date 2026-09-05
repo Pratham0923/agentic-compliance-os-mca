@@ -60,6 +60,18 @@ def core_documents():
                 SAMPLES / "financial_statements_multipage.pdf"
             ),
             uploaded=True,
+            extracted_fields={
+                "detected_sections": field(
+                    "detected_sections",
+                    [
+                        "Balance Sheet",
+                        "Statement of Profit and Loss",
+                        "Notes to Accounts",
+                    ],
+                    confidence=0.99,
+                    method="human_verified_fixture",
+                ),
+            },
         ),
         DocumentRecord(
             document_id="BR-1",
@@ -88,6 +100,11 @@ def valid_context():
                 start_date="2025-04-01",
                 end_date="2026-03-31",
             ),
+            number_of_directors=2,
+            managing_director_appointed=False,
+            chief_executive_officer_appointed=False,
+            chief_financial_officer_appointed=False,
+            company_secretary_appointed=False,
         ),
         filing=FilingDetails(statement_nature="ADOPTED"),
         agm=AGMDetails(
@@ -98,13 +115,15 @@ def valid_context():
         financial_statement_signatories=[
             Signatory(
                 name="Rahul Sharma",
-                designation="DIRECTOR",
+                designation="CHAIRPERSON",
+                authorized_by_board_as_chairperson=True,
             ),
         ],
         board_report_signatories=[
             Signatory(
                 name="Rahul Sharma",
-                designation="DIRECTOR",
+                designation="CHAIRPERSON",
+                authorized_by_board_as_chairperson=True,
             ),
         ],
         auditor=AuditorDetails(
@@ -114,6 +133,8 @@ def valid_context():
         ),
         reporting=ReportingDetails(
             auditor_has_qualification=False,
+            cash_flow_statement_required=False,
+            statement_of_changes_in_equity_required=False,
         ),
         documents=core_documents(),
         evaluation_date="2026-10-10",
@@ -281,7 +302,7 @@ def test_deadline_exceeded_uses_current_blocking_policy():
     assert result.readiness == "NOT_READY_FOR_FILING"
 
 
-def test_unresolved_aoc1_applicability_requires_review():
+def test_group_relationship_without_exemption_requires_aoc1():
     context = prepare_extracted_context()
     context.group_structure = GroupStructure(
         has_subsidiaries=True,
@@ -296,11 +317,17 @@ def test_unresolved_aoc1_applicability_requires_review():
 
     result = evaluate_without_pipeline(context)
 
-    assert result.readiness == "REVIEW_REQUIRED"
+    # Section 129(3) and Rule 5 resolve AOC-1 as required when a group
+    # relationship exists and no Rule 6 exemption is claimed.
+    assert result.readiness == "NOT_READY_FOR_FILING"
     assert finding(
         result,
         "AOC4-APP-GROUP-001",
-    ).status == "REVIEW"
+    ).status == "PASS"
+    assert finding(
+        result,
+        "AOC4-DOC-AOC1-001",
+    ).status == "FAIL"
 
 
 def test_required_aoc1_missing_is_not_ready():
@@ -727,7 +754,7 @@ def test_mandatory_completeness_detects_missing_and_duplicate_rules():
     ]
 
 
-def test_rule_inventory_covers_all_mandatory_slots_without_sources():
+def test_rule_inventory_covers_all_mandatory_slots_with_sources():
     inventory_path = (
         ROOT / "compliances" / "aoc4" / "rule_inventory.json"
     )
@@ -741,10 +768,6 @@ def test_rule_inventory_covers_all_mandatory_slots_without_sources():
     required_ids = set().union(*_MANDATORY_RULE_SLOTS)
 
     assert required_ids == inventory_ids
-    assert inventory["legal_sources_populated"] is False
+    assert inventory["legal_sources_populated"] is True
     assert inventory["legal_review_required"] is True
-    assert all(
-        rule["legal_source_populated"] is False
-        and rule["legal_review_required"] is True
-        for rule in inventory["rules"]
-    )
+    assert all(rule.get("provenance_category") for rule in inventory["rules"])

@@ -87,6 +87,26 @@ def has_group_relationship(
     ])
 
 
+def resolve_group_reporting_applicability(context: AOC4Context):
+    """Resolve Section 129(3)/Rules 5-6 only from explicit facts."""
+    group = context.group_structure
+    if not has_group_relationship(context):
+        return False, False, "NO_GROUP_RELATIONSHIP", []
+    if not group.rule6_exemption_claimed:
+        return True, True, "SECTION_129_3_NO_EXEMPTION_CLAIMED", []
+    facts = {
+        "wholly_owned_or_member_consent": group.rule6_wholly_owned_or_member_consent,
+        "securities_unlisted_and_not_listing": group.rule6_securities_unlisted_and_not_listing,
+        "parent_files_compliant_cfs": group.rule6_parent_files_compliant_cfs,
+    }
+    missing = [name for name, value in facts.items() if value is None]
+    if missing:
+        return None, True, "RULE_6_EXEMPTION_FACTS_INCOMPLETE", missing
+    if all(facts.values()):
+        return False, True, "RULE_6_EXEMPTION_ESTABLISHED", []
+    return True, True, "RULE_6_EXEMPTION_NOT_ESTABLISHED", []
+
+
 # ---------------------------------------------------------
 # CFS / AOC-1 APPLICABILITY CONSISTENCY
 # ---------------------------------------------------------
@@ -94,59 +114,17 @@ def has_group_relationship(
 def validate_group_reporting_applicability(
     context: AOC4Context
 ) -> Finding:
-
     rule_id = "AOC4-APP-GROUP-001"
-
-    relationship_exists = has_group_relationship(
-        context
-    )
-
     group = context.group_structure
-
-    if not relationship_exists:
-
-        if (
-            group.cfs_required is True
-            or group.aoc1_required is True
-        ):
-
-            return create_finding(
-                rule_id=rule_id,
-                rule_type="APPLICABILITY_RULE",
-                status=REVIEW,
-                severity=REVIEW_SEVERITY,
-                title="Group reporting applicability inconsistent",
-                message=(
-                    "CFS or AOC-1 has been marked as required, "
-                    "but no subsidiary, associate, or joint venture "
-                    "relationship has been supplied."
-                ),
-                evidence={
-                    "cfs_required": group.cfs_required,
-                    "aoc1_required": group.aoc1_required
-                }
-            )
-
-        return create_finding(
-            rule_id=rule_id,
-            rule_type="APPLICABILITY_RULE",
-            status=NOT_APPLICABLE,
-            severity=INFO,
-            title="Group reporting branch not activated",
-            message=(
-                "No subsidiary, associate, or joint venture "
-                "relationship has been supplied."
-            )
-        )
-
-    # Group relationship exists but user/system has not
-    # determined applicability yet.
-
-    if (
-        group.cfs_required is None
-        or group.aoc1_required is None
-    ):
-
+    supplied = {
+        "cfs_required": group.cfs_required,
+        "aoc1_required": group.aoc1_required,
+    }
+    cfs_required, aoc1_required, basis, missing = (
+        resolve_group_reporting_applicability(context)
+    )
+    if cfs_required is None:
+        group.aoc1_required = aoc1_required
         return create_finding(
             rule_id=rule_id,
             rule_type="APPLICABILITY_RULE",
@@ -154,34 +132,63 @@ def validate_group_reporting_applicability(
             severity=REVIEW_SEVERITY,
             title="Group reporting applicability requires determination",
             message=(
-                "A subsidiary, associate, or joint venture relationship "
-                "exists, but CFS/AOC-1 applicability has not yet "
-                "been determined."
+                "A Rule 6 exemption is claimed, but facts needed to "
+                "determine CFS applicability are incomplete."
             ),
             evidence={
-                "has_subsidiaries": group.has_subsidiaries,
-                "has_associates": group.has_associates,
-                "has_joint_ventures": group.has_joint_ventures
+                "applicability_basis": basis,
+                "missing_exemption_facts": missing,
+                "derived_aoc1_required": aoc1_required,
+                "supplied_flags": supplied,
             },
             remediation=(
-                "Evaluate the current Section 129(3) and applicable "
-                "Companies (Accounts) Rules requirements."
+                "Provide the explicit ownership/member-consent, listing, "
+                "and parent-filing facts required by Rule 6."
             )
         )
-
+    conflicts = {
+        name: {"supplied": supplied[name], "derived": derived}
+        for name, derived in (
+            ("cfs_required", cfs_required),
+            ("aoc1_required", aoc1_required),
+        )
+        if supplied[name] is not None and supplied[name] != derived
+    }
+    group.cfs_required = cfs_required
+    group.aoc1_required = aoc1_required
+    if conflicts:
+        return create_finding(
+            rule_id=rule_id,
+            rule_type="APPLICABILITY_RULE",
+            status=FAIL,
+            severity=ERROR,
+            title="Group reporting applicability conflicts with derived result",
+            message=(
+                "Supplied flags conflict with the applicability derived from "
+                "Section 129(3) and the available Rule 6 facts."
+            ),
+            evidence={
+                "applicability_basis": basis,
+                "conflicts": conflicts,
+                "derived_cfs_required": cfs_required,
+                "derived_aoc1_required": aoc1_required,
+            },
+        )
     return create_finding(
         rule_id=rule_id,
         rule_type="APPLICABILITY_RULE",
         status=PASS,
         severity=INFO,
-        title="Group reporting applicability determined",
+        title="Group reporting applicability derived",
         message=(
-            "The CFS and AOC-1 applicability fields "
-            "have been determined for the supplied group structure."
+            "CFS and AOC-1 applicability was derived from the group "
+            "relationship and available Rule 6 facts."
         ),
         evidence={
-            "cfs_required": group.cfs_required,
-            "aoc1_required": group.aoc1_required
+            "applicability_basis": basis,
+            "derived_cfs_required": cfs_required,
+            "derived_aoc1_required": aoc1_required,
+            "has_group_relationship": has_group_relationship(context),
         }
     )
 
@@ -193,26 +200,22 @@ def validate_group_reporting_applicability(
 def validate_aoc1_document_requirement(
     context: AOC4Context
 ) -> Finding:
-
     rule_id = "AOC4-DOC-AOC1-001"
-
-    # No group relationship = AOC-1 branch not activated
-    if not has_group_relationship(context):
+    _, required, basis, missing = resolve_group_reporting_applicability(context)
+    context.group_structure.aoc1_required = required
+    if required is False:
         return create_finding(
             rule_id=rule_id,
             rule_type="DOCUMENT_REQUIREMENT",
             status=NOT_APPLICABLE,
             severity=INFO,
-            title="AOC-1 not applicable",
+            title="AOC-1 not required",
             message=(
                 "No subsidiary, associate, or joint venture "
-                "relationship has been supplied, so the "
-                "AOC-1 document requirement branch is not activated."
-            )
+                "relationship is present, so Rule 5 is not activated."
+            ),
+            evidence={"applicability_basis": basis, "derived_aoc1_required": False},
         )
-
-    required = context.group_structure.aoc1_required
-
     if required is None:
         return create_finding(
             rule_id=rule_id,
@@ -223,19 +226,9 @@ def validate_aoc1_document_requirement(
             message=(
                 "The system cannot determine whether AOC-1 "
                 "is required because applicability has not been resolved."
-            )
+            ),
+            evidence={"applicability_basis": basis, "missing_exemption_facts": missing},
         )
-
-    if required is False:
-        return create_finding(
-            rule_id=rule_id,
-            rule_type="DOCUMENT_REQUIREMENT",
-            status=NOT_APPLICABLE,
-            severity=INFO,
-            title="AOC-1 not required",
-            message="AOC-1 is not required for this filing context."
-        )
-
     document = get_document(
         context,
         "AOC_1"
@@ -254,7 +247,13 @@ def validate_aoc1_document_requirement(
             ),
             evidence={
                 "aoc1_required": True,
-                "uploaded": False
+                "uploaded": False,
+                "applicability_basis": basis,
+                "group_relationships": {
+                    "subsidiaries": len(context.group_structure.subsidiaries),
+                    "associates": len(context.group_structure.associates),
+                    "joint_ventures": len(context.group_structure.joint_ventures),
+                },
             },
             remediation="Provide the applicable Form AOC-1."
         )
@@ -265,7 +264,8 @@ def validate_aoc1_document_requirement(
         status=PASS,
         severity=INFO,
         title="AOC-1 available",
-        message="The required AOC-1 document has been provided."
+        message="The law-derived required AOC-1 document has been provided.",
+        evidence={"aoc1_required": True, "applicability_basis": basis},
     )
 
 

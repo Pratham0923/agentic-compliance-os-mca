@@ -81,7 +81,10 @@ def calculate_aoc4_due_date(
     # 1. OPC
     # -----------------------------------------------------
 
-    if company_type == "OPC":
+    if company_type == "OPC" and statement_nature not in {
+        "REVISED_130",
+        "REVISED_131",
+    }:
 
         if not context.company.financial_year:
             return None, "AOC4-DATE-OPC-001", "MISSING_FINANCIAL_YEAR"
@@ -110,23 +113,14 @@ def calculate_aoc4_due_date(
         "REVISED_131"
     }:
 
-        order_date = parse_date(
-            context.filing.competent_authority_order_date
-        )
-
-        if order_date is None:
-            return (
-                None,
-                "AOC4-DATE-REVISION-001",
-                "MISSING_COMPETENT_AUTHORITY_ORDER_DATE"
-            )
-
-        due_date = order_date + timedelta(days=30)
-
         return (
-            due_date,
+            None,
             "AOC4-DATE-REVISION-001",
-            "COMPETENT_AUTHORITY_ORDER_DATE"
+            (
+                "SECTION_130_DEADLINE_NOT_VERIFIED"
+                if statement_nature == "REVISED_130"
+                else "SECTION_131_DEADLINE_NOT_VERIFIED"
+            )
         )
 
     # -----------------------------------------------------
@@ -237,17 +231,41 @@ def validate_aoc4_deadline(
 
     if due_date is None:
 
+        revision_evidence = {}
+        if rule_id == "AOC4-DATE-REVISION-001":
+            revision_evidence = {
+                "revision_section": (
+                    "130"
+                    if context.filing.statement_nature.upper()
+                    == "REVISED_130"
+                    else "131"
+                ),
+                "revision_type": context.filing.revision_type,
+                "competent_authority_order_date": (
+                    context.filing.competent_authority_order_date
+                ),
+                "inc28_srn": context.filing.inc28_srn,
+                "previous_aoc4_srn": context.filing.previous_aoc4_srn,
+            }
+
         return create_deadline_finding(
             rule_id=rule_id,
             status=REVIEW,
             severity=REVIEW_SEVERITY,
             title="Unable to determine AOC-4 filing deadline",
             message=(
-                "The system does not have enough valid date information "
-                "to calculate the AOC-4 filing deadline."
+                "No filing deadline is asserted because the verified "
+                "authority does not establish a determinable deadline "
+                "for this filing context."
             ),
             evidence={
-                "deadline_basis": deadline_basis
+                "deadline_basis": deadline_basis,
+                "deadline_status": "UNRESOLVED",
+                "late": None,
+                "days_late": None,
+                "filing_still_possible": None,
+                "readiness_policy_effect": "REVIEW_REQUIRED",
+                **revision_evidence,
             },
             remediation=(
                 "Provide or correct the date information "
@@ -278,6 +296,8 @@ def validate_aoc4_deadline(
 
     if evaluation_date > due_date:
 
+        days_late = (evaluation_date - due_date).days
+
         return create_deadline_finding(
             rule_id=rule_id,
             status=FAIL,
@@ -285,12 +305,18 @@ def validate_aoc4_deadline(
             title="AOC-4 filing deadline exceeded",
             message=(
                 "The evaluation date falls after the "
-                "calculated AOC-4 filing due date."
+                "calculated AOC-4 filing due date. This finding does "
+                "not mean that MCA filing is legally impossible."
             ),
             evidence={
                 "evaluation_date": str(evaluation_date),
                 "due_date": str(due_date),
-                "deadline_basis": deadline_basis
+                "deadline_basis": deadline_basis,
+                "deadline_status": "OVERDUE",
+                "late": True,
+                "days_late": days_late,
+                "filing_still_possible": True,
+                "readiness_policy_effect": "NOT_READY_FOR_FILING"
             },
             remediation=(
                 "Review the delayed filing position and "
@@ -310,6 +336,11 @@ def validate_aoc4_deadline(
         evidence={
             "evaluation_date": str(evaluation_date),
             "due_date": str(due_date),
-            "deadline_basis": deadline_basis
+            "deadline_basis": deadline_basis,
+            "deadline_status": "WITHIN_DEADLINE",
+            "late": False,
+            "days_late": 0,
+            "filing_still_possible": True,
+            "readiness_policy_effect": "NO_ADVERSE_EFFECT"
         }
     )

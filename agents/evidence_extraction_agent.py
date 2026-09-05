@@ -82,7 +82,13 @@ def extract_financial_statement_evidence(
             document,
             text,
             pages,
-            ["Balance Sheet", "Statement of Profit and Loss"],
+            [
+                "Balance Sheet",
+                "Statement of Profit and Loss",
+                "Notes to Accounts",
+                "Cash Flow Statement",
+                "Statement of Changes in Equity",
+            ],
             0.95,
         ),
         "signatory_names": extract_signatories(

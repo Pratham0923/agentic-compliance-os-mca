@@ -322,4 +322,6 @@ def test_full_real_pdf_scenario_remains_ready():
     )
 
     assert completed.returncode == 0, completed.stderr
-    assert "Readiness: READY_FOR_FILING" in completed.stdout
+    # The real sample has no Notes to Accounts section. The aligned minimum
+    # structure control must no longer certify that incomplete sample as ready.
+    assert "Readiness: NOT_READY_FOR_FILING" in completed.stdout

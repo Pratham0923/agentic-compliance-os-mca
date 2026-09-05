@@ -377,32 +377,143 @@ def validate_financial_statement_signatories(
             confidence=confidence
         )
 
-    extracted = set(
-        normalize_name_list(extracted_names)
-    )
+    extracted = set(normalize_name_list(extracted_names))
+    signatories = context.financial_statement_signatories
 
-    declared = set(
-        declared_signatory_names(
-            context.financial_statement_signatories
+    def role(signatory):
+        return "_".join(signatory.designation.upper().split())
+
+    def names_for(roles):
+        return {
+            normalize_text(signatory.name)
+            for signatory in signatories
+            if role(signatory) in roles
+        }
+
+    director_roles = {"DIRECTOR", "MANAGING_DIRECTOR", "CHAIRPERSON"}
+    director_names = names_for(director_roles)
+    md_names = names_for({"MANAGING_DIRECTOR"})
+    authorized_chairs = {
+        normalize_text(signatory.name)
+        for signatory in signatories
+        if signatory.authorized_by_board_as_chairperson is True
+        and role(signatory) == "CHAIRPERSON"
+    }
+
+    if context.company.company_type.upper() == "OPC":
+        if not director_names:
+            missing_roles = ["DIRECTOR"]
+        else:
+            missing_roles = []
+        matched_directors = extracted.intersection(director_names)
+        if not missing_roles and matched_directors:
+            return create_finding(
+                rule_id=rule_id,
+                status=PASS,
+                severity=INFO,
+                title="OPC Financial Statement signatory verified",
+                message="A declared OPC director signed the Financial Statements.",
+                evidence={
+                    "statutory_configuration": "OPC_ONE_DIRECTOR",
+                    "matched_signatories": sorted(matched_directors),
+                },
+                confidence=confidence,
+            )
+    elif authorized_chairs:
+        matched_chairs = extracted.intersection(authorized_chairs)
+        if matched_chairs:
+            return create_finding(
+                rule_id=rule_id,
+                status=PASS,
+                severity=INFO,
+                title="Authorised chairperson signature verified",
+                message=(
+                    "The explicitly Board-authorised chairperson signed "
+                    "the Financial Statements."
+                ),
+                evidence={
+                    "statutory_configuration": "AUTHORISED_CHAIRPERSON",
+                    "matched_signatories": sorted(matched_chairs),
+                },
+                confidence=confidence,
+            )
+        missing_roles = ["AUTHORISED_CHAIRPERSON"]
+    else:
+        appointment_facts = {
+            "managing_director": context.company.managing_director_appointed,
+            "chief_executive_officer": (
+                context.company.chief_executive_officer_appointed
+            ),
+            "chief_financial_officer": (
+                context.company.chief_financial_officer_appointed
+            ),
+            "company_secretary": context.company.company_secretary_appointed,
+        }
+        unresolved = [key for key, value in appointment_facts.items() if value is None]
+        if unresolved:
+            return create_finding(
+                rule_id=rule_id,
+                status=REVIEW,
+                severity=REVIEW_SEVERITY,
+                title="Financial Statement signing configuration unresolved",
+                message=(
+                    "Officer-appointment facts are insufficient to resolve "
+                    "the section 134(1) signing configuration."
+                ),
+                evidence={"unresolved_appointment_facts": unresolved},
+                confidence=confidence,
+            )
+
+        matched_directors = extracted.intersection(director_names)
+        missing_roles = []
+        if len(director_names) < 2 or len(matched_directors) < 2:
+            missing_roles.append("TWO_DIRECTORS")
+        if appointment_facts["managing_director"] and not extracted.intersection(md_names):
+            missing_roles.append("MANAGING_DIRECTOR")
+        officer_roles = (
+            ("chief_executive_officer", {"CHIEF_EXECUTIVE_OFFICER", "CEO"}),
+            ("chief_financial_officer", {"CHIEF_FINANCIAL_OFFICER", "CFO"}),
+            ("company_secretary", {"COMPANY_SECRETARY", "CS"}),
         )
-    )
+        for fact, roles in officer_roles:
+            if appointment_facts[fact]:
+                declared_names = names_for(roles)
+                if not declared_names or not extracted.intersection(declared_names):
+                    missing_roles.append(fact.upper())
 
-    matches = extracted.intersection(declared)
+        if not missing_roles:
+            return create_finding(
+                rule_id=rule_id,
+                status=PASS,
+                severity=INFO,
+                title="Financial Statement signing configuration verified",
+                message="The resolved section 134(1) signatory configuration is present.",
+                evidence={
+                    "statutory_configuration": "TWO_DIRECTORS_AND_APPOINTED_OFFICERS",
+                    "matched_signatories": sorted(
+                        extracted.intersection(
+                            set(declared_signatory_names(signatories))
+                        )
+                    ),
+                    "appointment_facts": appointment_facts,
+                },
+                confidence=confidence,
+            )
 
-    if not matches:
+    if missing_roles:
         return create_finding(
             rule_id=rule_id,
             status=FAIL,
             severity=ERROR,
-            title="Financial Statement signatory mismatch",
+            title="Financial Statement signing configuration incomplete",
             message=(
-                "None of the signatories identified in the "
-                "Financial Statements match the signatories "
-                "declared for AOC-4."
+                "High-confidence evidence does not contain the required "
+                "resolved section 134(1) signatory configuration."
             ),
             evidence={
-                "declared_signatories": list(declared),
-                "extracted_signatories": list(extracted)
+                "missing_required_roles": missing_roles,
+                "declared_signatories": declared_signatory_names(signatories),
+                "extracted_signatories": sorted(extracted),
             },
             remediation=(
                 "Verify the Financial Statement signatory "
@@ -411,20 +522,7 @@ def validate_financial_statement_signatories(
             confidence=confidence
         )
 
-    return create_finding(
-        rule_id=rule_id,
-        status=PASS,
-        severity=INFO,
-        title="Financial Statement signatory verified",
-        message=(
-            "At least one Financial Statement signatory "
-            "matches the AOC-4 declaration."
-        ),
-        evidence={
-            "matched_signatories": list(matches)
-        },
-        confidence=confidence
-    )
+    raise AssertionError("Unhandled Financial Statement signatory configuration")
 
 # ---------------------------------------------------------
 # Board Report signatory validator
@@ -480,31 +578,88 @@ def validate_board_report_signatories(
             confidence=confidence
         )
 
-    extracted = set(
-        normalize_name_list(extracted_names)
-    )
+    extracted = set(normalize_name_list(extracted_names))
+    signatories = context.board_report_signatories
 
-    declared = set(
-        declared_signatory_names(
-            context.board_report_signatories
+    def role(signatory):
+        return "_".join(signatory.designation.upper().split())
+
+    director_roles = {"DIRECTOR", "MANAGING_DIRECTOR", "CHAIRPERSON"}
+    director_names = {
+        normalize_text(signatory.name)
+        for signatory in signatories
+        if role(signatory) in director_roles
+    }
+    md_names = {
+        normalize_text(signatory.name)
+        for signatory in signatories
+        if role(signatory) == "MANAGING_DIRECTOR"
+    }
+    authorized_chairs = {
+        normalize_text(signatory.name)
+        for signatory in signatories
+        if signatory.authorized_by_board_as_chairperson is True
+        and role(signatory) == "CHAIRPERSON"
+    }
+
+    if authorized_chairs:
+        matches = extracted.intersection(authorized_chairs)
+        configuration = "AUTHORISED_CHAIRPERSON"
+        valid = bool(matches)
+    elif context.company.number_of_directors == 1:
+        matches = extracted.intersection(director_names)
+        configuration = "ONE_DIRECTOR_COMPANY"
+        valid = bool(matches)
+    elif context.company.number_of_directors is None:
+        return create_finding(
+            rule_id=rule_id,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="Board's Report signing configuration unresolved",
+            message=(
+                "Director-count and chairperson-authority evidence is "
+                "insufficient to resolve the section 134(6) alternative."
+            ),
+            evidence={
+                "number_of_directors": None,
+                "authorized_chairperson_declared": False,
+            },
+            confidence=confidence,
         )
-    )
+    elif context.company.managing_director_appointed is None:
+        return create_finding(
+            rule_id=rule_id,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="Board's Report managing-director requirement unresolved",
+            message=(
+                "Managing-director appointment information is missing for "
+                "the multi-director signing configuration."
+            ),
+            confidence=confidence,
+        )
+    else:
+        matches = extracted.intersection(director_names)
+        configuration = "TWO_DIRECTORS"
+        valid = len(matches) >= 2
+        if context.company.managing_director_appointed:
+            configuration = "TWO_DIRECTORS_INCLUDING_MANAGING_DIRECTOR"
+            valid = valid and bool(extracted.intersection(md_names))
 
-    matches = extracted.intersection(declared)
-
-    if not matches:
+    if not valid:
         return create_finding(
             rule_id=rule_id,
             status=FAIL,
             severity=ERROR,
-            title="Board's Report signatory mismatch",
+            title="Board's Report signing configuration incomplete",
             message=(
-                "The signatory identified in the Board's Report "
-                "does not match the declared AOC-4 signatory."
+                "High-confidence evidence does not contain the resolved "
+                "section 134(6) signing configuration."
             ),
             evidence={
-                "declared_signatories": list(declared),
-                "extracted_signatories": list(extracted)
+                "statutory_configuration": configuration,
+                "declared_signatories": declared_signatory_names(signatories),
+                "extracted_signatories": sorted(extracted),
             },
             remediation=(
                 "Verify the Board's Report signatories "
@@ -519,11 +674,11 @@ def validate_board_report_signatories(
         severity=INFO,
         title="Board's Report signatory verified",
         message=(
-            "A Board's Report signatory matches "
-            "the AOC-4 declaration."
+            "The resolved section 134(6) signing alternative is present."
         ),
         evidence={
-            "matched_signatories": list(matches)
+            "statutory_configuration": configuration,
+            "matched_signatories": sorted(matches),
         },
         confidence=confidence
     )

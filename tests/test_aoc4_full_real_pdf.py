@@ -39,7 +39,12 @@ def run_test():
             financial_year=FinancialYear(
                 start_date="2025-04-01",
                 end_date="2026-03-31"
-            )
+            ),
+            number_of_directors=2,
+            managing_director_appointed=False,
+            chief_executive_officer_appointed=False,
+            chief_financial_officer_appointed=False,
+            company_secretary_appointed=False,
         ),
 
         filing=FilingDetails(
@@ -57,16 +62,18 @@ def run_test():
         financial_statement_signatories=[
             Signatory(
                 name="Rahul Sharma",
-                designation="DIRECTOR",
-                din="01234567"
+                designation="CHAIRPERSON",
+                din="01234567",
+                authorized_by_board_as_chairperson=True
             )
         ],
 
         board_report_signatories=[
             Signatory(
                 name="Rahul Sharma",
-                designation="DIRECTOR",
-                din="01234567"
+                designation="CHAIRPERSON",
+                din="01234567",
+                authorized_by_board_as_chairperson=True
             )
         ],
 
@@ -77,7 +84,9 @@ def run_test():
         ),
 
         reporting=ReportingDetails(
-            auditor_has_qualification=False
+            auditor_has_qualification=False,
+            cash_flow_statement_required=False,
+            statement_of_changes_in_equity_required=False
         ),
 
         documents=[

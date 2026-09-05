@@ -114,13 +114,48 @@ def validate_financial_statement_structure(
         for section in field.value
     }
 
-    required_sections = {
-        "balance sheet",
-        "statement of profit and loss"
+    section_aliases = {
+        "balance_sheet": {"balance sheet"},
+        "profit_and_loss": {
+            "statement of profit and loss",
+            "profit and loss account",
+        },
+        "notes": {
+            "notes to accounts",
+            "notes to financial statements",
+            "explanatory notes",
+        },
+        "cash_flow": {"cash flow statement", "statement of cash flows"},
+        "changes_in_equity": {
+            "statement of changes in equity",
+            "changes in equity",
+        },
+    }
+    required_components = {"balance_sheet", "profit_and_loss", "notes"}
+    unresolved_components = []
+
+    cash_flow_required = context.reporting.cash_flow_statement_required
+    if context.company.company_type.upper() == "OPC":
+        cash_flow_required = False
+    if cash_flow_required is True:
+        required_components.add("cash_flow")
+    elif cash_flow_required is None:
+        unresolved_components.append("cash_flow")
+
+    changes_required = context.reporting.statement_of_changes_in_equity_required
+    if changes_required is True:
+        required_components.add("changes_in_equity")
+    elif changes_required is None:
+        unresolved_components.append("changes_in_equity")
+
+    present_components = {
+        component
+        for component, aliases in section_aliases.items()
+        if detected_sections.intersection(aliases)
     }
 
     missing_sections = (
-        required_sections - detected_sections
+        required_components - present_components
     )
 
     if missing_sections:
@@ -134,7 +169,7 @@ def validate_financial_statement_structure(
                 "sections were not identified."
             ),
             evidence={
-                "missing_sections": sorted(missing_sections),
+                "missing_components": sorted(missing_sections),
                 "detected_sections": sorted(detected_sections)
             },
             remediation=(
@@ -144,17 +179,37 @@ def validate_financial_statement_structure(
             confidence=field.confidence
         )
 
+    if unresolved_components:
+        return create_finding(
+            rule_id=rule_id,
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="Minimum Financial Statement structure requires review",
+            message=(
+                "The minimum universal components were found, but entity- "
+                "or framework-specific component applicability is unresolved."
+            ),
+            evidence={
+                "control_scope": "MINIMUM_DOCUMENT_STRUCTURE_ONLY",
+                "detected_sections": sorted(detected_sections),
+                "unresolved_components": unresolved_components,
+            },
+            confidence=field.confidence,
+        )
+
     return create_finding(
         rule_id=rule_id,
         status=PASS,
         severity=INFO,
-        title="Financial Statement structure verified",
+        title="Minimum Financial Statement structure verified",
         message=(
-            "The expected Balance Sheet and Statement "
-            "of Profit and Loss sections were identified."
+            "The deterministically applicable minimum document components "
+            "were identified; this is not full Schedule III validation."
         ),
         evidence={
-            "detected_sections": sorted(detected_sections)
+            "control_scope": "MINIMUM_DOCUMENT_STRUCTURE_ONLY",
+            "required_components": sorted(required_components),
+            "detected_sections": sorted(detected_sections),
         },
         confidence=field.confidence
     )

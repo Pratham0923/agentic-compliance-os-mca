@@ -31,6 +31,14 @@ class CompanyDetails:
 
     financial_year: Optional[FinancialYear] = None
 
+    # Explicit governance facts used for section 134 signing checks.
+    # None means the statutory configuration cannot be resolved safely.
+    number_of_directors: Optional[int] = None
+    managing_director_appointed: Optional[bool] = None
+    chief_executive_officer_appointed: Optional[bool] = None
+    chief_financial_officer_appointed: Optional[bool] = None
+    company_secretary_appointed: Optional[bool] = None
+
 
 # ---------------------------------------------------
 # FILING DETAILS
@@ -89,6 +97,9 @@ class Signatory:
     pan: Optional[str] = None
 
     signing_date: Optional[str] = None
+
+    # Authority must be supplied explicitly; it is never inferred from name.
+    authorized_by_board_as_chairperson: Optional[bool] = None
 
 
 # ---------------------------------------------------
@@ -168,6 +179,12 @@ class GroupStructure:
 
     aoc1_required: Optional[bool] = None
 
+    # Facts required by the verified Rule 6 CFS exemption.
+    rule6_exemption_claimed: bool = False
+    rule6_wholly_owned_or_member_consent: Optional[bool] = None
+    rule6_securities_unlisted_and_not_listing: Optional[bool] = None
+    rule6_parent_files_compliant_cfs: Optional[bool] = None
+
 # ---------------------------------------------------
 # REPORTING / CONDITIONAL AREAS
 # ---------------------------------------------------
@@ -187,6 +204,11 @@ class ReportingDetails:
     auditor_has_qualification: Optional[bool] = None
 
     related_party_transactions_exist: Optional[bool] = None
+
+    # Entity/accounting-framework applicability inputs for the minimum
+    # financial-statement structure control.
+    cash_flow_statement_required: Optional[bool] = None
+    statement_of_changes_in_equity_required: Optional[bool] = None
 
 
 # ---------------------------------------------------

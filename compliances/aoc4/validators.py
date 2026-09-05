@@ -505,21 +505,24 @@ def validate_extension_approval(
         return create_finding(
             rule_id=rule_id,
             rule_type="DOCUMENT_REQUIREMENT",
-            status=FAIL,
-            severity=ERROR,
-            title="AGM extension approval missing",
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="AGM extension attachment requirement requires review",
             message=(
-                "An AGM extension was declared, "
-                "but the corresponding approval document "
-                "was not provided."
+                "An AGM extension was declared. Section 96 supports the "
+                "underlying extension event, but a current MCA V3 authority "
+                "requiring the approval as an AOC-4 attachment is not verified."
             ),
             evidence={
                 "extension_granted": True,
-                "document_uploaded": False
+                "document_uploaded": False,
+                "statutory_event_authority": "CA2013-S96",
+                "current_form_attachment_verified": False,
+                "historical_attachment_source": "AOC4-XBRL-2015-HISTORICAL"
             },
             remediation=(
-                "Provide the applicable AGM or "
-                "financial-year extension approval."
+                "Confirm the current MCA V3 attachment requirement and "
+                "retain the Registrar's extension evidence."
             )
         )
 
@@ -567,18 +570,24 @@ def validate_non_adoption_statement(
         return create_finding(
             rule_id=rule_id,
             rule_type="DOCUMENT_REQUIREMENT",
-            status=FAIL,
-            severity=ERROR,
-            title="Non-adoption explanation missing",
+            status=REVIEW,
+            severity=REVIEW_SEVERITY,
+            title="Non-adoption attachment requirement requires review",
             message=(
-                "Provisional unadopted financial statements "
-                "are being used, but the required explanation "
-                "for non-adoption has not been provided."
+                "Section 137 requires provisional filing of the unadopted "
+                "statements, but a current MCA V3 authority requiring a "
+                "separate non-adoption explanation attachment is not verified."
             ),
+            evidence={
+                "statement_nature": "PROVISIONAL_UNADOPTED",
+                "document_uploaded": False,
+                "statutory_filing_authority": "CA2013-S137",
+                "current_form_attachment_verified": False,
+                "historical_attachment_source": "AOC4-XBRL-2015-HISTORICAL"
+            },
             remediation=(
-                "Provide the statement explaining the fact "
-                "and reasons for non-adoption of the "
-                "financial statements."
+                "Confirm the current MCA V3 attachment requirement; do not "
+                "omit the provisional statements required by section 137."
             )
         )
 
