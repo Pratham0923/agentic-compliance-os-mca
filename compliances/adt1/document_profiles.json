@@ -1,7 +1,7 @@
 {
   "compliance": "ADT-1",
-  "phase": 2,
-  "implementation_status": "NOT_IMPLEMENTED",
+  "phase": "5+6",
+  "implementation_status": "BOUNDED_PROTOTYPE_IMPLEMENTED",
   "prescribed_version_source": "ADT-S04",
   "effective_from": "2025-07-14",
   "live_kit_verified": false,
@@ -22,7 +22,7 @@
         "ADT-LR-08"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "IMPLEMENTED",
       "proposed_observations": [
         "form_version",
         "cin",
@@ -32,7 +32,8 @@
         "auditor_identities",
         "account_periods"
       ],
-      "notes": "Draft is a product input, not an attachment to itself."
+      "notes": "Draft is a product input, not an attachment to itself.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
     },
     {
       "profile_id": "COMPANY_INTIMATION",
@@ -50,7 +51,7 @@
         "ADT-LR-08"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "IMPLEMENTED",
       "proposed_observations": [
         "company_identity",
         "auditor_identity",
@@ -58,7 +59,8 @@
         "issued_on",
         "sent_on"
       ],
-      "notes": "Appointment letter may fulfil this role when sent status, event and recipient are evidenced."
+      "notes": "Appointment letter may fulfil this role when sent status, event and recipient are evidenced.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
     },
     {
       "profile_id": "AUDITOR_CONSENT",
@@ -80,7 +82,7 @@
         "ADT-LR-08"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "IMPLEMENTED",
       "proposed_observations": [
         "auditor_identity",
         "company_identity",
@@ -89,7 +91,8 @@
         "received_on",
         "written_consent"
       ],
-      "notes": "Written consent: evidence content and identity, not just filename."
+      "notes": "Written consent: evidence content and identity, not just filename.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
     },
     {
       "profile_id": "ELIGIBILITY_CERTIFICATE",
@@ -112,7 +115,7 @@
         "ADT-LR-11"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "IMPLEMENTED",
       "proposed_observations": [
         "eligibility",
         "statutory_term",
@@ -121,7 +124,8 @@
         "issued_on",
         "received_on"
       ],
-      "notes": "Certificate can share a document with consent. Presence does not independently prove qualification."
+      "notes": "Certificate can share a document with consent. Presence does not independently prove qualification.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
     },
     {
       "profile_id": "BOARD_RESOLUTION",
@@ -144,7 +148,7 @@
         "ADT-LR-10"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "IMPLEMENTED",
       "proposed_observations": [
         "resolution_number",
         "resolution_date",
@@ -153,7 +157,8 @@
         "auditor_identity",
         "tenure"
       ],
-      "notes": "Distinguish recommendation, operative appointment and signing authorisation."
+      "notes": "Distinguish recommendation, operative appointment and signing authorisation.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
     },
     {
       "profile_id": "MEMBER_AGM_RESOLUTION",
@@ -172,7 +177,7 @@
         "ADT-LR-10"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "IMPLEMENTED",
       "proposed_observations": [
         "meeting_date",
         "resolution_kind",
@@ -180,7 +185,8 @@
         "appointment_date",
         "tenure"
       ],
-      "notes": "No universal mandatory upload claim; minutes/extract may support operative decision."
+      "notes": "No universal mandatory upload claim; minutes/extract may support operative decision.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
     },
     {
       "profile_id": "OPC_MEMBER_MINUTES",
@@ -197,14 +203,15 @@
         "ADT-LR-08"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "REVIEW_GATED",
       "proposed_observations": [
         "communicated_on",
         "entered_on",
         "signed_on",
         "member_identity"
       ],
-      "notes": "Member communication, entry and signed/dated record retained; no automatic deemed date."
+      "notes": "Member communication, entry and signed/dated record retained; no automatic deemed date.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
     },
     {
       "profile_id": "RESIGNATION_LETTER",
@@ -224,7 +231,7 @@
         "ADT-LR-10"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "REVIEW_GATED",
       "proposed_observations": [
         "previous_auditor",
         "letter_date",
@@ -232,7 +239,8 @@
         "effective_on",
         "reason"
       ],
-      "notes": "Printed slot exists without star; current conditional requirement unresolved."
+      "notes": "Printed slot exists without star; current conditional requirement unresolved.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
     },
     {
       "profile_id": "CG_APPOINTMENT_ORDER",
@@ -251,7 +259,7 @@
         "ADT-LR-10"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "REVIEW_GATED",
       "proposed_observations": [
         "order_id",
         "authority",
@@ -259,7 +267,8 @@
         "received_on",
         "terms"
       ],
-      "notes": "Printed attachment slot exists; no inferred filing obligation/deadline."
+      "notes": "Printed attachment slot exists; no inferred filing obligation/deadline.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
     },
     {
       "profile_id": "REMOVAL_EVIDENCE",
@@ -278,7 +287,7 @@
         "ADT-LR-10"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "REVIEW_GATED",
       "proposed_observations": [
         "approval_order",
         "special_resolution",
@@ -286,7 +295,8 @@
         "special_notice",
         "representations"
       ],
-      "notes": "CG approval, special resolution, hearing and special-notice roles must be distinguished."
+      "notes": "CG approval, special resolution, hearing and special-notice roles must be distinguished.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
     },
     {
       "profile_id": "CAG_TRIBUNAL_ORDER",
@@ -306,7 +316,7 @@
         "ADT-LR-10"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "REVIEW_GATED",
       "proposed_observations": [
         "authority",
         "order_date",
@@ -314,7 +324,8 @@
         "terms",
         "srn"
       ],
-      "notes": "Preserve INC-28/SRN when relevant; order does not imply a generic 15-day deadline."
+      "notes": "Preserve INC-28/SRN when relevant; order does not imply a generic 15-day deadline.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
     },
     {
       "profile_id": "PREVIOUS_FILING",
@@ -332,7 +343,7 @@
         "ADT-LR-10"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "REVIEW_GATED",
       "proposed_observations": [
         "form_name",
         "srn",
@@ -340,7 +351,8 @@
         "accepted",
         "previous_auditor"
       ],
-      "notes": "ADT-1, ADT-2 and ADT-3 roles remain distinct; SRN alone proves neither acceptance nor appointment validity."
+      "notes": "ADT-1, ADT-2 and ADT-3 roles remain distinct; SRN alone proves neither acceptance nor appointment validity.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
     },
     {
       "profile_id": "IDENTITY_REGISTRATION_RECORD",
@@ -354,7 +366,7 @@
         "ADT-LR-11"
       ],
       "legal_review_status": "NEEDS_LEGAL_REVIEW",
-      "implementation_status": "NOT_IMPLEMENTED",
+      "implementation_status": "REVIEW_GATED",
       "proposed_observations": [
         "cin",
         "name",
@@ -362,7 +374,8 @@
         "membership_number",
         "pan"
       ],
-      "notes": "No live registry checks implemented."
+      "notes": "No live registry checks implemented.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
     }
   ]
 }

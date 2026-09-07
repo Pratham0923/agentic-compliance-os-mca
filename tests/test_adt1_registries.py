@@ -18,7 +18,7 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def test_approved_rule_ids_are_complete_unimplemented_and_have_four_way_contracts():
+def test_approved_rule_ids_have_bounded_implementation_and_four_way_contracts():
     expected = {
         f"ADT1-{group}-{i:03}"
         for group, count in {"APP": 2, "AUTH": 3, "DEAD": 3, "DOC": 4, "AUD": 4,
@@ -30,7 +30,12 @@ def test_approved_rule_ids_are_complete_unimplemented_and_have_four_way_contract
     assert {r["rule_id"] for r in rules} == expected
     assert len(rules) == len(expected) == 34
     for r in rules:
-        assert r["implementation_status"] == "NOT_IMPLEMENTED"
+        assert r["implementation_status"] == ("REVIEW_GATED" if r["rule_id"] in {
+            "ADT1-AUTH-002", "ADT1-AUTH-003", "ADT1-DOC-004", "ADT1-TEN-001",
+            "ADT1-ELIG-002", "ADT1-PREV-002", "ADT1-PREV-003"} else "IMPLEMENTED")
+        assert r["implemented_behavior"]
+        assert r["legal_review_required"] == bool(r["legal_review_gate_ids"])
+        assert r["consistency_status"] in {"LEGAL_MATCH", "LEGAL_AMBIGUITY", "INTERNAL_POLICY_ONLY"}
         assert set(r["outcomes"]) == {"PASS", "FAIL", "REVIEW", "NOT_APPLICABLE"}
         assert all(r["outcomes"].values())
         assert r["future_outcome_if_material_unresolved"] == "REVIEW"
@@ -109,12 +114,13 @@ def test_profiles_do_not_invent_universal_resolution_or_certificate_uploads():
     for key in ["RESIGNATION_LETTER", "CG_APPOINTMENT_ORDER"]:
         assert p[key]["form_attachment_requirement"] == "UNRESOLVED_CONDITIONAL"
         assert "ADT-LR-06" in p[key]["legal_review_gate_ids"]
-    assert all(r["implementation_status"] == "NOT_IMPLEMENTED" for r in p.values())
+    supported = {"ADT1_DRAFT", "COMPANY_INTIMATION", "AUDITOR_CONSENT", "ELIGIBILITY_CERTIFICATE", "BOARD_RESOLUTION", "MEMBER_AGM_RESOLUTION"}
+    assert all(r["implementation_status"] == ("IMPLEMENTED" if r["profile_id"] in supported else "REVIEW_GATED") for r in p.values())
 
 
-def test_no_phase_three_modules_or_executable_rule_helpers_are_introduced():
-    assert {p.name for p in MODULE.glob("*.py")} == {"__init__.py", "schema.py"}
-    assert not (ROOT / "services/adt1_pipeline.py").exists()
+def test_phase_five_six_modules_leave_schema_and_shared_architecture_intact():
+    assert {p.name for p in MODULE.glob("*.py")} == {"__init__.py", "schema.py", "applicability.py", "deadlines.py", "document_intake.py", "evidence_extraction.py", "assessment.py", "validators.py", "cross_validators.py", "document_validators.py", "mandatory.py"}
+    assert (ROOT / "services/adt1_pipeline.py").exists()
     tree = ast.parse((MODULE / "schema.py").read_text(encoding="utf-8"))
     assert not any(isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef)) for n in ast.walk(tree))
     imports = [n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)]
