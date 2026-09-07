@@ -1,0 +1,229 @@
+﻿{
+    "id":  "68a32a79-79cc-4a68-a82d-11fb519d5366",
+    "uuid":  "68a32a79-79cc-4a68-a82d-11fb519d5366",
+    "name":  "Chapter X - The Companies (Audit and Auditors) Rules, 2014.",
+    "handle":  "123456789/508697",
+    "metadata":  {
+                     "dc.date":  [
+                                     {
+                                         "value":  "2014-03-31",
+                                         "language":  null,
+                                         "authority":  null,
+                                         "confidence":  -1,
+                                         "place":  0
+                                     }
+                                 ],
+                     "dc.date.accessioned":  [
+                                                 {
+                                                     "value":  "2026-07-10T21:39:22Z",
+                                                     "language":  null,
+                                                     "authority":  null,
+                                                     "confidence":  -1,
+                                                     "place":  0
+                                                 }
+                                             ],
+                     "dc.date.act_year":  [
+                                              {
+                                                  "value":  "2013",
+                                                  "language":  null,
+                                                  "authority":  null,
+                                                  "confidence":  -1,
+                                                  "place":  0
+                                              }
+                                          ],
+                     "dc.date.entry_date":  [
+                                                {
+                                                    "value":  "2018-03-22",
+                                                    "language":  null,
+                                                    "authority":  null,
+                                                    "confidence":  -1,
+                                                    "place":  0
+                                                }
+                                            ],
+                     "dc.date.issued":  [
+                                            {
+                                                "value":  "2014-03-31",
+                                                "language":  null,
+                                                "authority":  null,
+                                                "confidence":  -1,
+                                                "place":  0
+                                            }
+                                        ],
+                     "dc.identifier.act_id":  [
+                                                  {
+                                                      "value":  "AC_CEN_22_29_00008_201318_1517807327856",
+                                                      "language":  null,
+                                                      "authority":  null,
+                                                      "confidence":  -1,
+                                                      "place":  0
+                                                  }
+                                              ],
+                     "dc.identifier.act_name":  [
+                                                    {
+                                                        "value":  "The Companies Act, 2013",
+                                                        "language":  null,
+                                                        "authority":  null,
+                                                        "confidence":  -1,
+                                                        "place":  0
+                                                    }
+                                                ],
+                     "dc.identifier.act_number":  [
+                                                      {
+                                                          "value":  "18",
+                                                          "language":  null,
+                                                          "authority":  null,
+                                                          "confidence":  -1,
+                                                          "place":  0
+                                                      }
+                                                  ],
+                     "dc.identifier.act_repealed":  [
+                                                        {
+                                                            "value":  "false",
+                                                            "language":  null,
+                                                            "authority":  null,
+                                                            "confidence":  -1,
+                                                            "place":  0
+                                                        }
+                                                    ],
+                     "dc.identifier.collection":  [
+                                                      {
+                                                          "value":  "RULE",
+                                                          "language":  null,
+                                                          "authority":  null,
+                                                          "confidence":  -1,
+                                                          "place":  0
+                                                      }
+                                                  ],
+                     "dc.identifier.id":  [
+                                              {
+                                                  "value":  "RU_CEN_22_0_00124_1521709388750",
+                                                  "language":  null,
+                                                  "authority":  null,
+                                                  "confidence":  -1,
+                                                  "place":  0
+                                              }
+                                          ],
+                     "dc.identifier.ministry_id":  [
+                                                       {
+                                                           "value":  "22",
+                                                           "language":  null,
+                                                           "authority":  null,
+                                                           "confidence":  -1,
+                                                           "place":  0
+                                                       }
+                                                   ],
+                     "dc.identifier.ministry_name":  [
+                                                         {
+                                                             "value":  "Ministry of Corporate Affairs",
+                                                             "language":  null,
+                                                             "authority":  null,
+                                                             "confidence":  -1,
+                                                             "place":  0
+                                                         }
+                                                     ],
+                     "dc.identifier.repealed":  [
+                                                    {
+                                                        "value":  "false",
+                                                        "language":  null,
+                                                        "authority":  null,
+                                                        "confidence":  -1,
+                                                        "place":  0
+                                                    }
+                                                ],
+                     "dc.identifier.rule_description":  [
+                                                            {
+                                                                "value":  "Chapter X - The Companies (Audit and Auditors) Rules, 2014.",
+                                                                "language":  null,
+                                                                "authority":  null,
+                                                                "confidence":  -1,
+                                                                "place":  0
+                                                            }
+                                                        ],
+                     "dc.identifier.rule_id":  [
+                                                   {
+                                                       "value":  "RU_CEN_22_0_00124_1521709388750",
+                                                       "language":  null,
+                                                       "authority":  null,
+                                                       "confidence":  -1,
+                                                       "place":  0
+                                                   }
+                                               ],
+                     "dc.identifier.state_id":  [
+                                                    {
+                                                        "value":  "1",
+                                                        "language":  null,
+                                                        "authority":  null,
+                                                        "confidence":  -1,
+                                                        "place":  0
+                                                    }
+                                                ],
+                     "dc.identifier.state_name":  [
+                                                      {
+                                                          "value":  "CENTRAL",
+                                                          "language":  null,
+                                                          "authority":  null,
+                                                          "confidence":  -1,
+                                                          "place":  0
+                                                      }
+                                                  ],
+                     "dc.identifier.uri":  [
+                                               {
+                                                   "value":  "http://test1.indiacode.nic.in/handle/123456789/508697",
+                                                   "language":  null,
+                                                   "authority":  null,
+                                                   "confidence":  -1,
+                                                   "place":  0
+                                               }
+                                           ],
+                     "dc.title":  [
+                                      {
+                                          "value":  "Chapter X - The Companies (Audit and Auditors) Rules, 2014.",
+                                          "language":  null,
+                                          "authority":  null,
+                                          "confidence":  -1,
+                                          "place":  0
+                                      }
+                                  ]
+                 },
+    "inArchive":  true,
+    "discoverable":  true,
+    "withdrawn":  false,
+    "lastModified":  "2026-08-11T23:42:12.090069Z",
+    "entityType":  null,
+    "type":  "item",
+    "_links":  {
+                   "accessStatus":  {
+                                        "href":  "https://indiacode.gov.in/server/api/core/items/68a32a79-79cc-4a68-a82d-11fb519d5366/accessStatus"
+                                    },
+                   "bundles":  {
+                                   "href":  "https://indiacode.gov.in/server/api/core/items/68a32a79-79cc-4a68-a82d-11fb519d5366/bundles"
+                               },
+                   "identifiers":  {
+                                       "href":  "https://indiacode.gov.in/server/api/core/items/68a32a79-79cc-4a68-a82d-11fb519d5366/identifiers"
+                                   },
+                   "mappedCollections":  {
+                                             "href":  "https://indiacode.gov.in/server/api/core/items/68a32a79-79cc-4a68-a82d-11fb519d5366/mappedCollections"
+                                         },
+                   "owningCollection":  {
+                                            "href":  "https://indiacode.gov.in/server/api/core/items/68a32a79-79cc-4a68-a82d-11fb519d5366/owningCollection"
+                                        },
+                   "relationships":  {
+                                         "href":  "https://indiacode.gov.in/server/api/core/items/68a32a79-79cc-4a68-a82d-11fb519d5366/relationships"
+                                     },
+                   "version":  {
+                                   "href":  "https://indiacode.gov.in/server/api/core/items/68a32a79-79cc-4a68-a82d-11fb519d5366/version"
+                               },
+                   "templateItemOf":  {
+                                          "href":  "https://indiacode.gov.in/server/api/core/items/68a32a79-79cc-4a68-a82d-11fb519d5366/templateItemOf"
+                                      },
+                   "thumbnail":  {
+                                     "href":  "https://indiacode.gov.in/server/api/core/items/68a32a79-79cc-4a68-a82d-11fb519d5366/thumbnail"
+                                 },
+                   "submitter":  {
+                                     "href":  "https://indiacode.gov.in/server/api/core/items/68a32a79-79cc-4a68-a82d-11fb519d5366/submitter"
+                                 },
+                   "self":  {
+                                "href":  "https://indiacode.gov.in/server/api/core/items/68a32a79-79cc-4a68-a82d-11fb519d5366"
+                            }
+               }
+}
