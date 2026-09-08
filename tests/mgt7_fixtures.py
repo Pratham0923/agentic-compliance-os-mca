@@ -4,12 +4,14 @@ from dataclasses import replace
 from datetime import date
 from decimal import Decimal
 
+from core.models import DocumentRecord, ExtractedField
+
 from compliances.mgt7.schema import (
     AGMState, AnnualReturnContext, AnnualReturnForm, Attendance, CompanyClass,
     Completeness, DataState, Fact, FormVersion, Holding, LegalGateID,
     ListingStatus, Meeting, MeetingType, Member, Money, MovementKind, Period,
     Personnel, PersonnelChange, PersonnelChangeKind, PersonnelRole, Schedule,
-    SecurityMovement, ShareClass, ShareKind, Truth,
+    SecurityMovement, ShareClass, ShareKind, Signatory, Truth,
 )
 
 
@@ -189,3 +191,26 @@ FACTORIES = {
     'agm_not_held': agm_not_held,
     'incomplete_legal_facts': incomplete_legal_facts,
 }
+
+
+def ready_context(form=AnnualReturnForm.MGT7):
+    context = ordinary_mgt7() if form is AnnualReturnForm.MGT7 else small_company_mgt7a()
+    context.requested_form = form
+    context.documents = [DocumentRecord('draft', 'MGT7A_DRAFT' if form is AnnualReturnForm.MGT7A else 'MGT7_DRAFT', file_name='draft.pdf', metadata={'intake_status': 'ACCEPTED'})]
+    fields = {
+        'form_type': form.value, 'cin': context.declared.company.cin,
+        'company_name': context.declared.company.name_at_fy_end,
+        'financial_year': {'start_year': 2025, 'end_year': 2026},
+        'agm_date': context.declared.agm.actual_date,
+    }
+    context.documents[0].extracted_fields = {k: ExtractedField(k, v, 'draft.pdf', .98, 1, str(v), 'fixture') for k, v in fields.items()}
+    context.declared.signing.company_secretary_appointed = Truth.YES if form is AnnualReturnForm.MGT7 else Truth.NO
+    signers = [Signatory('S1', 'Signer', role='DIRECTOR', authority_established=Truth.YES)]
+    if form is AnnualReturnForm.MGT7:
+        signers.append(Signatory('S2', 'Secretary', role='COMPANY SECRETARY', authority_established=Truth.YES))
+    context.declared.signing.signatories = Schedule(signers, DataState.PROVIDED, Completeness.COMPLETE, len(signers))
+    context.declared.remuneration.completeness = Completeness.COMPLETE
+    context.declared.penalties_and_orders.completeness = Completeness.COMPLETE
+    context.declared.personnel_changes.completeness = Completeness.COMPLETE
+    context.declared.signing.certification_required = Truth.UNKNOWN
+    return context

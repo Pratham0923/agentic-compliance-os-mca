@@ -5,6 +5,7 @@ from .validators import finding
 
 def validate_mgt_documents(context):
     findings = []
+    evidence_issues = []
     if not context.documents:
         return [finding("MGT7-STRUCT-FILE-001", "FAIL", "Core draft missing", "No MGT-7 or MGT-7A draft document was supplied.")]
     for document in context.documents:
@@ -17,10 +18,21 @@ def validate_mgt_documents(context):
             findings.append(finding("MGT7-STRUCT-FILE-001", "FAIL", "Document unavailable", f"{document.file_name or document.document_id} cannot be used: {status}."))
         conflicts = document.metadata.get("extraction_conflicts", [])
         if conflicts:
-            findings.append(finding("MGT7-STRUCT-EVIDENCE-001", "REVIEW", "Evidence conflicts retained", "Conflicting extracted candidates require review.", {"conflicts": conflicts}, .6))
+            evidence_issues.append({"document_id": document.document_id,
+                                    "message": "Conflicting extracted candidates require review.",
+                                    "conflicts": conflicts})
         for schedule, details in document.metadata.get("table_profiles", {}).items():
             if details.get("completeness") in {"UNKNOWN", "PARTIAL"}:
-                findings.append(finding("MGT7-STRUCT-EVIDENCE-001", "REVIEW", "Evidence table incomplete", f"{schedule} extraction is {details['completeness']}.", {"schedule": schedule, "details": details}, .6))
+                evidence_issues.append({"document_id": document.document_id,
+                                        "message": f"{schedule} extraction is {details['completeness']}.",
+                                        "schedule": schedule, "details": details})
+    # MGT completeness uses rule IDs, not subject keys. Retain all subjects in
+    # one rule evaluation, as disclosure completeness already does.
+    if evidence_issues:
+        findings.append(finding("MGT7-STRUCT-EVIDENCE-001", "REVIEW",
+            "Evidence requires review",
+            "; ".join(f"{issue['document_id']}: {issue['message']}" for issue in evidence_issues),
+            {"issues": evidence_issues}, .6))
     return findings
 
 

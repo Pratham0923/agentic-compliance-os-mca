@@ -1,0 +1,28 @@
+{
+  "context": {
+    "evaluation_date": "2026-09-05",
+    "requested_form": "MGT7",
+    "declared": {
+      "company": {
+        "cin": "U62000MH2018PLC123456",
+        "name_at_fy_end": "Synthetic Annual Return Example Limited"
+      },
+      "financial_year": {
+        "period": {
+          "start": "2025-04-01",
+          "end": "2026-03-31"
+        }
+      },
+      "agm": {
+        "state": "HELD",
+        "actual_date": "2026-08-31"
+      }
+    }
+  },
+  "documents": [
+    {
+      "path": "documents/annual_return.pdf",
+      "document_type": "MGT7_DRAFT"
+    }
+  ]
+}

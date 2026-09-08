@@ -1,0 +1,41 @@
+{
+  "context": {
+    "evaluation_date": "2026-09-07",
+    "legal_regime_date": "2026-09-01",
+    "declared": {
+      "company": {
+        "cin": "U62000KA2020PTC000001",
+        "name": "Synthetic Example Private Limited"
+      },
+      "event": {
+        "appointment_type": "AGM_APPOINTMENT"
+      }
+    }
+  },
+  "documents": [
+    {
+      "path": "documents/ADT1_draft.pdf",
+      "document_type": "ADT1_DRAFT"
+    },
+    {
+      "path": "documents/auditor_consent.pdf",
+      "document_type": "AUDITOR_CONSENT"
+    },
+    {
+      "path": "documents/eligibility_certificate.pdf",
+      "document_type": "ELIGIBILITY_CERTIFICATE"
+    },
+    {
+      "path": "documents/appointment_letter.pdf",
+      "document_type": "COMPANY_INTIMATION"
+    },
+    {
+      "path": "documents/AGM_resolution.pdf",
+      "document_type": "MEMBER_AGM_RESOLUTION"
+    },
+    {
+      "path": "documents/board_resolution.pdf",
+      "document_type": "BOARD_RESOLUTION"
+    }
+  ]
+}
