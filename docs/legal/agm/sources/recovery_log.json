@@ -1,0 +1,446 @@
+[
+  {
+    "file": "ac7e76fe-28db-4979-80b8-27dc3c267e3c_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/ac7e76fe-28db-4979-80b8-27dc3c267e3c/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/ac7e76fe-28db-4979-80b8-27dc3c267e3c/bundles",
+    "status": "RETRIEVED",
+    "sha256": "c53b796f8058dbef498d17588be1d69cd4b3873b92c6eb1683d399674fb59c36",
+    "bytes": 1266
+  },
+  {
+    "file": "ac7e76fe-28db-4979-80b8-27dc3c267e3c_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/99bdfa78-5cf4-4fab-82fe-8588fce00d6b/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/99bdfa78-5cf4-4fab-82fe-8588fce00d6b/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "ff8fcb96ae46f1964ad4ce1a9692388826dade21fe6c0faf7f7b33216b2a8241",
+    "bytes": 302
+  },
+  {
+    "file": "eae06276-307c-4212-935b-6f78f202ab12_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/eae06276-307c-4212-935b-6f78f202ab12/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/eae06276-307c-4212-935b-6f78f202ab12/bundles",
+    "status": "RETRIEVED",
+    "sha256": "5e463653a65104eb8b8d7926a41d6ac2478908a8d0c9e835b0797cb783149192",
+    "bytes": 1266
+  },
+  {
+    "file": "eae06276-307c-4212-935b-6f78f202ab12_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/885383af-b8a2-4ee5-8e48-a0c92431818b/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/885383af-b8a2-4ee5-8e48-a0c92431818b/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "eade4c51a1b80a9e6feea4c3b8bf1cdd4db7d7f18130a5d1b580cf8aabe9667a",
+    "bytes": 302
+  },
+  {
+    "file": "exemptions_search.json",
+    "url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Exemption%20Companies&size=100",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Exemption%20Companies&size=100",
+    "status": "RETRIEVED",
+    "sha256": "86ea6e310aa04b2f7815c325ae9514a8c403248a07c434e782e82990c7162efb",
+    "bytes": 971912
+  },
+  {
+    "file": "aed17675-f434-494d-a1aa-1080f32ba0ad_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/aed17675-f434-494d-a1aa-1080f32ba0ad/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/aed17675-f434-494d-a1aa-1080f32ba0ad/bundles",
+    "status": "RETRIEVED",
+    "sha256": "a27137bead04f297baba7f11e118bffc2b82061e8b14e489e4e0ac07479e5d26",
+    "bytes": 3206
+  },
+  {
+    "file": "aed17675-f434-494d-a1aa-1080f32ba0ad_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/cda322e7-7504-46ec-9a03-b0ba4afeb275/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/cda322e7-7504-46ec-9a03-b0ba4afeb275/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "8d92e835abcba0871bcd09ea0de86ec5a9f10cd6debf16868e46dd5dd0d2a77c",
+    "bytes": 2105
+  },
+  {
+    "file": "official_aed17675-f434-494d-a1aa-1080f32ba0ad_8962a847-6267-4272-aa1e-55e48b579f08.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/8962a847-6267-4272-aa1e-55e48b579f08/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/8962a847-6267-4272-aa1e-55e48b579f08/content",
+    "status": "RETRIEVED",
+    "sha256": "6fb53938c9332a4a3208ebeeb36cb171170859cd903ff603e8285a1d1d9f738c",
+    "bytes": 239849
+  },
+  {
+    "file": "abaa50b7-d739-49b7-8cb5-4694d9746286_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/abaa50b7-d739-49b7-8cb5-4694d9746286/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/abaa50b7-d739-49b7-8cb5-4694d9746286/bundles",
+    "status": "RETRIEVED",
+    "sha256": "85065da632c7f3bb7f55605f9dc25f25657b29959a7bd5015da427860da6b874",
+    "bytes": 3206
+  },
+  {
+    "file": "abaa50b7-d739-49b7-8cb5-4694d9746286_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/9b016b38-ea65-4650-8842-ad0c3c8a3887/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/9b016b38-ea65-4650-8842-ad0c3c8a3887/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "62f8164cffcde577a14811662ecd06a0d55eb0812799b13c1cfd0b1b1d29739e",
+    "bytes": 1916
+  },
+  {
+    "file": "official_abaa50b7-d739-49b7-8cb5-4694d9746286_890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9/content",
+    "status": "RETRIEVED",
+    "sha256": "4726ce25c9717c219644a80403a57b3d4594e6064b4d655523ce5b1076a5b4ff",
+    "bytes": 1330665
+  },
+  {
+    "file": "e79c5c14-27b3-4e57-9a6d-c7885f3e96aa_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/e79c5c14-27b3-4e57-9a6d-c7885f3e96aa/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/e79c5c14-27b3-4e57-9a6d-c7885f3e96aa/bundles",
+    "status": "RETRIEVED",
+    "sha256": "aa2f798206fd59c623fb621de4c46d45f3baf4a97eff2333105ed8ac0fa51e8f",
+    "bytes": 3206
+  },
+  {
+    "file": "e79c5c14-27b3-4e57-9a6d-c7885f3e96aa_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/bf77d8ac-300c-475d-bcb5-3c9d00d6dbec/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/bf77d8ac-300c-475d-bcb5-3c9d00d6dbec/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "fde7ef6ab7ec174028b1bdc762709c95ce3f486a25714b7553939922b633a003",
+    "bytes": 1988
+  },
+  {
+    "file": "official_e79c5c14-27b3-4e57-9a6d-c7885f3e96aa_df057feb-db08-4fe6-8a2e-18da71d43461.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/df057feb-db08-4fe6-8a2e-18da71d43461/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/df057feb-db08-4fe6-8a2e-18da71d43461/content",
+    "status": "RETRIEVED",
+    "sha256": "e163b5d10d8bf5d395eb5c68f6c376ef02616246b770e357ef2a8f64a528b2b4",
+    "bytes": 1705261
+  },
+  {
+    "file": "beb1a1d9-4a3d-4943-ba29-612eb5a58e11_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/beb1a1d9-4a3d-4943-ba29-612eb5a58e11/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/beb1a1d9-4a3d-4943-ba29-612eb5a58e11/bundles",
+    "status": "RETRIEVED",
+    "sha256": "bd9af873bdea629b6ce0c95e180f04f1df7b3619b4fc0f98d0dc3136768ab4f3",
+    "bytes": 3206
+  },
+  {
+    "file": "beb1a1d9-4a3d-4943-ba29-612eb5a58e11_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/244d8566-0e66-4a91-9793-cf86e84070a5/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/244d8566-0e66-4a91-9793-cf86e84070a5/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "fee13c7b9f4df9450e6c7f195694219be40049ae76ac7a8de16fe2f2e1237b0c",
+    "bytes": 1958
+  },
+  {
+    "file": "official_beb1a1d9-4a3d-4943-ba29-612eb5a58e11_cf6e75c3-834d-499d-9add-bae98f4cad9c.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/cf6e75c3-834d-499d-9add-bae98f4cad9c/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/cf6e75c3-834d-499d-9add-bae98f4cad9c/content",
+    "status": "RETRIEVED",
+    "sha256": "53892d4cc56a30e8f0507bd2d24bde023bc7b5d5036f23fce81eacc811d844c9",
+    "bytes": 1550809
+  },
+  {
+    "file": "561c9684-7f41-4f85-ad29-e787d8f712f1_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/561c9684-7f41-4f85-ad29-e787d8f712f1/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/561c9684-7f41-4f85-ad29-e787d8f712f1/bundles",
+    "status": "RETRIEVED",
+    "sha256": "aef441c4678117ee68a604ebd7f4bf5ba0cee23c908db12c0e9441632cb24ba3",
+    "bytes": 3206
+  },
+  {
+    "file": "561c9684-7f41-4f85-ad29-e787d8f712f1_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/845065c8-9844-4fe6-82ce-6098f38a2fac/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/845065c8-9844-4fe6-82ce-6098f38a2fac/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "cd3458b42777491c480c95367ab16e6e5e91a86be00a969f2eb7ed358c66a478",
+    "bytes": 2028
+  },
+  {
+    "file": "official_561c9684-7f41-4f85-ad29-e787d8f712f1_95e8f2a8-25ff-45ce-84df-a24ff9aac717.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/95e8f2a8-25ff-45ce-84df-a24ff9aac717/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/95e8f2a8-25ff-45ce-84df-a24ff9aac717/content",
+    "status": "RETRIEVED",
+    "sha256": "a7d124e813843208022883097b2739c0153b2288e6c961cb97a8dbfb2b57654f",
+    "bytes": 1221102
+  },
+  {
+    "file": "0900c66e-6554-4a27-9970-dbbb7cf69583_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/0900c66e-6554-4a27-9970-dbbb7cf69583/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/0900c66e-6554-4a27-9970-dbbb7cf69583/bundles",
+    "status": "RETRIEVED",
+    "sha256": "96848cfb3038fc7084e783c03b54f7b64c14e30e81d838e0041e8ff9775a1553",
+    "bytes": 3206
+  },
+  {
+    "file": "0900c66e-6554-4a27-9970-dbbb7cf69583_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/8da2b168-501a-45a3-8cac-b05d3d9a1056/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/8da2b168-501a-45a3-8cac-b05d3d9a1056/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "05d58f62f27946b1c32ebbc8836e138ad6e1fd5d58d777f91c668d2abce3a0b7",
+    "bytes": 1857
+  },
+  {
+    "file": "official_0900c66e-6554-4a27-9970-dbbb7cf69583_b5a4fafe-e9b2-4e7a-a2cc-01edb5d90711.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/b5a4fafe-e9b2-4e7a-a2cc-01edb5d90711/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/b5a4fafe-e9b2-4e7a-a2cc-01edb5d90711/content",
+    "status": "RETRIEVED",
+    "sha256": "5d56035cae6118b1856c21920cf8e79423353b21c7ecac86e7575efb77853c3c",
+    "bytes": 692523
+  },
+  {
+    "file": "d43214e9-b1ac-415e-9724-8545f8364ef4_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/d43214e9-b1ac-415e-9724-8545f8364ef4/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/d43214e9-b1ac-415e-9724-8545f8364ef4/bundles",
+    "status": "RETRIEVED",
+    "sha256": "aff55ecf565e8c653b00c3a318cc3759635c5f2042ca42ae44c0e4439766b4e9",
+    "bytes": 3206
+  },
+  {
+    "file": "d43214e9-b1ac-415e-9724-8545f8364ef4_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/fd4b0027-e266-4ea4-83de-62444b1b1974/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/fd4b0027-e266-4ea4-83de-62444b1b1974/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "33219b64e7c6857e9f4f46ab6ce52564a6f53dd15c1a75e9ec9554436f14420f",
+    "bytes": 1954
+  },
+  {
+    "file": "official_d43214e9-b1ac-415e-9724-8545f8364ef4_699f8a7f-578a-41ef-97cb-da02d338ee7b.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/699f8a7f-578a-41ef-97cb-da02d338ee7b/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/699f8a7f-578a-41ef-97cb-da02d338ee7b/content",
+    "status": "RETRIEVED",
+    "sha256": "046b8252307c5a99fd3063c384c615f31da644fe76a64b671b2da1503716da15",
+    "bytes": 1604592
+  },
+  {
+    "file": "e7c97848-b8c4-46ae-b96e-900d67414ede_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/e7c97848-b8c4-46ae-b96e-900d67414ede/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/e7c97848-b8c4-46ae-b96e-900d67414ede/bundles",
+    "status": "RETRIEVED",
+    "sha256": "d753206d651e3a4e5c7286c9ce036bb5197932a080b6313f64be16c735ad8f6d",
+    "bytes": 3206
+  },
+  {
+    "file": "e7c97848-b8c4-46ae-b96e-900d67414ede_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/42e560f0-ae89-4f61-a6c7-4e75d4cd7141/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/42e560f0-ae89-4f61-a6c7-4e75d4cd7141/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "b7532b142c6d2e282f063e72725db2cc4a065ec71c8d40365b45f5d8b49fae9b",
+    "bytes": 1954
+  },
+  {
+    "file": "official_e7c97848-b8c4-46ae-b96e-900d67414ede_301336c3-dd27-4d7e-a477-d7e7cdb6eee2.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/301336c3-dd27-4d7e-a477-d7e7cdb6eee2/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/301336c3-dd27-4d7e-a477-d7e7cdb6eee2/content",
+    "status": "RETRIEVED",
+    "sha256": "046b8252307c5a99fd3063c384c615f31da644fe76a64b671b2da1503716da15",
+    "bytes": 1604592
+  },
+  {
+    "file": "43bb0c63-957f-4cb9-9657-bdd3cd07afdb_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/43bb0c63-957f-4cb9-9657-bdd3cd07afdb/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/43bb0c63-957f-4cb9-9657-bdd3cd07afdb/bundles",
+    "status": "RETRIEVED",
+    "sha256": "3ce6485644a2eceea84e050c06b5a2dea481c383a7fecbb0ab8ee40618497eae",
+    "bytes": 3206
+  },
+  {
+    "file": "43bb0c63-957f-4cb9-9657-bdd3cd07afdb_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/36296595-23f0-4dad-abd7-c112a6b66153/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/36296595-23f0-4dad-abd7-c112a6b66153/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "cfa46ea9fd24c03bbd7c07dcac0124bf8a9894f04f0bcb3294ef206b594dc6c8",
+    "bytes": 1954
+  },
+  {
+    "file": "official_43bb0c63-957f-4cb9-9657-bdd3cd07afdb_46b1b436-b411-4027-8e48-3acf684d8a65.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/46b1b436-b411-4027-8e48-3acf684d8a65/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/46b1b436-b411-4027-8e48-3acf684d8a65/content",
+    "status": "RETRIEVED",
+    "sha256": "c53ad8ca37585cf6b01fe9d171124b77acdfbb45617c27302f0bb2868b8393de",
+    "bytes": 1119268
+  },
+  {
+    "file": "a4c42edb-0c2b-4a05-a2b6-5ecc52a3a06a_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/a4c42edb-0c2b-4a05-a2b6-5ecc52a3a06a/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/a4c42edb-0c2b-4a05-a2b6-5ecc52a3a06a/bundles",
+    "status": "RETRIEVED",
+    "sha256": "57c4374204dc4933c106b3585348f3f7ee81481284320be58c75670421d6d6c1",
+    "bytes": 3206
+  },
+  {
+    "file": "a4c42edb-0c2b-4a05-a2b6-5ecc52a3a06a_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/3cec8ea8-8933-4afc-9fe7-8693162053ea/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/3cec8ea8-8933-4afc-9fe7-8693162053ea/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "70601023d4b0c4e5c2b0ab0a7beba19caf8e14e69a3b52bcc7b5c11160df9ed4",
+    "bytes": 1960
+  },
+  {
+    "file": "official_a4c42edb-0c2b-4a05-a2b6-5ecc52a3a06a_0e61c446-0232-4017-98f4-59fb09e9c1fa.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/0e61c446-0232-4017-98f4-59fb09e9c1fa/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/0e61c446-0232-4017-98f4-59fb09e9c1fa/content",
+    "status": "RETRIEVED",
+    "sha256": "2b1fe7406cdc7e451951e8fce5625622319dc050c309eae37a7ac82b66b61d49",
+    "bytes": 2283124
+  },
+  {
+    "file": "965bbc5f-f41b-49df-a492-349d30b01db1_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/965bbc5f-f41b-49df-a492-349d30b01db1/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/965bbc5f-f41b-49df-a492-349d30b01db1/bundles",
+    "status": "RETRIEVED",
+    "sha256": "70f5b0321473643cea79a45197567d9f9c755f21970f94652852129aa5f83ba1",
+    "bytes": 3206
+  },
+  {
+    "file": "965bbc5f-f41b-49df-a492-349d30b01db1_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/968b5d56-df58-48a9-9b7b-7ef6e2d1eab7/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/968b5d56-df58-48a9-9b7b-7ef6e2d1eab7/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "d65b8f2973627c0bd056bf391d6e161de02534407578c271e08507ca9f75c94a",
+    "bytes": 1964
+  },
+  {
+    "file": "official_965bbc5f-f41b-49df-a492-349d30b01db1_b71308f0-96f5-4545-a332-59339b911275.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/b71308f0-96f5-4545-a332-59339b911275/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/b71308f0-96f5-4545-a332-59339b911275/content",
+    "status": "RETRIEVED",
+    "sha256": "b911ae89cc661afdc259a8260971d26daae2c6c79780a3ad4c15ec7f17e8d28f",
+    "bytes": 1153747
+  },
+  {
+    "file": "2067aba3-1c47-48d6-b7dc-63e360a3758b_bundles.json",
+    "url": "https://indiacode.gov.in/server/api/core/items/2067aba3-1c47-48d6-b7dc-63e360a3758b/bundles",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/2067aba3-1c47-48d6-b7dc-63e360a3758b/bundles",
+    "status": "RETRIEVED",
+    "sha256": "c173a1b9d2c1eb6c21511f6fc1fd491c19a35a927a7675ba01780282a74ecc77",
+    "bytes": 3206
+  },
+  {
+    "file": "2067aba3-1c47-48d6-b7dc-63e360a3758b_streams.json",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/1c49c828-72be-4a6c-b329-5941d578ca7a/bitstreams",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/1c49c828-72be-4a6c-b329-5941d578ca7a/bitstreams",
+    "status": "RETRIEVED",
+    "sha256": "ddaba5d25f2cc99893fb0b7dea97d71ad7afe5b275640fe95955a29f35249462",
+    "bytes": 1848
+  },
+  {
+    "file": "official_2067aba3-1c47-48d6-b7dc-63e360a3758b_3fb8a748-6a95-48e6-a03f-bc7641f54182.pdf",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/3fb8a748-6a95-48e6-a03f-bc7641f54182/content",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/3fb8a748-6a95-48e6-a03f-bc7641f54182/content",
+    "status": "RETRIEVED",
+    "sha256": "196b80fda5db82d5ace43b908f0f733350e8eed1f9489f1e5739ecd38a430453",
+    "bytes": 1448120
+  },
+  {
+    "file": "ss2_2024_retry.pdf",
+    "url": "https://www.icsi.edu/media/webmodules/SS-2_1_2024.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "ss2_approval_publication.pdf",
+    "url": "https://www.icsi.edu/media/webmodules/CSJ/April_24/ICSI_April_2024.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "ss2_official.pdf",
+    "url": "https://www.icsi.edu/webmodules/Final_SS-2.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "rule_18_icsi.html",
+    "url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18034",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18034",
+    "status": "RETRIEVED",
+    "sha256": "c09003bcb60a90b8c56da8a1c7f3926032059d496f24cb22bba1245989c3be7a",
+    "bytes": 18595
+  },
+  {
+    "file": "rule_19_icsi.html",
+    "url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18035",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18035",
+    "status": "RETRIEVED",
+    "sha256": "b3598de934102a6e5e96757aad7966d53d4c01813401a159c6d8d62090a9ee28",
+    "bytes": 7617
+  },
+  {
+    "file": "rule_20_icsi.html",
+    "url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18036",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18036",
+    "status": "RETRIEVED",
+    "sha256": "9ff118db57fe2d04b5868afd17245759dc14d3334e5adc4665d709da23c5ea81",
+    "bytes": 56532
+  },
+  {
+    "file": "rule_21_icsi.html",
+    "url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18037",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18037",
+    "status": "RETRIEVED",
+    "sha256": "4ad6c86c51c70d3382f8c979c817e5ed2ee6e2a6dcb39583651da7dd724047f6",
+    "bytes": 14197
+  },
+  {
+    "file": "rule_23_icsi.html",
+    "url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18039",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18039",
+    "status": "RETRIEVED",
+    "sha256": "764d6d5b80c6da5d299e5253303d2e7c27d6be2e35ccd597416e95f3b7b7c1d8",
+    "bytes": 16543
+  },
+  {
+    "file": "rule_25_icsi.html",
+    "url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18041",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18041",
+    "status": "RETRIEVED",
+    "sha256": "0f7cd9089f3481f665348611a5f7a75c39b0dd471a0b856d00fc16e5cdf91c5d",
+    "bytes": 16089
+  }
+]

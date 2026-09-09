@@ -1,12 +1,12 @@
 """Run existing pipelines and project their outputs into a JSON-safe report."""
-from datetime import date
+from datetime import date, time
 from decimal import Decimal
 from enum import Enum
 import json
 import math
 from pathlib import Path
 
-from services import aoc4_pipeline, mgt7_pipeline, adt1_pipeline
+from services import aoc4_pipeline, mgt7_pipeline, adt1_pipeline, agm_pipeline
 from services.case_input import load_case
 
 
@@ -16,7 +16,7 @@ def safe_value(value):
         return safe_value(value.value)
     if value is None or type(value) in (str, bool, int):
         return value
-    if isinstance(value, (date, Decimal)):
+    if isinstance(value, (date, time, Decimal)):
         return str(value)
     if isinstance(value, float):
         return value if math.isfinite(value) else None
@@ -52,11 +52,31 @@ APP_FIELDS = ('status', 'scope', 'expected_form', 'implementation_scope', 'event
 def assess_case(case, compliance, form=None):
     context = load_case(case, compliance, form)
     pipeline = {'aoc4': aoc4_pipeline.run_aoc4_pipeline,
+                'agm': agm_pipeline.run_agm_pipeline,
                 'mgt7': mgt7_pipeline.run_mgt7_pipeline,
                 'adt1': adt1_pipeline.run_adt1_pipeline}[compliance]
     result = pipeline(context)
     intakes, evidence, conflicts = [], [], []
-    if compliance == 'adt1':
+    if compliance == 'agm':
+        for intake in result.metadata['document_intakes']:
+            intakes.append({**project(intake, ('document_id', 'status', 'document_type', 'candidate_types', 'reason')),
+                            'file_name': Path(intake.file_path).name if intake.file_path else None,
+                            'page_count': len(intake.pages)})
+        def agm_observation(o):
+            return {'document_id': o.reference.document_id, 'source_document': o.reference.document_id,
+                    'event_id': o.reference.event_id, 'field': o.field_path, 'value': safe_value(o.value.value),
+                    'page_number': o.reference.page_number, 'confidence': o.confidence,
+                    'raw_text': o.raw_text, 'extraction_method': o.extraction_method,
+                    'candidate_values': safe_value(o.candidate_values)}
+        independent = result.metadata['independent_evidence']
+        evidence = [agm_observation(o) for o in independent.observations]
+        conflicts = [{'subject_key': safe_value(c.key), 'reason': c.reason,
+                      'selected': agm_observation(c.selected), 'competing': agm_observation(c.competing)} for c in independent.conflicts]
+        applicability = project(result.metadata['applicability'], APP_FIELDS + ('reason',))
+        deadline = project(result.metadata['deadline'], DEADLINE_FIELDS +
+                           ('financial_year_limit', 'gap_limit', 'actual_meeting_date', 'extension_status', 'controlling_basis'))
+        company = context.declared.company.name.value
+    elif compliance == 'adt1':
         for intake in result.metadata['document_intakes']:
             intakes.append({**project(intake, ('document_id', 'status', 'document_type', 'candidate_types', 'reason')),
                             'file_name': Path(intake.file_path).name if intake.file_path else None,

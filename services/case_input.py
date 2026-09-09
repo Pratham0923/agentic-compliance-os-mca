@@ -1,6 +1,6 @@
 """Strict JSON boundary for existing compliance dataclasses, not a new model."""
 from dataclasses import MISSING, fields, is_dataclass
-from datetime import date
+from datetime import date, datetime, time
 from decimal import Decimal, InvalidOperation
 from enum import Enum
 import json
@@ -15,20 +15,24 @@ from compliances.adt1.schema import ADT1Context
 from compliances.adt1.document_intake import DocumentType, intake_document
 from compliances.mgt7.document_intake import validate_mgt_document_file
 from services.document_intake import validate_document_file
+from compliances.agm.schema import AGMContext, EvidenceDocument as AGMDocument, Fact as AGMFact, DataState as AGMDataState, Schedule as AGMSchedule, DocumentType as AGMDocumentType
+from compliances.agm.document_intake import intake_document as intake_agm
 
 
 class CaseInputError(ValueError):
     """An actionable case-file or declaration error."""
 
 
-CONTEXT_TYPES = {'aoc4': AOC4Context, 'mgt7': AnnualReturnContext, 'adt1': ADT1Context}
+CONTEXT_TYPES = {'aoc4': AOC4Context, 'mgt7': AnnualReturnContext, 'adt1': ADT1Context, 'agm': AGMContext}
 INPUT_FIELDS = {
+    'agm': {'context_id', 'declared', 'evaluation_date', 'legal_regime_date'},
     'aoc4': {'company', 'filing', 'agm', 'financial_statement_signatories',
              'board_report_signatories', 'auditor', 'group_structure', 'reporting', 'evaluation_date'},
     'mgt7': {'declared', 'requested_form', 'form_version', 'evaluation_date', 'filing_type', 'previous_return_srn'},
     'adt1': {'declared', 'form_version', 'evaluation_date', 'requested_filing_date', 'legal_regime_date'},
 }
 DOCUMENT_TYPES = {
+    'agm': {d.value for d in AGMDocumentType},
     'aoc4': {'FINANCIAL_STATEMENTS', 'BOARD_REPORT', 'AUDITORS_REPORT', 'AOC_1',
              'NO_AGM_STATEMENT', 'AGM_EXTENSION_APPROVAL', 'NON_ADOPTION_STATEMENT'},
     'mgt7': {'MGT7_DRAFT', 'MGT7A_DRAFT', 'AGM_RECORDS', 'DIRECTORS_KMP_EVIDENCE',
@@ -120,6 +124,13 @@ def convert(value, annotation, path='context', bindings=None):
             raise CaseInputError(f'{path}: expected one of {[x.value for x in cls]}') from None
     if cls is date:
         return iso_date(value, path)
+    if cls in (datetime, time):
+        if not isinstance(value, str):
+            raise CaseInputError(f'{path}: expected ISO {cls.__name__} string')
+        try:
+            return cls.fromisoformat(value)
+        except ValueError:
+            raise CaseInputError(f'{path}: invalid ISO {cls.__name__}') from None
     if cls is Decimal:
         if type(value) not in (str, int):
             raise CaseInputError(f'{path}: use a decimal string or integer (not a float)')
@@ -182,15 +193,15 @@ def discover_documents(case, compliance, manifest):
         if role is None:
             # Discover roles using real content intake, never the filename.
             # The pipeline will independently recheck the resulting record.
-            if compliance == 'adt1':
-                intake = intake_document(str(path), document_id)
+            if compliance in ('adt1', 'agm'):
+                intake = (intake_agm if compliance == 'agm' else intake_document)(str(path), document_id)
                 detected = intake.document_type.value
                 status = intake.status.value
             else:
                 (validate_document_file if compliance == 'aoc4' else validate_mgt_document_file)(doc)
                 detected = doc.metadata.get('detected_document_type', 'UNKNOWN')
                 status = doc.metadata['intake_status']
-            if detected == 'UNKNOWN':
+            if detected == 'UNKNOWN' and compliance != 'agm':
                 raise CaseInputError(f'{relative}: {status}; cannot discover document role. '
                                      'Declare its expected document_type in context.json to assess it.')
             doc.document_type = detected
@@ -243,4 +254,9 @@ def load_case(case, compliance, form=None):
         declaration['requested_form'] = requested
     context = convert(declaration, CONTEXT_TYPES[compliance])
     context.documents = discover_documents(case, compliance, data.get('documents', []))
+    if compliance == 'agm':
+        context.documents = AGMSchedule(rows=[AGMDocument(
+            document_id=d.document_id, document_type=AGMDocumentType(d.document_type),
+            file_path=AGMFact(AGMDataState.PROVIDED, d.file_path),
+            event_ids=[context.declared.meeting.event.event_id]) for d in context.documents])
     return context

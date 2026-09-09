@@ -1,0 +1,16 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 0,
+    "totalElements" : 0
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/885383af-b8a2-4ee5-8e48-a0c92431818b/bitstreams"
+    }
+  }
+}

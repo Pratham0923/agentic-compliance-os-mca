@@ -1,0 +1,17 @@
+{
+  "observed_on": "2026-09-08",
+  "capture_method": "Official-domain web search result observation; paraphrase, not full legal text",
+  "observations": [
+    {
+      "url": "https://www.icsi.edu/media/webmodules/CSJ/April_24/ICSI_April_2024.pdf",
+      "locator": "April 2024 publication, advertisement p148",
+      "proposition": "ICSI announces CG-approved revised SS-1/SS-2 effective 1 April 2024."
+    },
+    {
+      "url": "https://www.icsi.edu/media/webmodules/Academics/Supplement_DPA_June2025_2017Syllabus.pdf",
+      "locator": "Lesson 3, p15",
+      "proposition": "ICSI supplement confirms approval under s118(10) and revised effective date."
+    }
+  ],
+  "limits": "Full operative standard not captured; announcement cannot establish detailed requirements or subsequent currency."
+}

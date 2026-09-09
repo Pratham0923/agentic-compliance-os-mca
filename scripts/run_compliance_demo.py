@@ -103,6 +103,23 @@ def run_scenarios(directory, modules=('aoc4', 'mgt7', 'adt1')):
                 str(result.metadata['applicability'].status.value),
                 result.metadata['deadline'].effective_due_date,
                 result.metadata['filing_action']))
+    if 'agm' in modules:
+        from services.agm_pipeline import run_agm_pipeline
+        from tests.agm_pipeline_fixtures import ready_case as agm_case, replace_text, synthetic_review
+        from compliances.agm.schema import DocumentType as AGMDocumentType
+        for kind in ('valid', 'invalid', 'review'):
+            context, review = agm_case(directory / ('agm_' + kind), special=True)
+            if kind == 'invalid':
+                replace_text(context, AGMDocumentType.AGM_NOTICE,
+                             'Explanatory statement attached: yes', 'Explanatory statement attached: no')
+                review = synthetic_review(context)
+            if kind == 'review':
+                review = None
+            result = run_agm_pipeline(context, review)
+            outputs.append(DemoResult('AGM ' + kind + ' (synthetic statutory-subset review)', result,
+                                      result.metadata['applicability'].status.value,
+                                      result.metadata['deadline'].effective_due_date,
+                                      result.metadata['agm_action']))
     return outputs
 
 
@@ -126,12 +143,12 @@ def format_summary(demo):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--all', action='store_true', help='Run all eight cases (default)')
-    for module in ('aoc4', 'mgt7', 'adt1'):
+    parser.add_argument('--all', action='store_true', help='Run all eleven cases including AGM')
+    for module in ('aoc4', 'mgt7', 'adt1', 'agm'):
         parser.add_argument(f'--{module}', action='store_true')
     args = parser.parse_args(argv)
-    selected = [m for m in ('aoc4', 'mgt7', 'adt1') if getattr(args, m)]
-    modules = ('aoc4', 'mgt7', 'adt1') if args.all or not selected else selected
+    selected = [m for m in ('aoc4', 'mgt7', 'adt1', 'agm') if getattr(args, m)]
+    modules = ('aoc4', 'mgt7', 'adt1', 'agm') if args.all else selected or ('aoc4', 'mgt7', 'adt1')
     print('Synthetic compliance demo | fixed fixture evaluation dates')
     print('ADT-1 READY uses synthetic case-scoped reviews, not live legal clearance.\n')
     with TemporaryDirectory(prefix='compliance_demo_') as directory:

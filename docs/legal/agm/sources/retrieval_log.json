@@ -1,0 +1,102 @@
+[
+  {
+    "name": "ss2_2024",
+    "url": "https://www.icsi.edu/media/webmodules/Final_SS-2.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "ss2_index",
+    "url": "https://www.icsi.edu/secretarial_standars/",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://www.icsi.edu/secretarial_standars/",
+    "file": "ss2_index.html",
+    "sha256": "77f26de5405ae240c172839a88b3c76c8317bd981eadf39ca53e18bb2db617a8",
+    "bytes": 2167,
+    "status": "RETRIEVED"
+  },
+  {
+    "name": "ss2_archive",
+    "url": "https://www.icsi.edu/ssb/archive_ss/",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://www.icsi.edu/ssb/archive_ss/",
+    "file": "ss2_archive.html",
+    "sha256": "77f26de5405ae240c172839a88b3c76c8317bd981eadf39ca53e18bb2db617a8",
+    "bytes": 2167,
+    "status": "RETRIEVED"
+  },
+  {
+    "name": "act",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "rules_2014",
+    "url": "https://www.mca.gov.in/Ministry/pdf/NCARules_Chapter7.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "private_2015",
+    "url": "https://www.mca.gov.in/Ministry/pdf/Exemptions_to_private_companies_05062015.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "private_2017",
+    "url": "https://www.mca.gov.in/Ministry/pdf/ExemptionPrivateCompanies.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "section8_2015",
+    "url": "https://www.mca.gov.in/Ministry/pdf/Exemptions_to_Section8_companies_05062015.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "government_2015",
+    "url": "https://www.mca.gov.in/Ministry/pdf/Exemptions_to_govt_companies_05062015.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "vc_2025",
+    "url": "https://www.mca.gov.in/bin/dms/getdocument?mds=NAGH59Yzumd2Z51xEw5kyg%253D%253D&type=open",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "vc_2025_icsi_index",
+    "url": "https://www.icsi.edu/media/webmodules/infocapsule/Info_Capsule_23092025.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "vc_2020",
+    "url": "https://www.mca.gov.in/Ministry/pdf/Circular20_05052020.pdf",
+    "retrieved_on": "2026-09-08",
+    "status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "rules_search",
+    "url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Management%20Administration&size=100",
+    "retrieved_on": "2026-09-08",
+    "resolved_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Management%20Administration&size=100",
+    "file": "rules_search.json",
+    "sha256": "c3831c96411ddf165e4268d3629d0995a42c882c3365d60496827c1edd7a7ca2",
+    "bytes": 854436,
+    "status": "RETRIEVED"
+  }
+]

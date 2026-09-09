@@ -183,7 +183,7 @@ def test_missing_folders_context_and_form_conflicts(tmp_path):
     with pytest.raises(CaseInputError, match='Missing documents folder'):
         load_case(tmp_path, 'mgt7')
     with pytest.raises(CaseInputError, match='Unsupported compliance'):
-        load_case(tmp_path, 'agm')
+        load_case(tmp_path, 'unsupported')
 
 
 def test_aoc4_material_default_booleans_are_not_silent(tmp_path):
