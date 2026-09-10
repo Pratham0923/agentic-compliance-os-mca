@@ -1,0 +1,908 @@
+{
+  "compliance": "AOA",
+  "phase": 2,
+  "rule_count": 42,
+  "implementation_status": "NOT_IMPLEMENTED",
+  "rules": [
+    {
+      "rule_id": "AOA-APP-001",
+      "group": "APP",
+      "purpose": "Capture company class, OPC/Section 8 and legal structure independently.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-01",
+        "AOA-LR-13",
+        "AOA-LR-06"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-APP-002",
+      "group": "APP",
+      "purpose": "Confirm share-capital status and legal date without inferring from filename or company label.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-01",
+        "AOA-LR-13",
+        "AOA-LR-06"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-APP-003",
+      "group": "APP",
+      "purpose": "Review deemed-public subsidiaries, exemptions and historical articles.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-01",
+        "AOA-LR-13",
+        "AOA-LR-06"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-MODEL-001",
+      "group": "MODEL",
+      "purpose": "Compare declared F-J table to established legal structure.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Definite mismatch between identified table and independently established structure, with comparable legal regime.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": false,
+      "legal_gate_ids": [],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-MODEL-002",
+      "group": "MODEL",
+      "purpose": "Record whole/partial adoption and explicit exclusions/modifications.",
+      "provenance_category": "ADOPTED_MODEL",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-10"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-MODEL-003",
+      "group": "MODEL",
+      "purpose": "Account for section 5(8) default adoption and G/I-to-F or J-to-H references.",
+      "provenance_category": "ADOPTED_MODEL",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-10",
+        "AOA-LR-06"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-PRIVATE-001",
+      "group": "PRIVATE",
+      "purpose": "Identify article restricting right to transfer shares for applicable private company.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Verified applicable share-transfer restriction absent or explicitly negated in a complete operative AOA.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-13"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-PRIVATE-002",
+      "group": "PRIVATE",
+      "purpose": "Identify article limiting membership under section 2(68)(ii), except OPC.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Complete operative AOA demonstrably omits or contradicts applicable membership limitation.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-03"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-PRIVATE-003",
+      "group": "PRIVATE",
+      "purpose": "Identify prohibition on public invitation to subscribe for securities, not shares alone.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Complete operative AOA demonstrably lacks or contradicts the applicable securities invitation prohibition.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": false,
+      "legal_gate_ids": [],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-PRIVATE-004",
+      "group": "PRIVATE",
+      "purpose": "Keep actual member count and joint/employee exclusions separate from clause presence.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Definite fact/clause inconsistency after validated counting basis; not a heading-presence inference.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-13"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-CAPITAL-001",
+      "group": "CAPITAL",
+      "purpose": "Represent capital and share-class articles only where applicable.",
+      "provenance_category": "ADOPTED_MODEL",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-08"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-CAPITAL-002",
+      "group": "CAPITAL",
+      "purpose": "Record calls, lien and forfeiture as adopted or custom provisions.",
+      "provenance_category": "ADOPTED_MODEL",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-10"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-CAPITAL-003",
+      "group": "CAPITAL",
+      "purpose": "Identify articles authority for proposed section 61 capital action.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-08"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-CAPITAL-004",
+      "group": "CAPITAL",
+      "purpose": "Review class rights and specialist capital provisions without importing universal model terms.",
+      "provenance_category": "COMPANY_SPECIFIC",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-08"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-TRANSFER-001",
+      "group": "TRANSFER",
+      "purpose": "Identify transfer and transmission groups with adopted-model provenance.",
+      "provenance_category": "ADOPTED_MODEL",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-10"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-TRANSFER-002",
+      "group": "TRANSFER",
+      "purpose": "Review transfer limitations against applicable statutory/class regime.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-08",
+        "AOA-LR-13"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-MEETING-001",
+      "group": "MEETING",
+      "purpose": "Represent general meeting, notice, quorum, adjournment and proxy provisions.",
+      "provenance_category": "ADOPTED_MODEL",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-10",
+        "AOA-LR-13"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-MEETING-002",
+      "group": "MEETING",
+      "purpose": "Represent voting rights and special member/class qualifications.",
+      "provenance_category": "ADOPTED_MODEL",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-08",
+        "AOA-LR-03",
+        "AOA-LR-13"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-BOARD-001",
+      "group": "BOARD",
+      "purpose": "Identify directors and Board article group without requiring named first directors universally.",
+      "provenance_category": "ADOPTED_MODEL",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-10"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-BOARD-002",
+      "group": "BOARD",
+      "purpose": "Represent Board proceedings and OPC-specific records separately.",
+      "provenance_category": "ADOPTED_MODEL",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-03",
+        "AOA-LR-13"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-FINANCIAL-001",
+      "group": "FINANCIAL",
+      "purpose": "Identify adopted dividends/reserves provisions subject to statutory restrictions.",
+      "provenance_category": "ADOPTED_MODEL",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-02",
+        "AOA-LR-08"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-FINANCIAL-002",
+      "group": "FINANCIAL",
+      "purpose": "Identify accounts provisions without requiring statutory accounts law to be reproduced.",
+      "provenance_category": "ADOPTED_MODEL",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-10"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-FINANCIAL-003",
+      "group": "FINANCIAL",
+      "purpose": "Review winding-up, distribution and indemnity custom provisions.",
+      "provenance_category": "COMPANY_SPECIFIC",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-02",
+        "AOA-LR-08"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-ENTRENCH-001",
+      "group": "ENTRENCH",
+      "purpose": "Identify optional entrenchment and incorporation versus later insertion.",
+      "provenance_category": "OPTIONAL",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-04"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-ENTRENCH-002",
+      "group": "ENTRENCH",
+      "purpose": "Capture all-member private consent or public special resolution for later insertion.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-04",
+        "AOA-LR-03"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-ENTRENCH-003",
+      "group": "ENTRENCH",
+      "purpose": "Capture Registrar notice and incorporation/MGT-14 evidence without validating filing.",
+      "provenance_category": "PRESCRIBED_RULE",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S03",
+        "AOA-S05",
+        "AOA-S06"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-04",
+        "AOA-LR-07"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-ALTER-001",
+      "group": "ALTER",
+      "purpose": "Link altered articles and special resolution to an identified prior version.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-09"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-ALTER-002",
+      "group": "ALTER",
+      "purpose": "Keep order, receipt, filing, registration and effective dates distinct.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S09"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-09"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-ALTER-003",
+      "group": "ALTER",
+      "purpose": "Capture section 15 alteration notation in copies.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-09"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-CONVERT-001",
+      "group": "CONVERT",
+      "purpose": "Capture private-to-public removal of restrictions and statutory status-change context.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-05"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-CONVERT-002",
+      "group": "CONVERT",
+      "purpose": "Capture public-to-private CG/RD approval and transitional Tribunal evidence.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S07"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-05"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-CONVERT-003",
+      "group": "CONVERT",
+      "purpose": "Identify altered e-MOA/e-AOA, RD-1 SRN, INC-27 and registration evidence boundaries.",
+      "provenance_category": "PRESCRIBED_RULE",
+      "source_ids": [
+        "AOA-S07",
+        "AOA-S09",
+        "AOA-S11"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-05",
+        "AOA-LR-07",
+        "AOA-LR-09"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-OPC-001",
+      "group": "OPC",
+      "purpose": "Preserve OPC-specific governance and conversion facts for legal review.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S08",
+        "AOA-S09"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-03"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-SEC8-001",
+      "group": "SEC8",
+      "purpose": "Review section 8 licence, special articles, income/dividend restrictions and prior approval.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S09"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-02"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-FORM-001",
+      "group": "FORM",
+      "purpose": "Identify INC-34 versus Section 8 INC-31 and the retained prescribed version.",
+      "provenance_category": "PRESCRIBED_FORM",
+      "source_ids": [
+        "AOA-S05",
+        "AOA-S09"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-07",
+        "AOA-LR-02"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-FORM-002",
+      "group": "FORM",
+      "purpose": "Review physical-attachment exceptions, portal behavior and form/Schedule discrepancies.",
+      "provenance_category": "PRESCRIBED_FORM",
+      "source_ids": [
+        "AOA-S05",
+        "AOA-S09"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "No substantive legal FAIL based solely on unsupported portal/version assumptions.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-07"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-MOA-001",
+      "group": "MOA",
+      "purpose": "Compare same-company, same-version company type and capital where directly comparable.",
+      "provenance_category": "CROSS_DOCUMENT",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Definite contradictory comparable identity/type/capital facts supported by both documents.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-11"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-MOA-002",
+      "group": "MOA",
+      "purpose": "Refer object/power and MOA-condition conflicts requiring interpretation to review.",
+      "provenance_category": "STATUTORY",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-11"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-STRUCT-001",
+      "group": "STRUCT",
+      "purpose": "Capture article locators, text, version, page coverage and cross-references.",
+      "provenance_category": "DOCUMENT_READINESS",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Confirmed document defect such as a broken explicit reference in a complete supplied version; not an inferred legal invalidity.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": false,
+      "legal_gate_ids": [],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-STRUCT-002",
+      "group": "STRUCT",
+      "purpose": "Capture subscriber and witness execution evidence without authenticating DSC or certifying legality.",
+      "provenance_category": "PRESCRIBED_RULE",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03",
+        "AOA-S04",
+        "AOA-S05"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Only a definite breach of the cleared applicable criterion with complete evidence; never infer from an absent model heading.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-12"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-COMPLETE-001",
+      "group": "COMPLETE",
+      "purpose": "Require evidence only for established applicable statutory document requirements.",
+      "provenance_category": "DOCUMENT_READINESS",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Confirmed omission in an established complete required document; incomplete extraction is REVIEW.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-01"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "rule_id": "AOA-COMPLETE-002",
+      "group": "COMPLETE",
+      "purpose": "Distinguish absent optional/model headings from statutory omissions and unknown coverage.",
+      "provenance_category": "DOCUMENT_READINESS",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "intended_outcomes": {
+        "PASS": "Applicable, legally cleared criterion supported by complete independent evidence; limited to this criterion.",
+        "FAIL": "Never fail solely because an optional or unverified model group is absent.",
+        "REVIEW": "Unknown, unresolved, conflicting or incomplete material facts; ambiguous legal interpretation; any relevant NEEDS_LEGAL_REVIEW gate.",
+        "NA": "Only when non-applicability is affirmatively established; UNKNOWN is not NA."
+      },
+      "legal_review_required": true,
+      "legal_gate_ids": [
+        "AOA-LR-10"
+      ],
+      "implementation_status": "NOT_IMPLEMENTED"
+    }
+  ],
+  "global_semantics": "Declarative intended semantics only. Material unresolved law always NEEDS_LEGAL_REVIEW -> future REVIEW. No executable rule exists."
+}
