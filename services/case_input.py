@@ -17,19 +17,24 @@ from compliances.mgt7.document_intake import validate_mgt_document_file
 from services.document_intake import validate_document_file
 from compliances.agm.schema import AGMContext, EvidenceDocument as AGMDocument, Fact as AGMFact, DataState as AGMDataState, Schedule as AGMSchedule, DocumentType as AGMDocumentType
 from compliances.agm.document_intake import intake_document as intake_agm
+from compliances.moa.schema import (MOAContext, EvidenceDocument as MOADocument,
+                                    DocumentType as MOADocumentType, Fact as MOAFact,
+                                    DataState as MOADataState, Truth as MOATruth,
+                                    Schedule as MOASchedule)
 
 
 class CaseInputError(ValueError):
     """An actionable case-file or declaration error."""
 
 
-CONTEXT_TYPES = {'aoc4': AOC4Context, 'mgt7': AnnualReturnContext, 'adt1': ADT1Context, 'agm': AGMContext}
+CONTEXT_TYPES = {'aoc4': AOC4Context, 'mgt7': AnnualReturnContext, 'adt1': ADT1Context, 'agm': AGMContext, 'moa': MOAContext}
 INPUT_FIELDS = {
     'agm': {'context_id', 'declared', 'evaluation_date', 'legal_regime_date'},
     'aoc4': {'company', 'filing', 'agm', 'financial_statement_signatories',
              'board_report_signatories', 'auditor', 'group_structure', 'reporting', 'evaluation_date'},
     'mgt7': {'declared', 'requested_form', 'form_version', 'evaluation_date', 'filing_type', 'previous_return_srn'},
     'adt1': {'declared', 'form_version', 'evaluation_date', 'requested_filing_date', 'legal_regime_date'},
+    'moa': {'context_id', 'declared', 'evaluation_date', 'legal_regime_date'},
 }
 DOCUMENT_TYPES = {
     'agm': {d.value for d in AGMDocumentType},
@@ -38,6 +43,7 @@ DOCUMENT_TYPES = {
     'mgt7': {'MGT7_DRAFT', 'MGT7A_DRAFT', 'AGM_RECORDS', 'DIRECTORS_KMP_EVIDENCE',
              'MEMBERS_SHAREHOLDING_EVIDENCE', 'FINANCIAL_STATEMENTS'},
     'adt1': {d.value for d in DocumentType if d != DocumentType.UNKNOWN},
+    'moa': {d.value for d in MOADocumentType},
 }
 # AOC-4's older schema documents these categorical strings in comments rather
 # than Enum types. Enforce that documented vocabulary at the JSON boundary.
@@ -253,7 +259,24 @@ def load_case(case, compliance, form=None):
             raise CaseInputError('--form conflicts with context.requested_form')
         declaration['requested_form'] = requested
     context = convert(declaration, CONTEXT_TYPES[compliance])
-    context.documents = discover_documents(case, compliance, data.get('documents', []))
+    if compliance == 'moa':
+        rows = []
+        for item in data.get('documents', []):
+            if not isinstance(item, dict) or 'path' not in item:
+                raise CaseInputError('MOA documents require path')
+            relative = Path(item['path'])
+            resolved = (case / relative).resolve()
+            documents_dir = (case / 'documents').resolve()
+            if relative.is_absolute() or not resolved.is_relative_to(documents_dir) or relative.suffix.lower() != '.pdf':
+                raise CaseInputError('MOA document path must be a relative PDF under documents/')
+            rows.append(MOADocument(document_id=item.get('document_id') or Path(item['path']).name,
+                declared_type=MOADocumentType(item.get('document_type', 'UNKNOWN')),
+                file_path=MOAFact(MOADataState.PROVIDED, str(resolved)), supplied=MOATruth.YES))
+        context.documents = MOASchedule(rows=rows, state=MOADataState.PROVIDED,
+                                        completeness=__import__('compliances.moa.schema', fromlist=['Completeness']).Completeness.COMPLETE,
+                                        declared_count=len(rows))
+    else:
+        context.documents = discover_documents(case, compliance, data.get('documents', []))
     if compliance == 'agm':
         context.documents = AGMSchedule(rows=[AGMDocument(
             document_id=d.document_id, document_type=AGMDocumentType(d.document_type),

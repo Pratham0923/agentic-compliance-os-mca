@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "1c8fed3d-0f6b-4773-843d-08347511da1f",
+      "uuid" : "1c8fed3d-0f6b-4773-843d-08347511da1f",
+      "name" : "companiesfourthamendmentrules_19122018.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "companiesfourthamendmentrules_19122018.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 1025339,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "5104fa2ac98dcbf5cfe5cba72e60993d"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/1c8fed3d-0f6b-4773-843d-08347511da1f/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/1c8fed3d-0f6b-4773-843d-08347511da1f/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/1c8fed3d-0f6b-4773-843d-08347511da1f/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/1c8fed3d-0f6b-4773-843d-08347511da1f/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/1c8fed3d-0f6b-4773-843d-08347511da1f/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/1c8fed3d-0f6b-4773-843d-08347511da1f"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/530c5ea8-29de-4b93-846d-98a861856d66/bitstreams"
+    }
+  }
+}

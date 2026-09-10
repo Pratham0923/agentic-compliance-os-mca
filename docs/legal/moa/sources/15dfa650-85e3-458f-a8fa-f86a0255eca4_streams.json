@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "17eda6b0-f6c7-46d9-ba1c-1f43f960a306",
+      "uuid" : "17eda6b0-f6c7-46d9-ba1c-1f43f960a306",
+      "name" : "16_g.s.r_no._643(e)_companies_incorporation_third_amendment_rules_2022_dated_18.08.2022.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "16_g.s.r_no._643(e)_companies_incorporation_third_amendment_rules_2022_dated_18.08.2022.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 1133442,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "01111b8827e5b58a58682c8a070e326d"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/17eda6b0-f6c7-46d9-ba1c-1f43f960a306/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/17eda6b0-f6c7-46d9-ba1c-1f43f960a306/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/17eda6b0-f6c7-46d9-ba1c-1f43f960a306/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/17eda6b0-f6c7-46d9-ba1c-1f43f960a306/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/17eda6b0-f6c7-46d9-ba1c-1f43f960a306/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/17eda6b0-f6c7-46d9-ba1c-1f43f960a306"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/8502f9c5-9d15-4a99-bd03-fa0ed6a817ed/bitstreams"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "7b2462db-ae1e-4a6f-bd76-9236260e7d8b",
+      "uuid" : "7b2462db-ae1e-4a6f-bd76-9236260e7d8b",
+      "name" : "Companies (Incorporation) 5th amendment rules 2016 dated 29.12.2016.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "Companies (Incorporation) 5th amendment rules 2016 dated 29.12.2016.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 1469018,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "99fd6268bfe0c700d345f332091b1e2e"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/7b2462db-ae1e-4a6f-bd76-9236260e7d8b/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/7b2462db-ae1e-4a6f-bd76-9236260e7d8b/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/7b2462db-ae1e-4a6f-bd76-9236260e7d8b/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/7b2462db-ae1e-4a6f-bd76-9236260e7d8b/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/7b2462db-ae1e-4a6f-bd76-9236260e7d8b/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/7b2462db-ae1e-4a6f-bd76-9236260e7d8b"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/011a3976-a104-4d72-bbf6-725a78d58921/bitstreams"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "07b5d651-26f2-45f3-bd80-08188c400fcb",
+      "uuid" : "07b5d651-26f2-45f3-bd80-08188c400fcb",
+      "name" : "COmpanies Incorporation second.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "COmpanies Incorporation second.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 2376611,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "81fbd2f2cac8ac71dc656384bd5ac2cf"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/07b5d651-26f2-45f3-bd80-08188c400fcb/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/07b5d651-26f2-45f3-bd80-08188c400fcb/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/07b5d651-26f2-45f3-bd80-08188c400fcb/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/07b5d651-26f2-45f3-bd80-08188c400fcb/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/07b5d651-26f2-45f3-bd80-08188c400fcb/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/07b5d651-26f2-45f3-bd80-08188c400fcb"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/73ca516f-ba85-4ebc-ace5-588b063bebb9/bitstreams"
+    }
+  }
+}

@@ -1,0 +1,1405 @@
+{
+  "compliance": "MOA",
+  "phase": 6,
+  "implementation_status": "PARTIAL_PHASE5_6",
+  "rule_count": 49,
+  "outcome_aliases": {
+    "NA": "NOT_APPLICABLE"
+  },
+  "rules": [
+    {
+      "rule_id": "MOA-APP-001",
+      "group": "APP",
+      "title": "Establish company structure and memorandum purpose",
+      "purpose": "Establish company structure and memorandum purpose",
+      "provenance_category": "DERIVED_VALIDATION",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-02",
+        "MOA-LR-09"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.applicability.assess_applicability",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Company structure, stage and incorporation/alteration purpose are established.",
+        "FAIL": "Established contradictory structural declarations.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-APP-002",
+      "group": "APP",
+      "title": "Establish applicable legal regime and date",
+      "purpose": "Establish applicable legal regime and date",
+      "provenance_category": "NEEDS_LEGAL_REVIEW",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S03"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-02",
+        "MOA-LR-09"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_AMBIGUITY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Only after applicable law and date are independently cleared.",
+        "FAIL": "No legal FAIL solely for an unsupported regime; REVIEW.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-MOD-001",
+      "group": "MOD",
+      "title": "Use the applicable Schedule I Table A-E",
+      "purpose": "Use the applicable Schedule I Table A-E",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-02",
+        "MOA-LR-03",
+        "MOA-LR-04"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.applicability.assess_applicability",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Declared model matches established legal structure.",
+        "FAIL": "Reliable document uses an incompatible model under cleared law.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-MOD-002",
+      "group": "MOD",
+      "title": "Preserve conditional model portions",
+      "purpose": "Preserve conditional model portions",
+      "provenance_category": "DERIVED_VALIDATION",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-03",
+        "MOA-LR-04"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.applicability.assess_applicability",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Capital, guarantee and OPC portions are selected for established facts.",
+        "FAIL": "An applicable mandatory model portion is demonstrably absent or contradictory.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-NAM-001",
+      "group": "NAM",
+      "title": "Record the company name in the memorandum",
+      "purpose": "Record the company name in the memorandum",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.validators.validate_clauses",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Name clause states the company name.",
+        "FAIL": "Complete reliable memorandum lacks the required name.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-NAM-002",
+      "group": "NAM",
+      "title": "Apply limited-company suffix and section 8 exception",
+      "purpose": "Apply limited-company suffix and section 8 exception",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-03",
+        "MOA-LR-04"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Suffix is appropriate to limited public/private status or verified section 8 exception.",
+        "FAIL": "Established limited-company status has an incompatible suffix without an applicable exception.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-NAM-003",
+      "group": "NAM",
+      "title": "Separate approval/name availability from name text",
+      "purpose": "Separate approval/name availability from name text",
+      "provenance_category": "NEEDS_LEGAL_REVIEW",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S04",
+        "MOA-S09",
+        "MOA-S18"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-10"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_AMBIGUITY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Only after authority, exact approved name and applicable approval validity are verified.",
+        "FAIL": "Verified approval expressly contradicts the asserted approved name; no live availability inference.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-STA-001",
+      "group": "STA",
+      "title": "State the registered-office State",
+      "purpose": "State the registered-office State",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.validators.validate_clauses",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Memorandum states the State; full street address is a separate matter.",
+        "FAIL": "Complete reliable memorandum omits its required State clause.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-STA-002",
+      "group": "STA",
+      "title": "Distinguish State alteration from address/jurisdiction change",
+      "purpose": "Distinguish State alteration from address/jurisdiction change",
+      "provenance_category": "DERIVED_VALIDATION",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S06"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06",
+        "MOA-LR-07"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Current/proposed State and nature of change are established.",
+        "FAIL": "Reliable original/amended State facts deterministically contradict the asserted change.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-OBJ-001",
+      "group": "OBJ",
+      "title": "Record objects and matters necessary in furtherance",
+      "purpose": "Record objects and matters necessary in furtherance",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-02",
+        "MOA-LR-03"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.validators.validate_clauses",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Current-law object structure is present with applicable furtherance content.",
+        "FAIL": "Complete reliable document lacks required object structure; no subjective business-feasibility test.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-OBJ-002",
+      "group": "OBJ",
+      "title": "Separate object alteration and public-proceeds conditions",
+      "purpose": "Separate object alteration and public-proceeds conditions",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S03"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06",
+        "MOA-LR-11"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable section 13 object-alteration evidence is verified.",
+        "FAIL": "Verified applicable mandatory condition is not met; unknown public-money facts remain REVIEW.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-LIA-001",
+      "group": "LIA",
+      "title": "State limited or unlimited liability",
+      "purpose": "State limited or unlimited liability",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-13"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.validators.validate_clauses",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Liability clause matches the established legal structure.",
+        "FAIL": "Reliable clause omits or contradicts the required liability type.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-LIA-002",
+      "group": "LIA",
+      "title": "Shares liability is limited to unpaid share amounts",
+      "purpose": "Shares liability is limited to unpaid share amounts",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable limited-by-shares liability structure is recorded.",
+        "FAIL": "Reliable applicable clause contradicts the unpaid-share liability limitation.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-LIA-003",
+      "group": "LIA",
+      "title": "Record guarantee amount and member undertaking",
+      "purpose": "Record guarantee amount and member undertaking",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-03"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Guarantee amount and applicable winding-up/member undertaking components are present.",
+        "FAIL": "Required guarantee amount or undertaking is demonstrably missing or inconsistent.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-LIA-004",
+      "group": "LIA",
+      "title": "Preserve unlimited liability in Tables D/E",
+      "purpose": "Preserve unlimited liability in Tables D/E",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-13"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Unlimited-company clause states unlimited liability.",
+        "FAIL": "Cleared unlimited-company clause falsely limits member liability.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-CAP-001",
+      "group": "CAP",
+      "title": "Record capital and fixed-denomination share division where applicable",
+      "purpose": "Record capital and fixed-denomination share division where applicable",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-05"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.validators.validate_structure",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Required capital amount and share division are stated for a company with share capital.",
+        "FAIL": "Required capital/share division is demonstrably missing.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-CAP-002",
+      "group": "CAP",
+      "title": "Represent capital arithmetic consistently",
+      "purpose": "Represent capital arithmetic consistently",
+      "provenance_category": "DERIVED_VALIDATION",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-05"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.structure.capital_arithmetic",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Reliable same-currency amounts equal the sum of applicable share-count times face-value amounts.",
+        "FAIL": "Reliable complete same-unit simple capital schedule has a deterministic arithmetic mismatch.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-CAP-003",
+      "group": "CAP",
+      "title": "Review multi-class rights and complex capital",
+      "purpose": "Review multi-class rights and complex capital",
+      "provenance_category": "NEEDS_LEGAL_REVIEW",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S10"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-05"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_AMBIGUITY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Only after applicable capital/class rights law is cleared.",
+        "FAIL": "No FAIL merely because multiple classes exist; unresolved complexity is REVIEW.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-SUB-001",
+      "group": "SUB",
+      "title": "Record subscription/association intention",
+      "purpose": "Record subscription/association intention",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-03"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.validators.validate_clauses",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable association/subscription clause and named subscribers are present.",
+        "FAIL": "Complete reliable memorandum lacks required subscription structure.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-SUB-002",
+      "group": "SUB",
+      "title": "Record each share subscriber commitment",
+      "purpose": "Record each share subscriber commitment",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-05"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Each applicable subscriber commits at least one share with count indicated.",
+        "FAIL": "Reliable complete share subscription contains a subscriber below the statutory minimum or lacking required count.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-SUB-003",
+      "group": "SUB",
+      "title": "Guarantee without capital has no nonmember divisible-profit right",
+      "purpose": "Guarantee without capital has no nonmember divisible-profit right",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-03"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Cleared guarantee/no-capital document does not confer a prohibited nonmember divisible-profit right.",
+        "FAIL": "Reliable express clause confers the right prohibited by sections 4(7)/13(11).",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-AUT-001",
+      "group": "AUT",
+      "title": "Record subscriber minima by private/public/OPC class",
+      "purpose": "Record subscriber minima by private/public/OPC class",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-04",
+        "MOA-LR-09"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.structure.assess_structure",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Established formation class has at least 2 private, 7 public, or 1 OPC subscriber as applicable.",
+        "FAIL": "Reliable complete formation subscriber structure falls below the applicable minimum.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-AUT-002",
+      "group": "AUT",
+      "title": "Record subscriber particulars and signature or thumb impression",
+      "purpose": "Record subscriber particulars and signature or thumb impression",
+      "provenance_category": "DIRECT_RULE",
+      "source_ids": [
+        "MOA-S03",
+        "MOA-S04"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-08",
+        "MOA-LR-12"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable particulars and authentication evidence are complete; typed particulars are allowed.",
+        "FAIL": "Reliable complete evidence establishes omission of an applicable mandatory particular or signature.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-AUT-003",
+      "group": "AUT",
+      "title": "Record witness attestation and identification",
+      "purpose": "Record witness attestation and identification",
+      "provenance_category": "DIRECT_RULE",
+      "source_ids": [
+        "MOA-S03",
+        "MOA-S04",
+        "MOA-S05",
+        "MOA-S10"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-08",
+        "MOA-LR-12"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable witness identity, attestation and authentication are evidenced.",
+        "FAIL": "Verified applicable authentication route lacks required witness structure.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-AUT-004",
+      "group": "AUT",
+      "title": "Review entity representatives and foreign execution",
+      "purpose": "Review entity representatives and foreign execution",
+      "provenance_category": "NEEDS_LEGAL_REVIEW",
+      "source_ids": [
+        "MOA-S03",
+        "MOA-S04",
+        "MOA-S15"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-09",
+        "MOA-LR-12"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_AMBIGUITY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Only after authority and applicable foreign/representative execution route are verified.",
+        "FAIL": "Verified route has an established required authority/authentication defect.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-ALT-001",
+      "group": "ALT",
+      "title": "Separate section 13 special resolution from exceptions",
+      "purpose": "Separate section 13 special resolution from exceptions",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-04",
+        "MOA-LR-06",
+        "MOA-LR-13"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable section 13 resolution requirement or verified section 61/16 exception is evidenced.",
+        "FAIL": "Verified applicable branch lacks its required resolution; no blanket special-resolution rule.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-ALT-002",
+      "group": "ALT",
+      "title": "Voluntary name change approval and fresh certificate",
+      "purpose": "Voluntary name change approval and fresh certificate",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S04"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06",
+        "MOA-LR-10"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable resolution, approval or conversion exception and fresh certificate are verified.",
+        "FAIL": "Reliable evidence establishes a claimed effective name change without its applicable statutory prerequisite.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-ALT-003",
+      "group": "ALT",
+      "title": "Directed name rectification has its own resolution/order route",
+      "purpose": "Directed name rectification has its own resolution/order route",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S09"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06",
+        "MOA-LR-10"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Section 16 direction and applicable ordinary-resolution/default-allotment route are verified.",
+        "FAIL": "Verified direction and required action are demonstrably inconsistent.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-ALT-004",
+      "group": "ALT",
+      "title": "Interstate alteration approval and registration",
+      "purpose": "Interstate alteration approval and registration",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S06",
+        "MOA-S12",
+        "MOA-S16"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06",
+        "MOA-LR-07"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable order, creditor process and both Registrar records are verified.",
+        "FAIL": "Reliable complete evidence establishes an unmet cleared statutory prerequisite.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-ALT-005",
+      "group": "ALT",
+      "title": "Objects alteration resolution and registration",
+      "purpose": "Objects alteration resolution and registration",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S03"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06",
+        "MOA-LR-11"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable object alteration is resolved and registered with additional public-money conditions addressed.",
+        "FAIL": "Reliable evidence establishes a claimed effective object alteration with an unmet applicable requirement.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-ALT-006",
+      "group": "ALT",
+      "title": "Capital alteration section 61/64 branch",
+      "purpose": "Capital alteration section 61/64 branch",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-05",
+        "MOA-LR-06"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable articles authority, general-meeting action and section 64 notice evidence are established.",
+        "FAIL": "Reliable evidence establishes failure of a cleared capital-alteration requirement; no blanket section 13 registration dependency.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-ALT-007",
+      "group": "ALT",
+      "title": "Other alterations and conversion require separate legal basis",
+      "purpose": "Other alterations and conversion require separate legal basis",
+      "provenance_category": "NEEDS_LEGAL_REVIEW",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S04"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06",
+        "MOA-LR-09",
+        "MOA-LR-13"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.alterations.classify_alteration",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_AMBIGUITY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Only after the specific alteration/conversion branch is legally cleared.",
+        "FAIL": "No generic FAIL for an unsupported alteration; REVIEW.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-ALT-008",
+      "group": "ALT",
+      "title": "Separate filing, registration and legal effective date",
+      "purpose": "Separate filing, registration and legal effective date",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S10"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Branch-specific effectiveness is supported by registration/certificate evidence.",
+        "FAIL": "Reliable complete evidence contradicts an asserted effective date under a cleared branch.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-ALT-009",
+      "group": "ALT",
+      "title": "Note alterations in every memorandum copy",
+      "purpose": "Note alterations in every memorandum copy",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable issued copies reflect verified alterations.",
+        "FAIL": "Reliable identified post-alteration copy omits an established effective alteration.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-S08-001",
+      "group": "S08",
+      "title": "Section 8 memorandum form and licence conditions",
+      "purpose": "Section 8 memorandum form and licence conditions",
+      "provenance_category": "NEEDS_LEGAL_REVIEW",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S03",
+        "MOA-S07",
+        "MOA-S10"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-03",
+        "MOA-LR-08"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_AMBIGUITY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Only after INC-13 wording, licence and model overlay are reconciled with the Act.",
+        "FAIL": "No FAIL merely for section 8 status or absence of a limited-company suffix.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-S08-002",
+      "group": "S08",
+      "title": "Section 8 objects, income and alteration approval restrictions",
+      "purpose": "Section 8 objects, income and alteration approval restrictions",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S10"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-03",
+        "MOA-LR-06"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Verified licence objects/income/nondividend restrictions and prior alteration approval are evidenced.",
+        "FAIL": "Reliable cleared facts establish a violation of an applicable section 8 requirement.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-OPC-001",
+      "group": "OPC",
+      "title": "Record OPC nominee and prior written consent",
+      "purpose": "Record OPC nominee and prior written consent",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-04",
+        "MOA-LR-08"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Established OPC memorandum names nominee and applicable consent evidence is present.",
+        "FAIL": "Reliable complete OPC record lacks a required nominee or consent.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-OPC-002",
+      "group": "OPC",
+      "title": "Preserve current nominee mechanics and non-alteration exception",
+      "purpose": "Preserve current nominee mechanics and non-alteration exception",
+      "provenance_category": "NEEDS_LEGAL_REVIEW",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S08",
+        "MOA-S10"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-04",
+        "MOA-LR-08"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_AMBIGUITY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Only after current eligibility/consent route is verified; nominee change is not treated as MOA alteration.",
+        "FAIL": "No FAIL based on obsolete INC-3 or resident-only assumptions.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-OPC-003",
+      "group": "OPC",
+      "title": "Distinguish OPC display requirement from approved name text",
+      "purpose": "Distinguish OPC display requirement from approved name text",
+      "provenance_category": "DIRECT_STATUTORY",
+      "source_ids": [
+        "MOA-S01"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-04",
+        "MOA-LR-10"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable section 12 display and approved name evidence are established.",
+        "FAIL": "Only a verified applicable display/name requirement is breached; no invented universal inline suffix.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-FRM-001",
+      "group": "FRM",
+      "title": "Identify INC-33 and declared Schedule model/version",
+      "purpose": "Identify INC-33 and declared Schedule model/version",
+      "provenance_category": "FORM_REQUIREMENT",
+      "source_ids": [
+        "MOA-S05",
+        "MOA-S10"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-08"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.document_intake.identify_document",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Document identity/version and model selection are independently evidenced.",
+        "FAIL": "Reliable document expressly misidentifies a cleared required form; unreadable identity is REVIEW.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-FRM-002",
+      "group": "FRM",
+      "title": "Review physical attachment and electronic incorporation route",
+      "purpose": "Review physical attachment and electronic incorporation route",
+      "provenance_category": "NEEDS_LEGAL_REVIEW",
+      "source_ids": [
+        "MOA-S03",
+        "MOA-S05",
+        "MOA-S10"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-03",
+        "MOA-LR-04",
+        "MOA-LR-08",
+        "MOA-LR-12"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_AMBIGUITY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Only after current applicable portal/attachment route is verified.",
+        "FAIL": "No FAIL solely for a physical document without establishing its applicable route.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-FRM-003",
+      "group": "FRM",
+      "title": "Form amendment declaration is not statutory registration",
+      "purpose": "Form amendment declaration is not statutory registration",
+      "provenance_category": "FORM_REQUIREMENT",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S10"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06",
+        "MOA-LR-08"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Applicable form declaration and separately required legal effectiveness evidence are distinguished.",
+        "FAIL": "A cleared required declaration is demonstrably missing; do not infer statutory registration from signature.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-DOC-001",
+      "group": "DOC",
+      "title": "Establish document identity and complete clause/subscriber pages",
+      "purpose": "Establish document identity and complete clause/subscriber pages",
+      "provenance_category": "INTERNAL_CONTROL",
+      "source_ids": [],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-08",
+        "MOA-LR-12"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.document_intake.intake_document",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "INTERNAL_POLICY_ONLY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Product evidence is complete and independently identified.",
+        "FAIL": "No statutory FAIL solely for a missing product upload; use REVIEW absent proven legal omission.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-DOC-002",
+      "group": "DOC",
+      "title": "Preserve OCR, extraction confidence and unknown structure",
+      "purpose": "Preserve OCR, extraction confidence and unknown structure",
+      "provenance_category": "INTERNAL_CONTROL",
+      "source_ids": [],
+      "legal_review_required": false,
+      "legal_review_gate_ids": [],
+      "legal_review_status": "INTERNAL_POLICY_ONLY",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.document_intake.intake_document",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "INTERNAL_POLICY_ONLY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Evidence is readable with adequate provenance for later checks.",
+        "FAIL": "No legal FAIL solely for OCR needs or parser failure; REVIEW.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-XDC-001",
+      "group": "XDC",
+      "title": "Compare name, State, structure and capital across evidence",
+      "purpose": "Compare name, State, structure and capital across evidence",
+      "provenance_category": "DERIVED_VALIDATION",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.cross_validators.validate_cross_documents",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Independent reliable contemporaneous evidence is consistent.",
+        "FAIL": "Only deterministic contradiction with cleared authoritative evidence; unresolved source conflicts are REVIEW.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-XDC-002",
+      "group": "XDC",
+      "title": "Link original/amended memorandum to resolutions and orders",
+      "purpose": "Link original/amended memorandum to resolutions and orders",
+      "provenance_category": "DERIVED_VALIDATION",
+      "source_ids": [
+        "MOA-S01"
+      ],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06",
+        "MOA-LR-07",
+        "MOA-LR-10",
+        "MOA-LR-11"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "LEGAL_MATCH",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Evidence links identify the same company, alteration and memorandum version.",
+        "FAIL": "Reliable complete evidence establishes an incompatible alteration/document linkage.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-XDC-003",
+      "group": "XDC",
+      "title": "Preserve declarations and independent observations separately",
+      "purpose": "Preserve declarations and independent observations separately",
+      "provenance_category": "INTERNAL_CONTROL",
+      "source_ids": [],
+      "legal_review_required": false,
+      "legal_review_gate_ids": [],
+      "legal_review_status": "INTERNAL_POLICY_ONLY",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.evidence_extraction.merge_evidence",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "INTERNAL_POLICY_ONLY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Independent observations, provenance and confidence are preserved without overwriting declarations.",
+        "FAIL": "No legal FAIL from an internal evidence-handling defect alone; REVIEW.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-MAN-001",
+      "group": "MAN",
+      "title": "Require actual mandatory evaluations, including conditional slots",
+      "purpose": "Require actual mandatory evaluations, including conditional slots",
+      "provenance_category": "INTERNAL_CONTROL",
+      "source_ids": [],
+      "legal_review_required": false,
+      "legal_review_gate_ids": [],
+      "legal_review_status": "INTERNAL_POLICY_ONLY",
+      "implementation_status": "IMPLEMENTED",
+      "entry_point": "compliances.moa.mandatory.evaluate_mandatory_completeness",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "INTERNAL_POLICY_ONLY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Every applicable future mandatory slot has exactly one actual evaluation.",
+        "FAIL": "Missing/duplicate/unknown applicability is REVIEW rather than invented legal FAIL.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    },
+    {
+      "rule_id": "MOA-MAN-002",
+      "group": "MAN",
+      "title": "Material unresolved legal gates must block unqualified readiness",
+      "purpose": "Material unresolved legal gates must block unqualified readiness",
+      "provenance_category": "INTERNAL_CONTROL",
+      "source_ids": [],
+      "legal_review_required": true,
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-02",
+        "MOA-LR-03",
+        "MOA-LR-04",
+        "MOA-LR-05",
+        "MOA-LR-06",
+        "MOA-LR-07",
+        "MOA-LR-08",
+        "MOA-LR-09",
+        "MOA-LR-10",
+        "MOA-LR-11",
+        "MOA-LR-12",
+        "MOA-LR-13"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "entry_point": null,
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "consistency_status": "INTERNAL_POLICY_ONLY",
+      "consistency_scope": "Requirement design only; no implemented legal evaluator has been audited.",
+      "outcomes": {
+        "PASS": "Only when every material legal gate is resolved or established irrelevant.",
+        "FAIL": "No legal FAIL merely from unresolved law; future REVIEW_REQUIRED.",
+        "REVIEW": "Material missing/unknown/conflicting facts, insufficient independent evidence, unsupported legal branch or unresolved material gate. No assumption of compliance.",
+        "NOT_APPLICABLE": "Established facts show this particular rule does not apply; unknown facts are never an exemption."
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "artifact_id": "rules_2024_search",
+    "url": "https://indiacode.gov.in/server/api/discover/search/objects?query=title%3A%22Companies%20(Incorporation)%22%20AND%202024&size=100",
+    "retrieved_at": "2026-09-09T01:55:05.701519+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=title%3A%22Companies%20(Incorporation)%22%20AND%202024&size=100",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "rules_2024_search.json",
+    "sha256": "9645fe7689bb77ea0333ffbc30a4be7d27d8cf372d1628bf168f3181501f281c",
+    "bytes": 2824,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "name_rules_2019",
+    "url": "https://www.mca.gov.in/Ministry/pdf/AmendmentRules_08052019.pdf",
+    "retrieved_at": "2026-09-09T01:55:05.701997+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "artifact_id": "spice_2020",
+    "url": "https://www.mca.gov.in/Ministry/pdf/rule_22022020.pdf",
+    "retrieved_at": "2026-09-09T01:55:05.702272+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

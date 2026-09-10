@@ -56,6 +56,13 @@ def run_scenarios(directory, modules=('aoc4', 'mgt7', 'adt1')):
     """Return actual pipeline results, without asserting or replacing readiness."""
     directory = Path(directory)
     outputs = []
+    if 'moa' in modules:
+        from services.moa_pipeline import run_moa_pipeline
+        from tests.moa_fixtures import valid_private
+        context = valid_private()
+        result = run_moa_pipeline(context)
+        outputs.append(DemoResult('MOA valid private structural fixture', result,
+                                  result.metadata['applicability'].decision.value))
     if 'aoc4' in modules:
         for invalid in (False, True):
             context = valid_context()
@@ -144,10 +151,10 @@ def format_summary(demo):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--all', action='store_true', help='Run all eleven cases including AGM')
-    for module in ('aoc4', 'mgt7', 'adt1', 'agm'):
+    for module in ('aoc4', 'mgt7', 'adt1', 'agm', 'moa'):
         parser.add_argument(f'--{module}', action='store_true')
     args = parser.parse_args(argv)
-    selected = [m for m in ('aoc4', 'mgt7', 'adt1', 'agm') if getattr(args, m)]
+    selected = [m for m in ('aoc4', 'mgt7', 'adt1', 'agm', 'moa') if getattr(args, m)]
     modules = ('aoc4', 'mgt7', 'adt1', 'agm') if args.all else selected or ('aoc4', 'mgt7', 'adt1')
     print('Synthetic compliance demo | fixed fixture evaluation dates')
     print('ADT-1 READY uses synthetic case-scoped reviews, not live legal clearance.\n')

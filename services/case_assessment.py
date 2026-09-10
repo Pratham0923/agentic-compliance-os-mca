@@ -6,7 +6,7 @@ import json
 import math
 from pathlib import Path
 
-from services import aoc4_pipeline, mgt7_pipeline, adt1_pipeline, agm_pipeline
+from services import aoc4_pipeline, mgt7_pipeline, adt1_pipeline, agm_pipeline, moa_pipeline
 from services.case_input import load_case
 
 
@@ -54,10 +54,24 @@ def assess_case(case, compliance, form=None):
     pipeline = {'aoc4': aoc4_pipeline.run_aoc4_pipeline,
                 'agm': agm_pipeline.run_agm_pipeline,
                 'mgt7': mgt7_pipeline.run_mgt7_pipeline,
-                'adt1': adt1_pipeline.run_adt1_pipeline}[compliance]
+                'adt1': adt1_pipeline.run_adt1_pipeline,
+                'moa': moa_pipeline.run_moa_pipeline}[compliance]
     result = pipeline(context)
     intakes, evidence, conflicts = [], [], []
-    if compliance == 'agm':
+    if compliance == 'moa':
+        for intake in result.metadata['document_intakes']:
+            intakes.append({'document_id': intake.document_id, 'file_name': Path(intake.file_path).name if intake.file_path else None,
+                            'status': intake.status.value, 'document_type': intake.document_type.value,
+                            'reason': intake.reason, 'page_count': len(intake.pages)})
+        independent=result.metadata['independent_evidence']
+        evidence=[{'document_id':o.reference.document_id,'source_document':o.reference.document_id,'field':o.field_path,
+                   'value':safe_value(o.value.value),'page_number':o.reference.page_number,'confidence':o.confidence,
+                   'raw_text':o.raw_text,'extraction_method':o.extraction_method,'candidate_values':safe_value(o.candidate_values)} for o in independent.observations]
+        conflicts=[{'field':c.field_path,'reason':c.reason} for c in independent.conflicts]
+        applicability=project(result.metadata['applicability'], ('decision','schedule_model','required_clauses','reason','review_gate_ids'))
+        deadline={}
+        company=context.declared.company.proposed_name.value or context.declared.company.existing_name.value
+    elif compliance == 'agm':
         for intake in result.metadata['document_intakes']:
             intakes.append({**project(intake, ('document_id', 'status', 'document_type', 'candidate_types', 'reason')),
                             'file_name': Path(intake.file_path).name if intake.file_path else None,

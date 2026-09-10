@@ -1,0 +1,78 @@
+[
+  {
+    "artifact_id": "act",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+    "retrieved_at": "2026-09-09T01:35:37.371860+00:00",
+    "resolved_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+    "content_type": "application/pdf",
+    "local_file": "act.pdf",
+    "sha256": "d6e286d2a3feec89a7d432a5a572e91af9f0135411b03e57f72b7a8ef72139af",
+    "bytes": 3281971,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "schedule_i",
+    "url": "https://upload.indiacode.nic.in/schedulefile?aid=AC_CEN_22_29_00008_201318_1517807327856&rid=8",
+    "retrieved_at": "2026-09-09T01:35:37.372370+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>"
+  },
+  {
+    "artifact_id": "incorporation_2014",
+    "url": "https://www.mca.gov.in/Ministry/pdf/NCARules_Chapter2.pdf",
+    "retrieved_at": "2026-09-09T01:35:37.372655+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "artifact_id": "incorporation_search",
+    "url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Incorporation&size=100",
+    "retrieved_at": "2026-09-09T01:35:37.372928+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Incorporation&size=100",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "incorporation_search.json",
+    "sha256": "e5bc1203f221426aa7d9459545dbcb7a9b0815c81344d72087327effc0e107e4",
+    "bytes": 1020406,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "amendment_2025_426",
+    "url": "https://egazette.gov.in/WriteReadData/2025/264245.pdf",
+    "retrieved_at": "2026-09-09T01:35:37.373320+00:00",
+    "resolved_url": "https://egazette.gov.in/WriteReadData/2025/264245.pdf",
+    "content_type": "application/pdf",
+    "local_file": "amendment_2025_426.pdf",
+    "sha256": "9a82b2fefe0cf45807b5b0ce845da02f9b9936b9b2ad46481d87a8629d541937",
+    "bytes": 2458778,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "amendment_2025_579",
+    "url": "https://egazette.gov.in/WriteReadData/2025/265788.pdf",
+    "retrieved_at": "2026-09-09T01:35:37.381565+00:00",
+    "resolved_url": "https://egazette.gov.in/WriteReadData/2025/265788.pdf",
+    "content_type": "application/pdf",
+    "local_file": "amendment_2025_579.pdf",
+    "sha256": "2d823a366a781fe76bfbabc2e8193b26745664c2a79da5432b64167477890781",
+    "bytes": 3602825,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "draft_2026_observation",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2252805&lang=1&reg=1",
+    "retrieved_at": "2026-09-09T01:35:37.515526+00:00",
+    "resolved_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2252805&lang=1&reg=1",
+    "content_type": "text/html; charset=utf-8",
+    "local_file": "draft_2026_observation.html",
+    "sha256": "5a968ce6aa4326092e5347e765335b909e36950335e8a82a7df2100144fdcfa9",
+    "bytes": 72559,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "inc33_kit",
+    "url": "https://www.mca.gov.in/Ministry/pdf/INC_33.pdf",
+    "retrieved_at": "2026-09-09T01:35:37.925723+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]
