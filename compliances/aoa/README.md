@@ -1,45 +1,60 @@
-# AOA — Phase 1 + Phase 2 foundation
+# AOA — Phase 5 + Phase 6 freeze
 
-Typed Articles of Association document-readiness contracts only. All 42 preliminary
-rules are `NOT_IMPLEMENTED`. There is no applicability, extraction, validation,
-readiness, pipeline or UI integration. Completed compliance modules are unchanged.
+The AOA module validates the Phase 3/4 typed facts and independent evidence,
+checks mandatory rule coverage, and returns shared filing-readiness outcomes. It
+does not certify legal validity, perform MCA filing, authenticate signatures, or
+guess unresolved legal mechanics.
 
-`schema.py` uses inert Python dataclasses, following the repository convention.
-Type annotations are a Python input contract, not runtime JSON validation/coercion.
-Use `Fact`, `Schedule`, `DataState` and `Completeness` to distinguish unknown,
-unresolved, missing, explicit zero, incomplete and not applicable. Empty lists do
-not prove complete coverage. `CompanyClass` records private/public separately from
-OPC and Section 8. Liability/share-capital structure selects no model automatically.
+## Validation
 
-`AOACase.declared` contains company facts, article versions, article groups,
-private-company restriction text, entrenchment, alteration/conversion/approval/
-filing records and comparable MOA snapshots. Observed values belong separately in
-`evidence.observations`, with document/page/article provenance and unresolved
-conflicts. Declared/identified document types are separate. An SRN, order date,
-registration date and claimed effective date are separate facts.
+`validators.py` evaluates applicability, Schedule I table consistency, private
+company restrictions, article structure, capital/share provisions, transfers,
+meetings and voting, directors and Board proceedings, financial provisions,
+entrenchment, alteration, conversion, OPC, Section 8 and form branches.
 
-Article groups are recognisable categories, not mandatory headings. Whole/partial/
-not-adopted/unknown model declarations are preserved without deciding statutory
-default adoption. Custom clauses and malformed/inconsistent declarations remain
-representable for later assessment. MOA snapshots only capture comparable facts;
-the MOA engine is neither imported nor duplicated.
+A deterministic contradiction or established statutory omission returns `FAIL`.
+Unknown facts, incomplete evidence, conflicts and material legal gates return
+`REVIEW`. An affirmatively inapplicable branch returns `NOT_APPLICABLE`.
+Optional model headings are not treated as universally mandatory.
 
-`document_profiles.json` contains ten inert profiles, including INC-34, distinct
-Section 8 INC-31, amended articles and UNKNOWN. `rule_inventory.json` records stable
-IDs, provenance, sources, intended outcomes and legal gates across 17 groups.
-`sources.json` mirrors the curated legal manifest. Thirteen unresolved gates always
-carry `NEEDS_LEGAL_REVIEW` and future `REVIEW` when material; no routing is executed.
+`cross_validators.py` compares identified, same-company, same-date MOA/AOA
+snapshots. A fully comparable factual mismatch fails. A raw mismatch whose scope,
+version, date, CIN or capital currency is unresolved goes to review. Objects,
+powers and MOA conditions are never interpreted automatically.
 
-See [legal verification](../../docs/legal/aoa/phase1_legal_verification.md) and
-[source manifest](../../docs/legal/aoa/source_manifest.json). Legal clearance is
-partial, with current law, special branches and portal behavior explicitly gated.
+`document_validators.py` checks supply, independently observed document identity,
+page completeness and unresolved extracted-evidence conflicts. OCR gaps and
+competing evidence go to review. A definite identity conflict or an explicitly
+absent required AOA fails.
 
-Synthetic fixtures in `tests/aoa_fixtures.py` and schema/registry tests exercise
-storage, provenance, registry integrity and phase boundaries only. They do not
-encode legal outcomes. Authoring scripts `scripts/aoa_fetch_sources.py` and
-`scripts/aoa_build_registries.py` capture official bytes and reproduce registries;
-the latter requires the retained source archives. Neither is runtime module code.
+Alteration effectiveness, conversion procedures, entrenchment, OPC, Section 8,
+current e-AOA portal mechanics, specialist provisions, execution authentication
+and MOA legal interpretation remain explicit review branches.
 
-Validation: `python -m pytest -q`; parse every AOA JSON file; syntax/import checks;
-`git diff --check`. Any later Phase 3+4 work requires separate authorisation and
-must preserve review gates for every unresolved material legal branch.
+## Mandatory completeness and readiness
+
+`mandatory.py` derives expected evaluation slots from `rule_inventory.json`.
+Every non-control rule must occur exactly once with a valid outcome. Missing,
+duplicate, unexpected or invalid slots return `REVIEW` through the two COMPLETE
+controls.
+
+`services.aoa_pipeline.run_aoa_pipeline(case)` emits all 42 inventory findings
+and uses the shared readiness engine:
+
+- any error-level `FAIL` → `NOT_READY_FOR_FILING`
+- otherwise any `REVIEW` → `REVIEW_REQUIRED`
+- otherwise → `READY_FOR_FILING`
+
+Result metadata preserves all 13 legal-review gate IDs and lists material review
+rule IDs. Ordinary evidence-complete private and public AOAs can be ready; special
+or unresolved branches cannot silently become ready.
+
+## Inventory status
+
+The inventory contains 42 rules: 26 `IMPLEMENTED`, 16 `REVIEW_GATED`, and zero
+`NOT_IMPLEMENTED`. Review-gated means the trigger and routing are implemented,
+but unresolved legal conclusions are deliberately routed to human review.
+
+Phase 1 legal verification and retained sources remain unchanged. Phase 3/4
+classification and extraction helpers remain available and are consumed without
+mutating the case.

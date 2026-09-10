@@ -56,6 +56,17 @@ def run_scenarios(directory, modules=('aoc4', 'mgt7', 'adt1')):
     """Return actual pipeline results, without asserting or replacing readiness."""
     directory = Path(directory)
     outputs = []
+    if 'aoa' in modules:
+        from services.aoa_pipeline import run_aoa_pipeline
+        from tests.aoa_fixtures import entrenchment, inconsistent_model, ordinary_private, ready_ordinary
+        for name, context in (
+            ('AOA valid ordinary private', ready_ordinary(ordinary_private)),
+            ('AOA invalid Schedule I table', ready_ordinary(inconsistent_model)),
+            ('AOA entrenchment review', ready_ordinary(entrenchment)),
+        ):
+            result = run_aoa_pipeline(context)
+            app = next(f for f in result.findings if f.rule_id == 'AOA-APP-001')
+            outputs.append(DemoResult(name, result, app.status))
     if 'moa' in modules:
         from services.moa_pipeline import run_moa_pipeline
         from tests.moa_fixtures import valid_private
@@ -150,12 +161,12 @@ def format_summary(demo):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--all', action='store_true', help='Run all eleven cases including AGM')
-    for module in ('aoc4', 'mgt7', 'adt1', 'agm', 'moa'):
+    parser.add_argument('--all', action='store_true', help='Run all compliance module scenarios')
+    for module in ('aoc4', 'mgt7', 'adt1', 'agm', 'moa', 'aoa'):
         parser.add_argument(f'--{module}', action='store_true')
     args = parser.parse_args(argv)
-    selected = [m for m in ('aoc4', 'mgt7', 'adt1', 'agm', 'moa') if getattr(args, m)]
-    modules = ('aoc4', 'mgt7', 'adt1', 'agm') if args.all else selected or ('aoc4', 'mgt7', 'adt1')
+    selected = [m for m in ('aoc4', 'mgt7', 'adt1', 'agm', 'moa', 'aoa') if getattr(args, m)]
+    modules = ('aoc4', 'mgt7', 'adt1', 'agm', 'moa', 'aoa') if args.all else selected or ('aoc4', 'mgt7', 'adt1')
     print('Synthetic compliance demo | fixed fixture evaluation dates')
     print('ADT-1 READY uses synthetic case-scoped reviews, not live legal clearance.\n')
     with TemporaryDirectory(prefix='compliance_demo_') as directory:

@@ -33,6 +33,9 @@ def digest(path):
 
 
 def main():
+    active = MODULE / 'rule_inventory.json'
+    if active.exists() and read(active).get('phase', 2) > 2:
+        raise SystemExit('Phase 2 generator is frozen: refusing to overwrite later AOA implementation metadata. Use aoa_update_phase34_registry.py for Phase 3/4.')
     old = read(OLD / 'source_manifest.json')
     old_sources = {v['source_id']: v for v in old['sources']}
     captures = [r for f in sorted((LEGAL / 'sources').glob('retrieval_*.json')) for r in read(f)]

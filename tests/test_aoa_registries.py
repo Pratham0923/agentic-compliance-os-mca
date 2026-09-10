@@ -3,6 +3,7 @@ import ast
 from datetime import date, datetime
 import hashlib
 import json
+import importlib
 from pathlib import Path
 import re
 from urllib.parse import urlparse
@@ -109,8 +110,9 @@ def test_profiles_cover_document_types_without_implied_mandatory_status():
     assert {p['document_type'] for p in PROFILES} == {t.value for t in s.DocumentType}
     assert len({p['profile_id'] for p in PROFILES}) == len(PROFILES)
     for p in PROFILES:
-        assert p['implementation_status'] == 'NOT_IMPLEMENTED'
-        assert p['required_when'].startswith('UNRESOLVED')
+        assert p['implementation_status'] == 'IMPLEMENTED'
+        assert p['requirement_validation_status'] in ('IMPLEMENTED', 'REVIEW_GATED')
+        assert p['required_when']
         assert p['identity_fields'] and p['evidence_fields'] and p['purpose']
         assert set(p['source_ids']) <= SOURCE_IDS
 
@@ -118,13 +120,18 @@ def test_profiles_cover_document_types_without_implied_mandatory_status():
 @pytest.mark.parametrize('rule', INVENTORY['rules'], ids=lambda r: r['rule_id'])
 def test_rule_contract_and_references(rule):
     assert re.fullmatch(r'AOA-[A-Z][A-Z0-9]*-\d{3}', rule['rule_id'])
-    assert rule['implementation_status'] == 'NOT_IMPLEMENTED'
+    assert rule['implementation_status'] in ('IMPLEMENTED', 'REVIEW_GATED')
+    assert rule['validation_status'] == rule['implementation_status']
+    module, name = rule['implementation_ref'].rsplit('.', 1)
+    assert callable(getattr(importlib.import_module(module), name))
+    assert rule['implementation_scope'] and rule['implementation_phase'] == 'PHASE_5_6'
     assert rule['purpose'] and rule['source_ids']
     assert set(rule['source_ids']) <= SOURCE_IDS
     assert set(rule['legal_gate_ids']) <= GATE_IDS
     assert rule['legal_review_required'] == bool(rule['legal_gate_ids'])
     assert rule['provenance_category'] in {'STATUTORY','PRESCRIBED_RULE','PRESCRIBED_FORM',
         'ADOPTED_MODEL','OPTIONAL','COMPANY_SPECIFIC','CROSS_DOCUMENT','DOCUMENT_READINESS'}
+    assert rule['consistency_status'] in set(INVENTORY['consistency_status_values'])
     assert set(rule['intended_outcomes']) == {'PASS','FAIL','REVIEW','NA'}
     assert all(rule['intended_outcomes'].values())
 
@@ -134,17 +141,24 @@ def test_inventory_covers_requested_groups_and_has_unique_stable_ids():
     assert len({r['rule_id'] for r in rules}) == len(rules) == INVENTORY['rule_count']
     assert {r['group'] for r in rules} == {'APP','MODEL','PRIVATE','CAPITAL','TRANSFER',
         'MEETING','BOARD','FINANCIAL','ENTRENCH','ALTER','CONVERT','OPC','SEC8','FORM','MOA','STRUCT','COMPLETE'}
-    assert INVENTORY['implementation_status'] == 'NOT_IMPLEMENTED'
+    assert INVENTORY['implementation_status'] == 'COMPLETE_WITH_REVIEW_GATES'
+    assert sum(r['implementation_status'] == 'IMPLEMENTED' for r in rules) == INVENTORY['implemented_rule_count']
+    assert sum(r['implementation_status'] == 'REVIEW_GATED' for r in rules) == INVENTORY['review_gated_rule_count']
+    assert INVENTORY['not_implemented_rule_count'] == 0
+    assert not any(r['implementation_status'] == 'NOT_IMPLEMENTED' for r in rules)
 
 
-def test_no_phase3_or_completed_module_dependencies():
+def test_aoa_module_boundary_and_phase56_files():
     assert {p.name for p in MODULE.iterdir() if p.is_file()} == {
-        '__init__.py','schema.py','document_profiles.json','rule_inventory.json','sources.json','README.md'}
+        '__init__.py','schema.py','document_profiles.json','rule_inventory.json','sources.json','README.md',
+        'applicability.py','structure.py','alterations.py','document_intake.py','evidence_extraction.py',
+        'validators.py','cross_validators.py','document_validators.py','mandatory.py'}
     for path in MODULE.glob('*.py'):
         tree = ast.parse(path.read_text(encoding='utf-8'))
-        assert not any(isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef)) for n in ast.walk(tree))
+        if path.name == 'schema.py':
+            assert not any(isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef)) for n in ast.walk(tree))
         imports = [n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)]
-        assert not any(m and m.startswith(('compliances.', 'services.', 'agents.')) for m in imports)
+        assert not any(m and m.startswith(('services.', 'agents.')) for m in imports)
 
 
 def test_all_aoa_json_is_well_formed():

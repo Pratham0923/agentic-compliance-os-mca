@@ -14,7 +14,7 @@ from services.case_input import CaseInputError
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--compliance', required=True, choices=('aoc4', 'mgt7', 'adt1', 'agm', 'moa'))
+    parser.add_argument('--compliance', required=True, choices=('aoc4', 'mgt7', 'adt1', 'agm', 'moa', 'aoa'))
     parser.add_argument('--case', required=True, type=Path)
     parser.add_argument('--form', choices=('mgt7', 'mgt7a'))
     parser.add_argument('--verbose', action='store_true')

@@ -21,13 +21,22 @@ from compliances.moa.schema import (MOAContext, EvidenceDocument as MOADocument,
                                     DocumentType as MOADocumentType, Fact as MOAFact,
                                     DataState as MOADataState, Truth as MOATruth,
                                     Schedule as MOASchedule)
+from compliances.aoa.schema import (AOACase, EvidenceDocument as AOADocument,
+                                    DocumentType as AOADocumentType, Fact as AOAFact,
+                                    DataState as AOADataState, Truth as AOATruth,
+                                    Schedule as AOASchedule, Completeness as AOACompleteness,
+                                    IndependentEvidence as AOAIndependentEvidence,
+                                    EvidenceConflict as AOAEvidenceConflict)
+from compliances.aoa.document_intake import intake_document as intake_aoa, IntakeStatus as AOAIntakeStatus
+from compliances.aoa.evidence_extraction import extract_document as extract_aoa, merge_evidence as merge_aoa_evidence
 
 
 class CaseInputError(ValueError):
     """An actionable case-file or declaration error."""
 
 
-CONTEXT_TYPES = {'aoc4': AOC4Context, 'mgt7': AnnualReturnContext, 'adt1': ADT1Context, 'agm': AGMContext, 'moa': MOAContext}
+CONTEXT_TYPES = {'aoc4': AOC4Context, 'mgt7': AnnualReturnContext, 'adt1': ADT1Context,
+                 'agm': AGMContext, 'moa': MOAContext, 'aoa': AOACase}
 INPUT_FIELDS = {
     'agm': {'context_id', 'declared', 'evaluation_date', 'legal_regime_date'},
     'aoc4': {'company', 'filing', 'agm', 'financial_statement_signatories',
@@ -35,6 +44,7 @@ INPUT_FIELDS = {
     'mgt7': {'declared', 'requested_form', 'form_version', 'evaluation_date', 'filing_type', 'previous_return_srn'},
     'adt1': {'declared', 'form_version', 'evaluation_date', 'requested_filing_date', 'legal_regime_date'},
     'moa': {'context_id', 'declared', 'evaluation_date', 'legal_regime_date'},
+    'aoa': {'case_id', 'declared'},
 }
 DOCUMENT_TYPES = {
     'agm': {d.value for d in AGMDocumentType},
@@ -44,6 +54,7 @@ DOCUMENT_TYPES = {
              'MEMBERS_SHAREHOLDING_EVIDENCE', 'FINANCIAL_STATEMENTS'},
     'adt1': {d.value for d in DocumentType if d != DocumentType.UNKNOWN},
     'moa': {d.value for d in MOADocumentType},
+    'aoa': {d.value for d in AOADocumentType},
 }
 # AOC-4's older schema documents these categorical strings in comments rather
 # than Enum types. Enforce that documented vocabulary at the JSON boundary.
@@ -245,7 +256,7 @@ def load_case(case, compliance, form=None):
     unexpected = declaration.keys() - INPUT_FIELDS[compliance]
     if unexpected:
         raise CaseInputError(f'context: unknown or assessment-only fields: {sorted(unexpected)}')
-    if not declaration.get('evaluation_date'):
+    if compliance != 'aoa' and not declaration.get('evaluation_date'):
         raise CaseInputError('context.evaluation_date is required; no current-date default is inferred')
     if compliance == 'aoc4' and 'group_structure' not in declaration:
         raise CaseInputError('context.group_structure is required; group flags must be explicit')
@@ -259,7 +270,55 @@ def load_case(case, compliance, form=None):
             raise CaseInputError('--form conflicts with context.requested_form')
         declaration['requested_form'] = requested
     context = convert(declaration, CONTEXT_TYPES[compliance])
-    if compliance == 'moa':
+    if compliance == 'aoa':
+        rows, intakes, extracted = [], [], []
+        seen_paths, seen_ids = set(), set()
+        documents_dir = (case / 'documents').resolve()
+        if not documents_dir.is_dir():
+            raise CaseInputError(f'Missing documents folder: {documents_dir}')
+        manifest = data.get('documents', [])
+        if not isinstance(manifest, list):
+            raise CaseInputError('documents: expected array of document descriptors')
+        for item in manifest:
+            if not isinstance(item, dict) or item.keys() - {'path', 'document_type', 'document_id'} or 'path' not in item:
+                raise CaseInputError('documents entries accept only path, document_type, document_id; path is required')
+            relative = Path(item['path'])
+            resolved = (case / relative).resolve()
+            if relative.is_absolute() or not resolved.is_relative_to(documents_dir) or relative.suffix.lower() != '.pdf':
+                raise CaseInputError('AOA document path must be a relative PDF under documents/')
+            document_id = item.get('document_id') or relative.name
+            if not isinstance(document_id, str) or not document_id.strip():
+                raise CaseInputError('document_id must be a nonempty string')
+            if resolved in seen_paths or document_id in seen_ids:
+                raise CaseInputError(f'Duplicate document path or ID: {relative}')
+            try:
+                declared_type = AOADocumentType(item.get('document_type', 'UNKNOWN'))
+            except ValueError:
+                raise CaseInputError(f'Unknown document_type {item.get("document_type")!r}; expected {sorted(DOCUMENT_TYPES[compliance])}') from None
+            intake = intake_aoa(str(resolved), document_id, declared_type)
+            extraction = extract_aoa(intake, articles_id=context.declared.articles.articles_id)
+            identified = AOATruth.YES if intake.document_type != AOADocumentType.UNKNOWN else AOATruth.UNKNOWN
+            supplied = AOATruth.YES if resolved.is_file() else AOATruth.NO
+            completeness = (AOACompleteness.COMPLETE if intake.status == AOAIntakeStatus.ACCEPTED
+                            and extraction.text_coverage_complete else AOACompleteness.UNKNOWN)
+            rows.append(AOADocument(document_id=document_id, declared_type=declared_type,
+                identified_type=intake.document_type, identified=identified, supplied=supplied,
+                articles_ids=[context.declared.articles.articles_id] if context.declared.articles.articles_id else [],
+                file_path=AOAFact(AOADataState.PROVIDED, str(resolved)), sha256=intake.sha256,
+                page_count=AOAFact(AOADataState.PROVIDED, len(intake.pages)), completeness=completeness))
+            intakes.append(intake)
+            extracted.append(extraction.evidence)
+            seen_paths.add(resolved)
+            seen_ids.add(document_id)
+        merged = merge_aoa_evidence(*extracted)
+        conflicts = list(merged.parse_conflicts) + [AOAEvidenceConflict(
+            field_path=c.field_path, articles_id=c.scope,
+            observation_ids=[c.selected.observation_id, c.competing.observation_id], reason=c.reason)
+            for c in merged.conflicts]
+        context.documents = AOASchedule(rows, AOADataState.PROVIDED, AOACompleteness.COMPLETE, len(rows))
+        context.evidence = AOAIndependentEvidence(merged.observations, conflicts)
+        context._document_intakes = intakes
+    elif compliance == 'moa':
         rows = []
         for item in data.get('documents', []):
             if not isinstance(item, dict) or 'path' not in item:

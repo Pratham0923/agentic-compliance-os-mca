@@ -52,6 +52,28 @@ def ordinary_public():
     return c
 
 
+def ready_ordinary(factory=ordinary_private):
+    """Evidence-complete ordinary fixture for Phase 5/6 readiness checks."""
+    c = factory()
+    company, articles = c.declared.company, c.declared.articles
+    company.special_act_or_exemption = s.Truth.NO
+    company.subsidiary_of_nonprivate_company = s.Truth.NO
+    articles.adoption = s.ModelAdoption.WHOLLY
+    if articles.entrenchment.present == s.Truth.UNKNOWN:
+        articles.entrenchment.present = s.Truth.NO
+    articles.groups.state = s.DataState.PROVIDED
+    articles.groups.completeness = s.Completeness.COMPLETE
+    for row in articles.groups.rows:
+        row.present = s.Truth.YES
+    document = c.documents.rows[0]
+    document.identified = s.Truth.YES
+    document.identified_type = document.declared_type
+    document.completeness = s.Completeness.COMPLETE
+    c.documents.state = s.DataState.PROVIDED
+    c.documents.completeness = s.Completeness.COMPLETE
+    return c
+
+
 def opc():
     c = ordinary_private()
     c.case_id = 'synthetic-opc'

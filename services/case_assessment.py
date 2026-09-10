@@ -6,7 +6,7 @@ import json
 import math
 from pathlib import Path
 
-from services import aoc4_pipeline, mgt7_pipeline, adt1_pipeline, agm_pipeline, moa_pipeline
+from services import aoc4_pipeline, mgt7_pipeline, adt1_pipeline, agm_pipeline, moa_pipeline, aoa_pipeline
 from services.case_input import load_case
 
 
@@ -55,10 +55,30 @@ def assess_case(case, compliance, form=None):
                 'agm': agm_pipeline.run_agm_pipeline,
                 'mgt7': mgt7_pipeline.run_mgt7_pipeline,
                 'adt1': adt1_pipeline.run_adt1_pipeline,
-                'moa': moa_pipeline.run_moa_pipeline}[compliance]
+                'moa': moa_pipeline.run_moa_pipeline,
+                'aoa': aoa_pipeline.run_aoa_pipeline}[compliance]
     result = pipeline(context)
     intakes, evidence, conflicts = [], [], []
-    if compliance == 'moa':
+    if compliance == 'aoa':
+        for intake in result.metadata['document_intakes']:
+            intakes.append({'document_id': intake.document_id,
+                            'file_name': Path(intake.file_path).name if intake.file_path else None,
+                            'status': intake.status.value, 'document_type': intake.document_type.value,
+                            'reason': intake.reason, 'page_count': len(intake.pages)})
+        independent = result.metadata['independent_evidence']
+        evidence = [{'document_id': o.reference.document_id, 'source_document': o.reference.document_id,
+                     'field': o.field_path, 'value': safe_value(o.value.value),
+                     'page_number': o.reference.page_number, 'confidence': o.confidence,
+                     'raw_text': o.raw_text, 'extraction_method': o.extraction_method,
+                     'candidate_values': safe_value(o.candidate_values)}
+                    for o in independent.observations if o.reference]
+        conflicts = [{'field': c.field_path, 'reason': c.reason} for c in independent.conflicts]
+        app = next((f for f in result.findings if f.rule_id == 'AOA-APP-001'), None)
+        applicability = {'status': app.status if app else 'REVIEW',
+                         'legal_review_gates': result.metadata['legal_review_gates']}
+        deadline = {}
+        company = context.declared.company.name.value
+    elif compliance == 'moa':
         for intake in result.metadata['document_intakes']:
             intakes.append({'document_id': intake.document_id, 'file_name': Path(intake.file_path).name if intake.file_path else None,
                             'status': intake.status.value, 'document_type': intake.document_type.value,
@@ -135,7 +155,7 @@ def assess_case(case, compliance, form=None):
             company = context.company.company_name
     return {
         'schema_version': 1, 'case': str(Path(case).resolve()), 'company': company,
-        'evaluation_date': safe_value(context.evaluation_date),
+        'evaluation_date': safe_value(getattr(context, 'evaluation_date', None)),
         'compliance': result.compliance, 'status': result.readiness,
         'applicability': applicability, 'deadline': deadline,
         'filing_action': result.metadata.get('filing_action'),

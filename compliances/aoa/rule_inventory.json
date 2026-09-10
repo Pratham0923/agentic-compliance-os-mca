@@ -1,8 +1,8 @@
 {
   "compliance": "AOA",
-  "phase": 2,
+  "phase": 6,
   "rule_count": 42,
-  "implementation_status": "NOT_IMPLEMENTED",
+  "implementation_status": "COMPLETE_WITH_REVIEW_GATES",
   "rules": [
     {
       "rule_id": "AOA-APP-001",
@@ -24,7 +24,12 @@
         "AOA-LR-13",
         "AOA-LR-06"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_applicability",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-APP-002",
@@ -46,7 +51,12 @@
         "AOA-LR-13",
         "AOA-LR-06"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_applicability",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-APP-003",
@@ -68,7 +78,12 @@
         "AOA-LR-13",
         "AOA-LR-06"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_applicability",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-MODEL-001",
@@ -88,7 +103,12 @@
       },
       "legal_review_required": false,
       "legal_gate_ids": [],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_model_consistency",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-MODEL-002",
@@ -110,7 +130,12 @@
       "legal_gate_ids": [
         "AOA-LR-10"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_model_consistency",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-MODEL-003",
@@ -133,7 +158,12 @@
         "AOA-LR-10",
         "AOA-LR-06"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_model_consistency",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-PRIVATE-001",
@@ -153,7 +183,12 @@
       "legal_gate_ids": [
         "AOA-LR-13"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_private_restrictions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-PRIVATE-002",
@@ -173,7 +208,12 @@
       "legal_gate_ids": [
         "AOA-LR-03"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_private_restrictions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-PRIVATE-003",
@@ -191,7 +231,12 @@
       },
       "legal_review_required": false,
       "legal_gate_ids": [],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_private_restrictions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-PRIVATE-004",
@@ -211,7 +256,12 @@
       "legal_gate_ids": [
         "AOA-LR-13"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_private_restrictions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-CAPITAL-001",
@@ -233,7 +283,12 @@
       "legal_gate_ids": [
         "AOA-LR-08"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-CAPITAL-002",
@@ -255,7 +310,12 @@
       "legal_gate_ids": [
         "AOA-LR-10"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-CAPITAL-003",
@@ -275,7 +335,12 @@
       "legal_gate_ids": [
         "AOA-LR-08"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-CAPITAL-004",
@@ -295,7 +360,12 @@
       "legal_gate_ids": [
         "AOA-LR-08"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-TRANSFER-001",
@@ -317,7 +387,12 @@
       "legal_gate_ids": [
         "AOA-LR-10"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-TRANSFER-002",
@@ -338,7 +413,12 @@
         "AOA-LR-08",
         "AOA-LR-13"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-MEETING-001",
@@ -361,7 +441,12 @@
         "AOA-LR-10",
         "AOA-LR-13"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-MEETING-002",
@@ -385,7 +470,12 @@
         "AOA-LR-03",
         "AOA-LR-13"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-BOARD-001",
@@ -407,7 +497,12 @@
       "legal_gate_ids": [
         "AOA-LR-10"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-BOARD-002",
@@ -430,7 +525,12 @@
         "AOA-LR-03",
         "AOA-LR-13"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-FINANCIAL-001",
@@ -453,7 +553,12 @@
         "AOA-LR-02",
         "AOA-LR-08"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-FINANCIAL-002",
@@ -475,7 +580,12 @@
       "legal_gate_ids": [
         "AOA-LR-10"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-FINANCIAL-003",
@@ -498,7 +608,12 @@
         "AOA-LR-02",
         "AOA-LR-08"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_operating_provisions",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-ENTRENCH-001",
@@ -518,7 +633,12 @@
       "legal_gate_ids": [
         "AOA-LR-04"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_entrenchment",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-ENTRENCH-002",
@@ -539,7 +659,12 @@
         "AOA-LR-04",
         "AOA-LR-03"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_entrenchment",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-ENTRENCH-003",
@@ -563,7 +688,12 @@
         "AOA-LR-04",
         "AOA-LR-07"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_entrenchment",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-ALTER-001",
@@ -583,7 +713,12 @@
       "legal_gate_ids": [
         "AOA-LR-09"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_alterations",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-ALTER-002",
@@ -604,7 +739,12 @@
       "legal_gate_ids": [
         "AOA-LR-09"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_alterations",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-ALTER-003",
@@ -624,7 +764,12 @@
       "legal_gate_ids": [
         "AOA-LR-09"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.validators.validate_alterations",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-CONVERT-001",
@@ -644,7 +789,12 @@
       "legal_gate_ids": [
         "AOA-LR-05"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_conversions",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-CONVERT-002",
@@ -665,7 +815,12 @@
       "legal_gate_ids": [
         "AOA-LR-05"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_conversions",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-CONVERT-003",
@@ -689,7 +844,12 @@
         "AOA-LR-07",
         "AOA-LR-09"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_conversions",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-OPC-001",
@@ -711,7 +871,12 @@
       "legal_gate_ids": [
         "AOA-LR-03"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_special_branches",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-SEC8-001",
@@ -732,7 +897,12 @@
       "legal_gate_ids": [
         "AOA-LR-02"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.validators.validate_special_branches",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-FORM-001",
@@ -754,7 +924,12 @@
         "AOA-LR-07",
         "AOA-LR-02"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.document_validators.validate_documents",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-FORM-002",
@@ -775,7 +950,12 @@
       "legal_gate_ids": [
         "AOA-LR-07"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.document_validators.validate_documents",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-MOA-001",
@@ -795,7 +975,12 @@
       "legal_gate_ids": [
         "AOA-LR-11"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.cross_validators.validate_moa_consistency",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-MOA-002",
@@ -815,7 +1000,12 @@
       "legal_gate_ids": [
         "AOA-LR-11"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.cross_validators.validate_moa_consistency",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-STRUCT-001",
@@ -835,7 +1025,12 @@
       },
       "legal_review_required": false,
       "legal_gate_ids": [],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.document_validators.validate_documents",
+      "consistency_status": "LEGAL_MATCH"
     },
     {
       "rule_id": "AOA-STRUCT-002",
@@ -859,7 +1054,12 @@
       "legal_gate_ids": [
         "AOA-LR-12"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "REVIEW_GATED",
+      "validation_status": "REVIEW_GATED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Material branch is evaluated and routed to REVIEW without guessing unresolved legal mechanics.",
+      "implementation_ref": "compliances.aoa.document_validators.validate_documents",
+      "consistency_status": "LEGAL_AMBIGUITY"
     },
     {
       "rule_id": "AOA-COMPLETE-001",
@@ -879,7 +1079,12 @@
       "legal_gate_ids": [
         "AOA-LR-01"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.mandatory.evaluate_mandatory_completeness",
+      "consistency_status": "INTERNAL_POLICY_ONLY"
     },
     {
       "rule_id": "AOA-COMPLETE-002",
@@ -901,8 +1106,21 @@
       "legal_gate_ids": [
         "AOA-LR-10"
       ],
-      "implementation_status": "NOT_IMPLEMENTED"
+      "implementation_status": "IMPLEMENTED",
+      "validation_status": "IMPLEMENTED",
+      "implementation_phase": "PHASE_5_6",
+      "implementation_scope": "Deterministic PASS, FAIL, REVIEW and NOT_APPLICABLE outcomes are implemented.",
+      "implementation_ref": "compliances.aoa.mandatory.evaluate_mandatory_completeness",
+      "consistency_status": "INTERNAL_POLICY_ONLY"
     }
   ],
-  "global_semantics": "Declarative intended semantics only. Material unresolved law always NEEDS_LEGAL_REVIEW -> future REVIEW. No executable rule exists."
+  "global_semantics": "Phase 5/6 validation, mandatory completeness and readiness are implemented. Deterministic breaches FAIL; unresolved law, facts or evidence REVIEW; affirmatively inapplicable branches are NOT_APPLICABLE. The 13 legal-review gates remain preserved.",
+  "implemented_rule_count": 26,
+  "review_gated_rule_count": 16,
+  "not_implemented_rule_count": 0,
+  "consistency_status_values": [
+    "LEGAL_MATCH",
+    "LEGAL_AMBIGUITY",
+    "INTERNAL_POLICY_ONLY"
+  ]
 }
