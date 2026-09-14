@@ -8,6 +8,7 @@ from agents.evidence_extraction_agent import extract_all_aoc4_documents
 from compliances.aoc4.validators import validate_aoc4
 from core.models import ComplianceResult, Finding
 from core.readiness_engine import build_compliance_result
+from services.document_ai_integration import attach_shared_extraction
 
 
 _DEADLINE_RULE_IDS = frozenset({
@@ -84,6 +85,11 @@ def run_aoc4_pipeline(context) -> ComplianceResult:
         compliance="AOC-4",
         findings=findings,
         all_mandatory_rules_evaluated=complete,
+    )
+    attach_shared_extraction(
+        result,
+        [document.file_path for document in context.documents if document.file_path],
+        document_ids={document.file_path: document.document_id for document in context.documents if document.file_path},
     )
     result.metadata.update({
         "pipeline_phases": [

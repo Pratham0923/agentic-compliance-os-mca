@@ -1,0 +1,416 @@
+{
+  "schema_version": 1,
+  "case": "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\agentic-compliance-os-mca\\.tmp\\pytest-of-prath\\pytest-0\\test_json_output_verbose_and_d1",
+  "company": "Synthetic Annual Return Example Limited",
+  "evaluation_date": "2026-09-05",
+  "compliance": "MGT-7/MGT-7A",
+  "status": "READY_FOR_FILING",
+  "applicability": {
+    "scope": "SUPPORTED",
+    "expected_form": "MGT7",
+    "source_ids": [
+      "SRC-2025-880",
+      "SRC-ACT"
+    ],
+    "review_gate_ids": []
+  },
+  "deadline": {
+    "reference_date": "2026-08-31",
+    "reference_basis": "section 92(4): 60 days from evidenced AGM",
+    "statutory_due_date": "2026-10-30",
+    "effective_due_date": "2026-10-30",
+    "evaluation_date": "2026-09-05",
+    "days_remaining": 55,
+    "days_late": 0,
+    "late": "NO",
+    "legal_filing_possibility": "POSSIBLE",
+    "readiness_policy_effect": null,
+    "source_ids": [
+      "SRC-ACT"
+    ],
+    "review_gate_ids": []
+  },
+  "filing_action": null,
+  "counts": {
+    "PASS": 16,
+    "FAIL": 0,
+    "REVIEW": 0,
+    "NOT_APPLICABLE": 1
+  },
+  "mandatory_rules_complete": true,
+  "findings": [
+    {
+      "finding_id": "MGT7-APP-SCOPE-001-PASS",
+      "rule_id": "MGT7-APP-SCOPE-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "Applicability resolved",
+      "message": "Supported annual-return scope was determined.",
+      "evidence": {
+        "form": "MGT7"
+      },
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-APP-FORM-001-PASS",
+      "rule_id": "MGT7-APP-FORM-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "Form matches applicability",
+      "message": "Requested MGT7 matches expected MGT7.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-STRUCT-FILE-001-PASS",
+      "rule_id": "MGT7-STRUCT-FILE-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "Document usable",
+      "message": "annual_return.pdf was accepted by MGT intake.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-DATE-FILING-001-PASS",
+      "rule_id": "MGT7-DATE-FILING-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "Annual return deadline met",
+      "message": "The annual return is due today or remains within the filing period.",
+      "evidence": {
+        "due_date": "2026-10-30",
+        "days_remaining": 55
+      },
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-ID-CIN-001-PASS",
+      "rule_id": "MGT7-ID-CIN-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "CIN matches",
+      "message": "Declared and extracted CIN agree.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 0.97,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-ID-NAME-OFFICE-001-PASS",
+      "rule_id": "MGT7-ID-NAME-OFFICE-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "company name matches",
+      "message": "Declared and extracted company name agree.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 0.92,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-XVAL-FY-001-PASS",
+      "rule_id": "MGT7-XVAL-FY-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "financial year matches",
+      "message": "Declared and extracted financial year agree.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 0.9,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-XVAL-AGM-001-PASS",
+      "rule_id": "MGT7-XVAL-AGM-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "AGM date matches",
+      "message": "Declared and extracted AGM date agree.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 0.9,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-STRUCT-FORM-001-PASS",
+      "rule_id": "MGT7-STRUCT-FORM-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "Extracted form matches",
+      "message": "The extracted form matches the requested form.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-CAP-CLASS-001-PASS",
+      "rule_id": "MGT7-CAP-CLASS-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "Class capital reconciles",
+      "message": "All class-level capital calculations are consistent.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-MEM-TOTAL-001-PASS",
+      "rule_id": "MGT7-MEM-TOTAL-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "Holding totals reconcile",
+      "message": "Class EQ holdings reconcile.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-DIR-MOVEMENT-001-PASS",
+      "rule_id": "MGT7-DIR-MOVEMENT-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "Personnel chronology usable",
+      "message": "Director changes have complete schedule evidence.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-DIR-KMP-001-PASS",
+      "rule_id": "MGT7-DIR-KMP-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "KMP roles represented",
+      "message": "KMP role records are present; DIN is optional for KMP.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-MEET-COUNT-001-PASS",
+      "rule_id": "MGT7-MEET-COUNT-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "Meeting count comparison",
+      "message": "Declared 1; extracted 1 for BOARD.",
+      "evidence": {
+        "declared": 1,
+        "extracted": 1
+      },
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-DISC-COMPLETE-001-PASS",
+      "rule_id": "MGT7-DISC-COMPLETE-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "Disclosure completeness",
+      "message": "The remuneration schedule is explicitly complete, including an explicit nil schedule when empty.; The penalties/orders schedule is explicitly complete, including an explicit nil schedule when empty.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-SIGN-ROLE-001-PASS",
+      "rule_id": "MGT7-SIGN-ROLE-001",
+      "status": "PASS",
+      "severity": "INFO",
+      "title": "Signing configuration supported",
+      "message": "Required signatory roles and authority facts are present.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    },
+    {
+      "finding_id": "MGT7-CERT-APP-001-NOT_APPLICABLE",
+      "rule_id": "MGT7-CERT-APP-001",
+      "status": "NOT_APPLICABLE",
+      "severity": "INFO",
+      "title": "Professional certification not triggered",
+      "message": "Verified listing and printed threshold inputs do not trigger certification for this case.",
+      "evidence": {},
+      "remediation": null,
+      "confidence": 1.0,
+      "source": {}
+    }
+  ],
+  "intake_results": [
+    {
+      "document_id": "draft",
+      "file_name": "annual_return.pdf",
+      "document_type": "MGT7_DRAFT",
+      "detected_document_type": "MGT7_DRAFT",
+      "page_count": 1,
+      "intake_error": null,
+      "status": "ACCEPTED"
+    }
+  ],
+  "extracted_evidence": [
+    {
+      "document_id": "draft",
+      "field": "document_identity",
+      "value": "MGT7_DRAFT",
+      "source_document": "annual_return.pdf",
+      "page_number": 1,
+      "confidence": 0.98,
+      "extraction_method": "mgt_heading",
+      "candidate_values": [
+        "MGT7_DRAFT"
+      ]
+    },
+    {
+      "document_id": "draft",
+      "field": "form_type",
+      "value": "MGT7",
+      "source_document": "annual_return.pdf",
+      "page_number": 1,
+      "confidence": 0.98,
+      "extraction_method": "form_heading",
+      "candidate_values": [
+        "MGT7"
+      ]
+    },
+    {
+      "document_id": "draft",
+      "field": "cin",
+      "value": "U62000MH2018PLC123456",
+      "source_document": "annual_return.pdf",
+      "page_number": 1,
+      "confidence": 0.97,
+      "extraction_method": "label_regex",
+      "candidate_values": [
+        "U62000MH2018PLC123456"
+      ]
+    },
+    {
+      "document_id": "draft",
+      "field": "company_name",
+      "value": "Synthetic Annual Return Example Limited",
+      "source_document": "annual_return.pdf",
+      "page_number": 1,
+      "confidence": 0.92,
+      "extraction_method": "label_regex",
+      "candidate_values": [
+        "Synthetic Annual Return Example Limited"
+      ]
+    },
+    {
+      "document_id": "draft",
+      "field": "financial_year",
+      "value": {
+        "start_year": 2025,
+        "end_year": 2026
+      },
+      "source_document": "annual_return.pdf",
+      "page_number": 1,
+      "confidence": 0.9,
+      "extraction_method": "label_regex",
+      "candidate_values": [
+        {
+          "start_year": 2025,
+          "end_year": 2026
+        }
+      ]
+    },
+    {
+      "document_id": "draft",
+      "field": "agm_date",
+      "value": "2026-08-31",
+      "source_document": "annual_return.pdf",
+      "page_number": 1,
+      "confidence": 0.9,
+      "extraction_method": "label_regex",
+      "candidate_values": [
+        "2026-08-31"
+      ]
+    },
+    {
+      "document_id": "draft",
+      "field": "members",
+      "value": [
+        {
+          "name": "Synthetic Member One",
+          "shares": "10000"
+        }
+      ],
+      "source_document": "annual_return.pdf",
+      "page_number": 1,
+      "confidence": 0.82,
+      "extraction_method": "member_row",
+      "candidate_values": [
+        {
+          "value": {
+            "name": "Synthetic Member One",
+            "shares": "10000"
+          },
+          "page_number": 1
+        }
+      ]
+    },
+    {
+      "document_id": "draft",
+      "field": "directors_kmp",
+      "value": [
+        {
+          "name": "Synthetic Director",
+          "din": "00123456"
+        }
+      ],
+      "source_document": "annual_return.pdf",
+      "page_number": 1,
+      "confidence": 0.82,
+      "extraction_method": "director_row",
+      "candidate_values": [
+        {
+          "value": {
+            "name": "Synthetic Director",
+            "din": "00123456"
+          },
+          "page_number": 1
+        }
+      ]
+    },
+    {
+      "document_id": "draft",
+      "field": "meetings",
+      "value": [
+        {
+          "meeting": "2025-06-10",
+          "details": "| Synthetic Director present"
+        }
+      ],
+      "source_document": "annual_return.pdf",
+      "page_number": 1,
+      "confidence": 0.82,
+      "extraction_method": "meeting_row",
+      "candidate_values": [
+        {
+          "value": {
+            "meeting": "2025-06-10",
+            "details": "| Synthetic Director present"
+          },
+          "page_number": 1
+        }
+      ]
+    }
+  ],
+  "extraction_conflicts": []
+}

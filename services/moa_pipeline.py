@@ -9,6 +9,7 @@ from compliances.moa.document_intake import intake_document
 from compliances.moa.evidence_extraction import extract_evidence
 from compliances.moa import validators, document_validators, cross_validators
 from compliances.moa.mandatory import evaluate_mandatory_completeness
+from services.document_ai_integration import attach_shared_extraction
 
 @dataclass
 class MOAAssessment:
@@ -44,5 +45,10 @@ def run_moa_pipeline(context):
     complete,coverage=evaluate_mandatory_completeness(a,findings)
     if not complete: findings.append(a.finding('MOA-MAN-001','REVIEW','Mandatory evaluations are incomplete or legal gates remain unresolved.',missing=coverage['missing'],duplicates=coverage['duplicates'],unresolved_gates=coverage['unresolved_gates']))
     result=build_compliance_result('MOA',findings,complete)
+    attach_shared_extraction(
+        result,
+        [doc.file_path for doc in a.context.documents.rows],
+        document_ids={getattr(doc.file_path, 'value', doc.file_path): doc.document_id for doc in a.context.documents.rows},
+    )
     result.metadata.update(applicability=a.applicability,document_intakes=a.intakes,independent_evidence=a.evidence,evaluation_id=a.evaluation_id,mandatory_rules_complete=complete,coverage=coverage,pipeline_phases=['CONTEXT','APPLICABILITY','INTAKE','EXTRACTION','STRUCTURE_ALTERATION','VALIDATORS','CROSS_VALIDATION','MANDATORY_COMPLETENESS','READINESS'],readiness_scope='MOA document/compliance ready within supported scope',global_legal_clearance='PARTIAL')
     return result

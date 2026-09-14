@@ -10,6 +10,7 @@ from compliances.agm.deadlines import assess_deadlines
 from compliances.agm.document_intake import intake_document
 from compliances.agm.evidence_extraction import extract_evidence, merge_evidence
 from compliances.agm.assessment import Assessment, fingerprint, SCOPE
+from services.document_ai_integration import attach_shared_extraction
 
 
 def prepare_assessment(context, case_review=None):
@@ -42,6 +43,11 @@ def run_agm_pipeline(context, case_review=None):
     complete, coverage = evaluate_mandatory_completeness(a, findings)
     findings.extend(coverage)
     result = build_compliance_result('AGM', findings, complete)
+    attach_shared_extraction(
+        result,
+        [provided(document.file_path) for document in a.context.documents.rows],
+        document_ids={provided(document.file_path): document.document_id for document in a.context.documents.rows},
+    )
     action = ('NO_AGM_ACTION' if a.applicability.status == 'NOT_REQUIRED' else
               {'READY_FOR_FILING': 'MEETING_COMPLIANT', 'NOT_READY_FOR_FILING': 'MEETING_NOT_COMPLIANT',
                'REVIEW_REQUIRED': 'REVIEW_REQUIRED'}[result.readiness])

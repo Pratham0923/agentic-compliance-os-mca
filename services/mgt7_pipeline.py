@@ -11,6 +11,7 @@ from compliances.mgt7.document_validators import validate_mgt_documents
 from compliances.mgt7.signing import validate_certification, validate_signing
 from compliances.mgt7.mandatory import evaluate_mgt_mandatory_completeness
 from core.models import Finding
+from services.document_ai_integration import attach_shared_extraction
 
 
 def _context_findings(context):
@@ -37,6 +38,11 @@ def run_mgt7_pipeline(context):
     complete, missing, duplicates, coverage = evaluate_mgt_mandatory_completeness(findings)
     findings.extend(coverage)
     result = build_compliance_result("MGT-7/MGT-7A", findings, all_mandatory_rules_evaluated=complete)
+    attach_shared_extraction(
+        result,
+        [document.file_path for document in context.documents if document.file_path],
+        document_ids={document.file_path: document.document_id for document in context.documents if document.file_path},
+    )
     result.metadata.update({
         "pipeline_phases": ["CONTEXT_VALIDATION", "APPLICABILITY", "DOCUMENT_INTAKE", "EVIDENCE_EXTRACTION", "DEADLINE", "VALIDATION", "CROSS_VALIDATION", "SIGNING", "CERTIFICATION", "MANDATORY_COMPLETENESS", "READINESS_AGGREGATION"],
         "mandatory_rules_complete": complete,

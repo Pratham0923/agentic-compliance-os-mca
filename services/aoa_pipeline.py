@@ -6,6 +6,7 @@ from compliances.aoa.cross_validators import validate_moa_consistency
 from compliances.aoa.document_validators import validate_documents
 from compliances.aoa.mandatory import evaluate_mandatory_completeness
 from compliances.aoa.validators import validate_alterations, validate_case, validate_conversions
+from services.document_ai_integration import attach_shared_extraction
 
 
 def _deduplicate(findings):
@@ -32,6 +33,12 @@ def run_aoa_pipeline(case: s.AOACase):
         'document_intakes': list(getattr(case, '_document_intakes', [])),
         'independent_evidence': case.evidence,
     }
+    attach_shared_extraction(
+        result,
+        [getattr(intake, 'file_path', None) for intake in getattr(case, '_document_intakes', [])],
+        document_ids={getattr(getattr(intake, 'file_path', None), 'value', getattr(intake, 'file_path', None)): getattr(intake, 'document_id', None)
+                      for intake in getattr(case, '_document_intakes', [])},
+    )
     return result
 
 
