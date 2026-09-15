@@ -1,0 +1,381 @@
+{
+  "compliance": "ADT-1",
+  "phase": "5+6",
+  "implementation_status": "BOUNDED_PROTOTYPE_IMPLEMENTED",
+  "prescribed_version_source": "ADT-S04",
+  "effective_from": "2025-07-14",
+  "live_kit_verified": false,
+  "evidence_binding": "Observations bind document_id, event_id and auditor_id; one document may fulfil multiple roles.",
+  "profiles": [
+    {
+      "profile_id": "ADT1_DRAFT",
+      "evidence_category": "CORE_PRODUCT_EVIDENCE",
+      "statutory_evidence_requirement": "NOT_ASSERTED",
+      "form_attachment_requirement": "NOT_AN_ATTACHMENT",
+      "product_evidence_requirement": "CORE",
+      "condition": "Draft comparison requested",
+      "source_ids": [
+        "ADT-S04"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-06",
+        "ADT-LR-08"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "proposed_observations": [
+        "form_version",
+        "cin",
+        "company_name",
+        "appointment_category",
+        "appointment_date",
+        "auditor_identities",
+        "account_periods"
+      ],
+      "notes": "Draft is a product input, not an attachment to itself.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
+    },
+    {
+      "profile_id": "COMPANY_INTIMATION",
+      "evidence_category": "LEGALLY_MANDATORY_ATTACHMENT",
+      "statutory_evidence_requirement": "ORDINARY_139_1",
+      "form_attachment_requirement": "MANDATORY_IN_VERIFIED_2025_FORM",
+      "product_evidence_requirement": "CORE",
+      "condition": "Applicable 2025 ADT-1 filing",
+      "source_ids": [
+        "ADT-S01",
+        "ADT-S04"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-06",
+        "ADT-LR-08"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "proposed_observations": [
+        "company_identity",
+        "auditor_identity",
+        "appointment_event",
+        "issued_on",
+        "sent_on"
+      ],
+      "notes": "Appointment letter may fulfil this role when sent status, event and recipient are evidenced.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
+    },
+    {
+      "profile_id": "AUDITOR_CONSENT",
+      "evidence_category": "LEGALLY_MANDATORY_ATTACHMENT",
+      "statutory_evidence_requirement": "ORDINARY_139_1_PRE_APPOINTMENT",
+      "form_attachment_requirement": "MANDATORY_IN_VERIFIED_2025_FORM",
+      "product_evidence_requirement": "CORE",
+      "condition": "Applicable 2025 ADT-1 filing",
+      "source_ids": [
+        "ADT-S01",
+        "ADT-S04"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-01",
+        "ADT-LR-02",
+        "ADT-LR-03",
+        "ADT-LR-04",
+        "ADT-LR-06",
+        "ADT-LR-08"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "proposed_observations": [
+        "auditor_identity",
+        "company_identity",
+        "event_reference",
+        "issued_on",
+        "received_on",
+        "written_consent"
+      ],
+      "notes": "Written consent: evidence content and identity, not just filename.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
+    },
+    {
+      "profile_id": "ELIGIBILITY_CERTIFICATE",
+      "evidence_category": "STATUTORY_APPOINTMENT_EVIDENCE",
+      "statutory_evidence_requirement": "ORDINARY_139_1_RULE_4_1",
+      "form_attachment_requirement": "NOT_ASSERTED_AS_SEPARATE_MANDATORY_UPLOAD",
+      "product_evidence_requirement": "CORE_FOR_ORDINARY",
+      "condition": "Ordinary appointment under verified provisions",
+      "source_ids": [
+        "ADT-S01",
+        "ADT-S02"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-01",
+        "ADT-LR-02",
+        "ADT-LR-03",
+        "ADT-LR-04",
+        "ADT-LR-05",
+        "ADT-LR-08",
+        "ADT-LR-11"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "proposed_observations": [
+        "eligibility",
+        "statutory_term",
+        "appointment_limits",
+        "professional_proceedings",
+        "issued_on",
+        "received_on"
+      ],
+      "notes": "Certificate can share a document with consent. Presence does not independently prove qualification.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
+    },
+    {
+      "profile_id": "BOARD_RESOLUTION",
+      "evidence_category": "CONDITIONAL_EVIDENCE",
+      "statutory_evidence_requirement": "EVENT_DEPENDENT",
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "product_evidence_requirement": "CONDITIONAL",
+      "condition": "Board appointment/recommendation or signing-authorisation evidence",
+      "source_ids": [
+        "ADT-S01",
+        "ADT-S02",
+        "ADT-S04"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-01",
+        "ADT-LR-02",
+        "ADT-LR-03",
+        "ADT-LR-05",
+        "ADT-LR-08",
+        "ADT-LR-10"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "proposed_observations": [
+        "resolution_number",
+        "resolution_date",
+        "resolution_role",
+        "authority",
+        "auditor_identity",
+        "tenure"
+      ],
+      "notes": "Distinguish recommendation, operative appointment and signing authorisation.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
+    },
+    {
+      "profile_id": "MEMBER_AGM_RESOLUTION",
+      "evidence_category": "CORE_PRODUCT_EVIDENCE",
+      "statutory_evidence_requirement": "EVENT_DEPENDENT",
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "product_evidence_requirement": "CORE_FOR_MEMBER_APPOINTMENT",
+      "condition": "Members appoint or approve",
+      "source_ids": [
+        "ADT-S01"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-02",
+        "ADT-LR-04",
+        "ADT-LR-08",
+        "ADT-LR-10"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "IMPLEMENTED",
+      "proposed_observations": [
+        "meeting_date",
+        "resolution_kind",
+        "authority",
+        "appointment_date",
+        "tenure"
+      ],
+      "notes": "No universal mandatory upload claim; minutes/extract may support operative decision.",
+      "implementation_scope": "BOUNDED_ORDINARY_EVIDENCE"
+    },
+    {
+      "profile_id": "OPC_MEMBER_MINUTES",
+      "evidence_category": "CONDITIONAL_EVIDENCE",
+      "statutory_evidence_requirement": "SECTION_122_EVIDENCE",
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "product_evidence_requirement": "CONDITIONAL",
+      "condition": "OPC member appointment",
+      "source_ids": [
+        "ADT-S01"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-04",
+        "ADT-LR-08"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "proposed_observations": [
+        "communicated_on",
+        "entered_on",
+        "signed_on",
+        "member_identity"
+      ],
+      "notes": "Member communication, entry and signed/dated record retained; no automatic deemed date.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
+    },
+    {
+      "profile_id": "RESIGNATION_LETTER",
+      "evidence_category": "CONDITIONAL_ATTACHMENT",
+      "statutory_evidence_requirement": "TRANSITION_EVIDENCE",
+      "form_attachment_requirement": "UNRESOLVED_CONDITIONAL",
+      "product_evidence_requirement": "CONDITIONAL",
+      "condition": "Resignation replacement",
+      "source_ids": [
+        "ADT-S01",
+        "ADT-S04"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-02",
+        "ADT-LR-06",
+        "ADT-LR-08",
+        "ADT-LR-10"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "proposed_observations": [
+        "previous_auditor",
+        "letter_date",
+        "received_on",
+        "effective_on",
+        "reason"
+      ],
+      "notes": "Printed slot exists without star; current conditional requirement unresolved.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
+    },
+    {
+      "profile_id": "CG_APPOINTMENT_ORDER",
+      "evidence_category": "CONDITIONAL_ATTACHMENT",
+      "statutory_evidence_requirement": "ORDER_DEPENDENT",
+      "form_attachment_requirement": "UNRESOLVED_CONDITIONAL",
+      "product_evidence_requirement": "CONDITIONAL",
+      "condition": "Central Government appointment",
+      "source_ids": [
+        "ADT-S01",
+        "ADT-S04"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-06",
+        "ADT-LR-08",
+        "ADT-LR-10"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "proposed_observations": [
+        "order_id",
+        "authority",
+        "dated",
+        "received_on",
+        "terms"
+      ],
+      "notes": "Printed attachment slot exists; no inferred filing obligation/deadline.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
+    },
+    {
+      "profile_id": "REMOVAL_EVIDENCE",
+      "evidence_category": "CONDITIONAL_EVIDENCE",
+      "statutory_evidence_requirement": "SECTION_140_RULE_7_DEPENDENT",
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "product_evidence_requirement": "CONDITIONAL",
+      "condition": "Early removal or non-reappointment",
+      "source_ids": [
+        "ADT-S01",
+        "ADT-S02"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-05",
+        "ADT-LR-08",
+        "ADT-LR-10"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "proposed_observations": [
+        "approval_order",
+        "special_resolution",
+        "hearing",
+        "special_notice",
+        "representations"
+      ],
+      "notes": "CG approval, special resolution, hearing and special-notice roles must be distinguished.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
+    },
+    {
+      "profile_id": "CAG_TRIBUNAL_ORDER",
+      "evidence_category": "CONDITIONAL_EVIDENCE",
+      "statutory_evidence_requirement": "ORDER_DEPENDENT",
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "product_evidence_requirement": "CONDITIONAL",
+      "condition": "CAG/Tribunal appointment",
+      "source_ids": [
+        "ADT-S01",
+        "ADT-S04"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-03",
+        "ADT-LR-06",
+        "ADT-LR-08",
+        "ADT-LR-10"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "proposed_observations": [
+        "authority",
+        "order_date",
+        "effective_date",
+        "terms",
+        "srn"
+      ],
+      "notes": "Preserve INC-28/SRN when relevant; order does not imply a generic 15-day deadline.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
+    },
+    {
+      "profile_id": "PREVIOUS_FILING",
+      "evidence_category": "SUPPORTING_EVIDENCE",
+      "statutory_evidence_requirement": "NOT_ASSERTED",
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "product_evidence_requirement": "SUPPORTING",
+      "condition": "Historical comparison supplied",
+      "source_ids": [
+        "ADT-S01",
+        "ADT-S04"
+      ],
+      "legal_review_gate_ids": [
+        "ADT-LR-06",
+        "ADT-LR-10"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "proposed_observations": [
+        "form_name",
+        "srn",
+        "filed_on",
+        "accepted",
+        "previous_auditor"
+      ],
+      "notes": "ADT-1, ADT-2 and ADT-3 roles remain distinct; SRN alone proves neither acceptance nor appointment validity.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
+    },
+    {
+      "profile_id": "IDENTITY_REGISTRATION_RECORD",
+      "evidence_category": "INTERNAL_CROSS_VALIDATION_EVIDENCE",
+      "statutory_evidence_requirement": "NOT_ASSERTED",
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "product_evidence_requirement": "SUPPORTING",
+      "condition": "Independent identity verification",
+      "source_ids": [],
+      "legal_review_gate_ids": [
+        "ADT-LR-11"
+      ],
+      "legal_review_status": "NEEDS_LEGAL_REVIEW",
+      "implementation_status": "REVIEW_GATED",
+      "proposed_observations": [
+        "cin",
+        "name",
+        "frn",
+        "membership_number",
+        "pan"
+      ],
+      "notes": "No live registry checks implemented.",
+      "implementation_scope": "IDENTITY_OBSERVATIONS_ONLY_LEGAL_MECHANICS_UNRESOLVED"
+    }
+  ]
+}

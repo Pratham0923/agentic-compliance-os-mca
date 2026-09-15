@@ -1,0 +1,992 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=3" type="text/css" />
+      <script type="text/javascript">
+        /* Stamps the saved theme on <html> before the page paints. The
+           switcher in js/accessibility.js settles the rest, but on inner
+           pages it does not run until the end of the body and inside the
+           release frame it is a separate download - either way the reader
+           would otherwise watch a light page turn dark in front of them. */
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+      </script>
+
+
+      <script src="js/jquery.min.js" type="text/javascript"></script>
+      <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+      <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="true" /><link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet" />
+
+      <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  // Get the IDs from the current page's URL
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+
+            });
+      </script>
+      <style type="text/css">
+            .table-responsive {
+                  width: 100%;
+                  overflow-x: auto;
+            }
+
+            .banner {
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  background-color: #000;
+                  color: #fff;
+                  padding: 20px;
+            }
+
+            full-width {
+                  width: 100%;
+            }
+
+            .logo-left, .logo-center, .countdown {
+                  display: flex;
+                  align-items: center;
+            }
+
+                  .logo-left img, .logo-center img {
+                        height: 70px;
+                  }
+
+            .countdown {
+                  text-align: center;
+                  background-color: #444;
+                  border-radius: 10px;
+                  padding: 10px;
+                  border: 2px solid grey;
+            }
+
+            .firstnumber {
+                  color: #000000;
+                  position: absolute;
+                  top: 50px;
+                  right: 90px;
+                  font-size: 30px;
+            }
+
+            .secondnumber {
+                  position: absolute;
+                  color: #000000;
+                  right: 45px;
+                  top: 50px;
+                  font-size: 30px;
+            }
+
+            .countdown .days {
+                  font-size: 35px;
+                  color: gold;
+            }
+
+            .countdown p {
+                  margin: 0;
+            }
+
+            .countdown .text {
+                  font-size: 16px;
+            }
+
+            a {
+                  word-break: break-all;
+            }
+
+            iframe, img {
+                  max-width: 100%;
+            }
+
+            @media(max-width:1199px) {
+                  .firstnumber {
+                        top: 40px;
+                        right: 72px;
+                        font-size: 30px;
+                  }
+
+                  .secondnumber {
+                        right: 35px;
+                        top: 40px;
+                        font-size: 30px;
+                  }
+            }
+
+            @media(max-width:990px) {
+                  .firstnumber {
+                        top: 25px;
+                        right: 54px;
+                        font-size: 30px;
+                  }
+
+                  .secondnumber {
+                        right: 25px;
+                        top: 25px;
+                        font-size: 30px;
+                  }
+            }
+
+            @media(max-width:768px) {
+                  .countdown, .days {
+                        font-size: 12px !important;
+                  }
+
+
+                  .firstnumber {
+                        top: 25%;
+                        right: 8%;
+                        font-size: 30px;
+                  }
+
+                  .secondnumber {
+                        right: 4.5%;
+                        top: 25%;
+                        font-size: 30px;
+                  }
+            }
+
+            @media(max-width:475px) {
+                  .countdown, .days {
+                        font-size: 10px !important;
+                        top: 20%;
+                  }
+
+                  .bannerimgdiv {
+                        padding: 0 !important;
+                  }
+
+                  .bannerimg {
+                        width: 108% !important;
+                  }
+            }
+      </style>
+      <script type="text/javascript">
+            $(function () {
+                  $("[id*=printPDF]").click(function () {
+                        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+                  });
+            });
+            $(function () {
+                  $("[id*=printPDFEvent]").click(function () {
+                        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+                  });
+            });
+      </script>
+
+      <script async src="https://www.googletagmanager.com/gtag/js?id=UA-112591026-1"></script>
+      <script>
+
+            window.dataLayer = window.dataLayer || [];
+
+            function gtag() { dataLayer.push(arguments); }
+
+            gtag('js', new Date());
+
+
+
+            gtag('config', 'UA-112591026-1');
+
+      </script>
+
+<meta property="og:title" content="Ministry of Corporate Affairs (MCA) invites public comments for reviewing the Companies (Incorporation) Rules, 2014 and for the rationalisation of the filing framework under the Companies Act, 2013" /><meta property="og:url" content="www.pib.gov.in/Pressreleaseshare.aspx?PRID=2252805" /><meta property="og:description" content="A draft notification titled the Companies (Incorporation) Amendment Rules, 2026, proposing amendment" /><meta property="og:image" content="https:/pib.gov.in/images/indian-emblem.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="eqcqeaoqd3en6jafaiabmcaxgfvkbn7k-f-03f09f85b-clienttons-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":14,"ak.ipv":6,"ak.proto":"http/1.1","ak.rid":"782e5fd","ak.r":38762,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":51012,"ak.gh":"23.193.56.102","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1788917738","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==naQDcaZBqYP1OaAxx8mTv/HLbOxW55in70jU2rB3Cw/2iUcVpu7TGc65l4Cx16ZwIEAAY2p7Xer4SYjEpwLSrTk3uvanqBBU/uMsJt/umBs34k627td9x3fa7wuKes8cFo5AEBIuxFwGdGnvEH4AylE4NDjIeBM0HmZ4QP095DZ5lPDE0Is8bkVHcHE1sX/XQb9Y9/ZG/U/9Ul+bkQzjS14GODXJf9wim9tEMsr+ujvIHYiCn9j6TgWoAWX0gTjBGnaNf8qX5JjCVIxFo/xn3/oAr+gE6BuSU0/4MkVjNXIT3tPqfwTgw524LG286ACGhal7XAaopr4B3pE8iestao0gDp2+s9by8WEzQUuZSXLm2Q4dfWhCKnzzFLNUVJ4/TSVa3OjgX+08jEcVv4pD2P+SeIiAoVBHqtLP4NHcNb8=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+      <form method="post" action="./PressReleasePage.aspx?PRID=2252805&amp;lang=1&amp;reg=1" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=b94hX14NMWluUQ9a73g0LYFvtKhY52TK8cbDkYB_F2GuPre4tdh-ebiiI4xuhXnRu6Q5dQjaQA4oN3PEeL0GrtKEyEY1&amp;t=638942408819057530" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=YwOa_0w_u3oCLFqmIIOf-XEz4GWZ1DuyQIpxIA4LVkywj39sZSps12NbK5wNl5XN9JF3m7d-ey7BFDgj6i0380qRQ5IMWCL54sYNVU1IjMmiOWpp0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=_shmykYI80CxCNR43Ii1nLy9PBGhuSe6SPp3CEYu0wDEuLqDAuIcsXVNhTIgQn0iyiwPorMflXuK31FftDX9GnB0m366MCEoOmY-eKQ3YAO9xRL0gIigzgRbtbVOgSQkJbJpFg2&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a720a52bf%3af9cec9bc%3a589eaa30%3aa67c2700%3aab09e3fe%3a87104b7c%3a8613aea7%3a3202a5a2%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="noiP2PuR4KLQqIaB/hTXEdrsZecDJcAlOaRF85Z2Dt85l25V3wxaftZpWIhGCHCrMzyWhKnIbFs5Wi3Q0jnPGLfSP9xWDBYevlbLPg6UH7P9nco4BGBCS9d0icZxjT9NQ0QYo34VX6bvOoxuGasIp+nQ8/gxdCx7jXzA1P1aNTdBEPE2Uym71Ch0JP1Kq5WOb3+xlfX3wUNv+ETwOwj2FekqzKro6HhSUQisGeno9wB0FUssU+prteMgilKEF0lDmtaEXUuSdcjLoRyzpyQhiXHZZmgTwu+yNFCkd7ZgMCUlRrzq" />
+</div>
+                              
+            <div id="templateCss"></div>
+            <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+            <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+            <div class="container" style='margin-bottom: 50px;'>
+                  <div id="accessories">
+
+                        
+                        <div class="pull-right" style="display: flex">
+                              <div id="voll"></div>
+                              <div id="vollDT"></div>
+                              
+                              
+<div class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</div>
+                        </div>
+                  </div>
+                  <input type="hidden" name="hydpermid" id="hydpermid" value="2252805" />
+                  
+
+
+
+                  <div class="innner-page-main-about-us-content-right-part">
+
+                        <div id="MinistryName" class="MinistryNameSubhead text-center">
+                              Ministry of Corporate Affairs
+                        </div>
+                        
+                        <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+
+
+
+
+                        <div class="text-center event-heading-background">
+                              
+                              <h2 id="Titleh2">
+                                    Ministry of Corporate Affairs (MCA) invites public comments for reviewing the Companies (Incorporation) Rules, 2014 and for the rationalisation of the filing framework under the Companies Act, 2013
+                              </h2>
+                              <h3 id="Subtitleh3">
+                                    <span id="ltrSubtitle"></span>
+                              </h3>
+                        </div>
+
+                        <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                              Posted On:
+                17 APR 2026 9:05AM by PIB Delhi
+                        </div>
+                        
+                        <div class='pt20'>
+                        </div>
+                        <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                        
+                        <p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">A draft notification titled the Companies (Incorporation) Amendment Rules, 2026, proposing amendments to the Companies (Incorporation) Rules, 2014, has been prepared vide a public notice dated 8</span><sup style="font-family:&quot;Times New Roman&quot;,Times,serif">th</sup><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px"> April, 2026. The notification is placed on the website </span><a href="http://www.mca.gov.in" style="font-size: 16px; font-family: &quot;Times New Roman&quot;, Times, serif;"><span style="color:#1155cc">www.mca.gov.in</span></a><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px"> for information of stakeholders for the purpose of public consultations. Suggestions/comments on the proposed amendments, along with brief justification, may be submitted through the e-Consultation Module available on the website of the Ministry of Corporate Affairs latest by 9</span><sup style="font-family:&quot;Times New Roman&quot;,Times,serif">th</sup><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px"> May, 2026.</span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In addition, MCA, through the Indian Institute of Corporate Affairs (IICA), is undertaking consultation to seek stakeholder inputs on the rationalization of the filing/compliance framework under the Companies Act, 2013. Concept note for the same is placed on the website <a href="http://www.mca.gov.in" target="_blank"><span style="color:#0563c1">www.mca.gov.in</span></a> and <a href="https://iica.nic.in" target="_blank"><span style="color:#0563c1">https://iica.nic.in</span></a> for the information of stakeholders for the purpose of public consultation. The consultation covers the full corporate lifecycle across three stages &ndash; entry, operations and exit. Responses may be submitted electronically using the weblink - <a href="https://iica.nic.in/mcaeodbform" target="_blank"><span style="color:#0563c1">https://iica.nic.in/mcaeodbform</span></a>. The last date to submit the comments is 15<sup>th</sup> May, 2026.</span></span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">***</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>AD</strong></span></span></p>
+
+
+                        
+                        <div id="reel_pic">
+                        </div>
+
+
+
+                        
+                        <br />
+                        <span id="ReleaseId">(Release ID: 2252805)</span>
+                        <span id="lblViews">Visitor Counter : 2272</span>
+                        <div>
+                              
+                        </div>
+                        
+
+                        <span id="lblRefPhoto"></span>
+
+                        <div class="BackgroundRelease">
+                              
+                        </div>
+                        <div>
+                              
+                        </div>
+                        <div class="ReleaseLang">Read this release in: 
+                        
+                                    
+                                    <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2252837' target="_blank">
+                                          Urdu </a>
+                              
+                                    ,
+                              
+                                    
+                                    <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2252859' target="_blank">
+                                          हिन्दी </a>
+                              
+                                    ,
+                              
+                                    
+                                    <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2252924' target="_blank">
+                                          Marathi </a>
+                              
+                                    ,
+                              
+                                    
+                                    <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2252815' target="_blank">
+                                          Gujarati </a>
+                              
+                                    ,
+                              
+                                    
+                                    <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2252929' target="_blank">
+                                          Telugu </a>
+                              
+                        </div>
+
+                        <div class="RelTag">
+                              <ul>
+                                    
+                              </ul>
+                        </div>
+                        <div class="clear">
+                        </div>
+                        <div id="RelLink" class="RelLink">
+                              <ul>
+                                    
+                                    
+                              </ul>
+                        </div>
+                        <center>
+                              
+                        </center>
+                  </div>
+
+                  <div id="update12">
+	
+                              
+                              <input type="hidden" name="Hidden" id="Hidden" />
+                              <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                                    <div>
+                                          <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                                    </div>
+                                    <div id="description">
+                                    </div>
+                                    <div class="text-center">
+                                          <h2>
+                                                
+                                                <br>
+                                                
+                                          </h2>
+                                    </div>
+                                    <br />
+                                    <div class="clear">
+                                    </div>
+                                    
+                              
+	</div>
+                        
+</div>
+            </div>
+            
+            <div id="PdfDiv" style="display: none;">
+                  <table width="100%">
+                        <tr>
+                              <td style="font-weight: 200; text-align: center">
+                                    Ministry of Corporate Affairs
+                                    <div style="height: 30px; width: 100%;">
+                                    </div>
+                                    <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                                          Ministry of Corporate Affairs (MCA) invites public comments for reviewing the Companies (Incorporation) Rules, 2014 and for the rationalisation of the filing framework under the Companies Act, 2013
+                                    </div>
+                                    <div style="height: 30px; width: 100%;">
+                                    </div>
+                                    <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                                          
+                                    </div>
+                                    <div style="height: 30px; width: 100%;">
+                                    </div>
+                                    <div style="text-align: center; font-size: 14px;">
+                                          Posted On:
+                        17 APR 2026 9:05AM by PIB Delhi
+                                    </div>
+                                    <div style="height: 30px; width: 100%;">
+                                    </div>
+                                    <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                                          <p style="text-align:justify"><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px">A draft notification titled the Companies (Incorporation) Amendment Rules, 2026, proposing amendments to the Companies (Incorporation) Rules, 2014, has been prepared vide a public notice dated 8</span><sup style="font-family:&quot;Times New Roman&quot;,Times,serif">th</sup><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px"> April, 2026. The notification is placed on the website </span><a href="http://www.mca.gov.in" style="font-size: 16px; font-family: &quot;Times New Roman&quot;, Times, serif;"><span style="color:#1155cc">www.mca.gov.in</span></a><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px"> for information of stakeholders for the purpose of public consultations. Suggestions/comments on the proposed amendments, along with brief justification, may be submitted through the e-Consultation Module available on the website of the Ministry of Corporate Affairs latest by 9</span><sup style="font-family:&quot;Times New Roman&quot;,Times,serif">th</sup><span style="font-family:&quot;Times New Roman&quot;,Times,serif; font-size:16px"> May, 2026.</span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In addition, MCA, through the Indian Institute of Corporate Affairs (IICA), is undertaking consultation to seek stakeholder inputs on the rationalization of the filing/compliance framework under the Companies Act, 2013. Concept note for the same is placed on the website <a href="http://www.mca.gov.in" target="_blank"><span style="color:#0563c1">www.mca.gov.in</span></a> and <a href="https://iica.nic.in" target="_blank"><span style="color:#0563c1">https://iica.nic.in</span></a> for the information of stakeholders for the purpose of public consultation. The consultation covers the full corporate lifecycle across three stages &ndash; entry, operations and exit. Responses may be submitted electronically using the weblink - <a href="https://iica.nic.in/mcaeodbform" target="_blank"><span style="color:#0563c1">https://iica.nic.in/mcaeodbform</span></a>. The last date to submit the comments is 15<sup>th</sup> May, 2026.</span></span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">***</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px"><strong>AD</strong></span></span></p>
+
+                                    </div>
+                                    <div style="height: 30px; width: 100%;">
+                                    </div>
+                                    <div style="height: 30px; width: 100%;">
+                                    </div>
+                                    <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                                          (Release ID: 2252805)
+                                    </div>
+                                    <div style="height: 30px; width: 100%;">
+                                    </div>
+                              </td>
+                        </tr>
+                        <tr>
+                              <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                        </tr>
+                  </table>
+            </div>
+            <div class="clearfix">
+            </div>
+
+            
+
+            <div class="section1">
+                  <div id="frst_t">
+                        <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2252805' target='_blank'><li class='fb_b'   ><img  src='https://static.pib.gov.in/WriteReadData/userfiles/socialmedianew/facebook.jpg' alt='Share on facebook'  width='40' /></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2252805&text=Ministry of Corporate Affairs (MCA) invites public comments for reviewing the Companies (Incorporation) Rules, 2014 and for the rationalisation of the filing framework under the Companies Act, 2013' target='_blank'><li class='twitter_r'  ><img  src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2023/aug/ph2023818240601.jpg' alt='Share on twitter' width='40' /> </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2252805' target='_blank'><li class='whatsapp_r'  ><img  src='https://static.pib.gov.in/WriteReadData/userfiles/socialmedianew/whatsapp1.png' alt='Share on whatsapp' width='40' /></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=Ministry of Corporate Affairs (MCA) invites public comments for reviewing the Companies (Incorporation) Rules, 2014 and for the rationalisation of the filing framework under the Companies Act, 2013&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2252805&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ><img  src='https://static.pib.gov.in/WriteReadData/userfiles/socialmedianew/email1.png' alt='Share on email'  width='40' /></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2252805&title=Ministry of Corporate Affairs (MCA) invites public comments for reviewing the Companies (Incorporation) Rules, 2014 and for the rationalisation of the filing framework under the Companies Act, 2013&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ><img  src='https://static.pib.gov.in/WriteReadData/userfiles/socialmedianew/linkedin.png' alt='Share on linkedin' width='40' /></li></a></ul></div></div>
+                  </div>
+                  <div id="second_t">
+                        <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2252805' target='_blank'><li class='fb_b'   ><img  src='https://static.pib.gov.in/WriteReadData/userfiles/socialmedianew/facebook.jpg' alt='Share on facebook'  width='35' /></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2252805&text=Ministry of Corporate Affairs (MCA) invites public comments for reviewing the Companies (Incorporation) Rules, 2014 and for the rationalisation of the filing framework under the Companies Act, 2013' target='_blank'><li class='twitter_r'  ><img  src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2023/aug/ph2023818240601.jpg' alt='Share on twitter' width='35' /> </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2252805' target='_blank'><li class='whatsapp_r'  ><img  src='https://static.pib.gov.in/WriteReadData/userfiles/socialmedianew/whatsapp1.png' alt='Share on whatsapp' width='35' /></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=Ministry of Corporate Affairs (MCA) invites public comments for reviewing the Companies (Incorporation) Rules, 2014 and for the rationalisation of the filing framework under the Companies Act, 2013&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2252805&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ><img  src='https://static.pib.gov.in/WriteReadData/userfiles/socialmedianew/email1.png' alt='Share on email'  width='35' /></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2252805&title=Ministry of Corporate Affairs (MCA) invites public comments for reviewing the Companies (Incorporation) Rules, 2014 and for the rationalisation of the filing framework under the Companies Act, 2013&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ><img  src='https://static.pib.gov.in/WriteReadData/userfiles/socialmedianew/linkedin.png' alt='Share on linkedin' width='35' /></li></a></ul></div></div>
+                  </div>
+            </div>
+            <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="Ministry of Corporate Affairs (MCA) invites public comments for reviewing the Companies (Incorporation) Rules, 2014 and for the rationalisation of the filing framework under the Companies Act, 2013" />
+            <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" />
+            <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;>A draft notification titled the Companies (Incorporation) Amendment Rules, 2026, proposing amendments to the Companies (Incorporation) Rules, 2014, has been prepared vide a public notice dated 8&lt;/span>th&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;> April, 2026. The notification is placed on the website &lt;/span>&lt;a href=&quot;http://www.mca.gov.in&quot; style=&quot;font-size: 16px; font-family: &amp;quot;Times New Roman&amp;quot;, Times, serif;&quot;>&lt;span style=&quot;color:#1155cc&quot;>www.mca.gov.in&lt;/span>&lt;/a>&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;> for information of stakeholders for the purpose of public consultations. Suggestions/comments on the proposed amendments, along with brief justification, may be submitted through the e-Consultation Module available on the website of the Ministry of Corporate Affairs latest by 9&lt;/span>th&lt;span style=&quot;font-family:&amp;quot;Times New Roman&amp;quot;,Times,serif; font-size:16px&quot;> May, 2026.&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>In addition, MCA, through the Indian Institute of Corporate Affairs (IICA), is undertaking consultation to seek stakeholder inputs on the rationalization of the filing/compliance framework under the Companies Act, 2013. Concept note for the same is placed on the website &lt;a href=&quot;http://www.mca.gov.in&quot; target=&quot;_blank&quot;>&lt;span style=&quot;color:#0563c1&quot;>www.mca.gov.in&lt;/span>&lt;/a> and &lt;a href=&quot;https://iica.nic.in&quot; target=&quot;_blank&quot;>&lt;span style=&quot;color:#0563c1&quot;>https://iica.nic.in&lt;/span>&lt;/a> for the information of stakeholders for the purpose of public consultation. The consultation covers the full corporate lifecycle across three stages &amp;ndash; entry, operations and exit. Responses may be submitted electronically using the weblink - &lt;a href=&quot;https://iica.nic.in/mcaeodbform&quot; target=&quot;_blank&quot;>&lt;span style=&quot;color:#0563c1&quot;>https://iica.nic.in/mcaeodbform&lt;/span>&lt;/a>. The last date to submit the comments is 15th May, 2026.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>***&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&lt;strong>AD&lt;/strong>&lt;/span>&lt;/span>&lt;/p>
+" />
+            <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+                  //function HandleAudio() {
+                  //    if (isPlaying == true) {
+                  //        //Playing already Pause it
+                  //        pauseAudio();
+                  //    } else {
+                  //        //Play the music
+                  //        playAudio();
+                  //    }
+                  //}
+            </script>
+            <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+            
+                  function CleanHtml(html) {
+
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+            </script>
+            <script type="text/javascript">
+                  $(document).ready(function () {
+                        //for responsive tables
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+
+                              // Extra Small Device
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                              // Small Device
+
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                              // Medium Device
+
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                              // Large Device
+
+                        }
+                  });
+            </script>
+            <script type="text/javascript">
+                  $(document).ready(function () {
+                        var width = $(window).width();
+                        if (width < 768) {
+
+                              // Extra Small Device
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                              // Small Device
+
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                              // Medium Device
+
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                              // Large Device
+
+                        }
+                  });
+            </script>
+            
+            <style type="text/css">
+                  @media print {
+                        .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                              display: none !important;
+                        }
+                  }
+
+                  .f_vl {
+                        padding-right: 30px;
+                        font-size: 17px;
+                        cursor: pointer;
+                  }
+
+                  .log_oo {
+                        // width: 20%;
+                        display: flex;
+                        justify-content: space-between;
+                  }
+
+                        .log_oo img {
+                              width: 150px;
+                              /*width: 100%;
+                    height: auto;*/
+                        }
+
+                  .sticky-social_mb {
+                        position: fixed;
+                        bottom: 0px;
+                        padding: 0px;
+                        margin: 0px;
+                        width: 100%;
+                  }
+
+                  .social_mb {
+                        list-style: none;
+                        display: flex;
+                        width: 100%;
+                        margin-bottom: -8px;
+                  }
+
+                        .social_mb a {
+                              padding: 8px 0px;
+                              font-size: 30px;
+                              transition: all 0.8s ease-in-out;
+                              width: 20% !important;
+                              text-align: center;
+                        }
+            </style>
+            <style type="text/css">
+                  .section1 {
+                        position: relative;
+                        padding: 10px 0px;
+                        width: 100%;
+                  }
+
+
+
+                  .sticky-social {
+                        position: fixed;
+                        top: 20px;
+                        left: 0px;
+                        padding: 0px;
+                        margin: 0px;
+                  }
+
+                  .social {
+                        list-style: none;
+                  }
+
+                        .social a li {
+                              padding: 8px 12px;
+                              font-size: 25px;
+                              transition: all 0.8s ease-in-out;
+                        }
+
+                              .social a li:hover {
+                                    margin-right: -30px;
+                                    box-shadow: 2px 5px 10px grey;
+                              }
+
+                                    .social a li:hover .fa {
+                                          margin-left: 20px;
+                                    }
+
+                  .fb_b {
+                        /* background-color: rgb(59, 89, 152);*/
+                        background-color: rgba(65,103,178,255);
+                  }
+
+                  .twitter_r {
+                        /* background-color: rgb(29, 161, 242);*/
+                        background-color: #000000;
+                  }
+
+                  .whatsapp_r {
+                        /* background-color: rgb(77, 194, 71);*/
+                        background-color: rgba(13,191,67,255);
+                  }
+
+                  .fa-envelope_r {
+                        /* background-color: rgb(219, 68, 55);*/
+                        background-color: #e2123d;
+                  }
+
+                  .fa-linkedin_r {
+                        background-color: rgb(0, 119, 181);
+                  }
+            </style>
+            <style type="text/css">
+                  @media only screen and (max-device-width: 767px) {
+                        p span img {
+                              max-width: 90% !important;
+                              height: auto !important;
+                        }
+
+                        p img {
+                              max-width: 90% !important;
+                              height: auto !important;
+                        }
+
+                        h2 {
+                              font-size: 20px !important;
+                              font-weight: 600 !important;
+                        }
+
+                        h3 {
+                              font-size: 18px !important;
+                              font-weight: 600 !important;
+                        }
+                  }
+            </style>
+            <style type="text/css">
+                  /* === Film Roll Badge Styling(IFFI2025 countdown) === */
+                  .film-roll-badge {
+                        position: absolute;
+                        top:82%;
+                        right: 20px;
+                        width: 230px;
+                        height: 70px;
+                        background: repeating-linear-gradient( to right, #9a2375 0px, #9a2375 18px, #6e2b8b 18px, #6e2b8b 36px );
+                        border-top: 8px solid #9a2375;
+                        border-bottom: 8px solid #9a2375;
+                        border-radius: 8px;
+                        overflow: hidden;
+                        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                        animation: moveFilm 8s linear infinite;
+                        z-index: 10;
+                  }
+
+                        /* film sprocket holes */
+                        .film-roll-badge::before,
+                        .film-roll-badge::after {
+                              content: "";
+                              position: absolute;
+                              width: 100%;
+                              height: 10px;
+                              background: repeating-linear-gradient( to right, #9a2375 0px, #9a2375 10px, #fff 10px, #fff 20px );
+                              left: 0;
+                              z-index: 2;
+                        }
+
+                        .film-roll-badge::before {
+                              top: -4px;
+                        }
+
+                        .film-roll-badge::after {
+                              bottom: -4px;
+                        }
+
+                  .film-roll-inner {
+                        position: relative;
+                        height: 100%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        animation: flicker 2s infinite ease-in-out;
+                  }
+
+                  .countdown-text {
+                        font-size: 1.3rem;
+                        font-weight: 700;
+                        color: #fff;
+                        text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                        white-space: nowrap;
+                  }
+
+                  /* === Animations === */
+                  @keyframes moveFilm {
+                        0% {
+                              background-position: 0 0;
+                        }
+
+                        100% {
+                              background-position: 120px 0;
+                        }
+                  }
+
+                  @keyframes flicker {
+                        0%, 100% {
+                              opacity: 1;
+                        }
+
+                        50% {
+                              opacity: 0.9;
+                        }
+
+                        25% {
+                              opacity: 0.95;
+                        }
+
+                        75% {
+                              opacity: 0.85;
+                        }
+                  }
+
+                  /* === Responsive Adjustments === */
+                  @media (max-width: 1500px) {
+                        .film-roll-badge {
+                              top: 68%;
+                              right: 18px;
+                              /* width: 220px; */
+                              height: 65px;
+                              font-size: 0.85rem;
+                        }
+
+                        .press-section {
+                              margin-top: 35px;
+                        }
+                  }
+
+                  @media (max-width: 992px) {
+                        .film-roll-badge {
+                              top: 52%;
+                              right: 10px;
+                               width: 200px; 
+                              height: 60px;
+                        }
+                  }
+
+                  @media (max-width: 768px) {
+                        .film-roll-badge {
+                              top: 56%;
+                              right: 10px;
+                               width: 124px; 
+                              height: 55px;
+                        }
+
+                        .countdown-text {
+                              font-size: 0.9rem;
+                        }
+                  }
+
+                  @media (max-width: 576px) {
+                        .film-roll-badge {
+                              top: 59%;
+                              right: 5px;
+                              /* width: 160px; */
+                              height: 50px;
+                        }
+
+                        .countdown-text {
+                              font-size: 0.85rem;
+                        }
+                  }
+            </style>
+          <script type="text/javascript">
+                const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+
+                const countdownElement = document.getElementById("countdown");
+
+                const interval = setInterval(() => {
+                      const now = new Date().getTime();
+
+                      // BEFORE FESTIVAL — show days + hours left
+                      if (now < festivalStart) {
+                            const diff = festivalStart - now;
+                            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                            countdownElement.innerHTML = `
+              ${days} Day${days !== 1 ? 's' : ''} 
+              ${hours} Hour${hours !== 1 ? 's' : ''} to go
+          `;
+
+                      }
+
+                      // DURING FESTIVAL — show 56th IFFI - Day X
+                      else if (now >= festivalStart && now <= festivalEnd) {
+                            const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                            countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                      }
+
+                      // AFTER FESTIVAL — new message
+                      else {
+                            countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+
+                            // Width change logic
+                            const elements = document.querySelectorAll('.film-roll-badge');
+                            elements.forEach(el => el.style.width = "350px");
+
+                            clearInterval(interval);
+                      }
+
+                }, 1000);
+          </script>
+ <script type="text/javascript">
+
+               const miffStart = new Date("2026-06-15T00:00:00").getTime();
+               const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+
+               const miffElement = document.getElementById("miff");
+
+               if (miffElement) {
+
+                   const miffInterval = setInterval(() => {
+
+                       const now = new Date().getTime();
+
+                       // Before MIFF
+                       if (now < miffStart) {
+
+                           const diff = miffStart - now;
+                           const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                           const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+        
+
+                   /*  miffElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to MIFF`;*/
+                           miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+
+
+                     }
+
+                       // During MIFF
+                       else if (now >= miffStart && now <= miffEnd) {
+
+                           const dayNumber =
+                               Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+
+                           miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                       }
+
+                       // After MIFF
+                       else {
+
+                           miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+
+                           document.querySelectorAll('.film-roll-badge')
+                               .forEach(el => el.style.width = "350px");
+
+                           clearInterval(miffInterval);
+                       }
+
+                   }, 1000);
+               }
+
+</script>
+
+      
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="CSpIGcd2SeLjasUPFKzfbOz4rdYlYV81gsIuqLkdl8P_XgnbQIVLWgzwI-7qYJ42Yl7zoW7pGI0HwgXG9MKF0eJbbszX7vifTVLPs8ojLWBa1Xf9_53u_A=="/></form>
+</body>
+</html>
+

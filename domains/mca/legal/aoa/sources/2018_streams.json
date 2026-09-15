@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "f7e848a4-7580-4df1-b62f-da4a3ba265c9",
+      "uuid" : "f7e848a4-7580-4df1-b62f-da4a3ba265c9",
+      "name" : "CompaniesIncorporationAmendmentRules2018_25012018.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "CompaniesIncorporationAmendmentRules2018_25012018.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 3160002,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "30ca62ebf1bb06938f54e672c0397d88"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f7e848a4-7580-4df1-b62f-da4a3ba265c9/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f7e848a4-7580-4df1-b62f-da4a3ba265c9/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f7e848a4-7580-4df1-b62f-da4a3ba265c9/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f7e848a4-7580-4df1-b62f-da4a3ba265c9/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f7e848a4-7580-4df1-b62f-da4a3ba265c9/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f7e848a4-7580-4df1-b62f-da4a3ba265c9"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/feecabf0-3e7c-4c10-9f87-55cdb6c27f69/bitstreams"
+    }
+  }
+}

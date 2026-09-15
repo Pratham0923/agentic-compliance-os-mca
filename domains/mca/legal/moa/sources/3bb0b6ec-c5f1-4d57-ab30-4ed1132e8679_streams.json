@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "c4ba8532-dd5f-48f7-a6a2-8d65afb0ff05",
+      "uuid" : "c4ba8532-dd5f-48f7-a6a2-8d65afb0ff05",
+      "name" : "g.s.r._392(e)-companies_(incorporation)_fourth_amendment_rules,_2021..pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "g.s.r._392(e)-companies_(incorporation)_fourth_amendment_rules,_2021..pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 2394714,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "ff22192c305f95fb4e199254bb727eea"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4ba8532-dd5f-48f7-a6a2-8d65afb0ff05/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4ba8532-dd5f-48f7-a6a2-8d65afb0ff05/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4ba8532-dd5f-48f7-a6a2-8d65afb0ff05/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4ba8532-dd5f-48f7-a6a2-8d65afb0ff05/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4ba8532-dd5f-48f7-a6a2-8d65afb0ff05/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4ba8532-dd5f-48f7-a6a2-8d65afb0ff05"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/7ad6437b-37c7-4818-a63b-ef4679f30522/bitstreams"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "f5b361e2-04a2-4ff6-9e12-3276b79efa89",
+      "uuid" : "f5b361e2-04a2-4ff6-9e12-3276b79efa89",
+      "name" : "g.s.r._91(e)-companies_(incorporation)_2nd_amendment_rules_2021.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "g.s.r._91(e)-companies_(incorporation)_2nd_amendment_rules_2021.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 2100984,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "a597b4bab3858eeef0af9ade5cbee485"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f5b361e2-04a2-4ff6-9e12-3276b79efa89/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f5b361e2-04a2-4ff6-9e12-3276b79efa89/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f5b361e2-04a2-4ff6-9e12-3276b79efa89/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f5b361e2-04a2-4ff6-9e12-3276b79efa89/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f5b361e2-04a2-4ff6-9e12-3276b79efa89/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/f5b361e2-04a2-4ff6-9e12-3276b79efa89"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/bc5950c2-64fe-449c-9cc3-34ed4a8e6253/bitstreams"
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "compliance": "MOA",
+  "phase": 2,
+  "implementation_status": "NOT_IMPLEMENTED",
+  "profiles": [
+    {
+      "profile_id": "MOA",
+      "condition": "Original incorporation or existing memorandum evidence",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02",
+        "MOA-S03"
+      ],
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-02",
+        "MOA-LR-08",
+        "MOA-LR-12"
+      ],
+      "statutory_document_requirement": "Memorandum is required for incorporation; an existing copy evidences the company constitution.",
+      "form_requirement": "Use applicable Schedule model and verified execution route.",
+      "product_evidence_requirement": "Complete legible clauses and subscriber pages with document identity.",
+      "unconditionally_mandatory": false,
+      "intake_implementation_status": "NOT_IMPLEMENTED",
+      "extraction_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "AMENDED_MOA",
+      "condition": "An alteration or consolidated amended copy is asserted",
+      "source_ids": [
+        "MOA-S01"
+      ],
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06"
+      ],
+      "statutory_document_requirement": "Section 15 alterations in copies; branch-specific altered-MOA filing evidence.",
+      "form_requirement": "Current applicable alteration route must be verified.",
+      "product_evidence_requirement": "Versioned original/amended texts and alteration linkage; a separate original upload is a product comparison need.",
+      "unconditionally_mandatory": false,
+      "intake_implementation_status": "NOT_IMPLEMENTED",
+      "extraction_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "EMOA_INC33",
+      "condition": "Applicable e-MOA route is established",
+      "source_ids": [
+        "MOA-S05",
+        "MOA-S10"
+      ],
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-08",
+        "MOA-LR-12"
+      ],
+      "statutory_document_requirement": "Underlying memorandum content derives from the Act and Schedule.",
+      "form_requirement": "Retained 2023 INC-33; portal/version and attachment exceptions remain gated.",
+      "product_evidence_requirement": "Form identity, selected table, clause pages and subscriber/witness authentication fields.",
+      "unconditionally_mandatory": false,
+      "intake_implementation_status": "NOT_IMPLEMENTED",
+      "extraction_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "SECTION8_INC13",
+      "condition": "Section 8 company or claimed section 8 memorandum",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S03",
+        "MOA-S07",
+        "MOA-S10"
+      ],
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-03",
+        "MOA-LR-08"
+      ],
+      "statutory_document_requirement": "Section 8 conditions and prior approval restrictions apply subject to verified licence.",
+      "form_requirement": "Rule 19(2) and 2023 INC-13; table A/B/C overlay and wording conflicts require review.",
+      "product_evidence_requirement": "Licence, complete special clauses, selected underlying model and authentication evidence.",
+      "unconditionally_mandatory": false,
+      "intake_implementation_status": "NOT_IMPLEMENTED",
+      "extraction_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "SPECIAL_RESOLUTION",
+      "condition": "Specific alteration branch requires a special resolution",
+      "source_ids": [
+        "MOA-S01"
+      ],
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-04",
+        "MOA-LR-06",
+        "MOA-LR-11"
+      ],
+      "statutory_document_requirement": "Section 13 subject to section 61 exception; section 16 uses a different route.",
+      "form_requirement": "Relevant filing format/version is outside Phase 2.",
+      "product_evidence_requirement": "Resolution text, date, company, clause scope and evidence reference; not universally mandatory for every alteration.",
+      "unconditionally_mandatory": false,
+      "intake_implementation_status": "NOT_IMPLEMENTED",
+      "extraction_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "GOVERNMENT_ORDER",
+      "condition": "Approval/order is required by the identified alteration branch",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S06",
+        "MOA-S12",
+        "MOA-S14"
+      ],
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-03",
+        "MOA-LR-06",
+        "MOA-LR-07",
+        "MOA-LR-10"
+      ],
+      "statutory_document_requirement": "Conditional name, State or section 8 approval; verify authority/delegation.",
+      "form_requirement": "Applicable RD-1/INC-23/order route is distinct from memorandum form.",
+      "product_evidence_requirement": "Issued order and conditions; an application reference alone is not approval.",
+      "unconditionally_mandatory": false,
+      "intake_implementation_status": "NOT_IMPLEMENTED",
+      "extraction_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "NAME_APPROVAL",
+      "condition": "Reserved, approved or changed name is relied upon",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S04",
+        "MOA-S18"
+      ],
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06",
+        "MOA-LR-10"
+      ],
+      "statutory_document_requirement": "Conditional statutory approval/reservation relationship.",
+      "form_requirement": "Current approval route and validity require verification; no live MCA query.",
+      "product_evidence_requirement": "Exact name, authority, scope, dates and relevant certificate.",
+      "unconditionally_mandatory": false,
+      "intake_implementation_status": "NOT_IMPLEMENTED",
+      "extraction_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "SUBSCRIBER_EVIDENCE",
+      "condition": "Subscriber particulars, commitment or execution requires supporting evidence",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02",
+        "MOA-S03",
+        "MOA-S04",
+        "MOA-S10"
+      ],
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-04",
+        "MOA-LR-08",
+        "MOA-LR-12"
+      ],
+      "statutory_document_requirement": "Required subscription and authentication may be within the memorandum itself.",
+      "form_requirement": "Applicable electronic witness/subscriber fields or physical execution route.",
+      "product_evidence_requirement": "Complete subscriber page and linked identity/authority/witness evidence; no universal separate PDF requirement.",
+      "unconditionally_mandatory": false,
+      "intake_implementation_status": "NOT_IMPLEMENTED",
+      "extraction_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "CAPITAL_ALTERATION_SUPPORT",
+      "condition": "A capital alteration is asserted",
+      "source_ids": [
+        "MOA-S01"
+      ],
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-05",
+        "MOA-LR-06"
+      ],
+      "statutory_document_requirement": "Applicable sections 61/64 authority, action and notice; not a complete SH-7/PAS audit.",
+      "form_requirement": "Filing form/version and special capital branches require separate verification.",
+      "product_evidence_requirement": "Previous/proposed capital, articles authority, resolution and notice/registration evidence as applicable.",
+      "unconditionally_mandatory": false,
+      "intake_implementation_status": "NOT_IMPLEMENTED",
+      "extraction_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "REGISTRATION_CERTIFICATE",
+      "condition": "Registration or fresh certificate is material to claimed effectiveness",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S09"
+      ],
+      "legal_review_gate_ids": [
+        "MOA-LR-01",
+        "MOA-LR-06",
+        "MOA-LR-07",
+        "MOA-LR-10"
+      ],
+      "statutory_document_requirement": "Conditional statutory registration/certificate depending on alteration branch.",
+      "form_requirement": "Applicable certificate identity must be verified.",
+      "product_evidence_requirement": "Issued certificate/Registrar entry tied to the correct company and alteration; distinguish acknowledgement.",
+      "unconditionally_mandatory": false,
+      "intake_implementation_status": "NOT_IMPLEMENTED",
+      "extraction_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "UNKNOWN",
+      "condition": "Document type cannot yet be independently established",
+      "source_ids": [],
+      "legal_review_gate_ids": [],
+      "statutory_document_requirement": "No statutory requirement inferred from an unclassified upload.",
+      "form_requirement": "No form identity inferred.",
+      "product_evidence_requirement": "Preserve original file and route unresolved identity to future REVIEW.",
+      "unconditionally_mandatory": false,
+      "intake_implementation_status": "NOT_IMPLEMENTED",
+      "extraction_implementation_status": "NOT_IMPLEMENTED"
+    }
+  ]
+}

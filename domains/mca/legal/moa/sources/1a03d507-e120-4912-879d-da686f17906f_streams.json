@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "6c4180f3-040e-4d24-b0cb-5ac9f483847c",
+      "uuid" : "6c4180f3-040e-4d24-b0cb-5ac9f483847c",
+      "name" : "Companies (Incorporation) Third Amendment Rules, 2016.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "Companies (Incorporation) Third Amendment Rules, 2016.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 219453,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "504a665ee2b2842fc920c4426d1cc11e"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/6c4180f3-040e-4d24-b0cb-5ac9f483847c/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/6c4180f3-040e-4d24-b0cb-5ac9f483847c/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/6c4180f3-040e-4d24-b0cb-5ac9f483847c/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/6c4180f3-040e-4d24-b0cb-5ac9f483847c/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/6c4180f3-040e-4d24-b0cb-5ac9f483847c/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/6c4180f3-040e-4d24-b0cb-5ac9f483847c"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/6ea2ad2e-df49-4bc4-8225-b8deef1796a5/bitstreams"
+    }
+  }
+}

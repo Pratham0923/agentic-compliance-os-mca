@@ -1,0 +1,32 @@
+[
+  {
+    "artifact_id": "2018_bundles",
+    "source_url": "https://indiacode.gov.in/server/api/core/items/d60a535e-7fb4-4e0c-b09b-4b4af4e16846/bundles",
+    "retrieved_at": "2026-09-10T01:49:18.058641+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/d60a535e-7fb4-4e0c-b09b-4b4af4e16846/bundles",
+    "local_file": "sources/2018_bundles.json",
+    "sha256": "0ac13f7770340941617d50e41a3b75e9ff39365fb54440dde7a98633603f0279",
+    "bytes": 3206,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "2018_streams",
+    "source_url": "https://indiacode.gov.in/server/api/core/bundles/feecabf0-3e7c-4c10-9f87-55cdb6c27f69/bitstreams",
+    "retrieved_at": "2026-09-10T01:49:18.203535+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/feecabf0-3e7c-4c10-9f87-55cdb6c27f69/bitstreams",
+    "local_file": "sources/2018_streams.json",
+    "sha256": "10fd05af6c768c069fa4a9379a3a59d7ae1ecdf85f9add8970a08ea529760a2b",
+    "bytes": 1932,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "incorporation_2018_49",
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/f7e848a4-7580-4df1-b62f-da4a3ba265c9/content",
+    "retrieved_at": "2026-09-10T01:49:18.309322+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/f7e848a4-7580-4df1-b62f-da4a3ba265c9/content",
+    "local_file": "sources/incorporation_2018_49.pdf",
+    "sha256": "2e9b6b61018aef0828539d4cf19661a9d5c10f73d9ebbf8c2d275ece3515b6a9",
+    "bytes": 3289876,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  }
+]

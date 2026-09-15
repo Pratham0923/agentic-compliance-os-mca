@@ -1,0 +1,229 @@
+﻿{
+    "id":  "df822171-ec06-4ca0-bf97-e6ffd87f87dd",
+    "uuid":  "df822171-ec06-4ca0-bf97-e6ffd87f87dd",
+    "name":  "Companies (Audit and Auditors) Amendment Rules, 2018",
+    "handle":  "123456789/508735",
+    "metadata":  {
+                     "dc.date":  [
+                                     {
+                                         "value":  "2018-05-07",
+                                         "language":  null,
+                                         "authority":  null,
+                                         "confidence":  -1,
+                                         "place":  0
+                                     }
+                                 ],
+                     "dc.date.accessioned":  [
+                                                 {
+                                                     "value":  "2026-07-10T21:39:24Z",
+                                                     "language":  null,
+                                                     "authority":  null,
+                                                     "confidence":  -1,
+                                                     "place":  0
+                                                 }
+                                             ],
+                     "dc.date.act_year":  [
+                                              {
+                                                  "value":  "2013",
+                                                  "language":  null,
+                                                  "authority":  null,
+                                                  "confidence":  -1,
+                                                  "place":  0
+                                              }
+                                          ],
+                     "dc.date.entry_date":  [
+                                                {
+                                                    "value":  "2018-07-25",
+                                                    "language":  null,
+                                                    "authority":  null,
+                                                    "confidence":  -1,
+                                                    "place":  0
+                                                }
+                                            ],
+                     "dc.date.issued":  [
+                                            {
+                                                "value":  "2018-05-07",
+                                                "language":  null,
+                                                "authority":  null,
+                                                "confidence":  -1,
+                                                "place":  0
+                                            }
+                                        ],
+                     "dc.identifier.act_id":  [
+                                                  {
+                                                      "value":  "AC_CEN_22_29_00008_201318_1517807327856",
+                                                      "language":  null,
+                                                      "authority":  null,
+                                                      "confidence":  -1,
+                                                      "place":  0
+                                                  }
+                                              ],
+                     "dc.identifier.act_name":  [
+                                                    {
+                                                        "value":  "The Companies Act, 2013",
+                                                        "language":  null,
+                                                        "authority":  null,
+                                                        "confidence":  -1,
+                                                        "place":  0
+                                                    }
+                                                ],
+                     "dc.identifier.act_number":  [
+                                                      {
+                                                          "value":  "18",
+                                                          "language":  null,
+                                                          "authority":  null,
+                                                          "confidence":  -1,
+                                                          "place":  0
+                                                      }
+                                                  ],
+                     "dc.identifier.act_repealed":  [
+                                                        {
+                                                            "value":  "false",
+                                                            "language":  null,
+                                                            "authority":  null,
+                                                            "confidence":  -1,
+                                                            "place":  0
+                                                        }
+                                                    ],
+                     "dc.identifier.collection":  [
+                                                      {
+                                                          "value":  "RULE",
+                                                          "language":  null,
+                                                          "authority":  null,
+                                                          "confidence":  -1,
+                                                          "place":  0
+                                                      }
+                                                  ],
+                     "dc.identifier.id":  [
+                                              {
+                                                  "value":  "RU_CEN_22_0_00158_1532517821964",
+                                                  "language":  null,
+                                                  "authority":  null,
+                                                  "confidence":  -1,
+                                                  "place":  0
+                                              }
+                                          ],
+                     "dc.identifier.ministry_id":  [
+                                                       {
+                                                           "value":  "22",
+                                                           "language":  null,
+                                                           "authority":  null,
+                                                           "confidence":  -1,
+                                                           "place":  0
+                                                       }
+                                                   ],
+                     "dc.identifier.ministry_name":  [
+                                                         {
+                                                             "value":  "Ministry of Corporate Affairs",
+                                                             "language":  null,
+                                                             "authority":  null,
+                                                             "confidence":  -1,
+                                                             "place":  0
+                                                         }
+                                                     ],
+                     "dc.identifier.repealed":  [
+                                                    {
+                                                        "value":  "false",
+                                                        "language":  null,
+                                                        "authority":  null,
+                                                        "confidence":  -1,
+                                                        "place":  0
+                                                    }
+                                                ],
+                     "dc.identifier.rule_description":  [
+                                                            {
+                                                                "value":  "Companies (Audit and Auditors) Amendment Rules, 2018",
+                                                                "language":  null,
+                                                                "authority":  null,
+                                                                "confidence":  -1,
+                                                                "place":  0
+                                                            }
+                                                        ],
+                     "dc.identifier.rule_id":  [
+                                                   {
+                                                       "value":  "RU_CEN_22_0_00158_1532517821964",
+                                                       "language":  null,
+                                                       "authority":  null,
+                                                       "confidence":  -1,
+                                                       "place":  0
+                                                   }
+                                               ],
+                     "dc.identifier.state_id":  [
+                                                    {
+                                                        "value":  "1",
+                                                        "language":  null,
+                                                        "authority":  null,
+                                                        "confidence":  -1,
+                                                        "place":  0
+                                                    }
+                                                ],
+                     "dc.identifier.state_name":  [
+                                                      {
+                                                          "value":  "CENTRAL",
+                                                          "language":  null,
+                                                          "authority":  null,
+                                                          "confidence":  -1,
+                                                          "place":  0
+                                                      }
+                                                  ],
+                     "dc.identifier.uri":  [
+                                               {
+                                                   "value":  "http://test1.indiacode.nic.in/handle/123456789/508735",
+                                                   "language":  null,
+                                                   "authority":  null,
+                                                   "confidence":  -1,
+                                                   "place":  0
+                                               }
+                                           ],
+                     "dc.title":  [
+                                      {
+                                          "value":  "Companies (Audit and Auditors) Amendment Rules, 2018",
+                                          "language":  null,
+                                          "authority":  null,
+                                          "confidence":  -1,
+                                          "place":  0
+                                      }
+                                  ]
+                 },
+    "inArchive":  true,
+    "discoverable":  true,
+    "withdrawn":  false,
+    "lastModified":  "2026-08-03T05:47:01.730673Z",
+    "entityType":  null,
+    "type":  "item",
+    "_links":  {
+                   "accessStatus":  {
+                                        "href":  "https://indiacode.gov.in/server/api/core/items/df822171-ec06-4ca0-bf97-e6ffd87f87dd/accessStatus"
+                                    },
+                   "bundles":  {
+                                   "href":  "https://indiacode.gov.in/server/api/core/items/df822171-ec06-4ca0-bf97-e6ffd87f87dd/bundles"
+                               },
+                   "identifiers":  {
+                                       "href":  "https://indiacode.gov.in/server/api/core/items/df822171-ec06-4ca0-bf97-e6ffd87f87dd/identifiers"
+                                   },
+                   "mappedCollections":  {
+                                             "href":  "https://indiacode.gov.in/server/api/core/items/df822171-ec06-4ca0-bf97-e6ffd87f87dd/mappedCollections"
+                                         },
+                   "owningCollection":  {
+                                            "href":  "https://indiacode.gov.in/server/api/core/items/df822171-ec06-4ca0-bf97-e6ffd87f87dd/owningCollection"
+                                        },
+                   "relationships":  {
+                                         "href":  "https://indiacode.gov.in/server/api/core/items/df822171-ec06-4ca0-bf97-e6ffd87f87dd/relationships"
+                                     },
+                   "version":  {
+                                   "href":  "https://indiacode.gov.in/server/api/core/items/df822171-ec06-4ca0-bf97-e6ffd87f87dd/version"
+                               },
+                   "templateItemOf":  {
+                                          "href":  "https://indiacode.gov.in/server/api/core/items/df822171-ec06-4ca0-bf97-e6ffd87f87dd/templateItemOf"
+                                      },
+                   "thumbnail":  {
+                                     "href":  "https://indiacode.gov.in/server/api/core/items/df822171-ec06-4ca0-bf97-e6ffd87f87dd/thumbnail"
+                                 },
+                   "submitter":  {
+                                     "href":  "https://indiacode.gov.in/server/api/core/items/df822171-ec06-4ca0-bf97-e6ffd87f87dd/submitter"
+                                 },
+                   "self":  {
+                                "href":  "https://indiacode.gov.in/server/api/core/items/df822171-ec06-4ca0-bf97-e6ffd87f87dd"
+                            }
+               }
+}

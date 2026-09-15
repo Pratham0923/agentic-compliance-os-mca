@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "b71308f0-96f5-4545-a332-59339b911275",
+      "uuid" : "b71308f0-96f5-4545-a332-59339b911275",
+      "name" : "Exemptions to Section 8 (Non-Profit) under section 462 of CA 2013.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "Exemptions to Section 8 (Non-Profit) under section 462 of CA 2013.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 1152882,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "c06874b23875fd72f70b832164ca2d5b"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b71308f0-96f5-4545-a332-59339b911275/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b71308f0-96f5-4545-a332-59339b911275/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b71308f0-96f5-4545-a332-59339b911275/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b71308f0-96f5-4545-a332-59339b911275/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b71308f0-96f5-4545-a332-59339b911275/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b71308f0-96f5-4545-a332-59339b911275"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/968b5d56-df58-48a9-9b7b-7ef6e2d1eab7/bitstreams"
+    }
+  }
+}

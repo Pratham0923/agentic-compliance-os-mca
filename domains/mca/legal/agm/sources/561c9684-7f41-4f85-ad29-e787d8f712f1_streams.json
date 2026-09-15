@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "95e8f2a8-25ff-45ce-84df-a24ff9aac717",
+      "uuid" : "95e8f2a8-25ff-45ce-84df-a24ff9aac717",
+      "name" : "exemptions_to_government_companies_under_section_462_of_the_ca_2013,notification_dated_02.03.2020.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "exemptions_to_government_companies_under_section_462_of_the_ca_2013,notification_dated_02.03.2020.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 1206241,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "f3948927653db57523c3d6dcc1124193"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/95e8f2a8-25ff-45ce-84df-a24ff9aac717/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/95e8f2a8-25ff-45ce-84df-a24ff9aac717/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/95e8f2a8-25ff-45ce-84df-a24ff9aac717/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/95e8f2a8-25ff-45ce-84df-a24ff9aac717/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/95e8f2a8-25ff-45ce-84df-a24ff9aac717/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/95e8f2a8-25ff-45ce-84df-a24ff9aac717"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/845065c8-9844-4fe6-82ce-6098f38a2fac/bitstreams"
+    }
+  }
+}

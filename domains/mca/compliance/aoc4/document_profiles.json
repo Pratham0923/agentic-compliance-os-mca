@@ -1,0 +1,189 @@
+{
+  "compliance": "AOC-4",
+  "documents": [
+    {
+      "document_type": "FINANCIAL_STATEMENTS",
+      "display_name": "Financial Statements",
+      "requirement": "MANDATORY",
+      "trigger": null,
+      "expected_sections": [
+        "Balance Sheet",
+        "Statement of Profit and Loss"
+      ],
+      "extract_fields": [
+        "company_name",
+        "financial_year",
+        "signatory_names",
+        "signing_date"
+      ],
+      "cross_validate_with": [
+        "company.company_name",
+        "company.financial_year",
+        "financial_statement_signatories"
+      ]
+    },
+
+    {
+      "document_type": "BOARD_REPORT",
+      "display_name": "Board's Report",
+      "requirement": "MANDATORY",
+      "trigger": null,
+      "expected_sections": [],
+      "extract_fields": [
+        "company_name",
+        "financial_year",
+        "signatory_names",
+        "signing_date",
+        "auditor_qualification_response"
+      ],
+      "cross_validate_with": [
+        "company.company_name",
+        "company.financial_year",
+        "board_report_signatories",
+        "reporting.auditor_has_qualification"
+      ]
+    },
+
+    {
+      "document_type": "AUDITORS_REPORT",
+      "display_name": "Auditor's Report",
+      "requirement": "MANDATORY",
+      "trigger": null,
+      "expected_sections": [],
+      "extract_fields": [
+        "company_name",
+        "financial_year",
+        "auditor_name",
+        "firm_registration_number",
+        "membership_number",
+        "audit_report_signing_date",
+        "qualification_present",
+        "qualification_text"
+      ],
+      "cross_validate_with": [
+        "company.company_name",
+        "company.financial_year",
+        "auditor",
+        "reporting.auditor_has_qualification"
+      ]
+    },
+
+    {
+      "document_type": "AOC_1",
+      "display_name": "Statement of Subsidiaries - AOC-1",
+      "requirement": "CONDITIONAL",
+      "trigger": {
+        "field": "group_structure.aoc1_required",
+        "operator": "equals",
+        "value": true
+      },
+      "expected_sections": [],
+      "extract_fields": [
+        "parent_company_name",
+        "financial_year",
+        "group_entity_names"
+      ],
+      "cross_validate_with": [
+        "company.company_name",
+        "company.financial_year",
+        "group_structure.subsidiaries"
+      ]
+    },
+
+    {
+      "document_type": "NON_ADOPTION_STATEMENT",
+      "display_name": "Statement of Reasons for Non-Adoption of Financial Statements",
+      "requirement": "CONDITIONAL",
+      "trigger": {
+        "field": "filing.statement_nature",
+        "operator": "equals",
+        "value": "PROVISIONAL_UNADOPTED"
+      },
+      "expected_sections": [],
+      "extract_fields": [
+        "company_name",
+        "agm_reference",
+        "reason_for_non_adoption"
+      ],
+      "cross_validate_with": [
+        "company.company_name",
+        "agm.actual_date"
+      ]
+    },
+
+    {
+      "document_type": "NO_AGM_STATEMENT",
+      "display_name": "Statement of Reasons for Not Holding AGM",
+      "requirement": "CONDITIONAL",
+      "trigger": {
+        "field": "agm.held",
+        "operator": "equals",
+        "value": false
+      },
+      "expected_sections": [],
+      "extract_fields": [
+        "company_name",
+        "reason_for_not_holding_agm"
+      ],
+      "cross_validate_with": [
+        "company.company_name"
+      ]
+    },
+
+    {
+      "document_type": "AGM_EXTENSION_APPROVAL",
+      "display_name": "AGM / Financial Year Extension Approval",
+      "requirement": "CONDITIONAL",
+      "trigger": {
+        "field": "agm.extension_granted",
+        "operator": "equals",
+        "value": true
+      },
+      "expected_sections": [],
+      "extract_fields": [
+        "company_name",
+        "approved_extended_due_date"
+      ],
+      "cross_validate_with": [
+        "company.company_name",
+        "agm.extended_due_date"
+      ]
+    },
+
+    {
+      "document_type": "SECRETARIAL_AUDIT_REPORT",
+      "display_name": "Secretarial Audit Report",
+      "requirement": "CONDITIONAL",
+      "trigger": {
+        "field": "reporting.secretarial_audit_applicable",
+        "operator": "equals",
+        "value": true
+      },
+      "expected_sections": [],
+      "extract_fields": [
+        "company_name",
+        "financial_year"
+      ],
+      "cross_validate_with": [
+        "company.company_name",
+        "company.financial_year"
+      ]
+    },
+
+    {
+      "document_type": "CSR_IMPLEMENTING_ENTITY_DETAILS",
+      "display_name": "CSR Implementing Entity Details",
+      "requirement": "CONDITIONAL",
+      "trigger": {
+        "field": "reporting.csr_spent_through_other_entity",
+        "operator": "equals",
+        "value": true
+      },
+      "expected_sections": [],
+      "extract_fields": [
+        "implementing_entity_names"
+      ],
+      "cross_validate_with": []
+    }
+  ]
+}

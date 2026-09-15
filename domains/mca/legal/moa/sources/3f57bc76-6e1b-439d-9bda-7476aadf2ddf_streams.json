@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "8a26ab35-12da-4516-b9e8-ec97dd2c733c",
+      "uuid" : "8a26ab35-12da-4516-b9e8-ec97dd2c733c",
+      "name" : "g.s.r._158(e)-companies_(incorporation)_third_amendment_rules,_2021.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "g.s.r._158(e)-companies_(incorporation)_third_amendment_rules,_2021.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 1151622,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "5ef0170d3f9a56f22148624cee0a27c2"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/8a26ab35-12da-4516-b9e8-ec97dd2c733c/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/8a26ab35-12da-4516-b9e8-ec97dd2c733c/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/8a26ab35-12da-4516-b9e8-ec97dd2c733c/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/8a26ab35-12da-4516-b9e8-ec97dd2c733c/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/8a26ab35-12da-4516-b9e8-ec97dd2c733c/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/8a26ab35-12da-4516-b9e8-ec97dd2c733c"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/735362a1-4c4b-47a4-9f7c-899b452cb71c/bitstreams"
+    }
+  }
+}

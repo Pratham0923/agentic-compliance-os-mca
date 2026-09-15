@@ -1,0 +1,373 @@
+{
+  "compliance": "ADT-1",
+  "phase": 2,
+  "legal_clearance": "PARTIAL",
+  "source_manifest": "domains/mca/legal/adt1/source_manifest.json",
+  "live_kit_verified": false,
+  "sources": [
+    {
+      "source_id": "ADT-S01",
+      "title": "Companies Act, 2013: retained India Code consolidated PDF",
+      "source_authority": "Government of India / MCA / India Code",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "status": "VERIFIED_WITH_LIMITS",
+      "legal_clearance": "PARTIAL",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-05",
+      "local_file": "sources/companies_act_consolidated.pdf",
+      "preserved_on": "2026-09-07",
+      "retrieval_status": "COPIED_EXISTING_OFFICIAL_ARTIFACT",
+      "copied_from": "domains/mca/legal/mgt7/sources/companies_act_consolidated.pdf",
+      "locators": {
+        "section_122": [
+          81
+        ],
+        "section_139": [
+          96,
+          97,
+          98
+        ],
+        "section_140": [
+          98,
+          99
+        ],
+        "section_141": [
+          99,
+          100
+        ],
+        "section_403": [
+          230
+        ]
+      },
+      "verified_propositions": [
+        "139 appointment/notice/tenure text",
+        "140 removal/resignation/transition text",
+        "141 qualifications/disqualifications",
+        "122 OPC deemed meeting",
+        "403 late submission",
+        "139(1) ratification omission footnote effective 2018-05-07"
+      ],
+      "limits": "Existing manifest warns consolidated text is not fully current; verify individual amendments/exemptions. Not blanket current-law clearance.",
+      "bytes": 3281971,
+      "sha256": "d6e286d2a3feec89a7d432a5a572e91af9f0135411b03e57f72b7a8ef72139af",
+      "pages": 370
+    },
+    {
+      "source_id": "ADT-S02",
+      "title": "Companies (Audit and Auditors) Rules, 2014",
+      "source_authority": "Government of India / MCA / India Code",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/2abbdb99-cfae-45f9-85b3-2a32ce76e3c3/content",
+      "status": "VERIFIED_WITH_LIMITS",
+      "legal_clearance": "PARTIAL",
+      "effective_from": "2014-04-01",
+      "effective_to": null,
+      "retrieved_on": "2026-09-07",
+      "local_file": "sources/indiacode_68a32a79-79cc-4a68-a82d-11fb519d5366.pdf",
+      "notification": "G.S.R. 246(E)",
+      "notification_date": "2014-03-31",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "locators": {
+        "english_rules": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      "verified_propositions": [
+        "Principal Rules 3,4,5,6,7,8,9,10",
+        "Rule 4(1) certificate contents",
+        "Rule 4(2) ADT-1 notice under fourth proviso to 139(1)"
+      ],
+      "limits": "Historical principal instrument: ratification/Rule 9 omitted in 2018; Rule 5(b) amended in 2017; no use as unamended current consolidation.",
+      "bytes": 371295,
+      "sha256": "58031d29c78a72da7391f9e5a41d023fc595f4a87ad3cceb9afe6b6364e7858b",
+      "pages": 22
+    },
+    {
+      "source_id": "ADT-S03",
+      "title": "2018 ratification amendment: indexed official text only",
+      "source_authority": "Government of India / MCA / India Code",
+      "source_url": "https://www.mca.gov.in/Ministry/pdf/AuditAuditorsRules_07052018.pdf",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "legal_clearance": "PARTIAL",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-07",
+      "local_file": "sources/2018_ratification_index_observation.json",
+      "notification": "G.S.R. 432(E)",
+      "notification_date": "2018-05-07",
+      "retrieval_status": "OFFICIAL_INDEXED_TEXT_ONLY_PDF_403",
+      "verified_propositions": [
+        "Indexed text identifies omission of Rule 3 explanation/proviso to 3(7) and Rule 9"
+      ],
+      "limits": "Research note, not original PDF. Full artifact/commencement remains open. ADT-S10 attachment is wrong for this proposition.",
+      "bytes": 551,
+      "sha256": "5af77e7a0419850f0d380512c79fe8dbe565e0bef9c9b49cac42c3d22917663d"
+    },
+    {
+      "source_id": "ADT-S04",
+      "title": "Companies (Audit and Auditors) Amendment Rules, 2025: substituted ADT forms",
+      "source_authority": "Government of India / MCA / India Code",
+      "source_url": "https://egazette.gov.in/WriteReadData/2025/263595.pdf",
+      "status": "VERIFIED_WITH_LIMITS",
+      "legal_clearance": "PARTIAL",
+      "effective_from": "2025-07-14",
+      "effective_to": null,
+      "retrieved_on": "2026-09-07",
+      "local_file": "sources/2025_gsr_359_e_adt_forms.pdf",
+      "notification": "G.S.R. 359(E)",
+      "notification_date": "2025-05-30",
+      "publication_date": "2025-06-04",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "locators": {
+        "english_commencement": [
+          18
+        ],
+        "adt1": [
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "adt2_heading": [
+          22
+        ]
+      },
+      "verified_propositions": [
+        "2025-07-14 commencement",
+        "ADT-1 form fields and starred attachments",
+        "Other appointment categories available, not proof of obligation/deadline"
+      ],
+      "limits": "Latest prescribed form retrieved; live kit and subsequent amendments unverified. Printed non-starred slots do not establish universal attachment obligation.",
+      "bytes": 3095950,
+      "sha256": "d0db10d95419211baa46dba559152a23f6f890bef8b0f4856ad275bc1aacbbff",
+      "pages": 30
+    },
+    {
+      "source_id": "ADT-S05",
+      "title": "Current ADT-1 instruction kit: unverified discovery lead",
+      "source_authority": "Government of India / MCA / India Code",
+      "source_url": "https://www.mca.gov.in/content/dam/mca-aem-forms/instructionkits/Instruction%20Kit_ADT-1.pdf",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "legal_clearance": "PARTIAL",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-07",
+      "local_file": null,
+      "retrieval_status": "CANDIDATE_ENDPOINT_HTTP_403",
+      "verified_propositions": [],
+      "limits": "Candidate URL, not a confirmed current publication. No retrieved kit."
+    },
+    {
+      "source_id": "ADT-S06",
+      "title": "Corporate Laws (Amendment) Bill, 2026: non-operative lead",
+      "source_authority": "Government of India / MCA / India Code",
+      "source_url": "https://egazette.gov.in/WriteReadData/2026/271201.pdf",
+      "status": "NOT_OPERATIVE_AUTHORITY",
+      "legal_clearance": "PARTIAL",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-07",
+      "local_file": "sources/2026_bill_index_observation.json",
+      "retrieval_status": "OFFICIAL_INDEXED_TEXT_ONLY",
+      "verified_propositions": [
+        "Document identifies introduced Bill; Parliament committee listing inspected"
+      ],
+      "limits": "Do not encode proposed amendments as current law.",
+      "bytes": 571,
+      "sha256": "580e4a61a9be5b48df127241db05c35f3c41ea86824853401f1f66de36ad42dc"
+    },
+    {
+      "source_id": "ADT-S07",
+      "title": "Companies (Audit and Auditors) Second Amendment Rules, 2017",
+      "source_authority": "Government of India / MCA / India Code",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8546d3b1-4d26-47be-9f9e-0fd54c56a731/content",
+      "status": "VERIFIED_WITH_LIMITS",
+      "legal_clearance": "PARTIAL",
+      "effective_from": "2017-06-22",
+      "effective_to": null,
+      "retrieved_on": "2026-09-07",
+      "local_file": "sources/indiacode_8ab9546c-7deb-43ff-bee2-3d4858a325a5.pdf",
+      "notification": "G.S.R. 621(E)",
+      "notification_date": "2017-06-22",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "locators": {
+        "english_amendment": [
+          2
+        ]
+      },
+      "verified_propositions": [
+        "Rule 5(b) twenty replaced by fifty"
+      ],
+      "limits": "Private-company rotation threshold amendment; no blanket filing exemption or current classification clearance.",
+      "bytes": 1507163,
+      "sha256": "bd395109fe335e34fdd3cc18bc43097c7ecaf53818223db5b2678647e1b1553e",
+      "pages": 2
+    },
+    {
+      "source_id": "ADT-S08",
+      "title": "Historical 2018 ADT-1/ADT-2 form substitution",
+      "source_authority": "Government of India / MCA / India Code",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/21f8ad62-3458-49ab-855d-45888d64c1b7/content",
+      "status": "VERIFIED_WITH_LIMITS",
+      "legal_clearance": "PARTIAL",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-07",
+      "local_file": "sources/indiacode_4eaf114a-8a0f-45e6-88ec-8e639e97302f.pdf",
+      "notification": "G.S.R. 174(E)",
+      "notification_date": "2018-02-16",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "locators": {
+        "english_notification": [
+          7
+        ],
+        "historical_adt1": [
+          8,
+          9,
+          10
+        ]
+      },
+      "verified_propositions": [
+        "February 2018 form substitution; not ratification amendment"
+      ],
+      "limits": "Historical form; ADT-S04 supersedes current-form use. Exact intermediate version chronology not exhaustively cleared.",
+      "bytes": 2024962,
+      "sha256": "1e882af23ae9152bdfefa78df5995373ea453c8905d818e11219315f365a5f79",
+      "pages": 12
+    },
+    {
+      "source_id": "ADT-S09",
+      "title": "Companies (Audit and Auditors) Amendment Rules, March 2017",
+      "source_authority": "Government of India / MCA / India Code",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/a0086704-ca05-4b9d-8c50-d53a0cc24300/content",
+      "status": "VERIFIED_WITH_LIMITS",
+      "legal_clearance": "PARTIAL",
+      "effective_from": "2017-03-30",
+      "effective_to": null,
+      "retrieved_on": "2026-09-07",
+      "local_file": "sources/indiacode_b9971392-b0e3-40e1-9342-dfd977628cd8.pdf",
+      "notification": "G.S.R. 307(E)",
+      "notification_date": "2017-03-30",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "locators": {
+        "english_amendment": [
+          2
+        ]
+      },
+      "verified_propositions": [
+        "Rule 11 bank-note disclosure amendment"
+      ],
+      "limits": "Outside ADT-1 appointment logic; preserved for amendment-chain transparency.",
+      "bytes": 1183290,
+      "sha256": "55b02711e55048b5ed4a16316b11dbb0204207c9962e1d169ac652c50a4fcb21",
+      "pages": 2
+    },
+    {
+      "source_id": "ADT-S10",
+      "title": "Mismatched May 2018 India Code attachment",
+      "source_authority": "Government of India / MCA / India Code",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/cc692156-2f50-41dd-8214-9fc7738ecc0e/content",
+      "status": "REJECTED_METADATA_CONTENT_MISMATCH",
+      "legal_clearance": "PARTIAL",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-07",
+      "local_file": "sources/indiacode_df822171-ec06-4ca0-bf97-e6ffd87f87dd.pdf",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF_WRONG_INSTRUMENT",
+      "locators": {
+        "actual_february_notification": [
+          7
+        ]
+      },
+      "verified_propositions": [],
+      "limits": "Catalog dc.date.issued=2018-05-07; PDF contains February G.S.R.174(E). Reject for ratification proof; retain both metadata and bytes.",
+      "bytes": 2024962,
+      "sha256": "1e882af23ae9152bdfefa78df5995373ea453c8905d818e11219315f365a5f79",
+      "pages": 12
+    }
+  ],
+  "legal_review_gates": [
+    {
+      "gate_id": "ADT-LR-01",
+      "title": "First auditor",
+      "question": "Filing obligation and anchor under 139(6)/(7), Rule 4(2) and current kit.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "ADT-LR-02",
+      "title": "Casual vacancy",
+      "question": "Filing obligation and Board/member anchor for vacancy and resignation replacement.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "ADT-LR-03",
+      "title": "CAG/government",
+      "question": "Ownership/control, CAG appointment and filing regimes, exemptions.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "ADT-LR-04",
+      "title": "OPC",
+      "question": "Member/sole-director deemed meeting and form/deadline mapping.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "ADT-LR-05",
+      "title": "Current rules",
+      "question": "Rules 3-8/10 amendments, rotation/committee classes, full ratification artifact and qualifications.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "ADT-LR-06",
+      "title": "Current kit",
+      "question": "Version, conditional fields/attachments, joint auditors and signing/upload mechanics.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "ADT-LR-07",
+      "title": "Time computation",
+      "question": "Counting days, holidays, adjournments, disputed and order-specific dates.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "ADT-LR-08",
+      "title": "Current law/exemptions",
+      "question": "Subsequent operative amendments and special exemptions through assessment date.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "ADT-LR-09",
+      "title": "Fees/relief",
+      "question": "Additional fees, relief scope and filing possibility.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "ADT-LR-10",
+      "title": "Auditor transitions",
+      "question": "Removal, non-reappointment, continuation and Tribunal/CG replacement.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "ADT-LR-11",
+      "title": "Eligibility assurance",
+      "question": "Declaration completeness versus independent qualification verification.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    }
+  ]
+}

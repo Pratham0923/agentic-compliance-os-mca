@@ -1,0 +1,666 @@
+{
+  "phase": 7,
+  "status": "PARTIALLY_IMPLEMENTED",
+  "note": "Phase 7 audit metadata. LEGAL_VERIFIED refers only to bounded Phase 1 propositions; gates remain unresolved. IMPLEMENTED means deterministic prototype behavior exists, not complete legal clearance.",
+  "allowed_provenance_categories": ["DIRECT_STATUTORY", "DIRECT_RULE", "FORM_REQUIREMENT", "DERIVED_VALIDATION", "INTERNAL_CONTROL", "NEEDS_LEGAL_REVIEW"],
+  "consistency_status_values": ["LEGAL_MATCH", "IMPLEMENTATION_TOO_STRICT", "IMPLEMENTATION_TOO_LENIENT", "LEGAL_AMBIGUITY", "OUTDATED_SOURCE", "INTERNAL_POLICY_ONLY"],
+  "audit_note": "Existing basis_kind/source_ids/review_gate_ids fields are retained for compatibility; product and derived checks are internal controls, while unresolved legal branches remain NEEDS_LEGAL_REVIEW.",
+  "rules": [
+    {
+      "rule_id": "MGT7-APP-SCOPE-001",
+      "group": "applicability",
+      "purpose": "Record company scope and special regimes",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [
+        "LR-07",
+        "LR-12"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-APP-SMALL-001",
+      "group": "applicability",
+      "purpose": "Assess small-company inputs and temporal classification",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-ACT",
+        "SRC-2021-92",
+        "SRC-2022-700",
+        "SRC-2025-880"
+      ],
+      "review_gate_ids": [
+        "LR-02",
+        "LR-07"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-APP-FORM-001",
+      "group": "applicability",
+      "purpose": "Match requested form to established classification",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "LEGAL_VERIFIED",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-2021-159"
+      ],
+      "review_gate_ids": [
+        "LR-02",
+        "LR-07"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-APP-VERSION-001",
+      "group": "applicability",
+      "purpose": "Identify prescribed form and live package",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-04",
+        "LR-05"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-DATE-REFERENCE-001",
+      "group": "deadline",
+      "purpose": "Establish AGM or statutory reference date",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-ACT"
+      ],
+      "review_gate_ids": [
+        "LR-01",
+        "LR-09"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-DATE-FILING-001",
+      "group": "deadline",
+      "purpose": "Preserve due dates, lateness, possibility and policy separately",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-ACT"
+      ],
+      "review_gate_ids": [
+        "LR-01",
+        "LR-06",
+        "LR-10"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-DATE-AGM-001",
+      "group": "deadline",
+      "purpose": "Establish AGM due-date and extension facts",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-ACT"
+      ],
+      "review_gate_ids": [
+        "LR-09",
+        "LR-10"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-DOC-DRAFT-001",
+      "group": "mandatory_documents",
+      "purpose": "Require draft as core product evidence",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-DOC-ATTACHMENTS-001",
+      "group": "mandatory_documents",
+      "purpose": "Check verified form attachments and unresolved conditional slots",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-04"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-DOC-NOAGM-001",
+      "group": "mandatory_documents",
+      "purpose": "Capture no-AGM reasons without inventing a separate attachment mandate",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "LEGAL_VERIFIED",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-ACT",
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-DOC-EXTENSION-001",
+      "group": "mandatory_documents",
+      "purpose": "Support claimed extension without universal attachment mandate",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-04",
+        "LR-09"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-ID-CIN-001",
+      "group": "company_identity",
+      "purpose": "Compare declared and observed CIN",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-ID-NAME-OFFICE-001",
+      "group": "company_identity",
+      "purpose": "Compare names and offices with their reference dates",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-CAP-CLASS-001",
+      "group": "capital_shareholding",
+      "purpose": "Reconcile class-level capital quantities and amounts",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-CAP-MOVEMENT-001",
+      "group": "capital_shareholding",
+      "purpose": "Reconcile movements without treating transfers as new capital",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-CAP-PERCENT-001",
+      "group": "capital_shareholding",
+      "purpose": "Reconcile percentages using explicit denominator",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-MEM-TOTAL-001",
+      "group": "members_promoters",
+      "purpose": "Reconcile member and holding schedules including joint holders",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-MEM-PROMOTER-001",
+      "group": "members_promoters",
+      "purpose": "Compare promoter classification and holdings",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-MEM-CHANGE-001",
+      "group": "members_promoters",
+      "purpose": "Reconcile opening and closing member populations",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-DIR-IDENTITY-001",
+      "group": "directors_kmp",
+      "purpose": "Compare director identity and DIN evidence",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-DIR-MOVEMENT-001",
+      "group": "directors_kmp",
+      "purpose": "Reconcile appointments and cessations",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-DIR-KMP-001",
+      "group": "directors_kmp",
+      "purpose": "Compare KMP roles without universal DIN requirement",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-MEET-COUNT-001",
+      "group": "meetings",
+      "purpose": "Compare declared counts with complete meeting rows",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-MEET-ATTENDANCE-001",
+      "group": "meetings",
+      "purpose": "Compare attendance with eligible populations and form-specific disclosures",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-04",
+        "LR-07"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-SIGN-ROLE-001",
+      "group": "certification_signing",
+      "purpose": "Establish signer role and authority",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-ACT",
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-07",
+        "LR-08"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-CERT-APP-001",
+      "group": "certification_signing",
+      "purpose": "Establish certification applicability and measurement period",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-03"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-CERT-EVIDENCE-001",
+      "group": "certification_signing",
+      "purpose": "Establish certification route and evidence",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-03",
+        "LR-04"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-XVAL-FY-001",
+      "group": "cross_document_consistency",
+      "purpose": "Compare financial-year reference periods",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-XVAL-AGM-001",
+      "group": "cross_document_consistency",
+      "purpose": "Compare AGM dates across evidence",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-XVAL-FINANCIAL-001",
+      "group": "cross_document_consistency",
+      "purpose": "Compare financial disclosures with financial evidence",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-XVAL-PREVIOUS-001",
+      "group": "cross_document_consistency",
+      "purpose": "Compare historical evidence where supplied",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-DISC-COMPLETE-001",
+      "group": "structural_document_validation",
+      "purpose": "Establish form-specific disclosure completeness",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-04",
+        "LR-11",
+        "LR-12"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-STRUCT-FILE-001",
+      "group": "structural_document_validation",
+      "purpose": "Recognize malformed or unreadable evidence",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-STRUCT-FORM-001",
+      "group": "structural_document_validation",
+      "purpose": "Identify form structure and version",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "NEEDS_LEGAL_REVIEW",
+      "basis_kind": "LEGAL_OR_FORM",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-04",
+        "LR-05"
+      ],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-STRUCT-EVIDENCE-001",
+      "group": "structural_document_validation",
+      "purpose": "Preserve confidence, conflicts and incomplete extraction",
+      "planning_status": "PLANNED",
+      "implementation_status": "IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    },
+    {
+      "rule_id": "MGT7-CONTROL-COVERAGE-001",
+      "group": "structural_document_validation",
+      "purpose": "Track mandatory-rule coverage without operational claims",
+      "planning_status": "PLANNED",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "legal_status": "PLANNED",
+      "basis_kind": "PRODUCT_OR_DERIVED_CONTROL",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "form_scope": [
+        "MGT7",
+        "MGT7A"
+      ],
+      "operational": false
+    }
+  ]
+}

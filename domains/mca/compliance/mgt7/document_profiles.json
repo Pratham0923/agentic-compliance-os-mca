@@ -1,0 +1,157 @@
+{
+  "phase": 2,
+  "preliminary": true,
+  "prescribed_version_source": "SRC-2025-358",
+  "effective_from": "2025-07-14",
+  "live_kit_verified": false,
+  "profiles": [
+    {
+      "profile_id": "ANNUAL_RETURN_DRAFT",
+      "evidence_category": "CORE_PRODUCT_EVIDENCE",
+      "legal_attachment_requirement": "NOT_ASSERTED",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "notes": "Core product input; not a statutory attachment requirement.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "REGISTERED_OFFICE_PHOTOGRAPH",
+      "evidence_category": "LEGALLY_MANDATORY_ATTACHMENT",
+      "legal_attachment_requirement": "MANDATORY",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [],
+      "notes": "Starred attachment in both verified prescribed forms effective 2025-07-14; historical versions must be evaluated separately.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "HOLDER_SCHEDULE",
+      "evidence_category": "CONDITIONAL_ATTACHMENT",
+      "legal_attachment_requirement": "UNRESOLVED",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-04"
+      ],
+      "notes": "Holder Excel slot verified; live templates and conditional triggers unresolved.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "TRANSFER_DETAILS",
+      "evidence_category": "CONDITIONAL_ATTACHMENT",
+      "legal_attachment_requirement": "UNRESOLVED",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-04"
+      ],
+      "notes": "Conditional transfer slot; OPC exclusion recorded in Phase 1. Nil-case mechanics unresolved.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "NO_AGM_REASONS",
+      "evidence_category": "SUPPORTING_EVIDENCE",
+      "legal_attachment_requirement": "NOT_ASSERTED",
+      "source_ids": [
+        "SRC-ACT",
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [],
+      "notes": "Reasons may be supplied in the form; no universal separate PDF mandate.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "CERTIFICATION",
+      "evidence_category": "SUPPORTING_EVIDENCE",
+      "legal_attachment_requirement": "UNRESOLVED",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-03",
+        "LR-04"
+      ],
+      "notes": "Do not require standalone MGT-8 universally or infer MGT-7A exemption.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "MEMBER_REGISTER",
+      "evidence_category": "INTERNAL_CROSS_VALIDATION_EVIDENCE",
+      "legal_attachment_requirement": "NOT_ASSERTED",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "notes": "Proposed product evidence only; no legally mandatory upload asserted.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "CAPITAL_RECORDS",
+      "evidence_category": "INTERNAL_CROSS_VALIDATION_EVIDENCE",
+      "legal_attachment_requirement": "NOT_ASSERTED",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "notes": "Proposed product evidence only; no legally mandatory upload asserted.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "DIRECTORS_KMP_REGISTER",
+      "evidence_category": "INTERNAL_CROSS_VALIDATION_EVIDENCE",
+      "legal_attachment_requirement": "NOT_ASSERTED",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "notes": "Proposed product evidence only; no legally mandatory upload asserted.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "MEETING_RECORDS",
+      "evidence_category": "INTERNAL_CROSS_VALIDATION_EVIDENCE",
+      "legal_attachment_requirement": "NOT_ASSERTED",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "notes": "Proposed product evidence only; no legally mandatory upload asserted.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "AGM_NOTICE_MINUTES",
+      "evidence_category": "INTERNAL_CROSS_VALIDATION_EVIDENCE",
+      "legal_attachment_requirement": "NOT_ASSERTED",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "notes": "Proposed product evidence only; no legally mandatory upload asserted.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "FINANCIAL_STATEMENTS",
+      "evidence_category": "INTERNAL_CROSS_VALIDATION_EVIDENCE",
+      "legal_attachment_requirement": "NOT_ASSERTED",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "notes": "Proposed product evidence only; no legally mandatory upload asserted.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "EXTENSION_ORDER",
+      "evidence_category": "INTERNAL_CROSS_VALIDATION_EVIDENCE",
+      "legal_attachment_requirement": "NOT_ASSERTED",
+      "source_ids": [
+        "SRC-2025-358"
+      ],
+      "review_gate_ids": [
+        "LR-09"
+      ],
+      "notes": "Supports claimed extension; no universal attachment mandate.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "profile_id": "PREVIOUS_ANNUAL_RETURN",
+      "evidence_category": "SUPPORTING_EVIDENCE",
+      "legal_attachment_requirement": "NOT_ASSERTED",
+      "source_ids": [],
+      "review_gate_ids": [],
+      "notes": "Optional historical comparison evidence.",
+      "implementation_status": "NOT_IMPLEMENTED"
+    }
+  ]
+}

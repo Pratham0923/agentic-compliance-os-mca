@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "4a0fb6ae-b2e9-4da7-b878-d6e6276223b0",
+      "uuid" : "4a0fb6ae-b2e9-4da7-b878-d6e6276223b0",
+      "name" : "g.s.r._44(e)-companies(incorporation)_amendment_rules_2021.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "g.s.r._44(e)-companies(incorporation)_amendment_rules_2021.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 1715673,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "63a63826065008421920ab24534eb99e"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/4a0fb6ae-b2e9-4da7-b878-d6e6276223b0/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/4a0fb6ae-b2e9-4da7-b878-d6e6276223b0/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/4a0fb6ae-b2e9-4da7-b878-d6e6276223b0/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/4a0fb6ae-b2e9-4da7-b878-d6e6276223b0/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/4a0fb6ae-b2e9-4da7-b878-d6e6276223b0/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/4a0fb6ae-b2e9-4da7-b878-d6e6276223b0"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/dff3a505-710b-4f84-8e56-945b032e8bfc/bitstreams"
+    }
+  }
+}
