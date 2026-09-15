@@ -1,13 +1,13 @@
 from datetime import date
 
 from core.models import DocumentRecord, ExtractedField
-from compliances.mgt7.schema import (
+from domains.mca.compliance.mgt7.schema import (
     AnnualReturnForm, Completeness, DataState, Personnel, Schedule, Signatory, Truth,
 )
-from compliances.mgt7.signing import validate_certification
-from services.mgt7_pipeline import run_mgt7_pipeline
-from compliances.mgt7.mandatory import evaluate_mgt_mandatory_completeness
-from compliances.mgt7.validators import finding
+from domains.mca.compliance.mgt7.signing import validate_certification
+from domains.mca.workflows.mgt7_pipeline import run_mgt7_pipeline
+from domains.mca.compliance.mgt7.mandatory import evaluate_mgt_mandatory_completeness
+from domains.mca.compliance.mgt7.validators import finding
 from mgt7_fixtures import ordinary_mgt7, small_company_mgt7a
 
 

@@ -3,11 +3,11 @@ import hashlib
 import json
 from pathlib import Path
 
-from compliances.agm.schema import DocumentType, LegalGateID
+from domains.mca.compliance.agm.schema import DocumentType, LegalGateID
 
 ROOT = Path(__file__).resolve().parents[1]
-LEGAL = ROOT / 'docs/legal/agm'
-MODULE = ROOT / 'compliances/agm'
+LEGAL = ROOT / 'domains/mca/legal/agm'
+MODULE = ROOT / 'domains/mca/compliance/agm'
 
 
 def read(path):

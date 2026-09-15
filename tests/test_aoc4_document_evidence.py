@@ -1,23 +1,23 @@
 import pytest
 
-from agents.evidence_extraction_agent import (
+from domains.mca.evidence.evidence_extraction_agent import (
     extract_board_report_evidence,
 )
 from core.models import DocumentRecord, ExtractedField
-from compliances.aoc4.cross_validators import (
+from domains.mca.compliance.aoc4.cross_validators import (
     validate_auditor_frn,
     validate_auditor_membership_number,
     validate_auditor_name,
     validate_board_response_to_auditor_qualification,
 )
-from compliances.aoc4.evidence_extraction import (
+from domains.mca.compliance.aoc4.evidence_extraction import (
     extract_aoc1_evidence,
     extract_board_response,
 )
-from compliances.aoc4.group_validators import (
+from domains.mca.compliance.aoc4.group_validators import (
     validate_aoc1_entities,
 )
-from compliances.aoc4.schema import (
+from domains.mca.compliance.aoc4.schema import (
     AGMDetails,
     AOC4Context,
     AuditorDetails,

@@ -5,7 +5,7 @@ from pathlib import Path
 from pypdf import PdfWriter
 from pypdf.generic import DecodedStreamObject, DictionaryObject, NameObject
 
-from compliances.agm.schema import (
+from domains.mca.compliance.agm.schema import (
     AGMContext, CompanyClass, DataState, EvidenceRef, Fact, MeetingKind, MeetingMode,
     MeetingState, Truth,
 )

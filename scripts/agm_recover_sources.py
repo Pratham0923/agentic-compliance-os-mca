@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.request import urlopen
 from urllib.parse import quote
 
-ROOT = Path(__file__).resolve().parents[1] / 'docs/legal/agm/sources'
+ROOT = Path(__file__).resolve().parents[1] / 'domains/mca/legal/agm/sources'
 LOG = ROOT / 'recovery_log.json'
 records = json.loads(LOG.read_text()) if LOG.exists() else []
 

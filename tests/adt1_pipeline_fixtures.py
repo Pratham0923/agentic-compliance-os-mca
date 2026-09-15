@@ -5,10 +5,10 @@ from pypdf import PdfWriter
 from pypdf.generic import DictionaryObject, NameObject, DecodedStreamObject
 from core.models import DocumentRecord
 from tests.adt1_fixtures import ordinary_agm_appointment, complete
-from compliances.adt1.schema import Truth, DataState, Fact
-from compliances.adt1.applicability import OrdinaryBranchClearance
-from compliances.adt1.deadlines import TimeComputationClearance
-from compliances.adt1.assessment import CaseReview, GateReview, fingerprint
+from domains.mca.compliance.adt1.schema import Truth, DataState, Fact
+from domains.mca.compliance.adt1.applicability import OrdinaryBranchClearance
+from domains.mca.compliance.adt1.deadlines import TimeComputationClearance
+from domains.mca.compliance.adt1.assessment import CaseReview, GateReview, fingerprint
 
 COMPANY='Company name: Synthetic Example Private Limited\nCIN: U62000KA2020PTC000001\n'
 AUDITOR=('Auditor type: firm\nFirm name: Synthetic Audit LLP\nFRN: 000001N\n'

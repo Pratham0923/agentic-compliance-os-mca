@@ -3,11 +3,11 @@ from decimal import Decimal
 
 import pytest
 
-from compliances.mgt7.applicability import (
+from domains.mca.compliance.mgt7.applicability import (
     THRESHOLD_REGIMES, compare_requested_form, determine_applicability,
 )
-from compliances.mgt7.deadlines import assess_deadline
-from compliances.mgt7.schema import (
+from domains.mca.compliance.mgt7.deadlines import assess_deadline
+from domains.mca.compliance.mgt7.schema import (
     AGMState, AnnualReturnForm, CompanyClass, DataState, Fact, FormComparison,
     LegalGateID, Money, Scope, Truth,
 )

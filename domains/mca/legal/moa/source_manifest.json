@@ -1,0 +1,1997 @@
+{
+  "compliance": "MOA",
+  "phase": 1,
+  "legal_clearance": "PARTIAL",
+  "source_manifest": "domains/mca/legal/moa/source_manifest.json",
+  "sources": [
+    {
+      "source_id": "MOA-S01",
+      "title": "Companies Act, 2013: retained India Code consolidated text",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "resolved_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "notification_date": "2013-08-29",
+      "publication_date": "2013-08-29",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:35:37.371860+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/act.pdf",
+      "sha256": "d6e286d2a3feec89a7d432a5a572e91af9f0135411b03e57f72b7a8ef72139af",
+      "bytes": 3281971,
+      "locators": {
+        "sections 3-4": [
+          27,
+          28,
+          29
+        ],
+        "sections 7-8": [
+          30,
+          31,
+          32
+        ],
+        "sections 10,12-16": [
+          33,
+          34,
+          35,
+          36
+        ],
+        "sections 61,64-65": [
+          53,
+          55
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Formation subscriber minima and legal structures; OPC nominee statutory basis.",
+        "Section 4 clause content and applicable Schedule I models; section 8 exception and restrictions.",
+        "Registered memorandum binds company and members; registered-office address obligations are distinct from the State clause.",
+        "Separate section 13 alteration branches, section 15 copies and section 16 directed rectification.",
+        "Section 61 capital exception to section 13(1), articles authority and section 64 notice."
+      ],
+      "supersession_amendment_notes": "Provision-specific commencement and amended text appear in footnotes. Relevant original provisions commenced 2014-04-01; no single commencement date for this consolidated artifact. Exhaustive currentness through 2026-09-09 is NOT certified.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S02",
+      "title": "Schedule I, memorandum Tables A-E, within retained Companies Act",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "resolved_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "notification_date": "2013-08-29",
+      "publication_date": "2013-08-29",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2014-04-01",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:35:37.371860+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/act.pdf",
+      "sha256": "d6e286d2a3feec89a7d432a5a572e91af9f0135411b03e57f72b7a8ef72139af",
+      "bytes": 3281971,
+      "locators": {
+        "Table A": [
+          253,
+          254
+        ],
+        "Table B": [
+          254,
+          255
+        ],
+        "Table C": [
+          255,
+          256
+        ],
+        "Table D": [
+          256,
+          257
+        ],
+        "Table E": [
+          257,
+          258
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "A: limited by shares; B: guarantee without share capital; C: guarantee with share capital; D: unlimited without share capital; E: unlimited with share capital.",
+        "Capital and share commitments are conditional on share capital; guarantee undertaking belongs to B/C; unlimited liability to D/E.",
+        "Models contain conditional OPC subscriber/nominee language; OPC does not universally select Table A."
+      ],
+      "supersession_amendment_notes": "Same retained artifact as MOA-S01. Tables F-J are outside this module. Historical forms and special regimes require review.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S03",
+      "title": "Companies (Incorporation) Rules, 2014, G.S.R. 250(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/ad920ab0-8703-4fef-b198-9c741893425a/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/ad920ab0-8703-4fef-b198-9c741893425a/content",
+      "notification_date": "2014-03-31",
+      "publication_date": "2014-04-01",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2014-04-01",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:44:07.203227+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_329d3510-d2d9-47a2-99c7-ec5e8d1eba61.pdf",
+      "sha256": "b0760e29600014625a061838b95956750d2b8beb5b3d600440e2d765ccf08534",
+      "bytes": 6347068,
+      "locators": {
+        "commencement and original rule 3": [
+          107
+        ],
+        "rule 13": [
+          112,
+          113
+        ],
+        "rule 19(2)": [
+          114
+        ],
+        "original rules 29-32": [
+          118,
+          119
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Rule 13 subscriber particulars, signatures/thumb impressions, witness attestation, authorised entity representatives and foreign execution branches.",
+        "Rule 19(2) prescribes INC-13 for section 8 memorandum.",
+        "Rule 31 order registration and rule 32 public-prospectus unutilised-money object-alteration disclosures/publication."
+      ],
+      "supersession_amendment_notes": "Historical principal instrument, NOT a current consolidated rulebook. Rule 3 amended in 2021, rule 13 in 2016, rule 19/forms in 2019/2023, rule 30 replaced in 2017 and amended subsequently. Old INC-3/14/15 mechanics must not be reused.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S04",
+      "title": "Incorporation Third Amendment Rules, 2016, G.S.R. 743(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/6c4180f3-040e-4d24-b0cb-5ac9f483847c/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/6c4180f3-040e-4d24-b0cb-5ac9f483847c/content",
+      "notification_date": "2016-07-27",
+      "publication_date": "2016-07-27",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2016-07-27",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:42:52.621353+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_1a03d507-e120-4912-879d-da686f17906f.pdf",
+      "sha256": "e8a2198cf7ff3e15beb454e2d8ca6a81b871bd074441e2c7b11b038ec893fc9b",
+      "bytes": 224814,
+      "locators": {
+        "rule 13 and rule 16": [
+          10
+        ],
+        "rule 29 and rule 37": [
+          11
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Subscriber/witness particulars may be typed or printed; subscription still requires signature/thumb impression.",
+        "Rule 29 addresses overdue filings/deposit or debenture repayment defaults and their cure for name changes.",
+        "Rule 37 creates an unlimited-to-limited conversion procedure, outside ordinary structural scope."
+      ],
+      "supersession_amendment_notes": "Read with later rules/forms. No complete current conversion or name-approval procedure is claimed.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S05",
+      "title": "Incorporation Fifth Amendment Rules, 2016, G.S.R. 1184(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7b2462db-ae1e-4a6f-bd76-9236260e7d8b/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/7b2462db-ae1e-4a6f-bd76-9236260e7d8b/content",
+      "notification_date": "2016-12-29",
+      "publication_date": "2016-12-29",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2017-01-01",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:43:24.544790+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_a399b306-6a07-4d50-b548-7413142ae7c4.pdf",
+      "sha256": "31d8cc8639200d0adaa6523ee047229939610c304fc33a71c79405fa6a14355c",
+      "bytes": 1519613,
+      "locators": {
+        "rule 38": [
+          15,
+          16
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Rule 38 SPICe/e-MOA INC-33 legal origin and subscriber/witness digital-signature mechanism."
+      ],
+      "supersession_amendment_notes": "Historical SPICe baseline. Later SPICe+ amendments and 2023 substituted forms govern their respective periods; not proof of the current portal route.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S06",
+      "title": "Incorporation Second Amendment Rules, 2017, G.S.R. 955(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/b707f4cd-9c6d-44b7-81c1-01a49284f215/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/b707f4cd-9c6d-44b7-81c1-01a49284f215/content",
+      "notification_date": "2017-07-27",
+      "publication_date": "2017-07-27",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2017-07-27",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:44:07.881830+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_8ea867d2-a3d4-444d-b125-773a93f3e53e.pdf",
+      "sha256": "07b2f55c18636a483eec0e15820212c19c154087e5ebcd7be9f87b13196b7ad8",
+      "bytes": 1481185,
+      "locators": {
+        "replacement rules 28 and 30": [
+          9,
+          10,
+          11
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Different-Registrar same-State and interstate procedures are distinct.",
+        "Rule 30 interstate application includes proposed memorandum, resolution/minutes, authority and creditor/notice evidence."
+      ],
+      "supersession_amendment_notes": "Replaces principal rule 30; read with MOA-S16, MOA-S10 and MOA-S12, not the 2014 text alone. Delegations and case-specific process remain gated.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S07",
+      "title": "Incorporation Sixth Amendment Rules, 2019, G.S.R. 411(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/51fbe99c-bdd1-4417-94a3-66bdb8305ac2/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/51fbe99c-bdd1-4417-94a3-66bdb8305ac2/content",
+      "notification_date": "2019-06-07",
+      "publication_date": "2019-06-07",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2019-08-15",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:43:57.214608+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_9e67af68-8c2c-4dbc-adba-547f814d6fd2.pdf",
+      "sha256": "429939616670b37680d41ed3dd887cdaa2cc526c6badbbd08850f8899a15976d",
+      "bytes": 661920,
+      "locators": {
+        "section 8 incorporation licensing route": [
+          6,
+          7
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Rule 19 new section 8 incorporation licence application moves to INC-32 rather than old INC-12."
+      ],
+      "supersession_amendment_notes": "Not the unrelated G.S.R. 411(E) of 2024. Read with 2023 INC-13 and declarations; historical route alone is insufficient.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S08",
+      "title": "Incorporation Second Amendment Rules, 2021, G.S.R. 91(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/f5b361e2-04a2-4ff6-9e12-3276b79efa89/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/f5b361e2-04a2-4ff6-9e12-3276b79efa89/content",
+      "notification_date": "2021-02-01",
+      "publication_date": "2021-02-01",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2021-02-02",
+      "effective_from": "2021-04-01",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:43:03.038698+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_e0f63456-3998-40df-b122-2dfd6ac38793.pdf",
+      "sha256": "4d5e61439b56645c416c3f821f9e3d94f40b52bc97d86cfdc9640e331fa91bc1",
+      "bytes": 2146832,
+      "locators": {
+        "OPC rule 3 and conversion": [
+          9,
+          10
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Indian citizen OPC eligibility is no longer resident-only; residence definition uses 120 days.",
+        "Earlier two-year OPC conversion restriction is removed."
+      ],
+      "supersession_amendment_notes": "Read with 2023 nominee consent changes; remaining eligibility, foreign execution and portal details require case review.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S09",
+      "title": "Incorporation Fifth Amendment Rules, 2021, G.S.R. 503(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/d96dce19-36e1-4807-8b2c-2ccf734ca6a1/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/d96dce19-36e1-4807-8b2c-2ccf734ca6a1/content",
+      "notification_date": "2021-07-22",
+      "publication_date": "2021-07-22",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2021-07-22",
+      "effective_from": "2021-09-01",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:41:02.580750+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_da8949c7-b88f-41c3-87a0-51505c50e172.pdf",
+      "sha256": "e83c42f197cf1b70ea5a37f48991809f327c13187610c3d21fe3ff4e8117b80f",
+      "bytes": 1593581,
+      "locators": {
+        "rule 33A": [
+          3,
+          4
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Rule 33A implements new-name allotment on section 16 default and a fresh INC-11C certificate."
+      ],
+      "supersession_amendment_notes": "Directed rectification is distinct from voluntary name alteration; do not require a special resolution universally.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S10",
+      "title": "Incorporation Amendment Rules, 2023, G.S.R. 42(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/f4b1e141-9518-40e4-a395-eb8b7e003677/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/f4b1e141-9518-40e4-a395-eb8b7e003677/content",
+      "notification_date": "2023-01-19",
+      "publication_date": "2023-01-21",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2023-01-25",
+      "effective_from": "2023-01-23",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:44:34.095805+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_eb33c4ec-0eaf-493d-9a7d-f3a13e17397c.pdf",
+      "sha256": "e8ebe18e8cb591a03d5ea041fef2cc72c4a4e9092abfc689574c7d40e277a91a",
+      "bytes": 5855316,
+      "locators": {
+        "amendment provisions": [
+          162,
+          163,
+          164
+        ],
+        "INC-13": [
+          194,
+          195,
+          196
+        ],
+        "INC-33": [
+          266,
+          267
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "OPC nominee consent declaration is linked to INC-32 SPICe+; INC-3, INC-14 and INC-15 are omitted.",
+        "Prescribed INC-33 e-MOA offers Tables A-E, clause alternatives, subscriber/witness authentication and amendment declaration.",
+        "Substituted INC-13 is an electronic section 8 memorandum with Tables A/B/C selection and special wording.",
+        "INC-13 contains Registrar-approval and section 269 fund wording that requires reconciliation with sections 8(4) and 8(9); no legal clearance inferred from form existence."
+      ],
+      "supersession_amendment_notes": "Catalog title incorrectly says 2013; retained Gazette heading and commencement establish 2023. Latest obtained prescribed MOA forms, not a certification that no later form exists. See MOA-LR-03 and MOA-LR-08.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S11",
+      "title": "Incorporation Second Amendment Rules, 2023, G.S.R. 584(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://egazette.gov.in/WriteReadData/2023/247850.pdf",
+      "resolved_url": "https://egazette.gov.in/WriteReadData/2023/247850.pdf",
+      "notification_date": "2023-08-02",
+      "publication_date": "2023-08-02",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2023-08-04",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:41:55.963765+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/amendment_2023_584.pdf",
+      "sha256": "056010b4ef31e56c23222a86235a6ac9082098c8aa733dc9e39d849d72f86aa5",
+      "bytes": 1005978,
+      "locators": {
+        "RD-1 substitution": [
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "RD-1 application form was substituted; this is procedural support, not a replacement MOA model."
+      ],
+      "supersession_amendment_notes": "Commencement on publication: Gazette issue date August 2 and electronic identifier August 4 differ; exact boundary requires review. RD-1 subsequently substituted by MOA-S14 from 2025-09-15.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S12",
+      "title": "Incorporation Third Amendment Rules, 2023, G.S.R. 790(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://egazette.gov.in/WriteReadData/2023/249628.pdf",
+      "resolved_url": "https://egazette.gov.in/WriteReadData/2023/249628.pdf",
+      "notification_date": "2023-10-20",
+      "publication_date": "2023-10-20",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2023-10-23",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:41:55.963198+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/amendment_2023_790.pdf",
+      "sha256": "0773f9c3016ec30dc9adf63013505a9b8322d70b51eb3635ebbda24b78903a37",
+      "bytes": 699917,
+      "locators": {
+        "rule 30(9)": [
+          2
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Rule 30(9) cost wording omitted and conditional CIRP/new-management exception added."
+      ],
+      "supersession_amendment_notes": "Commencement on the day following publication; issue date October 20 differs from electronic identifier October 23, so exact boundary remains unverified. Does not remove general interstate approval or clear insolvency cases.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S13",
+      "title": "Incorporation Amendment Rules, 2025, G.S.R. 426(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://egazette.gov.in/WriteReadData/2025/264245.pdf",
+      "resolved_url": "https://egazette.gov.in/WriteReadData/2025/264245.pdf",
+      "notification_date": "2025-06-27",
+      "publication_date": "2025-06-27",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2025-07-01",
+      "effective_from": "2025-07-14",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:35:37.373320+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/amendment_2025_426.pdf",
+      "sha256": "9a82b2fefe0cf45807b5b0ce845da02f9b9936b9b2ad46481d87a8629d541937",
+      "bytes": 2458778,
+      "locators": {
+        "commencement and INC-22A": [
+          8
+        ],
+        "amendment-chain footnote": [
+          12
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "This amendment substitutes INC-22A (ACTIVE), not INC-33.",
+        "Footnote identifies an intervening G.S.R. 411(E), 2024-07-16, whose full text is not retained."
+      ],
+      "supersession_amendment_notes": "Scope observation only; no current-law clearance from a latest unrelated form amendment.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S14",
+      "title": "Incorporation Second Amendment Rules, 2025, G.S.R. 579(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://egazette.gov.in/WriteReadData/2025/265788.pdf",
+      "resolved_url": "https://egazette.gov.in/WriteReadData/2025/265788.pdf",
+      "notification_date": "2025-08-26",
+      "publication_date": "2025-08-26",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2025-08-29",
+      "effective_from": "2025-09-15",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:35:37.381565+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/amendment_2025_579.pdf",
+      "sha256": "2d823a366a781fe76bfbabc2e8193b26745664c2a79da5432b64167477890781",
+      "bytes": 3602825,
+      "locators": {
+        "commencement and RD-1": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Substitutes RD-1, the Regional Director application form."
+      ],
+      "supersession_amendment_notes": "Notification/Gazette issue dated August 26; electronic Gazette identifier dated August 29. Does not by itself amend statutory MOA clause content.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S15",
+      "title": "Incorporation Second Amendment Rules, 2022, G.S.R. 363(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/bb59bb5e-6418-4917-ac87-0a2d91878138/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/bb59bb5e-6418-4917-ac87-0a2d91878138/content",
+      "notification_date": "2022-05-20",
+      "publication_date": "2022-05-20",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2022-05-20",
+      "effective_from": "2022-06-01",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:44:24.695379+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_1c59c012-f775-4083-9859-b23458cbe1a9.pdf",
+      "sha256": "9a775e003642a92b4172c8dd2308482442317ad7de5e52b2332443e2d89be111",
+      "bytes": 1419287,
+      "locators": {
+        "INC-9 foreign investment declaration": [
+          6,
+          7,
+          8
+        ],
+        "INC-32 director security clearance declaration": [
+          9
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Foreign investment approval and land-border national director clearance declarations appear in incorporation forms."
+      ],
+      "supersession_amendment_notes": "These form declarations are not universal MOA clauses. Forms later substituted in 2023; full foreign investment/security law remains outside verified scope.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S16",
+      "title": "Incorporation Second Amendment Rules, 2019, G.S.R. 180(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8f7c3372-fac4-47fb-ab41-e62294db5da8/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/8f7c3372-fac4-47fb-ab41-e62294db5da8/content",
+      "notification_date": "2019-03-06",
+      "publication_date": "2019-03-06",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:41:58.722211+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_fe1e12bc-4208-446e-9eca-9b896a4db3bc.pdf",
+      "sha256": "1199300c6924bc3a411baec10169942d749f61fd37145f395f3ac9b754bdb505",
+      "bytes": 340675,
+      "locators": {
+        "rule 30 and rule 38": [
+          3
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Rule 30 newspaper circulation terminology amended; rule 38 fee provision separately amended."
+      ],
+      "supersession_amendment_notes": "Rule 30 amendment takes effect on publication; specified rule 38 fee change takes effect 2019-03-18. No single effective date applies to all propositions.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S17",
+      "title": "Incorporation Third Amendment Rules, 2018, G.S.R. 708(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/e9555920-53a9-4793-b695-1835d77d8145/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/e9555920-53a9-4793-b695-1835d77d8145/content",
+      "notification_date": "2018-07-27",
+      "publication_date": "2018-07-27",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2018-07-27",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:42:31.165653+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_23e039e8-c69d-4c50-ad55-295216e1d70c.pdf",
+      "sha256": "6dce016c8c8c5daddc9ca21f15a3e56b347f61114d5dadb9d209ab577ac3475e",
+      "bytes": 1816356,
+      "locators": {
+        "rule 15": [
+          2
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Subscriber/first-director affidavit language in rule 15 changes to declaration."
+      ],
+      "supersession_amendment_notes": "Do not impose a separate historical affidavit universally; current declarations/forms must be read with 2023 changes.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S18",
+      "title": "Incorporation Third Amendment Rules, 2020, G.S.R. 795(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0859f6cd-4c31-4b2e-a9ea-41e14482d315/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/0859f6cd-4c31-4b2e-a9ea-41e14482d315/content",
+      "notification_date": "2020-12-24",
+      "publication_date": "2020-12-24",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2020-12-24",
+      "effective_from": "2021-01-26",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:41:19.764079+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_76985c80-40c6-4c4c-917a-6ed975d9d782.pdf",
+      "sha256": "3e28818ace64ec72146816ffb6f24a7ec239fb19277f7536e3996e811aecb257",
+      "bytes": 1282012,
+      "locators": {
+        "rule 9A": [
+          3
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Introduces extensions of name reservation in specified circumstances."
+      ],
+      "supersession_amendment_notes": "Do not infer validity solely from original reservation date. No live name availability or complete current name-approval logic in Phase 2.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    },
+    {
+      "source_id": "MOA-S19",
+      "title": "Incorporation Fifth Amendment Rules, 2019, G.S.R. 357(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/14234cd4-3c12-4129-b4c4-08a8fa6f9c8e/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/14234cd4-3c12-4129-b4c4-08a8fa6f9c8e/content",
+      "notification_date": "2019-05-10",
+      "publication_date": "2019-05-11",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2019-05-11",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T14:40:09.643386+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_559f3601-2391-4f16-8499-a059b9087e26.pdf",
+      "sha256": "4ed50e3f88eae4edbb2e63f45c0d7e32d247d90fbc17081799a47be7a3479e27",
+      "bytes": 1519021,
+      "locators": {
+        "rules 8,8A,8B": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Rule 8 name resemblance comparison, rule 8A undesirable names and rule 8B prior Central Government approval words.",
+        "Rule 8A(1)(u) section 8 names include Foundation, Forum, Association and similar descriptors."
+      ],
+      "supersession_amendment_notes": "Not a current consolidated name-rule clearance: later 2019 trademark amendment and missing full 2024 amendment must be reconciled before name validation.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness."
+    }
+  ],
+  "legal_review_gates": [
+    {
+      "gate_id": "MOA-LR-01",
+      "title": "Current-law and effective-date coverage",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S13",
+        "MOA-S14"
+      ],
+      "unresolved_issue": "No exhaustive 2026 consolidation; missing full 2020 SPICe+ and 2024 amendment texts, and later enactment status after the 2026 draft must be checked for the case date.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-02",
+      "title": "Historical memorandum regime",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ],
+      "unresolved_issue": "1956/earlier memoranda, transitional object structures and special enactments are not assessed against 2013 models automatically.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-03",
+      "title": "Section 8 special memorandum and approvals",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S03",
+        "MOA-S07",
+        "MOA-S10"
+      ],
+      "unresolved_issue": "INC-13 approval authority and dissolution-fund text differ from the Act; verify delegations, licence conditions, approved wording and applicable form before conclusions.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-04",
+      "title": "OPC eligibility and nominee mechanics",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02",
+        "MOA-S08",
+        "MOA-S10"
+      ],
+      "unresolved_issue": "Resolve eligibility, model, nominee consent and current electronic route; do not reuse obsolete resident-only or INC-3 assumptions.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-05",
+      "title": "Multiple classes and complex capital",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02",
+        "MOA-S10"
+      ],
+      "unresolved_issue": "Class rights, preference structures, conversions, denominational changes and special capital law are not cleared by arithmetic alone.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-06",
+      "title": "Alteration effectiveness and registration",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S10"
+      ],
+      "unresolved_issue": "Branch-specific approval, registration and fresh-certificate evidence are required; filing acknowledgement or director declaration alone is insufficient. Section 61 exception must be preserved.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-07",
+      "title": "Interstate and Registrar jurisdiction changes",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S06",
+        "MOA-S12",
+        "MOA-S16"
+      ],
+      "unresolved_issue": "Verify current delegation, creditor process, orders, both Registrar records and any insolvency exception; distinguish same-State jurisdiction transfer.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-08",
+      "title": "Current e-MOA/physical route and portal version",
+      "source_ids": [
+        "MOA-S05",
+        "MOA-S10"
+      ],
+      "unresolved_issue": "Latest retained prescribed forms are from 2023. Current complete MCA kits/FAQ PDFs were unavailable; attachment exceptions and live portal validation are not certified.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-09",
+      "title": "Special classes, exemptions and nonordinary incorporation",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S03",
+        "MOA-S15"
+      ],
+      "unresolved_issue": "Special Acts, exemptions, Nidhi, producer, Part I registration, foreign investment/security restrictions and conversions need additional official authority.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-10",
+      "title": "Name authority, approval and rectification",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S04",
+        "MOA-S09",
+        "MOA-S18",
+        "MOA-S19"
+      ],
+      "unresolved_issue": "No MCA live availability/trademark matching; current restricted-name rules, approval validity, defaults/cure, rectification orders and delegation require evidence and current-law review.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-11",
+      "title": "Public prospectus proceeds and object alteration",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S03"
+      ],
+      "unresolved_issue": "Resolve prospectus/unutilised-money facts, rule 32 process and current SEBI exit requirements. Unknown proceeds facts are not an exemption.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-12",
+      "title": "Subscriber authentication and foreign execution",
+      "source_ids": [
+        "MOA-S03",
+        "MOA-S04",
+        "MOA-S10",
+        "MOA-S15",
+        "MOA-S17"
+      ],
+      "unresolved_issue": "Witness/subscriber identity, entity authority, foreign notarisation/apostille/consular route and digital authentication require verified evidence; no cryptographic execution/verification here.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "gate_id": "MOA-LR-13",
+      "title": "Liability change or conversion",
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S04"
+      ],
+      "unresolved_issue": "Section 18/65 and conversion rules require a distinct legal package; a changed liability clause is not sufficient proof of valid conversion.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material_unresolved": "REVIEW",
+      "relevance_default": "UNKNOWN",
+      "routing_implementation_status": "NOT_IMPLEMENTED"
+    }
+  ],
+  "model_mappings": [
+    {
+      "legal_structure": "LIMITED_BY_SHARES",
+      "schedule_model": "TABLE_A",
+      "capital_clause": true,
+      "liability": "LIMITED_BY_SHARES",
+      "subscription_share_commitment": true,
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ]
+    },
+    {
+      "legal_structure": "GUARANTEE_WITHOUT_SHARE_CAPITAL",
+      "schedule_model": "TABLE_B",
+      "capital_clause": false,
+      "liability": "LIMITED_BY_GUARANTEE",
+      "subscription_share_commitment": false,
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ]
+    },
+    {
+      "legal_structure": "GUARANTEE_WITH_SHARE_CAPITAL",
+      "schedule_model": "TABLE_C",
+      "capital_clause": true,
+      "liability": "LIMITED_BY_GUARANTEE",
+      "subscription_share_commitment": true,
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ]
+    },
+    {
+      "legal_structure": "UNLIMITED_WITHOUT_SHARE_CAPITAL",
+      "schedule_model": "TABLE_D",
+      "capital_clause": false,
+      "liability": "UNLIMITED",
+      "subscription_share_commitment": false,
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ]
+    },
+    {
+      "legal_structure": "UNLIMITED_WITH_SHARE_CAPITAL",
+      "schedule_model": "TABLE_E",
+      "capital_clause": true,
+      "liability": "UNLIMITED",
+      "subscription_share_commitment": true,
+      "source_ids": [
+        "MOA-S01",
+        "MOA-S02"
+      ]
+    }
+  ],
+  "model_overlays": {
+    "OPC": "Underlying legal structure selects table; OPC nominee/subscriber provisions and eligibility remain gated.",
+    "SECTION8": "INC-13 is a document form, not Table F: retained form selects Table A/B/C; legal/form wording remains gated."
+  },
+  "verification_date": "2026-09-09",
+  "scope": "Official-source baseline and explicit legal gaps; not exhaustive current-law certification.",
+  "captured_artifacts": [
+    {
+      "local_file": "sources/025f0a8c-2cfb-40e3-9e62-cb5a0bd59520_bundles.json",
+      "sha256": "f322a7f1ac77e1266df9076de5b71e1e1927a647498e430eef6ce1f50cc21916",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/025f0a8c-2cfb-40e3-9e62-cb5a0bd59520/bundles",
+      "retrieved_at": "2026-09-09T01:44:49.955085+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/025f0a8c-2cfb-40e3-9e62-cb5a0bd59520_streams.json",
+      "sha256": "52c4317eaed0f1dc45bf9e5a29021b93f5e7bbdd35d08bd727ff1b24a45b04f7",
+      "bytes": 1910,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/530c5ea8-29de-4b93-846d-98a861856d66/bitstreams",
+      "retrieved_at": "2026-09-09T01:44:50.058967+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/15dfa650-85e3-458f-a8fa-f86a0255eca4_bundles.json",
+      "sha256": "86598f368409b3c9eee745d12675a2332f94da8b301cdfb7bebc81448fea14e5",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/15dfa650-85e3-458f-a8fa-f86a0255eca4/bundles",
+      "retrieved_at": "2026-09-09T01:44:12.654540+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/15dfa650-85e3-458f-a8fa-f86a0255eca4_streams.json",
+      "sha256": "f300e336cc4cd4b9ba6a3204ae452952f545a3070475a4422d8afeddd819a32c",
+      "bytes": 2008,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/8502f9c5-9d15-4a99-bd03-fa0ed6a817ed/bitstreams",
+      "retrieved_at": "2026-09-09T01:44:12.797598+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/1a03d507-e120-4912-879d-da686f17906f_bundles.json",
+      "sha256": "b7d528995d3a27a98226160c0843b6d53aa0993dd9a5d4b6013bf168fdcad9ec",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/1a03d507-e120-4912-879d-da686f17906f/bundles",
+      "retrieved_at": "2026-09-09T01:42:52.442994+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/1a03d507-e120-4912-879d-da686f17906f_streams.json",
+      "sha256": "f0e3097fd4fe0ee1ddc594984ae26b3e6bb4a57d647cb3949ca0e52f13a7b1fc",
+      "bytes": 1939,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/6ea2ad2e-df49-4bc4-8225-b8deef1796a5/bitstreams",
+      "retrieved_at": "2026-09-09T01:42:52.521527+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/1c59c012-f775-4083-9859-b23458cbe1a9_bundles.json",
+      "sha256": "3890ac403d4172370a176adb206faff7bc5968c7d93f3300daf79259a471670f",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/1c59c012-f775-4083-9859-b23458cbe1a9/bundles",
+      "retrieved_at": "2026-09-09T01:44:24.482874+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/1c59c012-f775-4083-9859-b23458cbe1a9_streams.json",
+      "sha256": "279ac2d1c88c850b2c58d51a4cbe97a97c0cf3255557e5024231bbb29e981976",
+      "bytes": 2012,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/c3c93041-be37-4d8c-ae38-455d80f0d43d/bitstreams",
+      "retrieved_at": "2026-09-09T01:44:24.572986+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/23e039e8-c69d-4c50-ad55-295216e1d70c_bundles.json",
+      "sha256": "25c6963831d6da43a104692a58227c5e827b6a22c56617d38d7a14554187ac74",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/23e039e8-c69d-4c50-ad55-295216e1d70c/bundles",
+      "retrieved_at": "2026-09-09T01:42:30.538046+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/23e039e8-c69d-4c50-ad55-295216e1d70c_streams.json",
+      "sha256": "4ff626f20edcfe408fc4eee8eb3c7504965a5bdb73aea9eb3f4924f68849f057",
+      "bytes": 1924,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/3698ae2f-659b-4117-b962-bda366e90d81/bitstreams",
+      "retrieved_at": "2026-09-09T01:42:30.829022+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/2e6a6a78-fb67-411b-8c49-fde104800f32_bundles.json",
+      "sha256": "74c3781166c5c64837ce29fa635d413957713fffef5bdbbca0deb0d4d1576203",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/2e6a6a78-fb67-411b-8c49-fde104800f32/bundles",
+      "retrieved_at": "2026-09-09T01:42:08.974350+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/2e6a6a78-fb67-411b-8c49-fde104800f32_streams.json",
+      "sha256": "9988bb6bca145f5b16ba7611f6c7b58806a7475c8562dc57ae5fc837820fc10e",
+      "bytes": 1887,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/2990878c-f269-4c65-be4c-959f1e0297aa/bitstreams",
+      "retrieved_at": "2026-09-09T01:42:09.064182+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/329d3510-d2d9-47a2-99c7-ec5e8d1eba61_bundles.json",
+      "sha256": "3540c4bba68f98c35dcdbaadd4b5e620c54dc107ec19c4c2b26bbf57b896c2c9",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/329d3510-d2d9-47a2-99c7-ec5e8d1eba61/bundles",
+      "retrieved_at": "2026-09-09T01:44:06.957584+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/329d3510-d2d9-47a2-99c7-ec5e8d1eba61_streams.json",
+      "sha256": "73e6710637748320e437646565fe2f60a45cf614bd57000a664fa30ebb6fdea4",
+      "bytes": 1868,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/3a351cf1-3e46-41a7-829c-837794734ae8/bitstreams",
+      "retrieved_at": "2026-09-09T01:44:07.079477+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/3bb0b6ec-c5f1-4d57-ab30-4ed1132e8679_bundles.json",
+      "sha256": "547f9cad644f1fc5d84f7520f02eaa634541c2bada29dd694f7a198c05aa5532",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/3bb0b6ec-c5f1-4d57-ab30-4ed1132e8679/bundles",
+      "retrieved_at": "2026-09-09T01:43:13.540346+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/3bb0b6ec-c5f1-4d57-ab30-4ed1132e8679_streams.json",
+      "sha256": "f54082ba58c1f6d67df61af480fd548d81f64263f4ebed22726186e51d5134f8",
+      "bytes": 1972,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/7ad6437b-37c7-4818-a63b-ef4679f30522/bitstreams",
+      "retrieved_at": "2026-09-09T01:43:13.633378+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/3f57bc76-6e1b-439d-9bda-7476aadf2ddf_bundles.json",
+      "sha256": "6705d07cd486e3b2ccc6580b98d2625be46efb54c719f4b7103a67df9db50c9f",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/3f57bc76-6e1b-439d-9bda-7476aadf2ddf/bundles",
+      "retrieved_at": "2026-09-09T01:41:08.142699+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/3f57bc76-6e1b-439d-9bda-7476aadf2ddf_streams.json",
+      "sha256": "acb41aaf4865d71956d4185347d40fcb22c82ba3f6073738fc1b467ec2859d37",
+      "bytes": 1968,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/735362a1-4c4b-47a4-9f7c-899b452cb71c/bitstreams",
+      "retrieved_at": "2026-09-09T01:41:08.246852+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/49e8192e-108b-4ea6-8758-343dbb248ed8_bundles.json",
+      "sha256": "8470292193b0220da6fc4b30c213bde9d4d05c4c33c320f4e7ac6e2dd927f286",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/49e8192e-108b-4ea6-8758-343dbb248ed8/bundles",
+      "retrieved_at": "2026-09-09T01:41:36.275402+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/49e8192e-108b-4ea6-8758-343dbb248ed8_streams.json",
+      "sha256": "d35a81bafa618d8d53b39e1a70a998ea194062178f8b461ef24fa2e89020e2d6",
+      "bytes": 1950,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/dff3a505-710b-4f84-8e56-945b032e8bfc/bitstreams",
+      "retrieved_at": "2026-09-09T01:41:36.385727+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/4c765b8f-5c78-4342-aa2f-f18954c73639_bundles.json",
+      "sha256": "e8480648e0e6bda48a25cab49b1a1f9d6647f69a2c9c682200e2a8422fefe814",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/4c765b8f-5c78-4342-aa2f-f18954c73639/bundles",
+      "retrieved_at": "2026-09-09T01:44:28.763382+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/4c765b8f-5c78-4342-aa2f-f18954c73639_streams.json",
+      "sha256": "5c7d0e76b7ddf0ac839097fcf2053cbd259074d52ee0c6c69c825d2cd66234c4",
+      "bytes": 1884,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/88a2d509-e501-40d3-9995-d5c9cd0afa52/bitstreams",
+      "retrieved_at": "2026-09-09T01:44:28.846720+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/559f3601-2391-4f16-8499-a059b9087e26_bundles.json",
+      "sha256": "f23adb11088636017a67f7e8ddc3df58ddb18c6d4b1269eabab249dba901b2bc",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/559f3601-2391-4f16-8499-a059b9087e26/bundles",
+      "retrieved_at": "2026-09-09T14:40:09.369712+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/559f3601-2391-4f16-8499-a059b9087e26_streams.json",
+      "sha256": "36e9f047b9afd82b4cea9cde5c98baf79b676ee6b6b77b7c6cd775aabc89d880",
+      "bytes": 1880,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/e1290d4b-fd34-4683-82f7-4b69ad4ec312/bitstreams",
+      "retrieved_at": "2026-09-09T14:40:09.511828+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/5f1e3b3b-1e11-40a1-9b09-32be6ef3d0e2_bundles.json",
+      "sha256": "f46c69fa9087c641093ce943474053bc298e704051e07ce0809eb01e7a898860",
+      "bytes": 1266,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/5f1e3b3b-1e11-40a1-9b09-32be6ef3d0e2/bundles",
+      "retrieved_at": "2026-09-09T01:41:25.410666+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/5f1e3b3b-1e11-40a1-9b09-32be6ef3d0e2_streams.json",
+      "sha256": "9912f7338e676c4bdf34b7447ed8823c2ee42f75356ce3b1e958bb72f43b81ab",
+      "bytes": 302,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/c79246b5-dc5b-4625-aa32-5fd0fd4d7fc7/bitstreams",
+      "retrieved_at": "2026-09-09T01:41:25.489601+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/6943f06b-63cc-4295-8d66-78f356a3240f_bundles.json",
+      "sha256": "737d5ada468506a2581deed7f40fe3e084677b12941c352172e53a068792f0f9",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/6943f06b-63cc-4295-8d66-78f356a3240f/bundles",
+      "retrieved_at": "2026-09-09T01:44:39.142146+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/6943f06b-63cc-4295-8d66-78f356a3240f_streams.json",
+      "sha256": "0b9b4cb6fadf8985645cdc2226fd617399294bc71fc07d390d912786ab1b68e8",
+      "bytes": 1894,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/73ca516f-ba85-4ebc-ace5-588b063bebb9/bitstreams",
+      "retrieved_at": "2026-09-09T01:44:39.261415+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/76985c80-40c6-4c4c-917a-6ed975d9d782_bundles.json",
+      "sha256": "cfab9bc9ad7ca8b4044ae26adfb54f27ef5c4246a21fe1de97281736e288b692",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/76985c80-40c6-4c4c-917a-6ed975d9d782/bundles",
+      "retrieved_at": "2026-09-09T01:41:19.537158+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/76985c80-40c6-4c4c-917a-6ed975d9d782_streams.json",
+      "sha256": "eb714bfb38de64d3a39df11608af15f9dc17543b29f0409ecb56e42bf20e5076",
+      "bytes": 1998,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/53f7decf-57b4-44d6-8408-6e413e8ca087/bitstreams",
+      "retrieved_at": "2026-09-09T01:41:19.640516+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/8d6e9fef-ff79-42d6-8a1c-4714885c645b_bundles.json",
+      "sha256": "38b0083d5de1390604ba788b425f9239e5aaa63babaa51a6affcc8f8d22e6804",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/8d6e9fef-ff79-42d6-8a1c-4714885c645b/bundles",
+      "retrieved_at": "2026-09-09T01:41:57.680460+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/8d6e9fef-ff79-42d6-8a1c-4714885c645b_streams.json",
+      "sha256": "0b860b15c87a2ea6f33981bb775726f58e88aaaa38bb1550cebf41c33ae73bd0",
+      "bytes": 1942,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/2c6a7e56-3202-4360-b03d-db18acb71a56/bitstreams",
+      "retrieved_at": "2026-09-09T01:41:57.778294+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/8ea867d2-a3d4-444d-b125-773a93f3e53e_bundles.json",
+      "sha256": "05ca4c6283abb767ae92833c2820af9432c9d04a4def801c5ad2d541c4ad593f",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/8ea867d2-a3d4-444d-b125-773a93f3e53e/bundles",
+      "retrieved_at": "2026-09-09T01:44:07.630939+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/8ea867d2-a3d4-444d-b125-773a93f3e53e_streams.json",
+      "sha256": "600c9d6afc976306c16f083079e9a68ed0354f0815a1e8f13a5c76cbeff8211c",
+      "bytes": 1942,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/19bc5ce4-39cc-419d-b5bc-c6c496ce9104/bitstreams",
+      "retrieved_at": "2026-09-09T01:44:07.717734+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/9d841c8b-a2b1-42c0-afa4-75f6a0194dc2_bundles.json",
+      "sha256": "eb097be4e8313336d7caae860097421fc356b35b56595e75c581d08cb5c39098",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/9d841c8b-a2b1-42c0-afa4-75f6a0194dc2/bundles",
+      "retrieved_at": "2026-09-09T01:43:45.583107+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/9d841c8b-a2b1-42c0-afa4-75f6a0194dc2_streams.json",
+      "sha256": "421a409558c34e0ec3e16543465dcb889883afc551e0e29a4b3eeb8c10fd728e",
+      "bytes": 1923,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/321c27c3-0a62-44af-86db-deb076b9895d/bitstreams",
+      "retrieved_at": "2026-09-09T01:43:46.268590+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/9e67af68-8c2c-4dbc-adba-547f814d6fd2_bundles.json",
+      "sha256": "b1ceec84bed659858d685b77cdbb3a43aa86d852e491bd69951d626544d4932d",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/9e67af68-8c2c-4dbc-adba-547f814d6fd2/bundles",
+      "retrieved_at": "2026-09-09T01:43:56.903891+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/9e67af68-8c2c-4dbc-adba-547f814d6fd2_streams.json",
+      "sha256": "39dffd51a8e11e40885d539fe8cbf801c19331e33881e9f99f91036b5d2e3571",
+      "bytes": 1861,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/eba69392-f5f0-4ba5-899d-8b0f4e1abe3e/bitstreams",
+      "retrieved_at": "2026-09-09T01:43:57.010344+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/a0701cf7-6db8-46ea-9887-b3b2d30a8d3c_bundles.json",
+      "sha256": "28ffed9932a84f26ec1fc6f0713bfefeb272ff651ca333a1056a0e515fb1f3b9",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/a0701cf7-6db8-46ea-9887-b3b2d30a8d3c/bundles",
+      "retrieved_at": "2026-09-09T01:42:19.397763+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/a0701cf7-6db8-46ea-9887-b3b2d30a8d3c_streams.json",
+      "sha256": "1b39428378d2582f8932617fafd9bbc1383ed09634739b1b2d252afd9782fcb9",
+      "bytes": 1971,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/9367c436-61cf-48f6-bbef-3fdc9d325e17/bitstreams",
+      "retrieved_at": "2026-09-09T01:42:19.500520+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/a399b306-6a07-4d50-b548-7413142ae7c4_bundles.json",
+      "sha256": "621259eb43024bceece756d9cbc06172a1528d81ea3c3487f9856e9091212eae",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/a399b306-6a07-4d50-b548-7413142ae7c4/bundles",
+      "retrieved_at": "2026-09-09T01:43:24.369709+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/a399b306-6a07-4d50-b548-7413142ae7c4_streams.json",
+      "sha256": "534f545b00b8f7ecd37ed011bedba4482ea4691192d5295f452e0725529117aa",
+      "bytes": 1968,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/011a3976-a104-4d72-bbf6-725a78d58921/bitstreams",
+      "retrieved_at": "2026-09-09T01:43:24.455236+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/act.pdf",
+      "sha256": "d6e286d2a3feec89a7d432a5a572e91af9f0135411b03e57f72b7a8ef72139af",
+      "bytes": 3281971,
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "retrieved_at": "2026-09-09T01:35:37.371860+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/amendment_2023_584.pdf",
+      "sha256": "056010b4ef31e56c23222a86235a6ac9082098c8aa733dc9e39d849d72f86aa5",
+      "bytes": 1005978,
+      "source_url": "https://egazette.gov.in/WriteReadData/2023/247850.pdf",
+      "retrieved_at": "2026-09-09T01:41:55.963765+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/amendment_2023_790.pdf",
+      "sha256": "0773f9c3016ec30dc9adf63013505a9b8322d70b51eb3635ebbda24b78903a37",
+      "bytes": 699917,
+      "source_url": "https://egazette.gov.in/WriteReadData/2023/249628.pdf",
+      "retrieved_at": "2026-09-09T01:41:55.963198+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/amendment_2025_426.pdf",
+      "sha256": "9a82b2fefe0cf45807b5b0ce845da02f9b9936b9b2ad46481d87a8629d541937",
+      "bytes": 2458778,
+      "source_url": "https://egazette.gov.in/WriteReadData/2025/264245.pdf",
+      "retrieved_at": "2026-09-09T01:35:37.373320+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/amendment_2025_579.pdf",
+      "sha256": "2d823a366a781fe76bfbabc2e8193b26745664c2a79da5432b64167477890781",
+      "bytes": 3602825,
+      "source_url": "https://egazette.gov.in/WriteReadData/2025/265788.pdf",
+      "retrieved_at": "2026-09-09T01:35:37.381565+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/b5bf7e22-fa9d-4a54-b582-825f8bc13a5b_bundles.json",
+      "sha256": "1ded2ea252111bc0545bf7003f8400b11772f20ed43a735f75f9af20df85a819",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/b5bf7e22-fa9d-4a54-b582-825f8bc13a5b/bundles",
+      "retrieved_at": "2026-09-09T01:44:18.295391+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/b5bf7e22-fa9d-4a54-b582-825f8bc13a5b_streams.json",
+      "sha256": "c2383fca46032e4a025fb376bbe35c019dc4570396450c1f834ea1402d2ac5d1",
+      "bytes": 1909,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/7a63c0f3-4d25-40d4-9fd6-cbd92216d732/bitstreams",
+      "retrieved_at": "2026-09-09T01:44:18.381820+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/ba1006ea-3041-4c0e-a980-3da57123244c_bundles.json",
+      "sha256": "b8634529c3857d1534ba2ea910c3725165fe9ff062a5fa495fe8d32dd8bb69e4",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/ba1006ea-3041-4c0e-a980-3da57123244c/bundles",
+      "retrieved_at": "2026-09-09T01:43:35.070743+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/ba1006ea-3041-4c0e-a980-3da57123244c_streams.json",
+      "sha256": "00ad47c7bf6ceafa78f999db53a311111c5bea0899ebccf807594b2e27312650",
+      "bytes": 1929,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/bdf8f39f-5897-4681-ae61-6a3218b8f83f/bitstreams",
+      "retrieved_at": "2026-09-09T01:43:35.150213+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/base_search.json",
+      "sha256": "abfb3e913e6f3584247e90c3b5ae86bb7a7425171d278a9fc4c65a1e402b2544",
+      "bytes": 12024,
+      "source_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=title%3A%22Companies%20(Incorporation)%20Rules%2C%202014%22&size=100",
+      "retrieved_at": "2026-09-09T01:41:55.995436+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/c66bc33d-94c2-41d6-a4d8-cb99234057e8_bundles.json",
+      "sha256": "f1057d9a29763f355edd7a9b2a9e55eca9569dffcc8d3ef129cdddf3587e214c",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/c66bc33d-94c2-41d6-a4d8-cb99234057e8/bundles",
+      "retrieved_at": "2026-09-09T01:41:25.569324+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/c66bc33d-94c2-41d6-a4d8-cb99234057e8_streams.json",
+      "sha256": "eea65d94cfff086bfd07ffee9185e10949fb4da8af543bb90bf48ce0e2c97f30",
+      "bytes": 1926,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/2d7d4c34-7ef0-4444-bd2a-1d5bf5ac1582/bitstreams",
+      "retrieved_at": "2026-09-09T01:41:25.670794+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/catalog_base_search.json",
+      "sha256": "a01d7e9dbcfed8770acf716f8c11b0008e208c00160f02594e7e2e942cc575b9",
+      "bytes": 2049,
+      "source_url": null,
+      "retrieved_at": null,
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/catalog_item_559f3601-2391-4f16-8499-a059b9087e26.json",
+      "sha256": "c66262fc3b2b6fe5d4e4d0a7fbf900dc2b0910aa1e770bde59bc8641d7deb303",
+      "bytes": 2045,
+      "source_url": null,
+      "retrieved_at": null,
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/catalog_retrieval.json",
+      "sha256": "6be0959845d8f94921c26ccb84d140014f4d0998ffd5a0eeeb22eb43666bf8eb",
+      "bytes": 52469,
+      "source_url": null,
+      "retrieved_at": null,
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/catalog_rules_2023_search.json",
+      "sha256": "453ecdab8562fad3ddf820c37bf114fe27c129cb74580a31ee59ab34e421cc58",
+      "bytes": 6216,
+      "source_url": null,
+      "retrieved_at": null,
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/da8949c7-b88f-41c3-87a0-51505c50e172_bundles.json",
+      "sha256": "4b0439743894c8de319bb9794f41e8c536d44aa23beb6929925b9e59559b7af6",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/da8949c7-b88f-41c3-87a0-51505c50e172/bundles",
+      "retrieved_at": "2026-09-09T01:41:02.129194+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/da8949c7-b88f-41c3-87a0-51505c50e172_streams.json",
+      "sha256": "85a4d59d03b9c1ab6f2d58450664d93b9409fc5cd0020541b88f0e97ac19ee46",
+      "bytes": 1942,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/daabd446-5176-4eca-ada5-52fe777b6417/bitstreams",
+      "retrieved_at": "2026-09-09T01:41:02.265976+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/draft_2026_observation.html",
+      "sha256": "5a968ce6aa4326092e5347e765335b909e36950335e8a82a7df2100144fdcfa9",
+      "bytes": 72559,
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2252805&lang=1&reg=1",
+      "retrieved_at": "2026-09-09T01:35:37.515526+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/e0f63456-3998-40df-b122-2dfd6ac38793_bundles.json",
+      "sha256": "8006aaaf88b161d717ca3dd615985dd0b334a1c1ec106afe2e7ec66242f75057",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/e0f63456-3998-40df-b122-2dfd6ac38793/bundles",
+      "retrieved_at": "2026-09-09T01:43:02.828552+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/e0f63456-3998-40df-b122-2dfd6ac38793_streams.json",
+      "sha256": "a7215fe1307d10d0624c4eea9a04133d0943fbc3c17a1ffd8fe0efc31562ff3e",
+      "bytes": 1960,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/bc5950c2-64fe-449c-9cc3-34ed4a8e6253/bitstreams",
+      "retrieved_at": "2026-09-09T01:43:02.900403+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/e9a0cf63-6240-4283-8cf0-9a4b9d540444_bundles.json",
+      "sha256": "e69377a6754c1177c0b9b3af4bc517266c5e659ef17f818d88e19c2136f09793",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/e9a0cf63-6240-4283-8cf0-9a4b9d540444/bundles",
+      "retrieved_at": "2026-09-09T01:40:51.617932+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/e9a0cf63-6240-4283-8cf0-9a4b9d540444_streams.json",
+      "sha256": "27f89bebc9ab924cbc70ea59ecfa1548f0b245c1ed89e5c740f2e7988ad2babf",
+      "bytes": 1941,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/86bd1e69-84be-4dcf-ba68-55f0b27040dc/bitstreams",
+      "retrieved_at": "2026-09-09T01:40:51.792192+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/eb33c4ec-0eaf-493d-9a7d-f3a13e17397c_bundles.json",
+      "sha256": "8dddf72817d6522f6ba605b1ee33a7fdb97f0a1e9d3501f57d08ca768202d8f1",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/eb33c4ec-0eaf-493d-9a7d-f3a13e17397c/bundles",
+      "retrieved_at": "2026-09-09T01:44:33.914608+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/eb33c4ec-0eaf-493d-9a7d-f3a13e17397c_streams.json",
+      "sha256": "73e3d82a44846420c7ba41aac9fb164ae18b870ec463cca70e99d2a32d711b61",
+      "bytes": 1994,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/7df3e4f4-d708-49c3-a3cb-f9d20fffa36c/bitstreams",
+      "retrieved_at": "2026-09-09T01:44:34.012483+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/fe1e12bc-4208-446e-9eca-9b896a4db3bc_bundles.json",
+      "sha256": "fa2448b8dcdb75f3bfae4d4db6fc0e6600040821b628f3bfab0d000d1ef8454b",
+      "bytes": 3206,
+      "source_url": "https://indiacode.gov.in/server/api/core/items/fe1e12bc-4208-446e-9eca-9b896a4db3bc/bundles",
+      "retrieved_at": "2026-09-09T01:41:58.553289+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/fe1e12bc-4208-446e-9eca-9b896a4db3bc_streams.json",
+      "sha256": "e51810cc85d9c2fecd60617dc9ad40bbd9c2882ee50e63b7e1fc82a19e24cc48",
+      "bytes": 1927,
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/65bdecf7-131e-49e4-8da5-2b177d546624/bitstreams",
+      "retrieved_at": "2026-09-09T01:41:58.638377+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/final_discovery_urls.json",
+      "sha256": "92e9bf5689ce8f59e997cc4347ad3a2e3af585c4980765c008eec5fb4f438f70",
+      "bytes": 325,
+      "source_url": null,
+      "retrieved_at": null,
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/followup_urls.json",
+      "sha256": "450183352a18fc8b25d6bb6378840461949f751bd3cf45ed148e7f8ed5600833",
+      "bytes": 543,
+      "source_url": null,
+      "retrieved_at": null,
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/incorporation_search.json",
+      "sha256": "e5bc1203f221426aa7d9459545dbcb7a9b0815c81344d72087327effc0e107e4",
+      "bytes": 1020406,
+      "source_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Incorporation&size=100",
+      "retrieved_at": "2026-09-09T01:35:37.372928+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/portal_urls.json",
+      "sha256": "18183eab8b253ba487eb8e51ecaab09fc1da26f359f4a6bf47ca551666b0f71f",
+      "bytes": 291,
+      "source_url": null,
+      "retrieved_at": null,
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/retrieval_20260909T013558493415.json",
+      "sha256": "911e923b3078098b85c528b1cc7b1b5d75c7e323f36c069de581d2473f821836",
+      "bytes": 3697,
+      "source_url": null,
+      "retrieved_at": null,
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/retrieval_20260909T014157906678.json",
+      "sha256": "e9667ab75ef38f601d9ad49d158d9c76a7c712b3177a7de85677c2caec647dc8",
+      "bytes": 2581,
+      "source_url": null,
+      "retrieved_at": null,
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/retrieval_20260909T014945791047.json",
+      "sha256": "7f805f9acf05c69c561647d8e33c591dfd09a9637e50e6bfa196b825586d4bfa",
+      "bytes": 931,
+      "source_url": null,
+      "retrieved_at": null,
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/retrieval_20260909T015505861427.json",
+      "sha256": "2554b2b1095f96c3909c9ea2ecb0330793f1a7ca7bacb078d4c30c6cce74ceec",
+      "bytes": 1199,
+      "source_url": null,
+      "retrieved_at": null,
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_025f0a8c-2cfb-40e3-9e62-cb5a0bd59520.pdf",
+      "sha256": "25c6337c4c0ddc8ba8f436d3f6d364278d8e373f5b22f3dd5c93d98f18249c0e",
+      "bytes": 1067976,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/1c8fed3d-0f6b-4773-843d-08347511da1f/content",
+      "retrieved_at": "2026-09-09T01:44:50.152903+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_15dfa650-85e3-458f-a8fa-f86a0255eca4.pdf",
+      "sha256": "18204fd4fb3169ab9e4c463aa3fbccba6a8c4a6ce7d141164f51e7fb26759604",
+      "bytes": 1149627,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/17eda6b0-f6c7-46d9-ba1c-1f43f960a306/content",
+      "retrieved_at": "2026-09-09T01:44:13.923202+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_1a03d507-e120-4912-879d-da686f17906f.pdf",
+      "sha256": "e8a2198cf7ff3e15beb454e2d8ca6a81b871bd074441e2c7b11b038ec893fc9b",
+      "bytes": 224814,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/6c4180f3-040e-4d24-b0cb-5ac9f483847c/content",
+      "retrieved_at": "2026-09-09T01:42:52.621353+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_1c59c012-f775-4083-9859-b23458cbe1a9.pdf",
+      "sha256": "9a775e003642a92b4172c8dd2308482442317ad7de5e52b2332443e2d89be111",
+      "bytes": 1419287,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/bb59bb5e-6418-4917-ac87-0a2d91878138/content",
+      "retrieved_at": "2026-09-09T01:44:24.695379+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_23e039e8-c69d-4c50-ad55-295216e1d70c.pdf",
+      "sha256": "6dce016c8c8c5daddc9ca21f15a3e56b347f61114d5dadb9d209ab577ac3475e",
+      "bytes": 1816356,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/e9555920-53a9-4793-b695-1835d77d8145/content",
+      "retrieved_at": "2026-09-09T01:42:31.165653+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_2e6a6a78-fb67-411b-8c49-fde104800f32.pdf",
+      "sha256": "ca9c9110a5f223d4a1659058c15a3c97366d15aa6737123881cf83ec8d4fd679",
+      "bytes": 309803,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/b75ef73f-0d33-4118-981a-395743929a72/content",
+      "retrieved_at": "2026-09-09T01:42:09.146778+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_329d3510-d2d9-47a2-99c7-ec5e8d1eba61.pdf",
+      "sha256": "b0760e29600014625a061838b95956750d2b8beb5b3d600440e2d765ccf08534",
+      "bytes": 6347068,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/ad920ab0-8703-4fef-b198-9c741893425a/content",
+      "retrieved_at": "2026-09-09T01:44:07.203227+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_3bb0b6ec-c5f1-4d57-ab30-4ed1132e8679.pdf",
+      "sha256": "8087c42f7c27466ed0d0a4a6ae341dfa9b67f6715641b7f1f8eba27d581a28b7",
+      "bytes": 2427242,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/c4ba8532-dd5f-48f7-a6a2-8d65afb0ff05/content",
+      "retrieved_at": "2026-09-09T01:43:13.738403+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_3f57bc76-6e1b-439d-9bda-7476aadf2ddf.pdf",
+      "sha256": "5441a4663ab9d663f5979cbb133351ab73b96519e1cdf2a84d96308e8b8b223a",
+      "bytes": 1166589,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8a26ab35-12da-4516-b9e8-ec97dd2c733c/content",
+      "retrieved_at": "2026-09-09T01:41:08.392085+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_49e8192e-108b-4ea6-8758-343dbb248ed8.pdf",
+      "sha256": "56fc04e2cfa30413bb3d7bb11b34b77d68f048e471a5531d6b2eb09686c1f6f5",
+      "bytes": 1732738,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4a0fb6ae-b2e9-4da7-b878-d6e6276223b0/content",
+      "retrieved_at": "2026-09-09T01:41:36.480262+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_4c765b8f-5c78-4342-aa2f-f18954c73639.pdf",
+      "sha256": "310311222261731001bc4b5f1ed7e9ac73e88f6b8231fb1d18c981a732758d46",
+      "bytes": 1836032,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/38d527da-bea0-4012-9eb1-78552f31bc25/content",
+      "retrieved_at": "2026-09-09T01:44:28.936687+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_559f3601-2391-4f16-8499-a059b9087e26.pdf",
+      "sha256": "4ed50e3f88eae4edbb2e63f45c0d7e32d247d90fbc17081799a47be7a3479e27",
+      "bytes": 1519021,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/14234cd4-3c12-4129-b4c4-08a8fa6f9c8e/content",
+      "retrieved_at": "2026-09-09T14:40:09.643386+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_6943f06b-63cc-4295-8d66-78f356a3240f.pdf",
+      "sha256": "cb8c85fcacebc092fa099fe6a1fc9d3f4492a7ec048b0df93a827f8c52c18fa9",
+      "bytes": 2377852,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/07b5d651-26f2-45f3-bd80-08188c400fcb/content",
+      "retrieved_at": "2026-09-09T01:44:39.353793+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_76985c80-40c6-4c4c-917a-6ed975d9d782.pdf",
+      "sha256": "3e28818ace64ec72146816ffb6f24a7ec239fb19277f7536e3996e811aecb257",
+      "bytes": 1282012,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0859f6cd-4c31-4b2e-a9ea-41e14482d315/content",
+      "retrieved_at": "2026-09-09T01:41:19.764079+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_8d6e9fef-ff79-42d6-8a1c-4714885c645b.pdf",
+      "sha256": "bf933fc44a8c8b353bd6aebb6bda3c01d38887fcb4f25fbc298b171c824c8219",
+      "bytes": 1931844,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/3457b3ac-fdab-45ac-944f-1f6805ec0d02/content",
+      "retrieved_at": "2026-09-09T01:41:57.887578+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_8ea867d2-a3d4-444d-b125-773a93f3e53e.pdf",
+      "sha256": "07b2f55c18636a483eec0e15820212c19c154087e5ebcd7be9f87b13196b7ad8",
+      "bytes": 1481185,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/b707f4cd-9c6d-44b7-81c1-01a49284f215/content",
+      "retrieved_at": "2026-09-09T01:44:07.881830+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_9d841c8b-a2b1-42c0-afa4-75f6a0194dc2.pdf",
+      "sha256": "6cfd9077caa10da5a37e81bde106d25d32294adf608541eff124d4abbd0609c4",
+      "bytes": 508762,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/9a8470d1-0b8f-4887-9abc-601d832a2251/content",
+      "retrieved_at": "2026-09-09T01:43:46.545332+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_9e67af68-8c2c-4dbc-adba-547f814d6fd2.pdf",
+      "sha256": "429939616670b37680d41ed3dd887cdaa2cc526c6badbbd08850f8899a15976d",
+      "bytes": 661920,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/51fbe99c-bdd1-4417-94a3-66bdb8305ac2/content",
+      "retrieved_at": "2026-09-09T01:43:57.214608+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_a0701cf7-6db8-46ea-9887-b3b2d30a8d3c.pdf",
+      "sha256": "e79b51eaf4e4a1997591fd7a5c93171cf336d13186e60405067c231bc6146803",
+      "bytes": 323870,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/dabf3992-046b-47a4-95d8-b3230b2e89f4/content",
+      "retrieved_at": "2026-09-09T01:42:19.604904+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_a399b306-6a07-4d50-b548-7413142ae7c4.pdf",
+      "sha256": "31d8cc8639200d0adaa6523ee047229939610c304fc33a71c79405fa6a14355c",
+      "bytes": 1519613,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7b2462db-ae1e-4a6f-bd76-9236260e7d8b/content",
+      "retrieved_at": "2026-09-09T01:43:24.544790+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_b5bf7e22-fa9d-4a54-b582-825f8bc13a5b.pdf",
+      "sha256": "d9dfd2f15cdce287e90702acb7995209661af842930ac61c411941a589dd28b3",
+      "bytes": 590532,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/c4a3fee5-7cdf-4baa-9401-fc8ff51cf29a/content",
+      "retrieved_at": "2026-09-09T01:44:18.498625+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_ba1006ea-3041-4c0e-a980-3da57123244c.pdf",
+      "sha256": "42ffd55d54724e35b6797e80740ed74d7702699fc405890bdb0445dab8576825",
+      "bytes": 487797,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8a290210-5e12-4a29-b5ec-5649befc827f/content",
+      "retrieved_at": "2026-09-09T01:43:35.270932+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_c66bc33d-94c2-41d6-a4d8-cb99234057e8.pdf",
+      "sha256": "e548dfa84bb98b847a6004501c7a5aa123cc438adf69ce8b6437322cce90b010",
+      "bytes": 1713980,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/4f4bd54e-40ac-4c51-83ff-b7e9a16124b9/content",
+      "retrieved_at": "2026-09-09T01:41:25.780799+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_da8949c7-b88f-41c3-87a0-51505c50e172.pdf",
+      "sha256": "e83c42f197cf1b70ea5a37f48991809f327c13187610c3d21fe3ff4e8117b80f",
+      "bytes": 1593581,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/d96dce19-36e1-4807-8b2c-2ccf734ca6a1/content",
+      "retrieved_at": "2026-09-09T01:41:02.580750+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_e0f63456-3998-40df-b122-2dfd6ac38793.pdf",
+      "sha256": "4d5e61439b56645c416c3f821f9e3d94f40b52bc97d86cfdc9640e331fa91bc1",
+      "bytes": 2146832,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/f5b361e2-04a2-4ff6-9e12-3276b79efa89/content",
+      "retrieved_at": "2026-09-09T01:43:03.038698+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_e9a0cf63-6240-4283-8cf0-9a4b9d540444.pdf",
+      "sha256": "d039d44f266d85c79afe70129a52f451de44ff477278b9d8a350ad47d6cc9ace",
+      "bytes": 151626,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/f053b86b-2942-4bf7-9d7f-582837b46dff/content",
+      "retrieved_at": "2026-09-09T01:40:51.890019+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rule_eb33c4ec-0eaf-493d-9a7d-f3a13e17397c.pdf",
+      "sha256": "e8ebe18e8cb591a03d5ea041fef2cc72c4a4e9092abfc689574c7d40e277a91a",
+      "bytes": 5855316,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/f4b1e141-9518-40e4-a395-eb8b7e003677/content",
+      "retrieved_at": "2026-09-09T01:44:34.095805+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rule_fe1e12bc-4208-446e-9eca-9b896a4db3bc.pdf",
+      "sha256": "1199300c6924bc3a411baec10169942d749f61fd37145f395f3ac9b754bdb505",
+      "bytes": 340675,
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8f7c3372-fac4-47fb-ab41-e62294db5da8/content",
+      "retrieved_at": "2026-09-09T01:41:58.722211+00:00",
+      "review_status": "SEE_CURATED_SOURCE",
+      "role": "RETAINED_OFFICIAL_INSTRUMENT"
+    },
+    {
+      "local_file": "sources/rules_2023_search.json",
+      "sha256": "5fe4928dbb041cfde09468d9fb7bdb2ce911edaa6f785e20196d63a8d49ef670",
+      "bytes": 986592,
+      "source_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Incorporation%202023&size=100",
+      "retrieved_at": "2026-09-09T01:41:55.996195+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    },
+    {
+      "local_file": "sources/rules_2024_search.json",
+      "sha256": "9645fe7689bb77ea0333ffbc30a4be7d27d8cf372d1628bf168f3181501f281c",
+      "bytes": 2824,
+      "source_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=title%3A%22Companies%20(Incorporation)%22%20AND%202024&size=100",
+      "retrieved_at": "2026-09-09T01:55:05.701519+00:00",
+      "review_status": "NOT_USED_AS_OPERATIVE_LEGAL_AUTHORITY",
+      "role": "SUPPORTING_CAPTURE_OR_RETRIEVAL_AUDIT"
+    }
+  ],
+  "unavailable_retrievals": [
+    {
+      "artifact_id": "schedule_i",
+      "url": "https://upload.indiacode.nic.in/schedulefile?aid=AC_CEN_22_29_00008_201318_1517807327856&rid=8",
+      "retrieved_at": "2026-09-09T01:35:37.372370+00:00",
+      "retrieval_status": "UNAVAILABLE",
+      "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>"
+    },
+    {
+      "artifact_id": "incorporation_2014",
+      "url": "https://www.mca.gov.in/Ministry/pdf/NCARules_Chapter2.pdf",
+      "retrieved_at": "2026-09-09T01:35:37.372655+00:00",
+      "retrieval_status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "artifact_id": "inc33_kit",
+      "url": "https://www.mca.gov.in/Ministry/pdf/INC_33.pdf",
+      "retrieved_at": "2026-09-09T01:35:37.925723+00:00",
+      "retrieval_status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "artifact_id": "inc33_spice_kit",
+      "url": "https://www.mca.gov.in/Ministry/pdf/SPICe%2B_MoA_help.pdf",
+      "retrieved_at": "2026-09-09T01:41:55.962718+00:00",
+      "retrieval_status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "artifact_id": "v3_spice_faq",
+      "url": "https://www.mca.gov.in/Ministry/pdf/SPICe%2Band_linked_filings_FAQs_V3_13%20Jan_2022_updated.pdf",
+      "retrieved_at": "2026-09-09T01:49:45.621442+00:00",
+      "retrieval_status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "artifact_id": "spice_faq_2020",
+      "url": "https://www.mca.gov.in/Ministry/pdf/SpicePlusFAQS_20112020.pdf",
+      "retrieved_at": "2026-09-09T01:49:45.621861+00:00",
+      "retrieval_status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "artifact_id": "inc33_kit_nonwww",
+      "url": "https://mca.gov.in/Ministry/pdf/SPICe%2B_MoA_help.pdf",
+      "retrieved_at": "2026-09-09T01:49:45.622561+00:00",
+      "retrieval_status": "UNAVAILABLE",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)>"
+    },
+    {
+      "artifact_id": "name_rules_2019",
+      "url": "https://www.mca.gov.in/Ministry/pdf/AmendmentRules_08052019.pdf",
+      "retrieved_at": "2026-09-09T01:55:05.701997+00:00",
+      "retrieval_status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "artifact_id": "spice_2020",
+      "url": "https://www.mca.gov.in/Ministry/pdf/rule_22022020.pdf",
+      "retrieved_at": "2026-09-09T01:55:05.702272+00:00",
+      "retrieval_status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "nonoperative_observations": [
+    {
+      "title": "2026 draft Incorporation Rules consultation",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2252805&lang=1&reg=1",
+      "local_file": "sources/draft_2026_observation.html",
+      "publication_date": "2026-04-17",
+      "status": "DRAFT_OBSERVATION_NOT_ENACTED_AUTHORITY",
+      "note": "Draft consultation does not prove enactment or absence of subsequent final rules."
+    },
+    {
+      "title": "Official MCA e-MOA kit and V3 FAQ indexed observations",
+      "source_urls": [
+        "https://www.mca.gov.in/Ministry/pdf/SPICe%2B_MoA_help.pdf",
+        "https://www.mca.gov.in/Ministry/pdf/SPICe%2Band_linked_filings_FAQs_V3_13%20Jan_2022_updated.pdf"
+      ],
+      "status": "FULL_ARTIFACT_UNAVAILABLE_NOT_OPERATIVE_AUTHORITY",
+      "note": "Search-index snippets mention more-than-seven/foreign-subscriber physical attachment exceptions. Do not implement these from snippets or infer publication date from filename."
+    }
+  ]
+}

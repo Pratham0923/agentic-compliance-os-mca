@@ -5,12 +5,12 @@ from pathlib import Path
 import pytest
 
 from core.models import DocumentRecord, ExtractedField
-from compliances.aoc4.cross_validators import (
+from domains.mca.compliance.aoc4.cross_validators import (
     validate_auditor_qualification,
     validate_financial_statement_company_name,
     validate_financial_statement_year,
 )
-from compliances.aoc4.evidence_extraction import (
+from domains.mca.compliance.aoc4.evidence_extraction import (
     OPINION_ADVERSE,
     OPINION_DISCLAIMER,
     OPINION_QUALIFIED,
@@ -22,7 +22,7 @@ from compliances.aoc4.evidence_extraction import (
     extract_financial_year_end,
     extract_signatories,
 )
-from compliances.aoc4.schema import (
+from domains.mca.compliance.aoc4.schema import (
     AGMDetails,
     AOC4Context,
     CompanyDetails,
@@ -30,7 +30,7 @@ from compliances.aoc4.schema import (
     FinancialYear,
     ReportingDetails,
 )
-from agents.evidence_extraction_agent import (
+from domains.mca.evidence.evidence_extraction_agent import (
     _merge_extracted_fields,
 )
 

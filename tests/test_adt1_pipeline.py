@@ -4,17 +4,17 @@ from dataclasses import replace
 from datetime import date
 import pytest
 from core.models import DocumentRecord, ExtractedField
-from compliances.adt1.schema import (AppointmentType, Authority, CompanyClass, Truth,
+from domains.mca.compliance.adt1.schema import (AppointmentType, Authority, CompanyClass, Truth,
     ADT1Evidence, EvidenceObservation, Resolution, EndCondition, LegalReviewGate, LegalGateID,
     PreviousAuditorTransition, AuditorIdentity, AuditorPerson, AuditorType)
-from compliances.adt1.assessment import CaseReview, GateReview, fingerprint
-from compliances.adt1.document_intake import DocumentType, identify_document
-from compliances.adt1.evidence_extraction import extract_evidence
-from compliances.adt1.mandatory import evaluate_mandatory_completeness, expected_slots
-from compliances.adt1.validators import validate_adt1
-from compliances.adt1.document_validators import validate_documents, validate_form
-from compliances.adt1.cross_validators import validate_cross_documents
-from services.adt1_pipeline import run_adt1_pipeline, prepare_assessment
+from domains.mca.compliance.adt1.assessment import CaseReview, GateReview, fingerprint
+from domains.mca.compliance.adt1.document_intake import DocumentType, identify_document
+from domains.mca.compliance.adt1.evidence_extraction import extract_evidence
+from domains.mca.compliance.adt1.mandatory import evaluate_mandatory_completeness, expected_slots
+from domains.mca.compliance.adt1.validators import validate_adt1
+from domains.mca.compliance.adt1.document_validators import validate_documents, validate_form
+from domains.mca.compliance.adt1.cross_validators import validate_cross_documents
+from domains.mca.workflows.adt1_pipeline import run_adt1_pipeline, prepare_assessment
 from tests.adt1_pipeline_fixtures import ready_case, case_review, write_pdf, TEXTS, COMPANY
 from tests.adt1_fixtures import complete
 
@@ -208,7 +208,7 @@ def test_mandatory_coverage_detects_invalid_evaluations(tmp_path,problem):
 
 
 def test_pipeline_missing_slot_and_duplicate_cannot_be_ready(tmp_path,monkeypatch):
-    import services.adt1_pipeline as pipeline
+    import domains.mca.workflows.adt1_pipeline as pipeline
     original=pipeline.validate_adt1
     args=ready_case(tmp_path)
     monkeypatch.setattr(pipeline,'validate_adt1',lambda a:original(a)[1:])

@@ -7,11 +7,11 @@ from pathlib import Path
 import subprocess
 import sys
 
-from compliances.aoa import schema as s
-from compliances.aoa.mandatory import evaluate_mandatory_completeness, expected_slots
-from compliances.aoa.validators import finding
-from services.case_assessment import assess_case, safe_value
-from services.aoa_pipeline import run_aoa_pipeline
+from domains.mca.compliance.aoa import schema as s
+from domains.mca.compliance.aoa.mandatory import evaluate_mandatory_completeness, expected_slots
+from domains.mca.compliance.aoa.validators import finding
+from domains.mca.workflows.case_assessment import assess_case, safe_value
+from domains.mca.workflows.aoa_pipeline import run_aoa_pipeline
 from tests.aoa_fixtures import (altered_aoa, conversion, entrenchment, guarantee, inconsistent_model,
                                 missing_private_restriction, ordinary_private,
                                 ordinary_public, ready_ordinary, section8, unlimited)

@@ -1,7 +1,7 @@
 from core.models import DocumentRecord
 from core.readiness_engine import build_compliance_result
 
-from compliances.aoc4.schema import (
+from domains.mca.compliance.aoc4.schema import (
     AOC4Context,
     CompanyDetails,
     FinancialYear,
@@ -12,13 +12,13 @@ from compliances.aoc4.schema import (
     Signatory
 )
 
-from compliances.aoc4.validators import validate_aoc4
+from domains.mca.compliance.aoc4.validators import validate_aoc4
 
-from agents.evidence_extraction_agent import (
+from domains.mca.evidence.evidence_extraction_agent import (
     extract_all_aoc4_documents
 )
 
-from agents.document_intake_agent import (
+from domains.mca.evidence.document_intake_agent import (
     process_document_intake
 )
 

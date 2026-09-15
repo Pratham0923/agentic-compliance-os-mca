@@ -6,12 +6,12 @@ import json
 from pathlib import Path
 from urllib.parse import urlparse
 
-from compliances.adt1.schema import LegalGateID
+from domains.mca.compliance.adt1.schema import LegalGateID
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULE = ROOT / "compliances/adt1"
-LEGAL = ROOT / "docs/legal/adt1"
+MODULE = ROOT / "domains/mca/compliance/adt1"
+LEGAL = ROOT / "domains/mca/legal/adt1"
 
 
 def read(path):
@@ -86,7 +86,7 @@ def test_preserved_artifacts_have_valid_hashes_sizes_and_safe_relative_paths():
         if p.suffix == ".pdf":
             assert data.startswith(b"%PDF-") and artifact["pages"] > 0
     copied = LEGAL / "sources/companies_act_consolidated.pdf"
-    assert copied.read_bytes() == (ROOT / "docs/legal/mgt7/sources/companies_act_consolidated.pdf").read_bytes()
+    assert copied.read_bytes() == (ROOT / "domains/mca/legal/mgt7/sources/companies_act_consolidated.pdf").read_bytes()
 
 
 def test_wrong_2018_attachment_and_inaccessible_kit_cannot_be_claimed_verified():
@@ -120,8 +120,8 @@ def test_profiles_do_not_invent_universal_resolution_or_certificate_uploads():
 
 def test_phase_five_six_modules_leave_schema_and_shared_architecture_intact():
     assert {p.name for p in MODULE.glob("*.py")} == {"__init__.py", "schema.py", "applicability.py", "deadlines.py", "document_intake.py", "evidence_extraction.py", "assessment.py", "validators.py", "cross_validators.py", "document_validators.py", "mandatory.py"}
-    assert (ROOT / "services/adt1_pipeline.py").exists()
+    assert (ROOT / "domains/mca/workflows/adt1_pipeline.py").exists()
     tree = ast.parse((MODULE / "schema.py").read_text(encoding="utf-8"))
     assert not any(isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef)) for n in ast.walk(tree))
     imports = [n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)]
-    assert not any(m and (m.startswith("compliances.aoc4") or m.startswith("compliances.mgt7")) for m in imports)
+    assert not any(m and (m.startswith("domains.mca.compliance.aoc4") or m.startswith("domains.mca.compliance.mgt7")) for m in imports)

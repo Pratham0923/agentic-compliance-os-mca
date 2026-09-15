@@ -2,7 +2,7 @@
 from datetime import date
 from decimal import Decimal
 
-from compliances.moa import schema as s
+from domains.mca.compliance.moa import schema as s
 
 
 def fact(value):

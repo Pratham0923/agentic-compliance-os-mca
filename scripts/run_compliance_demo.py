@@ -16,8 +16,8 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from core.models import ComplianceResult, DocumentRecord
-from compliances.mgt7.schema import AnnualReturnForm
-from services import aoc4_pipeline, mgt7_pipeline, adt1_pipeline
+from domains.mca.compliance.mgt7.schema import AnnualReturnForm
+from domains.mca.workflows import aoc4_pipeline, mgt7_pipeline, adt1_pipeline
 from tests.aoc4_fixtures import valid_context
 from tests.mgt7_fixtures import ready_context
 from tests.adt1_pipeline_fixtures import ready_case, write_pdf, TEXTS
@@ -57,7 +57,7 @@ def run_scenarios(directory, modules=('aoc4', 'mgt7', 'adt1')):
     directory = Path(directory)
     outputs = []
     if 'aoa' in modules:
-        from services.aoa_pipeline import run_aoa_pipeline
+        from domains.mca.workflows.aoa_pipeline import run_aoa_pipeline
         from tests.aoa_fixtures import entrenchment, inconsistent_model, ordinary_private, ready_ordinary
         for name, context in (
             ('AOA valid ordinary private', ready_ordinary(ordinary_private)),
@@ -68,7 +68,7 @@ def run_scenarios(directory, modules=('aoc4', 'mgt7', 'adt1')):
             app = next(f for f in result.findings if f.rule_id == 'AOA-APP-001')
             outputs.append(DemoResult(name, result, app.status))
     if 'moa' in modules:
-        from services.moa_pipeline import run_moa_pipeline
+        from domains.mca.workflows.moa_pipeline import run_moa_pipeline
         from tests.moa_fixtures import valid_private
         context = valid_private()
         result = run_moa_pipeline(context)
@@ -122,9 +122,9 @@ def run_scenarios(directory, modules=('aoc4', 'mgt7', 'adt1')):
                 result.metadata['deadline'].effective_due_date,
                 result.metadata['filing_action']))
     if 'agm' in modules:
-        from services.agm_pipeline import run_agm_pipeline
+        from domains.mca.workflows.agm_pipeline import run_agm_pipeline
         from tests.agm_pipeline_fixtures import ready_case as agm_case, replace_text, synthetic_review
-        from compliances.agm.schema import DocumentType as AGMDocumentType
+        from domains.mca.compliance.agm.schema import DocumentType as AGMDocumentType
         for kind in ('valid', 'invalid', 'review'):
             context, review = agm_case(directory / ('agm_' + kind), special=True)
             if kind == 'invalid':

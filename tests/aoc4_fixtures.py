@@ -1,7 +1,7 @@
 """Shared synthetic AOC-4 context and retained PDF fixtures."""
 from pathlib import Path
 from core.models import DocumentRecord, ExtractedField
-from compliances.aoc4.schema import (
+from domains.mca.compliance.aoc4.schema import (
     AGMDetails, AOC4Context, AuditorDetails, CompanyDetails, FilingDetails,
     FinancialYear, ReportingDetails, Signatory,
 )

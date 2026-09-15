@@ -50,7 +50,7 @@ Failures: 0. Errors: 0. Pytest warnings: 0. A separate repository inspection enc
 
 ## Rule inventory summary
 
-Counts below come from the current `compliances/*/rule_inventory.json` files. AOC-4 has 32 rules but does not encode per-rule `implementation_status`; its status columns are therefore intentionally reported as not declared rather than inferred.
+Counts below come from the current `domains/mca/compliance/*/rule_inventory.json` files. AOC-4 has 32 rules but does not encode per-rule `implementation_status`; its status columns are therefore intentionally reported as not declared rather than inferred.
 
 | Module | Total rules | IMPLEMENTED | REVIEW_GATED | NOT_IMPLEMENTED |
 |---|---:|---:|---:|---:|
@@ -93,12 +93,12 @@ Only existing sample cases were run. The repository documents that these are syn
 
 | Compliance | Sample case | Document intake | Extraction | Final readiness | Notable result |
 |---|---|---|---|---|---|
-| AOC-4 | `sample_cases/aoc4_example` | 3 × FILE_NOT_FOUND | No evidence extracted | NOT_READY_FOR_FILING | Three required document failures; related cross-checks remain REVIEW. |
-| MGT-7 | `sample_cases/mgt7_example` | 1 × FILE_NOT_FOUND | No evidence extracted | NOT_READY_FOR_FILING | Missing draft is FAIL; incomplete schedules and applicability remain REVIEW. |
-| ADT-1 | `sample_cases/adt1_example` | 6 × FILE_NOT_FOUND | No evidence extracted | REVIEW_REQUIRED | Applicability/legal gates unresolved; mandatory completeness is false. |
-| AGM | `sample_cases/agm_example` | No PDFs supplied | No evidence extracted | REVIEW_REQUIRED | Intentionally incomplete case; 46 REVIEW findings and unresolved applicability. |
-| MOA | No existing sample case | Not run | Not run | Not available | No MOA folder exists under `sample_cases/`. |
-| AOA | No existing sample case | Not run | Not run | Not available | No AOA folder exists under `sample_cases/`. |
+| AOC-4 | `domains/mca/sample_cases/aoc4_example` | 3 × FILE_NOT_FOUND | No evidence extracted | NOT_READY_FOR_FILING | Three required document failures; related cross-checks remain REVIEW. |
+| MGT-7 | `domains/mca/sample_cases/mgt7_example` | 1 × FILE_NOT_FOUND | No evidence extracted | NOT_READY_FOR_FILING | Missing draft is FAIL; incomplete schedules and applicability remain REVIEW. |
+| ADT-1 | `domains/mca/sample_cases/adt1_example` | 6 × FILE_NOT_FOUND | No evidence extracted | REVIEW_REQUIRED | Applicability/legal gates unresolved; mandatory completeness is false. |
+| AGM | `domains/mca/sample_cases/agm_example` | No PDFs supplied | No evidence extracted | REVIEW_REQUIRED | Intentionally incomplete case; 46 REVIEW findings and unresolved applicability. |
+| MOA | No existing sample case | Not run | Not run | Not available | No MOA folder exists under `domains/mca/sample_cases/`. |
+| AOA | No existing sample case | Not run | Not run | Not available | No AOA folder exists under `domains/mca/sample_cases/`. |
 
 These results are evidence of runner behavior against the supplied templates, not claims that the templates are filing-ready.
 

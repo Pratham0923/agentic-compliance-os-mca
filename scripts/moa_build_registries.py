@@ -8,9 +8,9 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LEGAL = ROOT / 'docs/legal/moa'
+LEGAL = ROOT / 'domains/mca/legal/moa'
 CAPTURES = LEGAL / 'sources'
-MODULE = ROOT / 'compliances/moa'
+MODULE = ROOT / 'domains/mca/compliance/moa'
 
 
 def write(path, data):
@@ -277,24 +277,24 @@ def inventory():
                           legal_review_required=bool(gate_numbers), legal_review_gate_ids=['MOA-LR-' + n for n in gate_numbers],
                           legal_review_status='NEEDS_LEGAL_REVIEW' if gate_numbers else 'INTERNAL_POLICY_ONLY',
                           implementation_status='IMPLEMENTED' if is_implemented else 'REVIEW_GATED' if gate_numbers else 'NOT_IMPLEMENTED',
-                          entry_point={'MOA-APP-001': 'compliances.moa.applicability.assess_applicability',
-                                       'MOA-MOD-001': 'compliances.moa.applicability.assess_applicability',
-                                       'MOA-MOD-002': 'compliances.moa.applicability.assess_applicability',
-                                       'MOA-CAP-002': 'compliances.moa.structure.capital_arithmetic',
-                                       'MOA-CAP-001': 'compliances.moa.validators.validate_structure',
-                                       'MOA-AUT-001': 'compliances.moa.structure.assess_structure',
-                                       'MOA-ALT-007': 'compliances.moa.alterations.classify_alteration',
-                                       'MOA-FRM-001': 'compliances.moa.document_intake.identify_document',
-                                       'MOA-NAM-001': 'compliances.moa.validators.validate_clauses',
-                                       'MOA-STA-001': 'compliances.moa.validators.validate_clauses',
-                                       'MOA-OBJ-001': 'compliances.moa.validators.validate_clauses',
-                                       'MOA-LIA-001': 'compliances.moa.validators.validate_clauses',
-                                       'MOA-SUB-001': 'compliances.moa.validators.validate_clauses',
-                                       'MOA-XDC-001': 'compliances.moa.cross_validators.validate_cross_documents',
-                                       'MOA-MAN-001': 'compliances.moa.mandatory.evaluate_mandatory_completeness',
-                                       'MOA-DOC-001': 'compliances.moa.document_intake.intake_document',
-                                       'MOA-DOC-002': 'compliances.moa.document_intake.intake_document',
-                                       'MOA-XDC-003': 'compliances.moa.evidence_extraction.merge_evidence'}.get(rid),
+                          entry_point={'MOA-APP-001': 'domains.mca.compliance.moa.applicability.assess_applicability',
+                                       'MOA-MOD-001': 'domains.mca.compliance.moa.applicability.assess_applicability',
+                                       'MOA-MOD-002': 'domains.mca.compliance.moa.applicability.assess_applicability',
+                                       'MOA-CAP-002': 'domains.mca.compliance.moa.structure.capital_arithmetic',
+                                       'MOA-CAP-001': 'domains.mca.compliance.moa.validators.validate_structure',
+                                       'MOA-AUT-001': 'domains.mca.compliance.moa.structure.assess_structure',
+                                       'MOA-ALT-007': 'domains.mca.compliance.moa.alterations.classify_alteration',
+                                       'MOA-FRM-001': 'domains.mca.compliance.moa.document_intake.identify_document',
+                                       'MOA-NAM-001': 'domains.mca.compliance.moa.validators.validate_clauses',
+                                       'MOA-STA-001': 'domains.mca.compliance.moa.validators.validate_clauses',
+                                       'MOA-OBJ-001': 'domains.mca.compliance.moa.validators.validate_clauses',
+                                       'MOA-LIA-001': 'domains.mca.compliance.moa.validators.validate_clauses',
+                                       'MOA-SUB-001': 'domains.mca.compliance.moa.validators.validate_clauses',
+                                       'MOA-XDC-001': 'domains.mca.compliance.moa.cross_validators.validate_cross_documents',
+                                       'MOA-MAN-001': 'domains.mca.compliance.moa.mandatory.evaluate_mandatory_completeness',
+                                       'MOA-DOC-001': 'domains.mca.compliance.moa.document_intake.intake_document',
+                                       'MOA-DOC-002': 'domains.mca.compliance.moa.document_intake.intake_document',
+                                       'MOA-XDC-003': 'domains.mca.compliance.moa.evidence_extraction.merge_evidence'}.get(rid),
                           future_outcome_if_material_unresolved='REVIEW',
                           consistency_status='INTERNAL_POLICY_ONLY' if category == 'INTERNAL_CONTROL' else 'LEGAL_AMBIGUITY' if category == 'NEEDS_LEGAL_REVIEW' else 'LEGAL_MATCH',
                           consistency_scope='Requirement design only; no implemented legal evaluator has been audited.',
@@ -332,7 +332,7 @@ def profiles():
 def main():
     reviewed, captures, failures = sources()
     registry = dict(compliance='MOA', phase=2, legal_clearance='PARTIAL',
-                    source_manifest='docs/legal/moa/source_manifest.json', sources=reviewed,
+                    source_manifest='domains/mca/legal/moa/source_manifest.json', sources=reviewed,
                     legal_review_gates=gates(), model_mappings=MODEL_MAPPINGS,
                     model_overlays={'OPC': 'Underlying legal structure selects table; OPC nominee/subscriber provisions and eligibility remain gated.',
                                     'SECTION8': 'INC-13 is a document form, not Table F: retained form selects Table A/B/C; legal/form wording remains gated.'})

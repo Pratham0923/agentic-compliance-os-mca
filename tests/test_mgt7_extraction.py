@@ -4,11 +4,11 @@ from decimal import Decimal
 from pypdf import PdfWriter
 
 from core.models import DocumentRecord, ExtractedField
-from compliances.mgt7.document_intake import (
+from domains.mca.compliance.mgt7.document_intake import (
     AGM_RECORDS, MGT7A_DRAFT, MGT7_DRAFT, UNKNOWN, identify_mgt_document,
     validate_mgt_document_file,
 )
-from compliances.mgt7.evidence_extraction import (
+from domains.mca.compliance.mgt7.evidence_extraction import (
     extract_mgt_document_evidence, extract_mgt_pages, merge_mgt_fields,
 )
 

@@ -2,18 +2,18 @@ from datetime import date
 from decimal import Decimal
 
 from core.models import DocumentRecord, ExtractedField
-from compliances.mgt7.applicability import determine_applicability
-from compliances.mgt7.cross_validators import (
+from domains.mca.compliance.mgt7.applicability import determine_applicability
+from domains.mca.compliance.mgt7.cross_validators import (
     validate_capital, validate_directors_kmp, validate_identity, validate_meetings,
     validate_members, validate_disclosures,
 )
-from compliances.mgt7.document_validators import validate_mgt_documents
-from compliances.mgt7.schema import (
+from domains.mca.compliance.mgt7.document_validators import validate_mgt_documents
+from domains.mca.compliance.mgt7.schema import (
     AGMState, AnnualReturnForm, Completeness, DataState, Fact, MeetingType,
     Money, MovementKind, Personnel, PersonnelChange, PersonnelChangeKind,
     PersonnelRole, SecurityMovement, Truth,
 )
-from compliances.mgt7.validators import validate_applicability, validate_deadline
+from domains.mca.compliance.mgt7.validators import validate_applicability, validate_deadline
 from mgt7_fixtures import ordinary_mgt7, small_company_mgt7a
 
 
@@ -124,7 +124,7 @@ def test_deadline_findings_distinguish_late_from_impossible():
     context = ordinary_mgt7()
     context.declared.agm.state = AGMState.HELD
     context.declared.agm.actual_date = date(2026, 1, 1)
-    from compliances.mgt7.deadlines import assess_deadline
+    from domains.mca.compliance.mgt7.deadlines import assess_deadline
     assess_deadline(context, date(2026, 9, 5))
     result = validate_deadline(context)[0]
     assert result.status == 'FAIL'

@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULE = ROOT / 'compliances/aoa'
+MODULE = ROOT / 'domains/mca/compliance/aoa'
 
 # Implemented factual/helper scopes; all legal validation remains unimplemented.
 IMPLEMENTED = {
@@ -36,7 +36,7 @@ def update():
         if row['rule_id'] in IMPLEMENTED:
             function, scope = IMPLEMENTED[row['rule_id']]
             row.update(implementation_status='IMPLEMENTED', implementation_phase='PHASE_3_4',
-                implementation_scope=scope, implementation_ref='compliances.aoa.' + function)
+                implementation_scope=scope, implementation_ref='domains.mca.compliance.aoa.' + function)
         else:
             row['implementation_status'] = 'NOT_IMPLEMENTED'
     data.update(phase=4, implementation_status='PARTIALLY_IMPLEMENTED',
@@ -48,7 +48,7 @@ def update():
     data['phase'] = 4
     for profile in data['profiles']:
         profile.update(implementation_status='IMPLEMENTED', implementation_scope='PDF_INTAKE_AND_CONTENT_IDENTITY_ONLY',
-            requirement_validation_status='NOT_IMPLEMENTED', implementation_ref='compliances.aoa.document_intake.identify_document')
+            requirement_validation_status='NOT_IMPLEMENTED', implementation_ref='domains.mca.compliance.aoa.document_intake.identify_document')
     path.write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8')
     print(f'{len(IMPLEMENTED)} helper rules implemented; {42-len(IMPLEMENTED)} remain NOT_IMPLEMENTED; all legal validators remain NOT_IMPLEMENTED.')
 

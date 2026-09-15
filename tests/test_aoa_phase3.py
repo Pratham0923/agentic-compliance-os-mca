@@ -4,10 +4,10 @@ from decimal import Decimal
 
 import pytest
 
-from compliances.aoa import schema as s
-from compliances.aoa.applicability import Decision, assess_applicability
-from compliances.aoa.structure import assess_structure, expected_article_groups, compare_moa_facts
-from compliances.aoa.alterations import classify_alteration, classify_entrenchment
+from domains.mca.compliance.aoa import schema as s
+from domains.mca.compliance.aoa.applicability import Decision, assess_applicability
+from domains.mca.compliance.aoa.structure import assess_structure, expected_article_groups, compare_moa_facts
+from domains.mca.compliance.aoa.alterations import classify_alteration, classify_entrenchment
 from aoa_fixtures import FACTORIES, fact
 
 

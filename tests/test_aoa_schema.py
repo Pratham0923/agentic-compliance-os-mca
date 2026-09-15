@@ -5,7 +5,7 @@ from typing import get_type_hints
 
 import pytest
 
-from compliances.aoa import schema as s
+from domains.mca.compliance.aoa import schema as s
 from aoa_fixtures import FACTORIES, ordinary_private, altered_aoa, moa_inconsistency
 
 

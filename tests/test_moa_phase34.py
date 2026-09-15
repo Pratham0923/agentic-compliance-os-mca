@@ -3,12 +3,12 @@ from decimal import Decimal
 from pathlib import Path
 from pypdf import PdfWriter
 
-from compliances.moa import schema as s
-from compliances.moa.applicability import Decision, assess_applicability
-from compliances.moa.structure import capital_arithmetic, assess_structure
-from compliances.moa.alterations import classify_alteration
-from compliances.moa.document_intake import IntakeStatus, intake_document, identify_document
-from compliances.moa.evidence_extraction import extract_evidence, merge_evidence
+from domains.mca.compliance.moa import schema as s
+from domains.mca.compliance.moa.applicability import Decision, assess_applicability
+from domains.mca.compliance.moa.structure import capital_arithmetic, assess_structure
+from domains.mca.compliance.moa.alterations import classify_alteration
+from domains.mca.compliance.moa.document_intake import IntakeStatus, intake_document, identify_document
+from domains.mca.compliance.moa.evidence_extraction import extract_evidence, merge_evidence
 from moa_fixtures import FACTORIES
 
 

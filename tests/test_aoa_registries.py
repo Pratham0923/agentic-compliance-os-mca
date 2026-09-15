@@ -11,11 +11,11 @@ from urllib.parse import urlparse
 import pytest
 from pypdf import PdfReader
 
-from compliances.aoa import schema as s
+from domains.mca.compliance.aoa import schema as s
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULE = ROOT / 'compliances/aoa'
-LEGAL = ROOT / 'docs/legal/aoa'
+MODULE = ROOT / 'domains/mca/compliance/aoa'
+LEGAL = ROOT / 'domains/mca/legal/aoa'
 
 
 def read(path):

@@ -3,9 +3,9 @@ from datetime import date
 
 import pytest
 
-from compliances.aoa import schema as s
-from compliances.aoa.document_intake import IntakeStatus, identify_document, intake_document
-from compliances.aoa.evidence_extraction import extract_evidence, extract_document, merge_evidence
+from domains.mca.compliance.aoa import schema as s
+from domains.mca.compliance.aoa.document_intake import IntakeStatus, identify_document, intake_document
+from domains.mca.compliance.aoa.evidence_extraction import extract_evidence, extract_document, merge_evidence
 from aoa_phase34_fixtures import pages, ORDINARY, AMENDED, write_pdf
 from aoa_fixtures import FACTORIES
 

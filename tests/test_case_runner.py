@@ -12,10 +12,10 @@ import sys
 import pytest
 from pypdf import PdfWriter
 
-from services import case_assessment
-from services.case_assessment import assess_case, format_assessment, safe_value
-from services.case_input import CaseInputError, INPUT_FIELDS, load_case
-from compliances.mgt7.schema import AnnualReturnForm, Member, Money
+from domains.mca.workflows import case_assessment
+from domains.mca.workflows.case_assessment import assess_case, format_assessment, safe_value
+from domains.mca.workflows.case_input import CaseInputError, INPUT_FIELDS, load_case
+from domains.mca.compliance.mgt7.schema import AnnualReturnForm, Member, Money
 from tests.aoc4_fixtures import valid_context
 from tests.adt1_pipeline_fixtures import ready_case, write_pdf, TEXTS
 from scripts.run_compliance_demo import annual_return_context
@@ -244,9 +244,9 @@ def test_mgt_incomplete_schedules_are_one_rule_with_all_subjects(tmp_path):
 
 
 def test_mgt_conflicts_and_schedules_preserved_in_single_review(tmp_path):
-    from compliances.mgt7.document_validators import validate_mgt_documents
-    from compliances.mgt7.mandatory import evaluate_mgt_mandatory_completeness
-    from services.mgt7_pipeline import run_mgt7_pipeline
+    from domains.mca.compliance.mgt7.document_validators import validate_mgt_documents
+    from domains.mca.compliance.mgt7.mandatory import evaluate_mgt_mandatory_completeness
+    from domains.mca.workflows.mgt7_pipeline import run_mgt7_pipeline
     write_case(tmp_path, 'mgt7')
     context = load_case(tmp_path, 'mgt7')
     result = run_mgt7_pipeline(context)

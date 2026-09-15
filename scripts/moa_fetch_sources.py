@@ -8,7 +8,7 @@ import sys
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
-ROOT = Path(__file__).resolve().parents[1] / 'docs/legal/moa/sources'
+ROOT = Path(__file__).resolve().parents[1] / 'domains/mca/legal/moa/sources'
 URLS = {
     'act': 'https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf',
     'schedule_i': 'https://upload.indiacode.nic.in/schedulefile?aid=AC_CEN_22_29_00008_201318_1517807327856&rid=8',

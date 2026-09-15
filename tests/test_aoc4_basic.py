@@ -1,7 +1,7 @@
 from core.readiness_engine import build_compliance_result
 from core.models import DocumentRecord, ExtractedField
 
-from compliances.aoc4.schema import (
+from domains.mca.compliance.aoc4.schema import (
     AOC4Context,
     CompanyDetails,
     FinancialYear,
@@ -14,7 +14,7 @@ from compliances.aoc4.schema import (
     Signatory
 )
 
-from compliances.aoc4.validators import validate_aoc4
+from domains.mca.compliance.aoc4.validators import validate_aoc4
 
 
 def run_test():

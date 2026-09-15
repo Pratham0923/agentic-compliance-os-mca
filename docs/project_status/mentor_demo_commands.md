@@ -20,18 +20,18 @@ Demonstrates Phase A native PDF ingestion, page classification, limits, hashing,
 
 Demonstrates all six module demo families and all three final outcomes: READY_FOR_FILING, NOT_READY_FOR_FILING, and REVIEW_REQUIRED. Expected: every listed scenario matches its encoded expected behavior.
 
-`python scripts/run_case.py --compliance aoc4 --case sample_cases/aoc4_example`
+`python scripts/run_case.py --compliance aoc4 --case domains/mca/sample_cases/aoc4_example`
 
 Demonstrates a real case-folder assessment with missing template PDFs. Expected: `NOT_READY_FOR_FILING`; no documents are modified or supplied.
 
-`python scripts/run_case.py --compliance mgt7 --form mgt7 --case sample_cases/mgt7_example`
+`python scripts/run_case.py --compliance mgt7 --form mgt7 --case domains/mca/sample_cases/mgt7_example`
 
 Demonstrates MGT-7 case loading and missing-draft handling. Expected: `NOT_READY_FOR_FILING`.
 
-`python scripts/run_case.py --compliance adt1 --case sample_cases/adt1_example`
+`python scripts/run_case.py --compliance adt1 --case domains/mca/sample_cases/adt1_example`
 
 Demonstrates conservative ADT-1 handling when all template evidence is absent. Expected: `REVIEW_REQUIRED`.
 
-`python scripts/run_case.py --compliance agm --case sample_cases/agm_example`
+`python scripts/run_case.py --compliance agm --case domains/mca/sample_cases/agm_example`
 
 Demonstrates incomplete AGM case handling with no supplied PDFs. Expected: `REVIEW_REQUIRED`.

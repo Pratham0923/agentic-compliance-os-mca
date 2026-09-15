@@ -6,7 +6,7 @@ from decimal import Decimal
 
 from core.models import DocumentRecord, ExtractedField
 
-from compliances.mgt7.schema import (
+from domains.mca.compliance.mgt7.schema import (
     AGMState, AnnualReturnContext, AnnualReturnForm, Attendance, CompanyClass,
     Completeness, DataState, Fact, FormVersion, Holding, LegalGateID,
     ListingStatus, Meeting, MeetingType, Member, Money, MovementKind, Period,

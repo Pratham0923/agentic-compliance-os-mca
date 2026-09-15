@@ -3,7 +3,7 @@
 from copy import deepcopy
 from datetime import date
 
-from compliances.adt1.schema import (
+from domains.mca.compliance.adt1.schema import (
     ADT1Context, AGMStatus, AppointmentType, AuditorAppointment, AuditorIdentity,
     AuditorPerson, AuditorFirm, AuditorType, Authority, CompanyClass, CompanyIdentity,
     Completeness, ConsentFacts, Contact, DataState, EligibilityFacts, EndCondition,

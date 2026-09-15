@@ -2,8 +2,8 @@
 from datetime import date
 from decimal import Decimal
 
-from compliances.agm import AGMContext
-from compliances.agm.schema import (
+from domains.mca.compliance.agm import AGMContext
+from domains.mca.compliance.agm.schema import (
     CompanyClass, DataState, DeclaredMeeting, Fact, MeetingKind, MeetingMode,
     MeetingState, Truth,
 )

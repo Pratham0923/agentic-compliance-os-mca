@@ -3,11 +3,11 @@ from datetime import date, time
 
 import pytest
 
-from compliances.agm.applicability import assess_applicability
-from compliances.agm.deadlines import (
+from domains.mca.compliance.agm.applicability import assess_applicability
+from domains.mca.compliance.agm.deadlines import (
     add_calendar_months, assess_deadlines, assess_day_time_place, assess_notice_timing,
 )
-from compliances.agm.schema import (
+from domains.mca.compliance.agm.schema import (
     AGMContext, ApplicabilityStatus, CompanyClass, DataState, Fact, LegalGateID as Gate,
     MeetingKind, MeetingMode, MeetingState, Truth,
 )
@@ -224,7 +224,7 @@ def test_first_prior_unknown_is_not_no_prior_meeting():
 
 
 def test_order_bound_to_other_event_is_not_accepted():
-    from compliances.agm.schema import EvidenceRef
+    from domains.mca.compliance.agm.schema import EvidenceRef
     c = granted_extension()
     c.declared.requirement.extension.order.evidence_refs = [EvidenceRef('order', 'other-event', 1)]
     assert assess_deadlines(c).extension_status == 'GRANT_REQUIRES_REVIEW'

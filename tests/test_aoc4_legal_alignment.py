@@ -1,16 +1,16 @@
-from compliances.aoc4.cross_validators import (
+from domains.mca.compliance.aoc4.cross_validators import (
     validate_board_report_signatories,
     validate_financial_statement_signatories,
 )
-from compliances.aoc4.deadlines import validate_aoc4_deadline
-from compliances.aoc4.document_validators import (
+from domains.mca.compliance.aoc4.deadlines import validate_aoc4_deadline
+from domains.mca.compliance.aoc4.document_validators import (
     validate_financial_statement_structure,
 )
-from compliances.aoc4.group_validators import (
+from domains.mca.compliance.aoc4.group_validators import (
     validate_aoc1_document_requirement,
     validate_group_reporting_applicability,
 )
-from compliances.aoc4.schema import (
+from domains.mca.compliance.aoc4.schema import (
     AGMDetails,
     AOC4Context,
     CompanyDetails,
@@ -21,7 +21,7 @@ from compliances.aoc4.schema import (
     Signatory,
     SubsidiaryDetails,
 )
-from compliances.aoc4.validators import (
+from domains.mca.compliance.aoc4.validators import (
     validate_extension_approval,
     validate_non_adoption_statement,
 )

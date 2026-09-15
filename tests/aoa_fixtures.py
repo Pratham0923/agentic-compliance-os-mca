@@ -3,7 +3,7 @@ from copy import deepcopy
 from datetime import date
 from decimal import Decimal
 
-from compliances.aoa import schema as s
+from domains.mca.compliance.aoa import schema as s
 
 
 def fact(value):

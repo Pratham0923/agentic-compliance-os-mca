@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from enum import Enum
 from typing import Any, Mapping
 
+from core.compliance_domains import ComplianceDomain
 from core.models import ComplianceResult, Finding
 
 
@@ -69,6 +70,7 @@ class OrchestrationRequest:
     requested_compliances: tuple[str, ...] | list[str] | None = None
     module_options: Mapping[str, Mapping[str, Any]] = field(default_factory=dict)
     configuration: Mapping[str, Any] = field(default_factory=dict)
+    domain: ComplianceDomain | str = ComplianceDomain.MCA
 
 
 @dataclass(frozen=True)
@@ -82,6 +84,7 @@ class OrchestrationContext:
     module_options: Mapping[str, Mapping[str, Any]]
     configuration: Mapping[str, Any]
     input_fingerprint: str
+    domain: ComplianceDomain = ComplianceDomain.MCA
 
 
 @dataclass(frozen=True)

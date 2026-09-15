@@ -3,18 +3,18 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULE = ROOT / 'compliances/agm'
+MODULE = ROOT / 'domains/mca/compliance/agm'
 
 # These IDs implement baseline applicability/timing only. Their proposed Phase 5
 # PASS/FAIL outcomes are still design intent, not executable validator findings.
 IMPLEMENTED = {
-    'AGM-APP-001': 'compliances.agm.applicability.assess_applicability',
-    'AGM-APP-002': 'compliances.agm.applicability.assess_applicability',
-    'AGM-TIME-001': 'compliances.agm.deadlines.assess_deadlines',
-    'AGM-TIME-002': 'compliances.agm.deadlines.assess_deadlines',
-    'AGM-GAP-001': 'compliances.agm.deadlines.assess_deadlines',
-    'AGM-EXT-001': 'compliances.agm.deadlines.assess_deadlines',
-    'AGM-EXT-002': 'compliances.agm.deadlines.assess_deadlines',
+    'AGM-APP-001': 'domains.mca.compliance.agm.applicability.assess_applicability',
+    'AGM-APP-002': 'domains.mca.compliance.agm.applicability.assess_applicability',
+    'AGM-TIME-001': 'domains.mca.compliance.agm.deadlines.assess_deadlines',
+    'AGM-TIME-002': 'domains.mca.compliance.agm.deadlines.assess_deadlines',
+    'AGM-GAP-001': 'domains.mca.compliance.agm.deadlines.assess_deadlines',
+    'AGM-EXT-001': 'domains.mca.compliance.agm.deadlines.assess_deadlines',
+    'AGM-EXT-002': 'domains.mca.compliance.agm.deadlines.assess_deadlines',
 }
 
 
@@ -23,9 +23,9 @@ def write(name, value):
 
 
 def build():
-    manifest = json.loads((ROOT / 'docs/legal/agm/source_manifest.json').read_text(encoding='utf-8'))
+    manifest = json.loads((ROOT / 'domains/mca/legal/agm/source_manifest.json').read_text(encoding='utf-8'))
     write('sources.json', dict(compliance='AGM', phase=2, legal_clearance='PARTIAL',
-                              source_manifest='docs/legal/agm/source_manifest.json',
+                              source_manifest='domains/mca/legal/agm/source_manifest.json',
                               sources=manifest['sources'],legal_review_gates=manifest['legal_review_gates']))
     # group, title, provenance, source ids, additional review gates, proposed pass, proposed fail
     specs = [
@@ -182,7 +182,7 @@ def build():
         module = ('mandatory' if rid == 'AGM-COMP-001' else 'document_validators' if rule['group'] == 'STRUCT'
                   else 'cross_validators' if rule['group'] == 'XDOC' else 'validators')
         rule.update(implementation_status='REVIEW_GATED' if rid in review_only else 'IMPLEMENTED', validator_status='IMPLEMENTED', implemented_phase=6,
-                    entry_point='compliances.agm.' + module,
+                    entry_point='domains.mca.compliance.agm.' + module,
                     implementation_scope='Case-reviewed ordinary statutory subset; unresolved branches return REVIEW.',
                     implemented_behavior=behavior[rid],
                     review_gated_behavior=rid in review_only,

@@ -4,7 +4,7 @@ from decimal import Decimal
 from typing import get_type_hints
 
 import pytest
-from compliances.moa import schema as s
+from domains.mca.compliance.moa import schema as s
 from moa_fixtures import FACTORIES, valid_private, objects_alteration, interstate_alteration
 
 

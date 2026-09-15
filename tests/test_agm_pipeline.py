@@ -4,13 +4,13 @@ from datetime import date, timedelta
 import pytest
 from pypdf import PdfWriter
 
-from compliances.agm.assessment import fingerprint
-from compliances.agm.schema import CompanyClass, MeetingMode, Truth, DocumentType as D
-from services.agm_pipeline import run_agm_pipeline, prepare_assessment
-from compliances.agm.validators import validate_agm
-from compliances.agm.document_validators import validate_documents
-from compliances.agm.cross_validators import validate_cross_documents
-from compliances.agm.mandatory import evaluate_mandatory_completeness
+from domains.mca.compliance.agm.assessment import fingerprint
+from domains.mca.compliance.agm.schema import CompanyClass, MeetingMode, Truth, DocumentType as D
+from domains.mca.workflows.agm_pipeline import run_agm_pipeline, prepare_assessment
+from domains.mca.compliance.agm.validators import validate_agm
+from domains.mca.compliance.agm.document_validators import validate_documents
+from domains.mca.compliance.agm.cross_validators import validate_cross_documents
+from domains.mca.compliance.agm.mandatory import evaluate_mandatory_completeness
 from agm_pipeline_fixtures import ready_case, replace_text, synthetic_review
 
 
@@ -176,7 +176,7 @@ def test_multiple_failures_stable_precedence(tmp_path):
 
 @pytest.mark.parametrize('variant', ['missing', 'duplicate'])
 def test_pipeline_incomplete_evaluation_blocks_readiness(tmp_path, monkeypatch, variant):
-    from compliances.agm import validators
+    from domains.mca.compliance.agm import validators
     original = validators.validate_agm
 
     def interrupted(a):

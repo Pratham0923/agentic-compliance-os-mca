@@ -3,11 +3,11 @@ from copy import deepcopy
 import pytest
 from pypdf import PdfWriter
 from tests.adt1_fixtures import ordinary_agm_appointment
-from compliances.adt1.applicability import OrdinaryBranchClearance, assess_applicability, classify_authority
-from compliances.adt1.deadlines import TimeComputationClearance, assess_deadline
-from compliances.adt1.schema import AppointmentType, Authority, Truth, Resolution, CompanyClass
-from compliances.adt1.document_intake import identify_document, intake_document, DocumentType
-from compliances.adt1.evidence_extraction import extract_evidence, merge_evidence
+from domains.mca.compliance.adt1.applicability import OrdinaryBranchClearance, assess_applicability, classify_authority
+from domains.mca.compliance.adt1.deadlines import TimeComputationClearance, assess_deadline
+from domains.mca.compliance.adt1.schema import AppointmentType, Authority, Truth, Resolution, CompanyClass
+from domains.mca.compliance.adt1.document_intake import identify_document, intake_document, DocumentType
+from domains.mca.compliance.adt1.evidence_extraction import extract_evidence, merge_evidence
 
 
 def cleared():

@@ -4,8 +4,8 @@ from urllib.parse import urlparse
 
 
 ROOT = Path(__file__).resolve().parents[1]
-INVENTORY_PATH = ROOT / "compliances" / "aoc4" / "rule_inventory.json"
-SOURCES_PATH = ROOT / "compliances" / "aoc4" / "sources.json"
+INVENTORY_PATH = ROOT / "domains" / "mca" / "compliance" / "aoc4" / "rule_inventory.json"
+SOURCES_PATH = ROOT / "domains" / "mca" / "compliance" / "aoc4" / "sources.json"
 
 ALLOWED_CATEGORIES = {
     "DIRECT_STATUTORY",

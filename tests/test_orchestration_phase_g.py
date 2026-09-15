@@ -7,9 +7,9 @@ from core.orchestration_models import (
     ApplicabilityStatus, ModuleExecutionPlan, ModuleExecutionResult,
     OrchestrationRequest, PlanAction,
 )
+from domains.mca.registry import DEFAULT_REGISTRY
 from services.compliance_registry import (
-    ComplianceModule, ComplianceRegistry, DEFAULT_REGISTRY,
-    DuplicateComplianceError, UnknownComplianceError,
+    ComplianceModule, ComplianceRegistry, DuplicateComplianceError, UnknownComplianceError,
 )
 from services.consolidated_assessment import consolidate
 from services.orchestration_service import OrchestrationService

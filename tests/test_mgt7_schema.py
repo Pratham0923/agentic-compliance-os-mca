@@ -6,8 +6,8 @@ from pathlib import Path
 
 import pytest
 
-from compliances.mgt7 import AnnualReturnContext
-from compliances.mgt7.schema import (
+from domains.mca.compliance.mgt7 import AnnualReturnContext
+from domains.mca.compliance.mgt7.schema import (
     AGMState, AnnualReturnForm, Completeness, DataState, EvidenceSchedule, Fact,
     LegalGateID, Money, MovementKind, Schedule, SecurityMovement, Truth,
 )
@@ -124,9 +124,9 @@ def test_opc_and_ambiguous_classification_keep_material_legal_gates():
 
 def test_json_integrity_and_phase1_provenance():
     root = Path(__file__).resolve().parents[1]
-    module = root / 'compliances/mgt7'
+    module = root / 'domains/mca/compliance/mgt7'
     sources = json.loads((module / 'sources.json').read_text())
-    phase1 = json.loads((root / 'docs/legal/mgt7/source_manifest.json').read_text())
+    phase1 = json.loads((root / 'domains/mca/legal/mgt7/source_manifest.json').read_text())
     source_ids = {s['source_id'] for s in sources['sources']}
     assert len(source_ids) == len(sources['sources'])
     expected = {s['source_id']: s for s in phase1['sources']}
@@ -137,7 +137,7 @@ def test_json_integrity_and_phase1_provenance():
         assert (root / source['local_file']).is_file()
     gate_ids = {g['gate_id'] for g in sources['legal_review_gates']}
     assert gate_ids == {g.value for g in LegalGateID} and len(gate_ids) == 12
-    legal_text = (root / 'docs/legal/mgt7/phase1_legal_verification.md').read_text()
+    legal_text = (root / 'domains/mca/legal/mgt7/phase1_legal_verification.md').read_text()
     phase1_gate_ids = {line.split('|')[1].strip() for line in legal_text.splitlines()
                       if line.startswith('| LR-')}
     assert gate_ids == phase1_gate_ids

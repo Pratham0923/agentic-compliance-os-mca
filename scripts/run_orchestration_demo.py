@@ -12,7 +12,7 @@ from core.orchestration_models import OrchestrationRequest
 from services.orchestration_service import orchestrate
 from tests.aoc4_fixtures import valid_context as aoc4_context
 from scripts.run_compliance_demo import annual_return_context
-from compliances.mgt7.schema import AnnualReturnForm
+from domains.mca.compliance.mgt7.schema import AnnualReturnForm
 from tests.adt1_pipeline_fixtures import ready_case as adt1_case
 from tests.agm_pipeline_fixtures import ready_case as agm_case
 from tests.moa_fixtures import valid_private as moa_context

@@ -2,8 +2,8 @@
 from datetime import date, time, timedelta
 from pathlib import Path
 
-from compliances.agm.assessment import CaseReview, GateReview, fingerprint
-from compliances.agm.schema import (
+from domains.mca.compliance.agm.assessment import CaseReview, GateReview, fingerprint
+from domains.mca.compliance.agm.schema import (
     BusinessItem, BusinessKind, Completeness, DataState, DocumentType, EvidenceDocument,
     LegalGateID, MeetingState, OrdinaryBusiness, Resolution, ResolutionKind, Schedule,
     Truth, VotingMode, DispatchMode,
@@ -100,7 +100,7 @@ def ready_case(directory, *, public=False, first=False, actual=date(2026, 9, 25)
 
 
 def replace_text(context, role, old, new):
-    from compliances.agm.document_intake import intake_document
+    from domains.mca.compliance.agm.document_intake import intake_document
     doc = next(d for d in context.documents.rows if d.document_type == role)
     intake = intake_document(doc.file_path.value, doc.document_id)
     texts = [p['text'].replace(old, new) for p in intake.pages]

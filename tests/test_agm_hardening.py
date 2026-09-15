@@ -4,11 +4,11 @@ import json
 from pathlib import Path
 import pytest
 
-from services.agm_pipeline import run_agm_pipeline
-from services.case_input import load_case, CaseInputError
-from services.case_assessment import assess_case, safe_value
-from compliances.agm.schema import DocumentType as D, LegalGateID, Truth
-from compliances.agm.assessment import GateReview
+from domains.mca.workflows.agm_pipeline import run_agm_pipeline
+from domains.mca.workflows.case_input import load_case, CaseInputError
+from domains.mca.workflows.case_assessment import assess_case, safe_value
+from domains.mca.compliance.agm.schema import DocumentType as D, LegalGateID, Truth
+from domains.mca.compliance.agm.assessment import GateReview
 from tests.agm_pipeline_fixtures import ready_case, replace_text, synthetic_review
 
 

@@ -11,23 +11,17 @@ import json
 from pathlib import Path
 from typing import Any, Mapping
 
+from core.compliance_domains import ComplianceDomain
 from core.models import DocumentRecord
 from core.orchestration_models import (
     ApplicabilityStatus, AuditEvent, ConsolidatedAssessment, EvidenceReference,
     ModuleExecutionError, ModuleExecutionPlan, ModuleExecutionResult,
     OrchestrationContext, OrchestrationRequest, OrchestrationWarning, PlanAction,
 )
-from services.compliance_registry import (
-    DEFAULT_REGISTRY, ComplianceModule, ComplianceRegistry,
-)
+from domains.mca.orchestration import CONTEXT_FACTS, DOCUMENT_TYPE_ALIASES
+from domains.mca.registry import DEFAULT_REGISTRY
+from services.compliance_registry import ComplianceModule, ComplianceRegistry
 from services.consolidated_assessment import consolidate
-
-
-_TYPE_ALIASES = {
-    "AOC_4": "AOC4", "ADT_1": "ADT1", "MGT_7": "MGT7", "MGT_7A": "MGT7A",
-    "AUDITORS_REPORT": "AUDITORS_REPORT", "AUDITOR_REPORT": "AUDITOR_REPORT",
-    "AMENDED_MOA": "ALTERED_MOA", "AMENDED_AOA": "ALTERED_AOA",
-}
 
 
 def _value(value):
@@ -62,6 +56,7 @@ def _fingerprint(request: OrchestrationRequest) -> str:
         "requested_compliances": _stable(request.requested_compliances),
         "module_options": _stable(request.module_options),
         "configuration": _stable(request.configuration),
+        "domain": ComplianceDomain.parse(request.domain).value,
     }
     return sha256(json.dumps(payload, sort_keys=True, separators=(",", ":"), default=str).encode()).hexdigest()
 
@@ -86,7 +81,7 @@ def _doc_type(document) -> str:
     metadata_type = metadata.get("classification") or metadata.get("detected_document_type")
     candidate = predicted or metadata_type or _value(declared) or "UNKNOWN"
     candidate = str(candidate).upper().replace("-", "_").replace(" ", "_")
-    return _TYPE_ALIASES.get(candidate, candidate)
+    return DOCUMENT_TYPE_ALIASES.get(candidate, candidate)
 
 
 def _doc_path(document):
@@ -179,33 +174,6 @@ def _path(obj, dotted):
     return _fact(obj)
 
 
-_CONTEXT_FACTS = {
-    "AOC4": {
-        "COMPANY_IDENTITY": ("company.cin", "company.company_name"),
-        "FINANCIAL_YEAR": ("company.financial_year.start_date", "company.financial_year.end_date"),
-        "AGM_DATE": ("agm.actual_date",),
-    },
-    "MGT7": {
-        "COMPANY_IDENTITY": ("declared.company.cin", "declared.company.name_at_fy_end"),
-        "FINANCIAL_YEAR": ("declared.financial_year.period.start", "declared.financial_year.period.end"),
-        "AGM_DATE": ("declared.agm.actual_date",),
-    },
-    "ADT1": {
-        "COMPANY_IDENTITY": ("declared.company.cin", "declared.company.name"),
-        "FINANCIAL_YEAR": ("declared.financial_year.start", "declared.financial_year.end"),
-        "AGM_DATE": ("declared.event.meetings.agm_date",),
-    },
-    "AGM": {
-        "COMPANY_IDENTITY": ("declared.company.cin", "declared.company.name"),
-        "FINANCIAL_YEAR": ("declared.financial_year.start", "declared.financial_year.end"),
-        "AGM_DATE": ("declared.meeting.event.actual_date",),
-    },
-    "MOA": {"COMPANY_IDENTITY": ("declared.company.cin", "declared.company.existing_name",
-                                    "declared.company.proposed_name")},
-    "AOA": {"COMPANY_IDENTITY": ("declared.company.cin", "declared.company.name")},
-}
-
-
 def _normal(value):
     if isinstance(value, (date, datetime)):
         return value.isoformat()
@@ -216,7 +184,7 @@ def detect_cross_module_inconsistencies(contexts: Mapping[str, Any]) -> tuple[Or
     dimensions: dict[str, dict[str, set[str]]] = {}
     for module_id in sorted(contexts):
         context = contexts[module_id]
-        for dimension, paths in _CONTEXT_FACTS.get(module_id, {}).items():
+        for dimension, paths in CONTEXT_FACTS.get(module_id, {}).items():
             values = tuple(_normal(value) for value in (_path(context, path) for path in paths) if value not in (None, ""))
             if values:
                 dimensions.setdefault(dimension, {}).setdefault("|".join(values), set()).add(module_id)
@@ -248,11 +216,20 @@ class OrchestrationService:
             raise TypeError("requested_compliances must be a list, tuple, or None")
         if not isinstance(request.module_options, Mapping) or not isinstance(request.configuration, Mapping):
             raise TypeError("module_options and configuration must be mappings")
+        domain = ComplianceDomain.parse(request.domain)
+        implemented = self.registry.for_domain(domain)
+        if not implemented:
+            raise ValueError(f"Compliance domain {domain.value} is known but not yet implemented")
         automatic = request.requested_compliances is None
-        requested = self.registry.supported_ids if automatic else tuple(request.requested_compliances)
+        requested = tuple(item.compliance_id for item in implemented) if automatic else tuple(request.requested_compliances)
         canonical, aliases = [], {}
         for item in requested:
-            module_id = self.registry.get(item).compliance_id
+            entry = self.registry.get(item)
+            entry_domain = ComplianceDomain.parse(entry.domain)
+            if entry_domain is not domain:
+                raise ValueError(
+                    f"Compliance {item} belongs to {entry_domain.value}, not requested domain {domain.value}")
+            module_id = entry.compliance_id
             if module_id in canonical:
                 raise ValueError(f"Duplicate compliance in requested scope: {item}")
             canonical.append(module_id)
@@ -263,7 +240,7 @@ class OrchestrationService:
         return OrchestrationContext(
             request.company_context, dict(request.module_contexts), tuple(request.documents),
             tuple(canonical), aliases, automatic, options, dict(request.configuration),
-            _fingerprint(request),
+            _fingerprint(request), domain,
         )
 
     def _pool(self, context: OrchestrationContext):
@@ -310,7 +287,8 @@ class OrchestrationService:
         def event(kind, module_id=None, **details):
             events.append(AuditEvent(len(events) + 1, kind, module_id, details))
         event("REQUEST_RECEIVED", requested_scope=context.requested_compliances,
-              automatic_scope=context.automatic_scope, input_fingerprint=context.input_fingerprint)
+              automatic_scope=context.automatic_scope, input_fingerprint=context.input_fingerprint,
+              domain=context.domain.value)
         pool = self._pool(context)
         plans = self.build_execution_plan(context)
         event("MODULES_CONSIDERED", modules=tuple(plan.module_id for plan in plans))

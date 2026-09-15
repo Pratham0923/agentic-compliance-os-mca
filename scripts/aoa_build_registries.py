@@ -11,11 +11,11 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from compliances.aoa import schema as s
+from domains.mca.compliance.aoa import schema as s
 
-LEGAL = ROOT / 'docs/legal/aoa'
-MODULE = ROOT / 'compliances/aoa'
-OLD = ROOT / 'docs/legal/moa'
+LEGAL = ROOT / 'domains/mca/legal/aoa'
+MODULE = ROOT / 'domains/mca/compliance/aoa'
+OLD = ROOT / 'domains/mca/legal/moa'
 DATE = '2026-09-10'
 
 
@@ -186,7 +186,7 @@ def main():
               'clearance_required': 'Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks.'}
              for name, trigger, ids in gate_specs]
     manifest = {'compliance': 'AOA', 'phase': 1, 'verification_date': DATE, 'legal_clearance': 'PARTIAL',
-        'current_law_certified': False, 'source_manifest': 'docs/legal/aoa/source_manifest.json',
+        'current_law_certified': False, 'source_manifest': 'domains/mca/legal/aoa/source_manifest.json',
         'sources': sources, 'model_mappings': mappings, 'legal_review_gates': gates,
         'unavailable_retrievals': [r for r in captures if r['retrieval_status'] == 'UNAVAILABLE'],
         'coverage_limit': 'Search and catalogs are discovery aids, not proof of absence of later amendments. 2026 currentness and current portal exceptions remain NEEDS_LEGAL_REVIEW.',

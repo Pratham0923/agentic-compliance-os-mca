@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
-ROOT = Path(__file__).resolve().parents[1] / 'docs/legal/aoa/sources'
+ROOT = Path(__file__).resolve().parents[1] / 'domains/mca/legal/aoa/sources'
 URLS = {
     'act_current': 'https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf',
     'rules_2018_catalog': 'https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Incorporation%202018&size=100',

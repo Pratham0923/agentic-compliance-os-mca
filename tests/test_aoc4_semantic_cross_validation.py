@@ -1,21 +1,21 @@
 import pytest
 
 from core.models import DocumentRecord, ExtractedField
-from compliances.aoc4.cross_validators import (
+from domains.mca.compliance.aoc4.cross_validators import (
     validate_auditor_board_issue_linkage,
 )
-from compliances.aoc4.evidence_extraction import (
+from domains.mca.compliance.aoc4.evidence_extraction import (
     extract_aoc1_evidence,
     extract_board_issue_responses,
     extract_board_response,
     extract_modified_opinion_issues,
 )
-from compliances.aoc4.group_validators import (
+from domains.mca.compliance.aoc4.group_validators import (
     validate_aoc1_financial_year,
     validate_aoc1_parent_company,
     validate_aoc1_relationship_types,
 )
-from compliances.aoc4.schema import (
+from domains.mca.compliance.aoc4.schema import (
     AGMDetails,
     AOC4Context,
     CompanyDetails,

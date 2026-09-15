@@ -6,9 +6,9 @@ import inspect
 import pytest
 from pypdf import PdfWriter
 
-from compliances.agm.document_intake import IntakeStatus, identify_document, intake_document
-from compliances.agm.evidence_extraction import extract_evidence, merge_evidence
-from compliances.agm.schema import DocumentType
+from domains.mca.compliance.agm.document_intake import IntakeStatus, identify_document, intake_document
+from domains.mca.compliance.agm.evidence_extraction import extract_evidence, merge_evidence
+from domains.mca.compliance.agm.schema import DocumentType
 from agm_phase34_fixtures import TEXTS, ordinary, write_pdf
 
 

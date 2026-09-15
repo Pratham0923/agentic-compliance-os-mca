@@ -4,7 +4,7 @@ from datetime import date
 from typing import get_type_hints
 
 import pytest
-import compliances.agm.schema as s
+import domains.mca.compliance.agm.schema as s
 from agm_fixtures import FACTORIES, adjourned_meeting, extension_application, shorter_notice
 
 

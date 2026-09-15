@@ -209,16 +209,16 @@ Existing usable sample cases were run without modification:
 
 | Case | Input documents | Accepted | Rejected/missing | Extracted evidence | Final readiness | Key reason |
 |---|---:|---:|---:|---:|---|---|
-| `sample_cases/aoc4_example` | 3 declared PDFs | 0 | 3 FILE_NOT_FOUND | 0 | NOT_READY_FOR_FILING | Required financial statements, board report, and auditor report PDFs are template placeholders only. |
-| `sample_cases/mgt7_example` | 1 declared PDF | 0 | 1 FILE_NOT_FOUND | 0 | NOT_READY_FOR_FILING | Annual-return draft is absent; dependent evidence remains unavailable/reviewed. |
-| `sample_cases/adt1_example` | 6 declared PDFs | 0 | 6 FILE_NOT_FOUND | 0 | REVIEW_REQUIRED | Template intentionally lacks evidence and has unresolved legal/applicability gates. |
-| `sample_cases/agm_example` | 0 PDFs | 0 | 0 supplied | 0 | REVIEW_REQUIRED | Incomplete AGM case intentionally has unresolved applicability and no evidence. |
+| `domains/mca/sample_cases/aoc4_example` | 3 declared PDFs | 0 | 3 FILE_NOT_FOUND | 0 | NOT_READY_FOR_FILING | Required financial statements, board report, and auditor report PDFs are template placeholders only. |
+| `domains/mca/sample_cases/mgt7_example` | 1 declared PDF | 0 | 1 FILE_NOT_FOUND | 0 | NOT_READY_FOR_FILING | Annual-return draft is absent; dependent evidence remains unavailable/reviewed. |
+| `domains/mca/sample_cases/adt1_example` | 6 declared PDFs | 0 | 6 FILE_NOT_FOUND | 0 | REVIEW_REQUIRED | Template intentionally lacks evidence and has unresolved legal/applicability gates. |
+| `domains/mca/sample_cases/agm_example` | 0 PDFs | 0 | 0 supplied | 0 | REVIEW_REQUIRED | Incomplete AGM case intentionally has unresolved applicability and no evidence. |
 
 No MOA or AOA sample case folder exists, so no case-runner input was fabricated. MOA/AOA are covered by their tests and demo scenarios.
 
 ## Rule inventory evidence
 
-Counts below are read from the current `compliances/*/rule_inventory.json` files. No status counts are inferred.
+Counts below are read from the current `domains/mca/compliance/*/rule_inventory.json` files. No status counts are inferred.
 
 | Module | Total | Implemented | Review-gated | Not implemented |
 |---|---:|---:|---:|---:|

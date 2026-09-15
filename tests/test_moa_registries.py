@@ -9,11 +9,11 @@ from urllib.parse import urlparse
 
 import pytest
 
-from compliances.moa import schema as s
+from domains.mca.compliance.moa import schema as s
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULE = ROOT / 'compliances/moa'
-LEGAL = ROOT / 'docs/legal/moa'
+MODULE = ROOT / 'domains/mca/compliance/moa'
+LEGAL = ROOT / 'domains/mca/legal/moa'
 
 
 def read(path):
@@ -123,7 +123,7 @@ def test_rule_inventory_has_unique_stable_ids_and_references():
         if rule['provenance_category'] != 'INTERNAL_CONTROL':
             assert rule['source_ids']
         if rule['implementation_status'] == 'IMPLEMENTED':
-            assert rule['entry_point'] and rule['entry_point'].startswith('compliances.moa.')
+            assert rule['entry_point'] and rule['entry_point'].startswith('domains.mca.compliance.moa.')
         elif rule['implementation_status'] == 'REVIEW_GATED':
             assert rule['legal_review_required'] and rule['entry_point'] is None
         else:
@@ -142,7 +142,7 @@ def test_every_rule_is_explained_and_mandatory_control_is_wired():
     assert not [r for r in INVENTORY['rules'] if r['implementation_status'] == 'NOT_IMPLEMENTED']
     mandatory = next(r for r in INVENTORY['rules'] if r['rule_id'] == 'MOA-MAN-001')
     assert mandatory['implementation_status'] == 'IMPLEMENTED'
-    assert mandatory['entry_point'] == 'compliances.moa.mandatory.evaluate_mandatory_completeness'
+    assert mandatory['entry_point'] == 'domains.mca.compliance.moa.mandatory.evaluate_mandatory_completeness'
 
 
 def test_document_profiles_cover_evidence_types_without_executing_requirements():
@@ -163,6 +163,6 @@ def test_phase_two_has_no_legal_evaluator_or_pipeline_entry_point():
     tree = ast.parse((MODULE / 'schema.py').read_text(encoding='utf-8'))
     # Prevent legal calculations hiding in dataclass post-init/property methods.
     assert not any(isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef)) for n in ast.walk(tree))
-    assert (ROOT / 'services/moa_pipeline.py').exists()
+    assert (ROOT / 'domains/mca/workflows/moa_pipeline.py').exists()
     for runner in ('run_compliance_demo.py', 'run_case.py'):
-        assert 'compliances.moa' not in (ROOT / 'scripts' / runner).read_text(encoding='utf-8')
+        assert 'domains.mca.compliance.moa' not in (ROOT / 'scripts' / runner).read_text(encoding='utf-8')

@@ -6,11 +6,11 @@ from decimal import Decimal
 from typing import get_type_hints
 
 import pytest
-import compliances.adt1.schema as schema
+import domains.mca.compliance.adt1.schema as schema
 
 from core.models import DocumentRecord, ExtractedField
-from compliances.adt1 import ADT1Context
-from compliances.adt1.schema import (
+from domains.mca.compliance.adt1 import ADT1Context
+from domains.mca.compliance.adt1.schema import (
     AGMStatus, ApplicabilityStatus, AppointmentType, Authority, Completeness,
     DataState, EndCondition, EvidenceObservation, Fact, FilingEvidence,
     FilingPossibility, LegalGateID, OrderFacts, Schedule, Truth,

@@ -7,7 +7,7 @@ import urllib.request
 import urllib.error
 import sys
 
-ROOT = Path(__file__).resolve().parents[1] / 'docs/legal/agm/sources'
+ROOT = Path(__file__).resolve().parents[1] / 'domains/mca/legal/agm/sources'
 URLS = {
     'ss2_2024': 'https://www.icsi.edu/media/webmodules/Final_SS-2.pdf',
     'ss2_index': 'https://www.icsi.edu/secretarial_standars/',

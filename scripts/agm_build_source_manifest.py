@@ -7,7 +7,7 @@ from shutil import copyfile
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
-LEGAL = ROOT / 'docs/legal/agm'
+LEGAL = ROOT / 'domains/mca/legal/agm'
 FILES = LEGAL / 'sources'
 TODAY = '2026-09-08'
 
@@ -27,7 +27,7 @@ def artifact(path):
 
 
 def build():
-    old = ROOT / 'docs/legal/adt1/sources/companies_act_consolidated.pdf'
+    old = ROOT / 'domains/mca/legal/adt1/sources/companies_act_consolidated.pdf'
     target = FILES / old.name
     if not target.exists():
         copyfile(old, target)
@@ -62,7 +62,7 @@ def build():
                'Notice, quorum, representation, voting, resolution and minutes text',
                'Tribunal remedy and default consequences; financial year definition'],
               '2013-08-29', notes='Provision-specific commencement/amendments in PDF footnotes; no exhaustive 2026 consolidation claim.')
-    act.update(retrieved_on='2026-09-05', copied_from='docs/legal/adt1/sources/companies_act_consolidated.pdf',
+    act.update(retrieved_on='2026-09-05', copied_from='domains/mca/legal/adt1/sources/companies_act_consolidated.pdf',
                retrieval_status='REUSED_OFFICIAL_ARTIFACT')
     existing = [
         ('AGM-S02','3ebbd5cd','2014-06-23','GSR 415(E), management/administration amendment', [2], ['Historical Rule 20 amendment; not current consolidated Rule 20']),

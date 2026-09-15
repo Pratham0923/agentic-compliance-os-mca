@@ -3,16 +3,16 @@ from pathlib import Path
 
 import pytest
 
-from agents.document_intake_agent import process_document_intake
-from agents.evidence_extraction_agent import extract_all_aoc4_documents
-from compliances.aoc4.evidence_extraction import (
+from domains.mca.evidence.document_intake_agent import process_document_intake
+from domains.mca.evidence.evidence_extraction_agent import extract_all_aoc4_documents
+from domains.mca.compliance.aoc4.evidence_extraction import (
     classify_auditor_opinion,
     extract_aoc1_evidence,
     extract_company_name,
     extract_financial_year_end,
     extract_signatories,
 )
-from compliances.aoc4.schema import (
+from domains.mca.compliance.aoc4.schema import (
     AGMDetails,
     AOC4Context,
     AuditorDetails,
@@ -24,10 +24,10 @@ from compliances.aoc4.schema import (
     Signatory,
     SubsidiaryDetails,
 )
-from compliances.aoc4.validators import validate_aoc4
+from domains.mca.compliance.aoc4.validators import validate_aoc4
 from core.models import DocumentRecord, ExtractedField
 from core.readiness_engine import build_compliance_result
-from services.aoc4_pipeline import (
+from domains.mca.workflows.aoc4_pipeline import (
     _MANDATORY_RULE_SLOTS,
     evaluate_mandatory_rule_completeness,
     run_aoc4_pipeline,
@@ -142,7 +142,7 @@ def test_missing_or_unreadable_file_is_not_ready(
 
 def test_ocr_required_results_in_review(monkeypatch):
     monkeypatch.setattr(
-        "services.document_intake.pdf_has_extractable_text",
+        "domains.mca.evidence.document_intake.pdf_has_extractable_text",
         lambda *args, **kwargs: False,
     )
 
@@ -173,7 +173,7 @@ def test_company_identity_confidence_controls_readiness(
     expected,
 ):
     monkeypatch.setattr(
-        "agents.evidence_extraction_agent.extract_company_name",
+        "domains.mca.evidence.evidence_extraction_agent.extract_company_name",
         lambda pages, source: field(
             "company_name",
             value,
@@ -652,7 +652,7 @@ def test_mandatory_completeness_detects_missing_and_duplicate_rules():
 
 def test_rule_inventory_covers_all_mandatory_slots_with_sources():
     inventory_path = (
-        ROOT / "compliances" / "aoc4" / "rule_inventory.json"
+        ROOT / "domains" / "mca" / "compliance" / "aoc4" / "rule_inventory.json"
     )
     inventory = json.loads(
         inventory_path.read_text(encoding="utf-8")
