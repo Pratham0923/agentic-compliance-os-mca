@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "c4a3fee5-7cdf-4baa-9401-fc8ff51cf29a",
+      "uuid" : "c4a3fee5-7cdf-4baa-9401-fc8ff51cf29a",
+      "name" : "companiesinc3rdamendmentrules_30032019.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "companiesinc3rdamendmentrules_30032019.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 554971,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "e429408f3c2bd449dd7583787cdf4c94"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4a3fee5-7cdf-4baa-9401-fc8ff51cf29a/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4a3fee5-7cdf-4baa-9401-fc8ff51cf29a/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4a3fee5-7cdf-4baa-9401-fc8ff51cf29a/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4a3fee5-7cdf-4baa-9401-fc8ff51cf29a/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4a3fee5-7cdf-4baa-9401-fc8ff51cf29a/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/c4a3fee5-7cdf-4baa-9401-fc8ff51cf29a"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/7a63c0f3-4d25-40d4-9fd6-cbd92216d732/bitstreams"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "0e61c446-0232-4017-98f4-59fb09e9c1fa",
+      "uuid" : "0e61c446-0232-4017-98f4-59fb09e9c1fa",
+      "name" : "Exemptions to Government Companies under section 462 of CA 2013.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "Exemptions to Government Companies under section 462 of CA 2013.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 2281883,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "b1496e2131c0917da7745f5dea7e7f5b"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0e61c446-0232-4017-98f4-59fb09e9c1fa/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0e61c446-0232-4017-98f4-59fb09e9c1fa/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0e61c446-0232-4017-98f4-59fb09e9c1fa/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0e61c446-0232-4017-98f4-59fb09e9c1fa/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0e61c446-0232-4017-98f4-59fb09e9c1fa/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0e61c446-0232-4017-98f4-59fb09e9c1fa"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/3cec8ea8-8933-4afc-9fe7-8693162053ea/bitstreams"
+    }
+  }
+}

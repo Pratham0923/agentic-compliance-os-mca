@@ -1,0 +1,13 @@
+.pytest_cache/
+.tmp/
+__pycache__/
+*.pyc
+.env
+.local_data/
+exports/
+generated_reports/
+*.pdf.export
+*.docx.export
+*.sqlite
+*.sqlite3
+*.db

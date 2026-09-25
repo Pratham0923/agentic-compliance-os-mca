@@ -1,0 +1,206 @@
+{
+  "module_id": "GST.GSTR1_3B_RECON",
+  "domain": "GST",
+  "description": "Accepted document profiles and evidence classifications for the GSTR-1 / IFF vs GSTR-3B outward liability reconciliation module.",
+  "profiles": {
+    "GSTR1_RETURN": {
+      "display_name": "Form GSTR-1 Outward Return (PDF / Excel / Portal Summary)",
+      "aliases": [
+        "gstr1",
+        "gstr_1",
+        "gstr1_pdf",
+        "gstr1_excel",
+        "form_gstr1",
+        "form_gstr_1",
+        "gstr1_summary"
+      ],
+      "document_type": "OUTWARD_RETURN",
+      "authority": "GSTN / GST Portal",
+      "expected_pages": [1, 2, 3, 4, 5],
+      "primary_identifiers": [
+        "Form GSTR-1",
+        "Details of outward supplies of goods or services",
+        "4A, 4B, 4C, 6B, 6C - B2B Invoices",
+        "5A, 5B - B2C (Large) Invoices",
+        "9B - Credit / Debit Notes (Registered)",
+        "7 - B2C (Others)"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "legal_name",
+        "trade_name",
+        "tax_period",
+        "financial_year",
+        "arn",
+        "filing_date"
+      ],
+      "extractable_tables": [
+        "table_4_b2b",
+        "table_5_b2cl",
+        "table_6_zero_rated",
+        "table_7_b2cs",
+        "table_8_nil_exempt",
+        "table_9b_cdnr",
+        "table_9b_cdnur",
+        "table_11_advances"
+      ],
+      "mandatory_for_recon": false
+    },
+    "IFF_STATEMENT": {
+      "display_name": "Invoice Furnishing Facility (IFF) Return (QRMP)",
+      "aliases": [
+        "iff",
+        "iff_return",
+        "form_iff",
+        "qrmp_iff"
+      ],
+      "document_type": "OUTWARD_RETURN",
+      "authority": "GSTN / GST Portal",
+      "expected_pages": [1, 2, 3],
+      "primary_identifiers": [
+        "Invoice Furnishing Facility",
+        "IFF",
+        "B2B Invoices",
+        "Credit / Debit Notes (Registered)"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "tax_period",
+        "financial_year",
+        "arn",
+        "filing_date"
+      ],
+      "extractable_tables": [
+        "b2b_invoices",
+        "credit_debit_notes"
+      ],
+      "mandatory_for_recon": false
+    },
+    "GSTR1_JSON": {
+      "display_name": "Form GSTR-1 Portal JSON Payload",
+      "aliases": [
+        "gstr1_json",
+        "gstr_1_json",
+        "portal_gstr1_json"
+      ],
+      "document_type": "DATA_EXPORT",
+      "authority": "GST Portal API",
+      "expected_pages": [],
+      "primary_identifiers": [
+        "\"gstin\"",
+        "\"fp\"",
+        "\"b2b\"",
+        "\"b2cl\"",
+        "\"b2cs\"",
+        "\"cdnr\""
+      ],
+      "extractable_fields": [
+        "gstin",
+        "fp"
+      ],
+      "extractable_tables": [
+        "b2b",
+        "b2cl",
+        "b2cs",
+        "cdnr",
+        "exp",
+        "at"
+      ],
+      "mandatory_for_recon": false
+    },
+    "GSTR3B_RETURN": {
+      "display_name": "Form GSTR-3B Monthly / Quarterly Return (PDF)",
+      "aliases": [
+        "gstr3b",
+        "gstr_3b",
+        "gstr3b_pdf",
+        "form_gstr3b",
+        "form_gstr_3b"
+      ],
+      "document_type": "SUMMARY_RETURN",
+      "authority": "GSTN / GST Portal",
+      "expected_pages": [1, 2, 3],
+      "primary_identifiers": [
+        "Form GSTR-3B",
+        "[See rule 61(5)]",
+        "3.1 Details of Outward Supplies and inward supplies liable to reverse charge",
+        "3.1(a) Outward taxable supplies",
+        "6.1 Payment of tax"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "legal_name",
+        "trade_name",
+        "tax_period",
+        "financial_year",
+        "arn",
+        "filing_date"
+      ],
+      "extractable_tables": [
+        "table_3_1_outward_supplies",
+        "table_3_2_inter_state_supplies",
+        "table_4_itc",
+        "table_5_exempt_inward",
+        "table_6_1_payment_of_tax"
+      ],
+      "mandatory_for_recon": false
+    },
+    "GSTR3B_SUMMARY": {
+      "display_name": "Form GSTR-3B Auto-Drafted / Filed Excel Summary",
+      "aliases": [
+        "gstr3b_summary",
+        "gstr3b_excel",
+        "gstr3b_report"
+      ],
+      "document_type": "SUMMARY_RETURN",
+      "authority": "Taxpayer ERP / Portal Export",
+      "expected_pages": [],
+      "primary_identifiers": [
+        "GSTR-3B Summary",
+        "Table 3.1",
+        "Taxable Value",
+        "Integrated Tax",
+        "Central Tax",
+        "State/UT Tax"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "tax_period",
+        "arn"
+      ],
+      "extractable_tables": [
+        "table_3_1",
+        "table_6_1"
+      ],
+      "mandatory_for_recon": false
+    },
+    "GSTR3B_JSON": {
+      "display_name": "Form GSTR-3B Portal JSON Payload",
+      "aliases": [
+        "gstr3b_json",
+        "gstr_3b_json",
+        "portal_gstr3b_json"
+      ],
+      "document_type": "DATA_EXPORT",
+      "authority": "GST Portal API",
+      "expected_pages": [],
+      "primary_identifiers": [
+        "\"gstin\"",
+        "\"ret_period\"",
+        "\"sup_details\"",
+        "\"osup_det\"",
+        "\"txval\""
+      ],
+      "extractable_fields": [
+        "gstin",
+        "ret_period"
+      ],
+      "extractable_tables": [
+        "sup_details",
+        "itc_elg",
+        "tx_pmt"
+      ],
+      "mandatory_for_recon": false
+    }
+  }
+}

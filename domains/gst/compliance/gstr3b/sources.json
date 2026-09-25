@@ -1,0 +1,133 @@
+{
+  "module_id": "GST.GSTR3B",
+  "domain": "GST",
+  "description": "Authoritative legal sources and statutory citations mapped to the GSTR-3B Summary Return compliance module.",
+  "sources": {
+    "GST-SRC-CGST-ACT-SEC9": {
+      "source_id": "GST-SRC-CGST-ACT-SEC9",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 9: Levy and Collection",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 9, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC9-3": {
+      "source_id": "GST-SRC-CGST-ACT-SEC9-3",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 9(3): Reverse Charge on Notified Goods and Services",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 9(3), CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC10": {
+      "source_id": "GST-SRC-CGST-ACT-SEC10",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 10: Composition Levy",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 10, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC16": {
+      "source_id": "GST-SRC-CGST-ACT-SEC16",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 16: Eligibility and conditions for taking input tax credit",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 16, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC17": {
+      "source_id": "GST-SRC-CGST-ACT-SEC17",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 17: Apportionment of credit and blocked credits",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 17, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC39": {
+      "source_id": "GST-SRC-CGST-ACT-SEC39",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 39: Furnishing of returns",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 39, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC49": {
+      "source_id": "GST-SRC-CGST-ACT-SEC49",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 49: Payment of tax, interest, penalty and other amounts",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 49, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC49-4": {
+      "source_id": "GST-SRC-CGST-ACT-SEC49-4",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 49(4): Restriction on Use of Electronic Credit Ledger for Reverse Charge Liabilities",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 49(4), CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE42": {
+      "source_id": "GST-SRC-CGST-RULES-RULE42",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 42: Manner of determination of input tax credit in respect of inputs or input services and reversal thereof",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 42, CGST Rules, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE43": {
+      "source_id": "GST-SRC-CGST-RULES-RULE43",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 43: Manner of determination of input tax credit in respect of capital goods and reversal thereof in certain cases",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 43, CGST Rules, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE61": {
+      "source_id": "GST-SRC-CGST-RULES-RULE61",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 61: Form and manner of furnishing of return",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 61, CGST Rules, 2017 (Form GSTR-3B)",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE88A": {
+      "source_id": "GST-SRC-CGST-RULES-RULE88A",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 88A: Order of utilization of input tax credit",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 88A, CGST Rules, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-SGST-ACT-SEC9": {
+      "source_id": "GST-SRC-SGST-ACT-SEC9",
+      "title": "State Goods and Services Tax Act, 2017 - Section 9: Levy and Collection",
+      "authority": "State Legislatures / State Tax Departments",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 9, Respective State GST Acts, 2017",
+      "url": "https://cbic-gst.gov.in",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-INTERNAL-PRECEDENCE-001": {
+      "source_id": "GST-SRC-INTERNAL-PRECEDENCE-001",
+      "title": "Agentic Compliance OS Deterministic Evaluation Precedence and Mandatory Slot Completeness Policy",
+      "authority": "Agentic Compliance OS",
+      "source_type": "INTERNAL_STANDARD",
+      "citation": "Core Readiness Engine Precedence Policy v1.0",
+      "url": "file://core/readiness_engine.py",
+      "status": "AUTHORITATIVE"
+    }
+  }
+}

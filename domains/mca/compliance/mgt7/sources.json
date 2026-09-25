@@ -1,0 +1,382 @@
+{
+  "purpose": "Phase 2 provenance snapshot; no operational rules or blanket current-law clearance",
+  "assessment_date": "2026-09-05",
+  "assessment_timezone": "Asia/Kolkata",
+  "legal_clearance": "PARTIAL",
+  "unresolved_status": "NEEDS_LEGAL_REVIEW",
+  "unresolved_rule_outcome": "REVIEW",
+  "latest_verified_prescribed_form_effective_from": "2025-07-14",
+  "live_mca_form_package_verified": false,
+  "subsequent_amendment_search_exhaustive": false,
+  "sources": [
+    {
+      "source_id": "SRC-ACT",
+      "title": "Companies Act, 2013: India Code consolidated PDF as retrieved",
+      "authority": "India Code, Government of India",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "local_file": "domains/mca/legal/mgt7/sources/companies_act_consolidated.pdf",
+      "retrieved_on": "2026-09-05",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "bytes": 3281971,
+      "pages": 370,
+      "sha256": "d6e286d2a3feec89a7d432a5a572e91af9f0135411b03e57f72b7a8ef72139af",
+      "locators": {
+        "section_2_52": [
+          21
+        ],
+        "section_2_62": [
+          23
+        ],
+        "section_2_85": [
+          26
+        ],
+        "section_92": [
+          69,
+          70
+        ],
+        "section_96": [
+          71
+        ],
+        "section_122": [
+          81
+        ],
+        "section_403": [
+          230
+        ]
+      },
+      "limits": "Verify propositions individually. Page 70 retains older section 92(3) wording; this PDF is not blanket proof of current consolidated law. Special exemption notifications and complete subsequent amendments are not incorporated into this research clearance."
+    },
+    {
+      "source_id": "SRC-2021-159",
+      "title": "Companies (Management and Administration) Amendment Rules, 2021",
+      "authority": "Ministry of Corporate Affairs, Gazette reproduced by India Code",
+      "notification": "G.S.R. 159(E)",
+      "notification_date": "2021-03-05",
+      "gazette_cover_date": "2021-03-08",
+      "gazette_identifier": "CG-DL-E-08032021-225718",
+      "commencement": "On publication in the Official Gazette; cover date 2021-03-08",
+      "coverage": "Rule 11(1) expressly applies MGT-7A from FY 2020-2021 onwards",
+      "url": "https://indiacode.gov.in/server/api/core/bitstreams/01ead927-d6a8-4688-9966-73df578d4d8d/content",
+      "local_file": "domains/mca/legal/mgt7/sources/2021_gsr_159_e.pdf",
+      "retrieved_on": "2026-09-05",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "bytes": 3124803,
+      "pages": 46,
+      "sha256": "71f5f48024bb88b4e4a09938ab47bc4afcd33ba5a689f3d67ea6eb0df22ff023",
+      "locators": {
+        "cover": [
+          1
+        ],
+        "english_amendment": [
+          23
+        ],
+        "historical_forms": [
+          24,
+          25,
+          34,
+          35,
+          36,
+          37,
+          45
+        ]
+      },
+      "limits": "The prescribed forms in this instrument are historical after the 2025 substitution. The rule 11(1) substitution is independently relevant. This document does not establish current rule 11(2) exemptions or live portal mechanics."
+    },
+    {
+      "source_id": "SRC-2021-92",
+      "title": "Companies (Specification of Definitions Details) Amendment Rules, 2021",
+      "authority": "Ministry of Corporate Affairs, Gazette reproduced by India Code",
+      "notification": "G.S.R. 92(E)",
+      "notification_date": "2021-02-01",
+      "effective_from": "2021-04-01",
+      "threshold_superseded_from": "2022-09-15",
+      "url": "https://indiacode.gov.in/server/api/core/bitstreams/b6818094-fa4c-472b-9234-3ed539d3cae4/content",
+      "local_file": "domains/mca/legal/mgt7/sources/2021_gsr_92_e_small_company.pdf",
+      "retrieved_on": "2026-09-05",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "bytes": 1124930,
+      "pages": 2,
+      "sha256": "8f059343ecc017ffa069550e4f142a136d91ec16c30eaa89e03ccdc10b779852",
+      "locators": {
+        "english_amendment": [
+          2
+        ]
+      },
+      "limits": "Verifies the threshold and commencement, not all historical-return classification-date questions."
+    },
+    {
+      "source_id": "SRC-2021-123",
+      "title": "Companies (Specification of definitions details) Second Amendment Rules, 2021",
+      "authority": "Ministry of Corporate Affairs, Gazette reproduced by India Code",
+      "notification": "G.S.R. 123(E)",
+      "notification_date": "2021-02-19",
+      "effective_from": "2021-04-01",
+      "url": "https://indiacode.gov.in/server/api/core/bitstreams/104c3be0-aafc-4a9a-b442-07779b85c54c/content",
+      "local_file": "domains/mca/legal/mgt7/sources/2021_gsr_123_e_listed_exclusions.pdf",
+      "retrieved_on": "2026-09-05",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "bytes": 1471916,
+      "pages": 3,
+      "sha256": "44aa18cc966558a77d7fb964a47a440573174fa4a3907586f31cc198e1ecba1a",
+      "locators": {
+        "english_rule_2A": [
+          2,
+          3
+        ]
+      },
+      "limits": "The 2021 exclusion categories are verified. Current successor SEBI references and later changes affecting a particular debt/preference/overseas listing require review."
+    },
+    {
+      "source_id": "SRC-2022-700",
+      "title": "Companies (Specification of definition details) Amendment Rules, 2022",
+      "authority": "Ministry of Corporate Affairs, Gazette of India",
+      "notification": "G.S.R. 700(E)",
+      "notification_date": "2022-09-15",
+      "gazette_identifier": "CG-DL-E-15092022-238857",
+      "effective_from": "2022-09-15",
+      "threshold_superseded_from": "2025-12-01",
+      "url": "https://egazette.gov.in/WriteReadData/2022/238857.pdf",
+      "local_file": "domains/mca/legal/mgt7/sources/2022_gsr_700_e_small_company.pdf",
+      "retrieved_on": "2026-09-05",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "bytes": 733961,
+      "pages": 2,
+      "sha256": "bb19f1b28fa3d1fad986a549d2f664ba052de684b7f1539a07f221441ea0fff3",
+      "locators": {
+        "cover": [
+          1
+        ],
+        "english_amendment": [
+          2
+        ]
+      },
+      "limits": "Publication-based threshold change. Historical-return temporal application is a separate question."
+    },
+    {
+      "source_id": "SRC-2025-880",
+      "title": "Companies (Specification of definition details) Amendment Rules, 2025",
+      "authority": "Ministry of Corporate Affairs, Gazette of India",
+      "notification": "G.S.R. 880(E)",
+      "notification_date": "2025-12-01",
+      "gazette_identifier": "CG-DL-E-01122025-268124",
+      "effective_from": "2025-12-01",
+      "url": "https://egazette.gov.in/WriteReadData/2025/268124.pdf",
+      "local_file": "domains/mca/legal/mgt7/sources/2025_gsr_880_e_small_company.pdf",
+      "retrieved_on": "2026-09-05",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "bytes": 578621,
+      "pages": 2,
+      "sha256": "44faa58ca500e7581e6612dc64baa586474adaf292734a7134c6c857d330a031",
+      "locators": {
+        "cover": [
+          1
+        ],
+        "english_amendment": [
+          2
+        ]
+      },
+      "limits": "Latest threshold substitution retrieved; no assumed retrospective effect or MGT-8 exemption. Exhaustive later-amendment assurance is not given."
+    },
+    {
+      "source_id": "SRC-2025-358",
+      "title": "Companies (Management and Administration) Amendment Rules, 2025: substituted MGT-7, MGT-7A and MGT-15",
+      "authority": "Ministry of Corporate Affairs, Gazette of India",
+      "notification": "G.S.R. 358(E)",
+      "notification_date": "2025-05-30",
+      "gazette_identifier": "CG-DL-E-04062025-263573",
+      "effective_from": "2025-07-14",
+      "url": "https://egazette.gov.in/WriteReadData/2025/263573.pdf",
+      "local_file": "domains/mca/legal/mgt7/sources/2025_gsr_358_e_forms.pdf",
+      "retrieved_on": "2026-09-05",
+      "retrieval_status": "RETRIEVED_OFFICIAL_PDF",
+      "bytes": 3698033,
+      "pages": 62,
+      "sha256": "246a7eee62d5083c47561819dac593aaab15683f63079cb992e5040b05e849ce",
+      "locators": {
+        "english_commencement": [
+          34
+        ],
+        "mgt7_english": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ],
+        "mgt7a_english": [
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59
+        ]
+      },
+      "limits": "Latest prescribed forms actually retrieved. Live instruction kits, conditional visibility, Excel templates, amendments after this instrument and separate MGT-8 upload mechanics are not fully verified. MGT-15 is outside this module."
+    }
+  ],
+  "unverified_official_leads": [
+    {
+      "lead_id": "LEAD-PRINCIPAL-RULES",
+      "url": "https://www.mca.gov.in/Ministry/pdf/NCARules_Chapter7.pdf",
+      "alternate_index_item": "https://indiacode.gov.in/server/api/core/items/eae06276-307c-4212-935b-6f78f202ab12",
+      "access_result": "MCA returned 403; discovered India Code ORIGINAL bundle yielded no downloadable bitstream in inspected response",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "purpose": "Principal rule 11(2) and amendment reconciliation"
+    },
+    {
+      "lead_id": "LEAD-PRIVATE",
+      "url": "https://www.mca.gov.in/Ministry/pdf/ExemptionPrivateCompanies.pdf",
+      "access_result": "Official-host search-index text identifies section 92 start-up signing relaxation; full PDF returned 403",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "purpose": "Private-company/start-up exemptions, complete conditions and current recognition basis"
+    },
+    {
+      "lead_id": "LEAD-IFSC",
+      "url": "https://www.mca.gov.in/Ministry/pdf/IFSC_Private_04012017.pdf",
+      "access_result": "Official-host indexed lead; direct PDF returned 403",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "purpose": "IFSC-specific modifications; do not apply ordinary deadline automatically"
+    },
+    {
+      "lead_id": "LEAD-GOVERNMENT",
+      "url": "https://www.mca.gov.in/Ministry/pdf/ExemptionGovernmentCompanies_14062017.pdf",
+      "access_result": "Official-host search-index excerpt only; full applicable exemption package not verified",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "purpose": "Government-company exemptions and conditions; no blanket exemption"
+    }
+  ],
+  "unsuccessful_access_notes": [
+    "Browser fetches of Gazette PDFs failed; Windows Invoke-WebRequest subsequently succeeded. Python's certificate error was not bypassed.",
+    "Old www.indiacode.nic.in Act index returned 404; old upload.indiacode.nic.in 2021 amendment URL timed out. The official indiacode.gov.in bitstream supplied the retained 2021 amendment.",
+    "MCA 2021 amendment endpoints ending CompaniesMgmtAdminAmndtRules_05032021.pdf and CompaniesMgmtAdminAmndtRules_11032021.pdf were unavailable through attempted routes.",
+    "Candidate endpoints https://www.mca.gov.in/content/dam/mca-aem-forms/instructionkits/Instruction%20Kit_MGT-7.pdf and https://www.mca.gov.in/content/dam/mca-aem-forms/instructionkits/Instruction%20Kit_MGT-7A.pdf returned 403. These were discovery candidates, not confirmed publication URLs.",
+    "Search leads for FY 2024-25 relief and CCFS-2026 were not accepted as operative rules without the official circular package. No scheme dates or fee concessions are approved by this manifest."
+  ],
+  "phase1_manifest": "domains/mca/legal/mgt7/source_manifest.json",
+  "legal_review_gates": [
+    {
+      "gate_id": "LR-01",
+      "issue": "OPC annual-return reference date/deadline, including section 122 interaction",
+      "resolution_evidence_required": "Current official OPC instructions/clarification and reconciled statutory interpretation; do not substitute AOC-4 rules.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    },
+    {
+      "gate_id": "LR-02",
+      "issue": "Classification date and preceding-FY treatment for transitions, first year and historical late returns",
+      "resolution_evidence_required": "Official instruction/clarification or documented legal review fixing the precise temporal test.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    },
+    {
+      "gate_id": "LR-03",
+      "issue": "Full current rule 11(2), threshold measurement period, MGT-7A overlap, certification route",
+      "resolution_evidence_required": "Retrieved operative rule chain and applicable clarifications/exemptions.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    },
+    {
+      "gate_id": "LR-04",
+      "issue": "Live current instruction kits, holder/transfer templates and conditional attachments",
+      "resolution_evidence_required": "Official package with version/date and field-level comparison to G.S.R. 358(E).",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    },
+    {
+      "gate_id": "LR-05",
+      "issue": "No later amendment / operative circular assurance through 2026-09-05",
+      "resolution_evidence_required": "Complete official notification/circular check; a search with no results does not prove absence.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    },
+    {
+      "gate_id": "LR-06",
+      "issue": "Relief for FY 2024-25 and reported CCFS-2026 developments",
+      "resolution_evidence_required": "Official circulars, annexures and FAQ; map scope, dates, fees, default consequences separately.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    },
+    {
+      "gate_id": "LR-07",
+      "issue": "Special-company exemptions, including start-up signers, IFSC, government, section 8 and producer cases",
+      "resolution_evidence_required": "Full applicable notification and conditions, including recognition and prior-default conditions where relevant.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    },
+    {
+      "gate_id": "LR-08",
+      "issue": "IRP/RP/liquidator authority and revised returns",
+      "resolution_evidence_required": "Relevant official authority and current instructions; no automatic ordinary-company signing assumptions.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    },
+    {
+      "gate_id": "LR-09",
+      "issue": "Adjournment/NCLT/disputed AGM and unusual extension chronology",
+      "resolution_evidence_required": "Applicable order and resolved reference-date interpretation.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    },
+    {
+      "gate_id": "LR-10",
+      "issue": "Statutory time-computation edge cases",
+      "resolution_evidence_required": "Verify governing counting provisions; no presumed holiday rollover.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    },
+    {
+      "gate_id": "LR-11",
+      "issue": "Consolidated Act's section 92(3) freshness",
+      "resolution_evidence_required": "Retrieved PDF p.70 still contains extract-in-Board-report wording. Reconcile amendment and commencement before any website/MGT-9 rule; do not change AOC-4 in this phase.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    },
+    {
+      "gate_id": "LR-12",
+      "issue": "Current rule 9 designated-person details and detailed listed-company exclusions",
+      "resolution_evidence_required": "Full operative underlying rules/amendments; form labels and 2021 text alone do not resolve every current case.",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "relevance": "UNKNOWN",
+      "provenance": "domains/mca/legal/mgt7/phase1_legal_verification.md"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "case_id": "GST-CASE-2026-08-NON-COMPLIANT",
+  "domain": "GST",
+  "description": "Deterministic adversarial test case: Taxpayer exhibiting severe multi-module statutory non-compliance across outward liability (Rule 88C DRC-01B breach with net tax difference > ₹25,00,000 and > 20%, Table 3.2 mismatch) and inward credit (Section 16(2)(aa) missing 2B reflection, Rule 36(4) value mismatch, Section 16(4) time-barred credit, and unfiled supplier returns).",
+  "profile": {
+    "gstin": "29ZZZDE9876F1Z3",
+    "legal_name": "Apex Infra & Heavy Engineering Pvt Ltd",
+    "trade_name": "Apex Infra",
+    "state_code": "29",
+    "taxpayer_type": "REGULAR",
+    "filing_frequency": "MONTHLY",
+    "is_e_invoicing_applicable": true
+  },
+  "period": {
+    "period_code": "082026",
+    "financial_year": "2026-27",
+    "month": 8,
+    "year": 2026
+  },
+  "outward_supplies": {
+    "gstr1": {
+      "arn": "AA2908269988112",
+      "filing_date": "2026-09-11",
+      "tables": {
+        "table_4_b2b": {
+          "taxable_value": "80000000.00",
+          "igst": "10800000.00",
+          "cgst": "1800000.00",
+          "sgst": "1800000.00",
+          "cess": "0.00"
+        },
+        "table_5_b2c_large": {
+          "taxable_value": "15000000.00",
+          "igst": "2700000.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_6_zero_rated": {
+          "taxable_value": "5000000.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_7_b2c_others": {
+          "taxable_value": "5000000.00",
+          "igst": "0.00",
+          "cgst": "450000.00",
+          "sgst": "450000.00",
+          "cess": "0.00"
+        },
+        "table_8_nil_exempt": {
+          "total_value": "0.00"
+        },
+        "table_9b_credit_notes": {
+          "taxable_value": "0.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_9b_debit_notes": {
+          "taxable_value": "0.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_11_advances": {
+          "taxable_value": "0.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        }
+      },
+      "net_taxable_outward": "105000000.00",
+      "net_tax_breakup": {
+        "igst": "13500000.00",
+        "cgst": "2250000.00",
+        "sgst": "2250000.00",
+        "cess": "0.00",
+        "total_tax": "18000000.00"
+      }
+    },
+    "gstr3b": {
+      "arn": "AA2908268877221",
+      "filing_date": "2026-09-20",
+      "tables": {
+        "table_3_1_a_taxable_outward": {
+          "taxable_value": "70000000.00",
+          "igst": "8500000.00",
+          "cgst": "1500000.00",
+          "sgst": "1500000.00",
+          "cess": "0.00"
+        },
+        "table_3_1_b_zero_rated": {
+          "taxable_value": "5000000.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_3_1_c_nil_exempt": {
+          "taxable_value": "0.00"
+        },
+        "table_3_1_d_inward_rcm": {
+          "taxable_value": "0.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_3_1_e_non_gst": {
+          "taxable_value": "0.00"
+        }
+      },
+      "total_taxable_outward": "75000000.00",
+      "total_tax_liability": {
+        "igst": "8500000.00",
+        "cgst": "1500000.00",
+        "sgst": "1500000.00",
+        "cess": "0.00",
+        "total_tax": "11500000.00"
+      },
+      "table_6_1_payment": {
+        "paid_via_itc": {
+          "igst": "8500000.00",
+          "cgst": "1000000.00",
+          "sgst": "1000000.00",
+          "cess": "0.00"
+        },
+        "paid_in_cash": {
+          "igst": "0.00",
+          "cgst": "500000.00",
+          "sgst": "500000.00",
+          "cess": "0.00"
+        }
+      }
+    }
+  },
+  "inward_supplies": {
+    "purchase_register": {
+      "record_count": 4,
+      "items": [
+        {
+          "entry_id": "PR-2026-08-101",
+          "supplier_gstin": "27AAACB5566C1Z1",
+          "supplier_name": "Zenith Steel Structures Ltd",
+          "document_number": "INV/2026/9021",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-05",
+          "taxable_value": "20000000.00",
+          "igst_amount": "3600000.00",
+          "cgst_amount": "0.00",
+          "sgst_amount": "0.00",
+          "cess_amount": "0.00",
+          "total_value": "23600000.00",
+          "is_itc_eligible": true
+        },
+        {
+          "entry_id": "PR-2026-08-102",
+          "supplier_gstin": "29BBBCB7788D1Z9",
+          "supplier_name": "Titan Earthmovers Pvt Ltd",
+          "document_number": "TE-26-8801",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-14",
+          "taxable_value": "15000000.00",
+          "igst_amount": "0.00",
+          "cgst_amount": "1350000.00",
+          "sgst_amount": "1350000.00",
+          "cess_amount": "0.00",
+          "total_value": "17700000.00",
+          "is_itc_eligible": true
+        },
+        {
+          "entry_id": "PR-2026-08-103",
+          "supplier_gstin": "06CCCCD1122E1Z4",
+          "supplier_name": "Delta Cement Traders",
+          "document_number": "DC-INV-104",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-18",
+          "taxable_value": "10000000.00",
+          "igst_amount": "2800000.00",
+          "cgst_amount": "0.00",
+          "sgst_amount": "0.00",
+          "cess_amount": "0.00",
+          "total_value": "12800000.00",
+          "is_itc_eligible": true
+        },
+        {
+          "entry_id": "PR-2026-08-104",
+          "supplier_gstin": "24EEEFE3344F1Z8",
+          "supplier_name": "Vortex Electricals",
+          "document_number": "VE/2024/099",
+          "document_type": "INVOICE",
+          "document_date": "2024-11-10",
+          "taxable_value": "5000000.00",
+          "igst_amount": "900000.00",
+          "cgst_amount": "0.00",
+          "sgst_amount": "0.00",
+          "cess_amount": "0.00",
+          "total_value": "5900000.00",
+          "is_itc_eligible": true
+        }
+      ]
+    },
+    "gstr2b": {
+      "record_count": 3,
+      "items": [
+        {
+          "supplier_gstin": "27AAACB5566C1Z1",
+          "supplier_name": "Zenith Steel Structures Ltd",
+          "document_number": "INV20269021",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-05",
+          "taxable_value": "20000000.00",
+          "igst_amount": "3600000.00",
+          "cgst_amount": "0.00",
+          "sgst_amount": "0.00",
+          "cess_amount": "0.00",
+          "total_value": "23600000.00",
+          "itc_availability": "Y",
+          "itc_ineligibility_reason": null,
+          "supplier_filing_status": "Y"
+        },
+        {
+          "supplier_gstin": "29BBBCB7788D1Z9",
+          "supplier_name": "Titan Earthmovers Pvt Ltd",
+          "document_number": "TE268801",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-14",
+          "taxable_value": "10000000.00",
+          "igst_amount": "0.00",
+          "cgst_amount": "900000.00",
+          "sgst_amount": "900000.00",
+          "cess_amount": "0.00",
+          "total_value": "11800000.00",
+          "itc_availability": "Y",
+          "itc_ineligibility_reason": null,
+          "supplier_filing_status": "N"
+        },
+        {
+          "supplier_gstin": "24EEEFE3344F1Z8",
+          "supplier_name": "Vortex Electricals",
+          "document_number": "VE2024099",
+          "document_type": "INVOICE",
+          "document_date": "2024-11-10",
+          "taxable_value": "5000000.00",
+          "igst_amount": "900000.00",
+          "cgst_amount": "0.00",
+          "sgst_amount": "0.00",
+          "cess_amount": "0.00",
+          "total_value": "5900000.00",
+          "itc_availability": "N",
+          "itc_ineligibility_reason": "ITC time-barred under Section 16(4)",
+          "supplier_filing_status": "Y"
+        }
+      ]
+    }
+  },
+  "expected_outcomes": {
+    "gstr1_3b_recon": {
+      "net_tax_variance": "6500000.00",
+      "variance_percentage": "36.11",
+      "drc_01b_triggered": true,
+      "head_variances": {
+        "IGST": "5000000.00",
+        "CGST": "750000.00",
+        "SGST": "750000.00",
+        "CESS": "0.00"
+      },
+      "expected_validator_outcomes": {
+        "GST.GSTR1_3B_RECON.RULE88C.DRC01B_THRESHOLD": "FAIL",
+        "GST.GSTR1_3B_RECON.HEAD_VARIANCE": "FAIL",
+        "GST.GSTR1_3B_RECON.TURNOVER_VARIANCE": "REVIEW",
+        "GST.GSTR1_3B_RECON.EXCESS_TAX_PAID_3B": "PASS"
+      }
+    },
+    "gstr2b_recon": {
+      "unreconciled_items_count": 1,
+      "missing_in_2b_tax": "2800000.00",
+      "itc_value_mismatch_tax": "900000.00",
+      "ineligible_claimed_tax": "900000.00",
+      "supplier_unfiled_tax": "1800000.00",
+      "expected_validator_outcomes": {
+        "GST.GSTR2B_RECON.SEC16_2_AA.MISSING_IN_2B": "FAIL",
+        "GST.GSTR2B_RECON.VALUE_MISMATCH": "FAIL",
+        "GST.GSTR2B_RECON.INELIGIBLE_ITC": "FAIL",
+        "GST.GSTR2B_RECON.SUPPLIER_GSTR1_UNFILED": "FAIL",
+        "GST.GSTR2B_RECON.UNCLAIMED_IN_PR": "PASS"
+      }
+    }
+  }
+}

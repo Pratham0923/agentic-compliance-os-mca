@@ -1,0 +1,142 @@
+{
+  "module_id": "GST.GSTR2B_RECON",
+  "domain": "GST",
+  "description": "Accepted document profiles and evidence classifications for the GSTR-2B vs Purchase Register (PR) ITC reconciliation module.",
+  "profiles": {
+    "GSTR2B_STATEMENT": {
+      "display_name": "Form GSTR-2B Auto-Drafted ITC Statement (PDF / Excel)",
+      "aliases": [
+        "gstr2b",
+        "gstr_2b",
+        "gstr2b_pdf",
+        "gstr2b_excel",
+        "form_gstr2b",
+        "form_gstr_2b",
+        "auto_drafted_itc_statement"
+      ],
+      "document_type": "ITC_STATEMENT",
+      "authority": "GSTN / GST Portal",
+      "expected_pages": [1, 2, 3, 4, 5],
+      "primary_identifiers": [
+        "Form GSTR-2B",
+        "Auto-drafted ITC Statement",
+        "ITC Available",
+        "ITC not Available",
+        "B2B - Invoices",
+        "B2B - Credit / Debit Notes"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "legal_name",
+        "trade_name",
+        "tax_period",
+        "financial_year",
+        "generation_date"
+      ],
+      "extractable_tables": [
+        "b2b_invoices",
+        "b2ba_amendments",
+        "b2b_credit_debit_notes",
+        "b2b_credit_debit_notes_amendments",
+        "isd_credits",
+        "impg_import_of_goods"
+      ],
+      "mandatory_for_recon": false
+    },
+    "GSTR2B_JSON": {
+      "display_name": "Form GSTR-2B Portal JSON Export",
+      "aliases": [
+        "gstr2b_json",
+        "gstr2b_raw_json",
+        "portal_2b_json"
+      ],
+      "document_type": "DATA_EXPORT",
+      "authority": "GST Portal API",
+      "expected_pages": [],
+      "primary_identifiers": [
+        "\"gstin\"",
+        "\"rtnprd\"",
+        "\"b2b\"",
+        "\"inv\"",
+        "\"itcavl\""
+      ],
+      "extractable_fields": [
+        "gstin",
+        "rtnprd"
+      ],
+      "extractable_tables": [
+        "b2b",
+        "b2b_cdnr",
+        "isd",
+        "impg"
+      ],
+      "mandatory_for_recon": false
+    },
+    "PURCHASE_REGISTER": {
+      "display_name": "Inward Purchase Register / ERP Report (Excel / CSV / PDF)",
+      "aliases": [
+        "purchase_register",
+        "pr",
+        "purchase_journal",
+        "inward_register",
+        "bills_register",
+        "ap_register"
+      ],
+      "document_type": "INTERNAL_REGISTER",
+      "authority": "Taxpayer ERP / Books of Accounts",
+      "expected_pages": [],
+      "primary_identifiers": [
+        "Purchase Register",
+        "Bill Date",
+        "Vendor GSTIN",
+        "Supplier GSTIN",
+        "Invoice Number",
+        "Input Tax Credit"
+      ],
+      "extractable_fields": [
+        "company_name",
+        "company_gstin",
+        "period_from",
+        "period_to",
+        "total_taxable_value",
+        "total_itc_claimed"
+      ],
+      "extractable_tables": [
+        "inward_purchases",
+        "debit_notes_issued",
+        "credit_notes_received"
+      ],
+      "mandatory_for_recon": false
+    },
+    "INWARD_INVOICE_REGISTER": {
+      "display_name": "Vendor Inward Invoice Register",
+      "aliases": [
+        "inward_invoice_register",
+        "vendor_invoices_report",
+        "tally_purchase_register",
+        "sap_miro_register"
+      ],
+      "document_type": "INTERNAL_REGISTER",
+      "authority": "Accounting Software (Tally / SAP / Zoho)",
+      "expected_pages": [],
+      "primary_identifiers": [
+        "Voucher No",
+        "Party GSTIN",
+        "Particulars",
+        "Gross Total",
+        "Input IGST",
+        "Input CGST",
+        "Input SGST"
+      ],
+      "extractable_fields": [
+        "entity_name",
+        "gstin",
+        "voucher_period"
+      ],
+      "extractable_tables": [
+        "vouchers"
+      ],
+      "mandatory_for_recon": false
+    }
+  }
+}

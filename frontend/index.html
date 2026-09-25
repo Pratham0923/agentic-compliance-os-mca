@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentic Compliance OS</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">AC</span><div><strong>Compliance OS</strong><small id="brand-domain">MCA workspace</small></div></div>
+    <nav aria-label="Product sections">
+      <button class="nav-item active" data-view="dashboard">Dashboard</button>
+      <button class="nav-item" data-view="company">Company Profile</button>
+      <button class="nav-item" data-view="documents">Document Upload</button>
+      <button class="nav-item" data-view="assessment">Compliance Assessment</button>
+      <button class="nav-item" data-view="detail">Compliance Detail</button>
+      <button class="nav-item" data-view="findings">Findings & Evidence Gaps</button>
+      <button class="nav-item" data-view="remediation">Remediation</button>
+      <button class="nav-item" data-view="review">Human Review</button>
+      <button class="nav-item" data-view="legal">Legal Sources</button>
+      <button class="nav-item" data-view="chat">Chat Assistant</button>
+      <button class="nav-item" data-view="report">Report</button>
+    </nav>
+    <div class="authority-note"><span></span>Deterministic engine authoritative</div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div><p class="eyebrow">Enterprise Compliance OS</p><h1 id="page-title">Assessment dashboard</h1></div>
+      <div class="top-actions"><label class="domain-switcher">Domain<select id="shell-domain-selector"><option value="MCA">MCA</option><option value="GST">GST</option></select></label><span id="workspace-label" class="workspace-label">No workspace</span><button class="primary" id="demo-button">Run demo assessment</button></div>
+    </header>
+    <div id="notice" role="status" aria-live="polite"></div>
+
+    <section class="view active" id="dashboard">
+      <div class="hero">
+          <div><p class="eyebrow">Current filing posture</p><h2 id="overall-status">No assessment yet</h2><p id="overall-copy">Create a company profile, add evidence, then run the deterministic MCA workflow.</p></div>
+        <div class="hero-seal"><span id="hero-domain">MCA</span><span id="hero-module-count">6 modules</span></div>
+      </div>
+      <div class="kpi-grid">
+        <article class="kpi"><span>Ready modules</span><strong id="kpi-ready">—</strong><small>deterministic results</small></article>
+        <article class="kpi"><span>Blocking findings</span><strong id="kpi-blockers">—</strong><small>require action</small></article>
+        <article class="kpi"><span>Review findings</span><strong id="kpi-review">—</strong><small>human judgment</small></article>
+        <article class="kpi"><span>Workflow</span><strong id="kpi-workflow">—</strong><small>approval state</small></article>
+      </div>
+      <div class="panel"><div class="panel-head"><div><p class="eyebrow">Module overview</p><h2>Compliance scope</h2></div></div><div id="module-grid" class="module-grid empty">Run an assessment to see module outcomes.</div></div>
+    </section>
+
+    <section class="view" id="company">
+      <div class="panel form-panel"><div class="panel-head"><div><p class="eyebrow">Step 1</p><h2>Company profile</h2></div></div>
+        <form id="company-form" class="form-grid">
+          <label>Company name<input name="name" required value="Synthetic Phase K Demonstration Company"></label>
+          <label>Corporate identity number<input name="cin" placeholder="U62000MH2018PLC123456"></label>
+          <label>Financial year start<input name="financial_year_start" type="date"></label>
+          <label>Financial year end<input name="financial_year_end" type="date"></label>
+          <button class="primary" type="submit">Save company profile</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="view" id="documents">
+      <div class="panel form-panel"><div class="panel-head"><div><p class="eyebrow">Step 2</p><h2>Evidence workspace</h2></div></div>
+        <form id="upload-form" class="upload-zone">
+          <input id="document-file" name="file" type="file" accept="application/pdf" required>
+          <label>Document type<input name="document_type" value="SUPPORTING_DOCUMENT" required></label>
+          <label>Module (optional)<input name="compliance_id" placeholder="AOC4"></label>
+          <button class="primary" type="submit">Upload PDF</button>
+          <small>PDF only, up to 20 MB. Full document text is not stored in conversation history.</small>
+        </form>
+        <div id="document-list" class="list empty">No uploaded documents.</div>
+      </div>
+    </section>
+
+    <section class="view" id="assessment">
+      <div class="panel form-panel"><div class="panel-head"><div><p class="eyebrow">Step 3</p><h2>Run compliance assessment</h2></div></div>
+        <form id="assessment-form">
+          <label>Domain<select id="domain-selector"><option value="MCA">MCA</option><option value="GST">GST</option></select></label>
+          <fieldset><legend>Compliance modules</legend><div id="module-options" class="checks"></div></fieldset>
+          <label class="toggle"><input id="demo-data" type="checkbox" checked> Use bundled synthetic demonstration evidence</label>
+          <p class="helper">Turn demo data off to use typed module context supplied through the API. Uploaded documents are routed by the existing orchestrator.</p>
+          <button class="primary" type="submit">Run deterministic assessment</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="view" id="detail"><div class="panel"><div class="panel-head"><div><p class="eyebrow">Module drill-down</p><h2>Compliance detail</h2></div><select id="detail-module" aria-label="Select module"></select></div><div id="detail-content" class="empty">Select an assessed module.</div></div></section>
+    <section class="view" id="findings"><div class="panel"><div class="panel-head"><div><p class="eyebrow">Exceptions</p><h2>Findings & evidence gaps</h2></div></div><div id="findings-content" class="empty">No assessment loaded.</div></div></section>
+    <section class="view" id="remediation"><div class="panel"><div class="panel-head"><div><p class="eyebrow">Action plan</p><h2>Remediation</h2></div></div><div id="remediation-content" class="empty">No remediation plan loaded.</div></div></section>
+
+    <section class="view" id="review">
+      <div class="split"><div class="panel"><div class="panel-head"><div><p class="eyebrow">Independent check</p><h2>Critic result</h2></div></div><div id="critic-content" class="empty">No critic result loaded.</div></div>
+      <div class="panel form-panel"><div class="panel-head"><div><p class="eyebrow">Human gate</p><h2>Record review</h2></div></div><form id="approval-form">
+        <label>Action<select name="action"><option>ACKNOWLEDGE_BLOCKER</option><option>REQUEST_MORE_EVIDENCE</option><option>ESCALATE_LEGAL_REVIEW</option><option>REJECT_ASSESSMENT</option><option>APPROVE_REPORT</option></select></label>
+        <label>Reviewer ID<input name="reviewer_id" value="demo-reviewer" required></label>
+        <label>Reason<textarea name="reason" required>Reviewed deterministic assessment and supporting findings.</textarea></label>
+        <label>Requested evidence (comma-separated)<input name="requested_evidence" placeholder="signed financial statements"></label>
+        <button class="primary" type="submit">Record human decision</button>
+      </form><div id="approval-state"></div></div></div>
+    </section>
+
+    <section class="view" id="legal"><div class="panel form-panel"><div class="panel-head"><div><p class="eyebrow">Official corpus</p><h2>Legal source search</h2></div></div>
+      <form id="legal-form" class="search-row"><input name="question" value="What is the legal basis for AOC-4 filing timing?" required><input name="module" value="AOC4" aria-label="Module"><button class="primary">Search sources</button></form>
+      <p class="helper">Answers use retrieved repository sources only. Missing authority returns INSUFFICIENT_LEGAL_SOURCE.</p><div id="legal-results" class="empty">No legal search run.</div></div></section>
+
+    <section class="view" id="chat"><div class="panel chat-panel"><div class="panel-head"><div><p class="eyebrow">Tool-calling assistant</p><h2>Ask about this assessment</h2></div><select id="chat-provider"><option value="local">Local deterministic demo</option><option value="gemini">Gemini (optional)</option></select></div>
+      <div id="chat-thread" class="chat-thread"><div class="message agent">I can retrieve assessment state, remediation, and official legal sources through controlled tools.</div></div>
+      <form id="chat-form" class="search-row"><input name="message" placeholder="Why is MGT-7 not ready?" required><button class="primary">Send</button></form></div></section>
+
+    <section class="view" id="report"><div class="panel"><div class="panel-head"><div><p class="eyebrow">Final structured output</p><h2>Assessment report</h2></div><div class="report-actions"><button class="primary" id="report-button">Generate report</button><a class="secondary disabled" id="pdf-download">Download PDF</a><a class="secondary disabled" id="docx-download">Download DOCX</a></div></div><div id="report-content" class="empty">A report has not been generated.</div></div></section>
+  </main>
+  <script src="/assets/app.js?v=2"></script>
+</body>
+</html>

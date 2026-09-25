@@ -1,0 +1,766 @@
+{
+  "compliance": "AOA",
+  "verification_date": "2026-09-10",
+  "legal_clearance": "PARTIAL",
+  "current_law_certified": false,
+  "source_manifest": "domains/mca/legal/aoa/source_manifest.json",
+  "sources": [
+    {
+      "source_id": "AOA-S01",
+      "title": "Companies Act, 2013: India Code consolidated text",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "resolved_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "notification_date": "2013-08-29",
+      "publication_date": "2013-08-29",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_at": "2026-09-10T01:44:08.592516+00:00",
+      "retrieved_on": "2026-09-10",
+      "local_file": "sources/act_current.pdf",
+      "sha256": "d6e286d2a3feec89a7d432a5a572e91af9f0135411b03e57f72b7a8ef72139af",
+      "bytes": 3281971,
+      "locators": {
+        "sections 2(62),2(68),2(71)": [
+          23,
+          24
+        ],
+        "sections 3-8": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "section 10": [
+          33
+        ],
+        "sections 14-15": [
+          35,
+          36
+        ],
+        "section 18": [
+          37
+        ],
+        "sections 43-48": [
+          46,
+          47,
+          48
+        ],
+        "section 58": [
+          52
+        ],
+        "section 61": [
+          53
+        ],
+        "sections 114,117,122": [
+          78,
+          79,
+          81
+        ],
+        "section 123": [
+          81,
+          82
+        ],
+        "section 128": [
+          85,
+          86
+        ],
+        "section 152": [
+          109,
+          110
+        ],
+        "section 173": [
+          117,
+          118
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Sections 5(1)-(2) management regulations and prescribed matters, with additional matters permitted.",
+        "Section 5(3)-(5) optional entrenchment, approval mechanics and Registrar notice.",
+        "Sections 5(6)-(9): applicable F-J forms, whole/partial adoption, statutory default incorporation and historical exception.",
+        "Section 2(68): restrictions must be by articles; 200-member limit except OPC, joint holders and employee exclusions; public invitation prohibition concerns securities.",
+        "Sections 6 and 10: overriding Act and registered constitutional binding effect.",
+        "Section 14: Act and MOA conditions, special resolution, asymmetric conversion effects, CG order for public-to-private, filing and registration; section 15 every copy.",
+        "Section 8 charitable restrictions and previous CG approval for MOA/AOA alteration; section 18 conversion registration.",
+        "Supporting statutory provisions identify conditional capital, rights, meetings, directors and accounts boundaries, not universally required headings."
+      ],
+      "supersession_amendment_notes": "Consolidated artifact has provision-specific commencement; core sections 5-10,14-15 from 2014-04-01. Section 14 CG substitution effective 2018-11-02 per footnote. Current-law completeness through verification date is not certified. Sections 43/47 and meeting provisions need applicable exemption review.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness.",
+      "verification_date": "2026-09-10",
+      "capture_origin": "FRESH_OFFICIAL_DOWNLOAD",
+      "copied_from": "domains/mca/legal/moa/sources/act.pdf",
+      "copied_at": "2026-09-10T02:07:39.768755+00:00",
+      "fresh_matches_archived_sha256": true
+    },
+    {
+      "source_id": "AOA-S02",
+      "title": "Schedule I, Articles Tables F-J, in the retained Act",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "resolved_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "notification_date": "2013-08-29",
+      "publication_date": "2013-08-29",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2014-04-01",
+      "effective_to": null,
+      "retrieved_at": "2026-09-10T01:44:08.592516+00:00",
+      "retrieved_on": "2026-09-10",
+      "local_file": "sources/act_current.pdf",
+      "sha256": "d6e286d2a3feec89a7d432a5a572e91af9f0135411b03e57f72b7a8ef72139af",
+      "bytes": 3281971,
+      "locators": {
+        "Table F": [
+          258,
+          259,
+          260,
+          261,
+          262,
+          263,
+          264,
+          265,
+          266,
+          267,
+          268,
+          269,
+          270,
+          271
+        ],
+        "Table G": [
+          271
+        ],
+        "Table H": [
+          271,
+          272,
+          273,
+          274,
+          275
+        ],
+        "Table I": [
+          275
+        ],
+        "Table J": [
+          275
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "F: shares; G: guarantee with capital; H: guarantee without capital; I: unlimited with capital; J: unlimited without capital.",
+        "G and I incorporate Table F; J incorporates Table H. Model member figure of hundred is not a universal statutory limit.",
+        "Table F groups and H membership governance differ. Models allow statutory/application qualifications.",
+        "G.S.R. 362(E), 2018-04-10 is incorporated in footnotes; seal provisions must not be treated as universally mandatory."
+      ],
+      "supersession_amendment_notes": "Same consolidated PDF as AOA-S01. 2018 Schedule amendment reflected in F/H footnotes; no claim of exhaustive subsequent-amendment clearance. Forms are separate instruments.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness.",
+      "verification_date": "2026-09-10",
+      "capture_origin": "FRESH_OFFICIAL_DOWNLOAD",
+      "copied_from": "domains/mca/legal/moa/sources/act.pdf",
+      "copied_at": "2026-09-10T02:07:39.768755+00:00",
+      "fresh_matches_archived_sha256": true
+    },
+    {
+      "source_id": "AOA-S03",
+      "title": "Incorporation Rules 2014, G.S.R. 250(E), principal instrument",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/ad920ab0-8703-4fef-b198-9c741893425a/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/ad920ab0-8703-4fef-b198-9c741893425a/content",
+      "notification_date": "2014-03-31",
+      "publication_date": "2014-04-01",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2014-04-01",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:44:07.203227+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_329d3510-d2d9-47a2-99c7-ec5e8d1eba61.pdf",
+      "sha256": "b0760e29600014625a061838b95956750d2b8beb5b3d600440e2d765ccf08534",
+      "bytes": 6347068,
+      "locators": {
+        "rules 10-13": [
+          112,
+          113
+        ],
+        "rule 33": [
+          119,
+          120
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Rule 10 original entrenchment notice: incorporation forms; existing company MGT-14 within 30 days.",
+        "Rule 11 permits adoption of applicable Tables F-J wholly or otherwise.",
+        "Rule 13 signing, subscriber/witness particulars, representative and foreign execution branches."
+      ],
+      "supersession_amendment_notes": "Historical principal rules only. INC-2/INC-7 in original rule 10 superseded through 2016/2018; rule 13 amended 2016; rule 33(2) replaced 2023. Do not reuse old forms.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness.",
+      "verification_date": "2026-09-10",
+      "capture_origin": "REUSED_OFFICIAL_BYTES",
+      "copied_from": "domains/mca/legal/moa/sources/rule_329d3510-d2d9-47a2-99c7-ec5e8d1eba61.pdf",
+      "copied_at": "2026-09-10T02:07:39.792426+00:00"
+    },
+    {
+      "source_id": "AOA-S04",
+      "title": "Incorporation Third Amendment Rules 2016, G.S.R. 743(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/6c4180f3-040e-4d24-b0cb-5ac9f483847c/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/6c4180f3-040e-4d24-b0cb-5ac9f483847c/content",
+      "notification_date": "2016-07-27",
+      "publication_date": "2016-07-27",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2016-07-27",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:42:52.621353+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_1a03d507-e120-4912-879d-da686f17906f.pdf",
+      "sha256": "e8a2198cf7ff3e15beb454e2d8ca6a81b871bd074441e2c7b11b038ec893fc9b",
+      "bytes": 224814,
+      "locators": {
+        "rule 13 electronic particulars": [
+          10
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Rule 13 explanation permits typewritten or printed subscriber particulars; electronic signature particulars need not be handwritten."
+      ],
+      "supersession_amendment_notes": "Read with principal rule 13 and subsequent electronic forms. Does not establish DSC authenticity or complete foreign-execution readiness.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness.",
+      "verification_date": "2026-09-10",
+      "capture_origin": "REUSED_OFFICIAL_BYTES",
+      "copied_from": "domains/mca/legal/moa/sources/rule_1a03d507-e120-4912-879d-da686f17906f.pdf",
+      "copied_at": "2026-09-10T02:07:39.793860+00:00"
+    },
+    {
+      "source_id": "AOA-S05",
+      "title": "Incorporation Fifth Amendment Rules 2016, G.S.R. 1184(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/7b2462db-ae1e-4a6f-bd76-9236260e7d8b/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/7b2462db-ae1e-4a6f-bd76-9236260e7d8b/content",
+      "notification_date": "2016-12-29",
+      "publication_date": "2016-12-29",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": null,
+      "effective_from": "2017-01-01",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:43:24.544790+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_a399b306-6a07-4d50-b548-7413142ae7c4.pdf",
+      "sha256": "31d8cc8639200d0adaa6523ee047229939610c304fc33a71c79405fa6a14355c",
+      "bytes": 1519613,
+      "locators": {
+        "rule 10 and replaced rule 38": [
+          15,
+          16,
+          17
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Adds INC-32 to rule 10; rule 38 specifies INC-32, INC-33 and INC-34 and electronic subscriber/witness signatures.",
+        "Historical section 8 attachment route refers to INC-13/INC-31."
+      ],
+      "supersession_amendment_notes": "Effective 2017-01-01. Rule 10 further amended 2018; later SPICe+ mechanics and 2023 replaced forms supersede old operational detail. Historical seven-subscriber route is not current exception clearance.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness.",
+      "verification_date": "2026-09-10",
+      "capture_origin": "REUSED_OFFICIAL_BYTES",
+      "copied_from": "domains/mca/legal/moa/sources/rule_a399b306-6a07-4d50-b548-7413142ae7c4.pdf",
+      "copied_at": "2026-09-10T02:07:39.799678+00:00"
+    },
+    {
+      "source_id": "AOA-S06",
+      "title": "Incorporation Amendment Rules 2018, G.S.R. 49(E)",
+      "authority": "Ministry of Corporate Affairs / Gazette, retained by India Code",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/f7e848a4-7580-4df1-b62f-da4a3ba265c9/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/f7e848a4-7580-4df1-b62f-da4a3ba265c9/content",
+      "local_file": "sources/incorporation_2018_49.pdf",
+      "sha256": "2e9b6b61018aef0828539d4cf19661a9d5c10f73d9ebbf8c2d275ece3515b6a9",
+      "bytes": 3289876,
+      "retrieved_at": "2026-09-10T01:49:18.309322+00:00",
+      "retrieved_on": "2026-09-10",
+      "notification_date": "2018-01-20",
+      "publication_date": "2018-01-22",
+      "publication_date_basis": "Gazette issue January 22; notification January 20; rule 1 specifies January 26 commencement.",
+      "effective_from": "2018-01-26",
+      "effective_to": null,
+      "locators": {
+        "rule 1 and rules 10,12,38 amendments": [
+          45
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Rule 10 omits INC-7; rule 12 substitutes INC-32 incorporation route. Existing-company MGT-14 text is not replaced by this amendment.",
+        "Rule 38(1) proviso: more than seven subscribers or any MOA/AOA subscriber signing outside India uses Schedule I formats attached to INC-32 without INC-33/INC-34."
+      ],
+      "supersession_amendment_notes": "Read with 2016 amendment and later SPICe+ forms. The rule 10 omission does not expressly remove original INC-2 wording: do not silently repair the textual chain. Physical-exception proposition verified for this instrument, current portal interpretation and later amendments remain gated.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "verification_date": "2026-09-10",
+      "capture_origin": "FRESH_OFFICIAL_DOWNLOAD"
+    },
+    {
+      "source_id": "AOA-S07",
+      "title": "Incorporation Fourth Amendment Rules 2018, G.S.R. 1219(E)",
+      "authority": "Ministry of Corporate Affairs / Gazette, retained by India Code",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/1c8fed3d-0f6b-4773-843d-08347511da1f/content",
+      "local_file": "sources/rule_025f0a8c-2cfb-40e3-9e62-cb5a0bd59520.pdf",
+      "sha256": "25c6337c4c0ddc8ba8f436d3f6d364278d8e373f5b22f3dd5c93d98f18249c0e",
+      "bytes": 1067976,
+      "retrieved_at": "2026-09-09T01:44:50.152903+00:00",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/1c8fed3d-0f6b-4773-843d-08347511da1f/content",
+      "retrieved_on": "2026-09-09",
+      "notification_date": "2018-12-18",
+      "publication_date": "2018-12-19",
+      "publication_date_basis": "Gazette issue dated December 19; notification dated December 18.",
+      "effective_from": "2018-12-19",
+      "effective_to": null,
+      "locators": {
+        "notification and commencement": [
+          12
+        ],
+        "rule 41": [
+          13,
+          14,
+          15
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Rule 41 introduces RD-1 public-to-private application within 60 days of special resolution, constitutional documents and supporting declarations.",
+        "Rule 41(11) specifies INC-28 order filing within 15 days of receipt of approval."
+      ],
+      "supersession_amendment_notes": "Rule 41 amended 2023; RD-1 replaced 2023 and 2025. Current conversion process, delegation and interaction with rule 33 require review. Catalog duplicate 2e6a6a78 actually contains another instrument and is not used.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "verification_date": "2026-09-10",
+      "capture_origin": "REUSED_OFFICIAL_BYTES",
+      "copied_from": "domains/mca/legal/moa/sources/rule_025f0a8c-2cfb-40e3-9e62-cb5a0bd59520.pdf"
+    },
+    {
+      "source_id": "AOA-S08",
+      "title": "Incorporation Second Amendment Rules 2021, G.S.R. 91(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/f5b361e2-04a2-4ff6-9e12-3276b79efa89/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/f5b361e2-04a2-4ff6-9e12-3276b79efa89/content",
+      "notification_date": "2021-02-01",
+      "publication_date": "2021-02-01",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2021-02-02",
+      "effective_from": "2021-04-01",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:43:03.038698+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_e0f63456-3998-40df-b122-2dfd6ac38793.pdf",
+      "sha256": "4d5e61439b56645c416c3f821f9e3d94f40b52bc97d86cfdc9640e331fa91bc1",
+      "bytes": 2146832,
+      "locators": {
+        "OPC rules 3 and 6": [
+          9,
+          10
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "OPC eligibility and conversion rules amended effective 2021-04-01; rule 6 requires alteration of memorandum/articles and prescribed conversion evidence."
+      ],
+      "supersession_amendment_notes": "Do not reuse old residence/turnover conversion thresholds. 2023 alters e-document/form mechanics. OPC-specific constitution remains gated.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness.",
+      "verification_date": "2026-09-10",
+      "capture_origin": "REUSED_OFFICIAL_BYTES",
+      "copied_from": "domains/mca/legal/moa/sources/rule_e0f63456-3998-40df-b122-2dfd6ac38793.pdf",
+      "copied_at": "2026-09-10T02:07:39.809321+00:00"
+    },
+    {
+      "source_id": "AOA-S09",
+      "title": "Incorporation Amendment Rules 2023, G.S.R. 42(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/f4b1e141-9518-40e4-a395-eb8b7e003677/content",
+      "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/f4b1e141-9518-40e4-a395-eb8b7e003677/content",
+      "notification_date": "2023-01-19",
+      "publication_date": "2023-01-21",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2023-01-25",
+      "effective_from": "2023-01-23",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:44:34.095805+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/rule_eb33c4ec-0eaf-493d-9a7d-f3a13e17397c.pdf",
+      "sha256": "e8ebe18e8cb591a03d5ea041fef2cc72c4a4e9092abfc689574c7d40e277a91a",
+      "bytes": 5855316,
+      "locators": {
+        "commencement and amendments": [
+          162,
+          163,
+          164
+        ],
+        "INC-31 identity": [
+          225
+        ],
+        "INC-34 identity and article fields": [
+          268,
+          269,
+          270,
+          280,
+          281
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Effective 2023-01-23; substitutes INC-31 and INC-34 as e-AOA forms with table, company name and altered/not-applicable article fields.",
+        "INC-31 identifies F/G/H; INC-34 identifies F/G/H/I/J. Form identity is distinct from lawful adoption.",
+        "Rule 33(2) public-to-private evidence: RD-1 SRN in INC-27 with altered e-MOA/e-AOA within 15 days of receipt of RD order.",
+        "Rule 41(1)(a) switches to e-MOA/e-AOA; other related conversion rules amended."
+      ],
+      "supersession_amendment_notes": "Latest retained prescribed INC-34 version, not certified latest as of 2026-09-10. INC-34 seal wording differs from amended Schedule F; Act/Schedule prevail and portal ambiguity is gated. RD-1 later replaced in 2025.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness.",
+      "verification_date": "2026-09-10",
+      "capture_origin": "REUSED_OFFICIAL_BYTES",
+      "copied_from": "domains/mca/legal/moa/sources/rule_eb33c4ec-0eaf-493d-9a7d-f3a13e17397c.pdf",
+      "copied_at": "2026-09-10T02:07:39.820605+00:00"
+    },
+    {
+      "source_id": "AOA-S10",
+      "title": "Incorporation Amendment Rules 2025, G.S.R. 426(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://egazette.gov.in/WriteReadData/2025/264245.pdf",
+      "resolved_url": "https://egazette.gov.in/WriteReadData/2025/264245.pdf",
+      "notification_date": "2025-06-27",
+      "publication_date": "2025-06-27",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2025-07-01",
+      "effective_from": "2025-07-14",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:35:37.373320+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/amendment_2025_426.pdf",
+      "sha256": "9a82b2fefe0cf45807b5b0ce845da02f9b9936b9b2ad46481d87a8629d541937",
+      "bytes": 2458778,
+      "locators": {
+        "commencement and form substitution": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Replaces INC-22A effective 2025-07-14; inspected amendment does not substitute INC-34."
+      ],
+      "supersession_amendment_notes": "Narrow supersession check only; unrelated office-form changes do not clear AOA currentness.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness.",
+      "verification_date": "2026-09-10",
+      "capture_origin": "REUSED_OFFICIAL_BYTES",
+      "copied_from": "domains/mca/legal/moa/sources/amendment_2025_426.pdf",
+      "copied_at": "2026-09-10T02:07:39.825731+00:00"
+    },
+    {
+      "source_id": "AOA-S11",
+      "title": "Incorporation Second Amendment Rules 2025, G.S.R. 579(E)",
+      "authority": "Government of India / MCA; Gazette or India Code official host",
+      "source_url": "https://egazette.gov.in/WriteReadData/2025/265788.pdf",
+      "resolved_url": "https://egazette.gov.in/WriteReadData/2025/265788.pdf",
+      "notification_date": "2025-08-26",
+      "publication_date": "2025-08-26",
+      "publication_date_basis": "Gazette issue date; Act date is assent/publication of original enactment, not this consolidation.",
+      "electronic_gazette_identifier_date": "2025-08-29",
+      "effective_from": "2025-09-15",
+      "effective_to": null,
+      "retrieved_at": "2026-09-09T01:35:37.381565+00:00",
+      "retrieved_on": "2026-09-09",
+      "local_file": "sources/amendment_2025_579.pdf",
+      "sha256": "2d823a366a781fe76bfbabc2e8193b26745664c2a79da5432b64167477890781",
+      "bytes": 3602825,
+      "locators": {
+        "commencement and RD-1": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "locator_convention": "One-based physical PDF pages",
+      "verified_propositions": [
+        "Substitutes RD-1 effective 2025-09-15; latest retained RD-1 includes conversion application context."
+      ],
+      "supersession_amendment_notes": "Supersedes earlier RD-1 form including 2023 substitution. Does not itself verify complete section 14 procedure or absence of 2026 changes.",
+      "status": "VERIFIED_WITH_LIMITS",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null means not fully verified or provision-dependent; retrieval date is not publication/effectiveness.",
+      "verification_date": "2026-09-10",
+      "capture_origin": "REUSED_OFFICIAL_BYTES",
+      "copied_from": "domains/mca/legal/moa/sources/amendment_2025_579.pdf",
+      "copied_at": "2026-09-10T02:07:39.831230+00:00"
+    }
+  ],
+  "model_mappings": [
+    {
+      "legal_structure": "LIMITED_BY_SHARES",
+      "schedule_model": "TABLE_F",
+      "incorporates_model": null,
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "status": "VERIFIED_WITH_LIMITS",
+      "selection_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "legal_structure": "GUARANTEE_WITH_SHARE_CAPITAL",
+      "schedule_model": "TABLE_G",
+      "incorporates_model": "TABLE_F",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "status": "VERIFIED_WITH_LIMITS",
+      "selection_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "legal_structure": "GUARANTEE_WITHOUT_SHARE_CAPITAL",
+      "schedule_model": "TABLE_H",
+      "incorporates_model": null,
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "status": "VERIFIED_WITH_LIMITS",
+      "selection_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "legal_structure": "UNLIMITED_WITH_SHARE_CAPITAL",
+      "schedule_model": "TABLE_I",
+      "incorporates_model": "TABLE_F",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "status": "VERIFIED_WITH_LIMITS",
+      "selection_implementation_status": "NOT_IMPLEMENTED"
+    },
+    {
+      "legal_structure": "UNLIMITED_WITHOUT_SHARE_CAPITAL",
+      "schedule_model": "TABLE_J",
+      "incorporates_model": "TABLE_H",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "status": "VERIFIED_WITH_LIMITS",
+      "selection_implementation_status": "NOT_IMPLEMENTED"
+    }
+  ],
+  "legal_review_gates": [
+    {
+      "gate_id": "AOA-LR-01",
+      "name": "CURRENT_LAW",
+      "trigger": "Incomplete amendment/commencement coverage at relevant legal date.",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S06",
+        "AOA-S09",
+        "AOA-S10",
+        "AOA-S11"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-02",
+      "name": "SECTION8",
+      "trigger": "Licence conditions, special articles, exemptions, dividend and alteration approvals.",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S09"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-03",
+      "name": "OPC",
+      "trigger": "OPC membership, meeting/Board records, conversion and special provisions.",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S08",
+        "AOA-S09"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-04",
+      "name": "ENTRENCHMENT",
+      "trigger": "Meaning and satisfaction of restrictive conditions, approval and current notice evidence.",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S03",
+        "AOA-S05",
+        "AOA-S06"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-05",
+      "name": "CONVERSION",
+      "trigger": "Private/public or liability conversion; current delegation, transitional Tribunal cases, orders and registrations.",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S07",
+        "AOA-S09",
+        "AOA-S11"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-06",
+      "name": "HISTORICAL",
+      "trigger": "Previous-law articles and section 5(9); amendment history or operative version unresolved.",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-07",
+      "name": "EAOA_PORTAL",
+      "trigger": "Current INC-34/INC-31 version, physical exceptions, portal behavior and form/Schedule discrepancy.",
+      "source_ids": [
+        "AOA-S05",
+        "AOA-S09"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-08",
+      "name": "SPECIAL_CLASSES",
+      "trigger": "Special share rights, specialised company, winding-up or indemnity interpretation beyond deterministic comparison.",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-09",
+      "name": "ALTERATION_EFFECTIVENESS",
+      "trigger": "Resolution, order, filing, registration and legal effectiveness cannot be conflated.",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S07",
+        "AOA-S09"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-10",
+      "name": "MODEL_AMBIGUITY",
+      "trigger": "Whole/partial/default adoption, exclusions, modifications or indirect incorporation ambiguous.",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S02",
+        "AOA-S03"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-11",
+      "name": "MOA_INTERPRETATION",
+      "trigger": "Object/power or constitutional conflict requires legal interpretation or noncomparable versions.",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-12",
+      "name": "AUTHENTICATION",
+      "trigger": "Foreign/entity execution, signatures, attestation or stamping requirements unresolved; no DSC verification.",
+      "source_ids": [
+        "AOA-S01",
+        "AOA-S03",
+        "AOA-S04",
+        "AOA-S05"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    },
+    {
+      "gate_id": "AOA-LR-13",
+      "name": "COMPANY_CLASS_EXEMPTIONS",
+      "trigger": "Deemed-public subsidiary or private/Section 8/special-class exemption applicability unverified.",
+      "source_ids": [
+        "AOA-S01"
+      ],
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW",
+      "implementation_status": "NOT_IMPLEMENTED",
+      "clearance_required": "Verify current primary instruments and case-specific evidence; record reviewer decision before enabling dependent legal checks."
+    }
+  ],
+  "coverage_limit": "Search and catalogs are discovery aids, not proof of absence of later amendments. 2026 currentness and current portal exceptions remain NEEDS_LEGAL_REVIEW."
+}

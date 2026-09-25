@@ -1,0 +1,36 @@
+[
+  {
+    "artifact_id": "329d3510-d2d9-47a2-99c7-ec5e8d1eba61_bundles",
+    "url": "https://indiacode.gov.in/server/api/core/items/329d3510-d2d9-47a2-99c7-ec5e8d1eba61/bundles",
+    "retrieved_at": "2026-09-09T01:44:06.957584+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/329d3510-d2d9-47a2-99c7-ec5e8d1eba61/bundles",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "329d3510-d2d9-47a2-99c7-ec5e8d1eba61_bundles.json",
+    "sha256": "3540c4bba68f98c35dcdbaadd4b5e620c54dc107ec19c4c2b26bbf57b896c2c9",
+    "bytes": 3206,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "329d3510-d2d9-47a2-99c7-ec5e8d1eba61_streams",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/3a351cf1-3e46-41a7-829c-837794734ae8/bitstreams",
+    "retrieved_at": "2026-09-09T01:44:07.079477+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/3a351cf1-3e46-41a7-829c-837794734ae8/bitstreams",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "329d3510-d2d9-47a2-99c7-ec5e8d1eba61_streams.json",
+    "sha256": "73e6710637748320e437646565fe2f60a45cf614bd57000a664fa30ebb6fdea4",
+    "bytes": 1868,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "rule_329d3510-d2d9-47a2-99c7-ec5e8d1eba61",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/ad920ab0-8703-4fef-b198-9c741893425a/content",
+    "retrieved_at": "2026-09-09T01:44:07.203227+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/ad920ab0-8703-4fef-b198-9c741893425a/content",
+    "content_type": "application/pdf;charset=UTF-8",
+    "local_file": "rule_329d3510-d2d9-47a2-99c7-ec5e8d1eba61.pdf",
+    "sha256": "b0760e29600014625a061838b95956750d2b8beb5b3d600440e2d765ccf08534",
+    "bytes": 6347068,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED",
+    "catalog_title": "Chapter II - The Companies (Incorporation) Rules, 2014"
+  }
+]

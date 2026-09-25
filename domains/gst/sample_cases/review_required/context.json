@@ -1,0 +1,281 @@
+{
+  "case_id": "GST-CASE-2026-08-REVIEW-REQUIRED",
+  "domain": "GST",
+  "description": "Deterministic edge-case scenario: Taxpayer with borderline variances requiring manual auditor review. Outward tax variance is below the absolute statutory threshold of ₹25,00,000 despite exceeding 20% (preventing an automated Rule 88C DRC-01B trigger but triggering individual head variance and turnover checks). Inward supplies contain credit note / rate disputes, timing differences across tax periods, and unclaimed eligible credits in GSTR-2B.",
+  "profile": {
+    "gstin": "29AABCS1234F1Z1",
+    "legal_name": "Spectra Dynamics Engineering LLP",
+    "trade_name": "Spectra Dynamics",
+    "state_code": "29",
+    "taxpayer_type": "REGULAR",
+    "filing_frequency": "MONTHLY",
+    "is_e_invoicing_applicable": true
+  },
+  "period": {
+    "period_code": "082026",
+    "financial_year": "2026-27",
+    "month": 8,
+    "year": 2026
+  },
+  "outward_supplies": {
+    "gstr1": {
+      "arn": "AA2908260055441",
+      "filing_date": "2026-09-10",
+      "tables": {
+        "table_4_b2b": {
+          "taxable_value": "12000000.00",
+          "igst": "1200000.00",
+          "cgst": "480000.00",
+          "sgst": "480000.00",
+          "cess": "0.00"
+        },
+        "table_5_b2c_large": {
+          "taxable_value": "1500000.00",
+          "igst": "270000.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_6_zero_rated": {
+          "taxable_value": "2000000.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_7_b2c_others": {
+          "taxable_value": "1000000.00",
+          "igst": "0.00",
+          "cgst": "90000.00",
+          "sgst": "90000.00",
+          "cess": "0.00"
+        },
+        "table_8_nil_exempt": {
+          "total_value": "100000.00"
+        },
+        "table_9b_credit_notes": {
+          "taxable_value": "500000.00",
+          "igst": "50000.00",
+          "cgst": "20000.00",
+          "sgst": "20000.00",
+          "cess": "0.00"
+        },
+        "table_9b_debit_notes": {
+          "taxable_value": "0.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_11_advances": {
+          "taxable_value": "0.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        }
+      },
+      "net_taxable_outward": "16000000.00",
+      "net_tax_breakup": {
+        "igst": "1420000.00",
+        "cgst": "550000.00",
+        "sgst": "550000.00",
+        "cess": "0.00",
+        "total_tax": "2520000.00"
+      }
+    },
+    "gstr3b": {
+      "arn": "AA2908260066552",
+      "filing_date": "2026-09-19",
+      "tables": {
+        "table_3_1_a_taxable_outward": {
+          "taxable_value": "10000000.00",
+          "igst": "900000.00",
+          "cgst": "450000.00",
+          "sgst": "450000.00",
+          "cess": "0.00"
+        },
+        "table_3_1_b_zero_rated": {
+          "taxable_value": "2000000.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_3_1_c_nil_exempt": {
+          "taxable_value": "100000.00"
+        },
+        "table_3_1_d_inward_rcm": {
+          "taxable_value": "50000.00",
+          "igst": "0.00",
+          "cgst": "4500.00",
+          "sgst": "4500.00",
+          "cess": "0.00"
+        },
+        "table_3_1_e_non_gst": {
+          "taxable_value": "0.00"
+        }
+      },
+      "total_taxable_outward": "12000000.00",
+      "total_tax_liability": {
+        "igst": "900000.00",
+        "cgst": "450000.00",
+        "sgst": "450000.00",
+        "cess": "0.00",
+        "total_tax": "1800000.00"
+      },
+      "table_6_1_payment": {
+        "paid_via_itc": {
+          "igst": "900000.00",
+          "cgst": "400000.00",
+          "sgst": "400000.00",
+          "cess": "0.00"
+        },
+        "paid_in_cash": {
+          "igst": "0.00",
+          "cgst": "54500.00",
+          "sgst": "54500.00",
+          "cess": "0.00"
+        }
+      }
+    }
+  },
+  "inward_supplies": {
+    "purchase_register": {
+      "record_count": 3,
+      "items": [
+        {
+          "entry_id": "PR-2026-08-201",
+          "supplier_gstin": "27AAACR1122C1Z4",
+          "supplier_name": "Matrix Precision Components",
+          "document_number": "MPC/2026/044",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-08",
+          "taxable_value": "3000000.00",
+          "igst_amount": "540000.00",
+          "cgst_amount": "0.00",
+          "sgst_amount": "0.00",
+          "cess_amount": "0.00",
+          "total_value": "3540000.00",
+          "is_itc_eligible": true
+        },
+        {
+          "entry_id": "PR-2026-08-202",
+          "supplier_gstin": "29BBBCS5544D1Z6",
+          "supplier_name": "Silicon City Tooling Works",
+          "document_number": "ST-26-118",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-16",
+          "taxable_value": "2000000.00",
+          "igst_amount": "0.00",
+          "cgst_amount": "180000.00",
+          "sgst_amount": "180000.00",
+          "cess_amount": "0.00",
+          "total_value": "2360000.00",
+          "is_itc_eligible": true
+        },
+        {
+          "entry_id": "PR-2026-08-203",
+          "supplier_gstin": "29BBBCS5544D1Z6",
+          "supplier_name": "Silicon City Tooling Works",
+          "document_number": "ST-26-119",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-28",
+          "taxable_value": "1500000.00",
+          "igst_amount": "0.00",
+          "cgst_amount": "135000.00",
+          "sgst_amount": "135000.00",
+          "cess_amount": "0.00",
+          "total_value": "1770000.00",
+          "is_itc_eligible": true
+        }
+      ]
+    },
+    "gstr2b": {
+      "record_count": 3,
+      "items": [
+        {
+          "supplier_gstin": "27AAACR1122C1Z4",
+          "supplier_name": "Matrix Precision Components",
+          "document_number": "MPC2026044",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-08",
+          "taxable_value": "3000000.00",
+          "igst_amount": "540000.00",
+          "cgst_amount": "0.00",
+          "sgst_amount": "0.00",
+          "cess_amount": "0.00",
+          "total_value": "3540000.00",
+          "itc_availability": "Y",
+          "itc_ineligibility_reason": null,
+          "supplier_filing_status": "Y"
+        },
+        {
+          "supplier_gstin": "29BBBCS5544D1Z6",
+          "supplier_name": "Silicon City Tooling Works",
+          "document_number": "ST26118",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-16",
+          "taxable_value": "2000000.00",
+          "igst_amount": "0.00",
+          "cgst_amount": "180000.00",
+          "sgst_amount": "180000.00",
+          "cess_amount": "0.00",
+          "total_value": "2360000.00",
+          "itc_availability": "Y",
+          "itc_ineligibility_reason": null,
+          "supplier_filing_status": "Y"
+        },
+        {
+          "supplier_gstin": "33AACCE9988D1Z2",
+          "supplier_name": "Coimbatore Foundry Tech Ltd",
+          "document_number": "CFT/AUG/012",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-20",
+          "taxable_value": "800000.00",
+          "igst_amount": "144000.00",
+          "cgst_amount": "0.00",
+          "sgst_amount": "0.00",
+          "cess_amount": "0.00",
+          "total_value": "944000.00",
+          "itc_availability": "Y",
+          "itc_ineligibility_reason": null,
+          "supplier_filing_status": "Y"
+        }
+      ]
+    }
+  },
+  "expected_outcomes": {
+    "gstr1_3b_recon": {
+      "net_tax_variance": "720000.00",
+      "variance_percentage": "28.57",
+      "drc_01b_triggered": false,
+      "head_variances": {
+        "IGST": "520000.00",
+        "CGST": "100000.00",
+        "SGST": "100000.00",
+        "CESS": "0.00"
+      },
+      "expected_validator_outcomes": {
+        "GST.GSTR1_3B_RECON.RULE88C.DRC01B_THRESHOLD": "PASS",
+        "GST.GSTR1_3B_RECON.HEAD_VARIANCE": "FAIL",
+        "GST.GSTR1_3B_RECON.TURNOVER_VARIANCE": "REVIEW",
+        "GST.GSTR1_3B_RECON.EXCESS_TAX_PAID_3B": "PASS"
+      }
+    },
+    "gstr2b_recon": {
+      "unreconciled_items_count": 2,
+      "missing_in_2b_tax": "270000.00",
+      "unclaimed_in_pr_tax": "144000.00",
+      "itc_value_mismatch_tax": "0.00",
+      "ineligible_claimed_tax": "0.00",
+      "expected_validator_outcomes": {
+        "GST.GSTR2B_RECON.SEC16_2_AA.MISSING_IN_2B": "FAIL",
+        "GST.GSTR2B_RECON.VALUE_MISMATCH": "PASS",
+        "GST.GSTR2B_RECON.INELIGIBLE_ITC": "PASS",
+        "GST.GSTR2B_RECON.SUPPLIER_GSTR1_UNFILED": "PASS",
+        "GST.GSTR2B_RECON.UNCLAIMED_IN_PR": "INFO"
+      }
+    }
+  }
+}

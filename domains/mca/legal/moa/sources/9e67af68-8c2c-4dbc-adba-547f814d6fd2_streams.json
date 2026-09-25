@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "51fbe99c-bdd1-4417-94a3-66bdb8305ac2",
+      "uuid" : "51fbe99c-bdd1-4417-94a3-66bdb8305ac2",
+      "name" : "rules_07062019.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "rules_07062019.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 624775,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "62f5914d7eee5f2c6a05676f623abf2a"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/51fbe99c-bdd1-4417-94a3-66bdb8305ac2/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/51fbe99c-bdd1-4417-94a3-66bdb8305ac2/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/51fbe99c-bdd1-4417-94a3-66bdb8305ac2/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/51fbe99c-bdd1-4417-94a3-66bdb8305ac2/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/51fbe99c-bdd1-4417-94a3-66bdb8305ac2/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/51fbe99c-bdd1-4417-94a3-66bdb8305ac2"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/eba69392-f5f0-4ba5-899d-8b0f4e1abe3e/bitstreams"
+    }
+  }
+}

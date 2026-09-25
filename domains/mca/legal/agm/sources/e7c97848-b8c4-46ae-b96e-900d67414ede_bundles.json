@@ -1,0 +1,100 @@
+{
+  "_embedded" : {
+    "bundles" : [ {
+      "uuid" : "42e560f0-ae89-4f61-a6c7-4e75d4cd7141",
+      "name" : "ORIGINAL",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "ORIGINAL",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "type" : "bundle",
+      "_links" : {
+        "item" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/42e560f0-ae89-4f61-a6c7-4e75d4cd7141/item"
+        },
+        "bitstreams" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/42e560f0-ae89-4f61-a6c7-4e75d4cd7141/bitstreams"
+        },
+        "primaryBitstream" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/42e560f0-ae89-4f61-a6c7-4e75d4cd7141/primaryBitstream"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/42e560f0-ae89-4f61-a6c7-4e75d4cd7141"
+        }
+      }
+    }, {
+      "uuid" : "0d581e9b-c0d3-4a4a-8a8e-c984fb1e707b",
+      "name" : "TEXT",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "TEXT",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "type" : "bundle",
+      "_links" : {
+        "item" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/0d581e9b-c0d3-4a4a-8a8e-c984fb1e707b/item"
+        },
+        "bitstreams" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/0d581e9b-c0d3-4a4a-8a8e-c984fb1e707b/bitstreams"
+        },
+        "primaryBitstream" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/0d581e9b-c0d3-4a4a-8a8e-c984fb1e707b/primaryBitstream"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/0d581e9b-c0d3-4a4a-8a8e-c984fb1e707b"
+        }
+      }
+    }, {
+      "uuid" : "45b17030-647b-4d46-b8f1-fe160e0e1cce",
+      "name" : "THUMBNAIL",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "THUMBNAIL",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "type" : "bundle",
+      "_links" : {
+        "item" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/45b17030-647b-4d46-b8f1-fe160e0e1cce/item"
+        },
+        "bitstreams" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/45b17030-647b-4d46-b8f1-fe160e0e1cce/bitstreams"
+        },
+        "primaryBitstream" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/45b17030-647b-4d46-b8f1-fe160e0e1cce/primaryBitstream"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bundles/45b17030-647b-4d46-b8f1-fe160e0e1cce"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 3
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/items/e7c97848-b8c4-46ae-b96e-900d67414ede/bundles"
+    }
+  }
+}

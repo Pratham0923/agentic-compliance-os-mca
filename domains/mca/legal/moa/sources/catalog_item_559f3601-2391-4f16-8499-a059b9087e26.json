@@ -1,0 +1,36 @@
+[
+  {
+    "artifact_id": "559f3601-2391-4f16-8499-a059b9087e26_bundles",
+    "url": "https://indiacode.gov.in/server/api/core/items/559f3601-2391-4f16-8499-a059b9087e26/bundles",
+    "retrieved_at": "2026-09-09T14:40:09.369712+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/559f3601-2391-4f16-8499-a059b9087e26/bundles",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "559f3601-2391-4f16-8499-a059b9087e26_bundles.json",
+    "sha256": "f23adb11088636017a67f7e8ddc3df58ddb18c6d4b1269eabab249dba901b2bc",
+    "bytes": 3206,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "559f3601-2391-4f16-8499-a059b9087e26_streams",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/e1290d4b-fd34-4683-82f7-4b69ad4ec312/bitstreams",
+    "retrieved_at": "2026-09-09T14:40:09.511828+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/e1290d4b-fd34-4683-82f7-4b69ad4ec312/bitstreams",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "559f3601-2391-4f16-8499-a059b9087e26_streams.json",
+    "sha256": "36e9f047b9afd82b4cea9cde5c98baf79b676ee6b6b77b7c6cd775aabc89d880",
+    "bytes": 1880,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "rule_559f3601-2391-4f16-8499-a059b9087e26",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/14234cd4-3c12-4129-b4c4-08a8fa6f9c8e/content",
+    "retrieved_at": "2026-09-09T14:40:09.643386+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/14234cd4-3c12-4129-b4c4-08a8fa6f9c8e/content",
+    "content_type": "application/pdf;charset=UTF-8",
+    "local_file": "rule_559f3601-2391-4f16-8499-a059b9087e26.pdf",
+    "sha256": "4ed50e3f88eae4edbb2e63f45c0d7e32d247d90fbc17081799a47be7a3479e27",
+    "bytes": 1519021,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED",
+    "catalog_title": "Companies Incorporation Fifth Amendment Rules,2019"
+  }
+]

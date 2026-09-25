@@ -1,0 +1,28 @@
+[
+  {"id":"AOC4-1","module":"AOC4","question":"What supports filing financial statements with the Registrar?","rule_id":"AOC4-DOC-FINANCIAL_STATEMENTS","expected_source_ids":["CA2013-S134","CA2013-S137"]},
+  {"id":"AOC4-2","module":"AOC4","question":"What supports the AOC-4 timing after an AGM?","rule_id":"AOC4-DATE-AGM-001","expected_source_ids":["CA2013-S137"]},
+  {"id":"AOC4-3","module":"AOC4","question":"What is the filing deadline for AOC-4 after the annual general meeting?","expected_source_ids":["CA2013-S137"]},
+
+  {"id":"MGT7-1","module":"MGT7","question":"Why can a small company use MGT-7A?","rule_id":"MGT7-APP-FORM-001","expected_source_ids":["SRC-2021-159"]},
+  {"id":"MGT7-2","module":"MGT7","question":"What supports the annual return filing period?","rule_id":"MGT7-DATE-FILING-001","expected_source_ids":["SRC-ACT"]},
+  {"id":"MGT7-3","module":"MGT7","question":"Why is a small company routed to MGT-7A?","expected_source_ids":["SRC-2021-159"]},
+
+  {"id":"ADT1-1","module":"ADT1","question":"What supports appointment of an auditor?","rule_id":"ADT1-APP-001","expected_source_ids":["ADT-S01","ADT-S02","ADT-S04"]},
+  {"id":"ADT1-2","module":"ADT1","question":"What supports the ADT-1 filing deadline?","rule_id":"ADT1-DEAD-001","expected_source_ids":["ADT-S01","ADT-S02"]},
+  {"id":"ADT1-3","module":"ADT1","question":"What legal source governs appointment of an auditor and filing ADT-1?","expected_source_ids":["ADT-S01","ADT-S02","ADT-S04"]},
+
+  {"id":"AGM-1","module":"AGM","question":"What is the statutory basis for holding an AGM?","rule_id":"AGM-APP-001","expected_source_ids":["AGM-S01"]},
+  {"id":"AGM-2","module":"AGM","question":"What is the statutory timing basis for an AGM?","rule_id":"AGM-TIME-001","expected_source_ids":["AGM-S01"]},
+  {"id":"AGM-3","module":"AGM","question":"What source governs notice for an annual general meeting?","expected_source_ids":["AGM-S01"]},
+
+  {"id":"MOA-1","module":"MOA","question":"What sources govern memorandum applicability?","rule_id":"MOA-APP-001","expected_source_ids":["MOA-S01","MOA-S02"]},
+  {"id":"MOA-2","module":"MOA","question":"What supports the memorandum object clause?","rule_id":"MOA-OBJ-001","expected_source_ids":["MOA-S01","MOA-S02"]},
+  {"id":"MOA-3","module":"MOA","question":"Which Companies Act provisions describe the clauses of a memorandum?","expected_source_ids":["MOA-S01","MOA-S02"]},
+
+  {"id":"AOA-1","module":"AOA","question":"What sources govern the model articles?","rule_id":"AOA-MODEL-001","expected_source_ids":["AOA-S01","AOA-S02","AOA-S03"]},
+  {"id":"AOA-2","module":"AOA","question":"What statutory source defines a private company's article restrictions?","rule_id":"AOA-PRIVATE-001","expected_source_ids":["AOA-S01"]},
+  {"id":"AOA-3","module":"AOA","question":"Which Companies Act provisions govern articles and Schedule I tables?","expected_source_ids":["AOA-S01","AOA-S02"]},
+
+  {"id":"NOANSWER-1","module":null,"question":"What is the EPFO ECR rule?","domain":"EPFO","expected_status":"INSUFFICIENT_LEGAL_SOURCE","expected_source_ids":[]},
+  {"id":"NOANSWER-2","module":null,"question":"quasar xenobiology ordinance 9999","expected_status":"INSUFFICIENT_LEGAL_SOURCE","expected_source_ids":[]}
+]

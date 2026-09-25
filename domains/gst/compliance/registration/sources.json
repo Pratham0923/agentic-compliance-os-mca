@@ -1,0 +1,98 @@
+{
+  "module_id": "GST.REGISTRATION",
+  "domain": "GST",
+  "description": "Authoritative legal sources and statutory citations mapped to the GST Registration compliance module.",
+  "sources": {
+    "GST-SRC-CGST-ACT-SEC22": {
+      "source_id": "GST-SRC-CGST-ACT-SEC22",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 22: Persons liable for registration",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 22, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC25": {
+      "source_id": "GST-SRC-CGST-ACT-SEC25",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 25: Procedure for registration",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 25, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC29": {
+      "source_id": "GST-SRC-CGST-ACT-SEC29",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 29: Cancellation or suspension of registration",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 29, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC10": {
+      "source_id": "GST-SRC-CGST-ACT-SEC10",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 10: Composition levy",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 10, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE10": {
+      "source_id": "GST-SRC-CGST-RULES-RULE10",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 10: Issue of registration certificate",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 10, CGST Rules, 2017 (Form GST REG-06)",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE21A": {
+      "source_id": "GST-SRC-CGST-RULES-RULE21A",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 21A: Suspension of registration",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 21A, CGST Rules, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-PORTAL-GSTIN-FORMAT": {
+      "source_id": "GST-SRC-PORTAL-GSTIN-FORMAT",
+      "title": "GSTN Official Advisory: Structure and Validation Algorithm for Goods and Services Taxpayer Identification Number (GSTIN)",
+      "authority": "Goods and Services Tax Network (GSTN)",
+      "source_type": "OFFICIAL_TECHNICAL_SPEC",
+      "citation": "GSTN Mod 36 Luhn-variant GSTIN Specification",
+      "url": "https://www.gst.gov.in",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-PORTAL-STATE-CODES": {
+      "source_id": "GST-SRC-PORTAL-STATE-CODES",
+      "title": "GST Council & CBIC State Code Directory",
+      "authority": "GST Council / CBIC",
+      "source_type": "OFFICIAL_CLASSIFICATION",
+      "citation": "GST State and Union Territory 2-digit Code List",
+      "url": "https://cbic-gst.gov.in",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-PORTAL-REG-VERIFY": {
+      "source_id": "GST-SRC-PORTAL-REG-VERIFY",
+      "title": "GST Portal Search Taxpayer User Manual and Verification Protocol",
+      "authority": "GSTN",
+      "source_type": "OFFICIAL_GUIDANCE",
+      "citation": "GSTN Portal Verification Protocol",
+      "url": "https://tutorial.gst.gov.in/userguide/taxpayerregistration/",
+      "status": "EXPLANATORY"
+    },
+    "GST-SRC-INTERNAL-PRECEDENCE-001": {
+      "source_id": "GST-SRC-INTERNAL-PRECEDENCE-001",
+      "title": "Agentic Compliance OS Deterministic Evaluation Precedence and Mandatory Slot Completeness Policy",
+      "authority": "Agentic Compliance OS",
+      "source_type": "INTERNAL_STANDARD",
+      "citation": "Core Readiness Engine Precedence Policy v1.0",
+      "url": "file://core/readiness_engine.py",
+      "status": "AUTHORITATIVE"
+    }
+  }
+}
+

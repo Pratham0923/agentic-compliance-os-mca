@@ -1,0 +1,115 @@
+{
+  "module_id": "GST.GSTR1",
+  "domain": "GST",
+  "description": "Authoritative legal sources and statutory citations mapped to the GSTR-1 Outward Supplies compliance module.",
+  "sources": {
+    "GST-SRC-CGST-ACT-SEC9": {
+      "source_id": "GST-SRC-CGST-ACT-SEC9",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 9: Levy and Collection",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 9, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC31": {
+      "source_id": "GST-SRC-CGST-ACT-SEC31",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 31: Tax invoice",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 31, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC34": {
+      "source_id": "GST-SRC-CGST-ACT-SEC34",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 34: Credit and debit notes",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 34, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC37": {
+      "source_id": "GST-SRC-CGST-ACT-SEC37",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 37: Furnishing details of outward supplies",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 37, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE46": {
+      "source_id": "GST-SRC-CGST-RULES-RULE46",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 46: Tax invoice particulars and serial numbering",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 46, CGST Rules, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE59": {
+      "source_id": "GST-SRC-CGST-RULES-RULE59",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 59: Form and manner of furnishing details of outward supplies",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 59, CGST Rules, 2017 (Form GSTR-1)",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-IGST-ACT-SEC5": {
+      "source_id": "GST-SRC-IGST-ACT-SEC5",
+      "title": "Integrated Goods and Services Tax Act, 2017 - Section 5: Levy and Collection",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 5, IGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/Integrated-Goods-Services-Tax-Act-2017.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-IGST-ACT-SEC7": {
+      "source_id": "GST-SRC-IGST-ACT-SEC7",
+      "title": "Integrated Goods and Services Tax Act, 2017 - Section 7: Inter-State supply",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 7, IGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/Integrated-Goods-Services-Tax-Act-2017.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-IGST-ACT-SEC8": {
+      "source_id": "GST-SRC-IGST-ACT-SEC8",
+      "title": "Integrated Goods and Services Tax Act, 2017 - Section 8: Intra-State supply",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 8, IGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/Integrated-Goods-Services-Tax-Act-2017.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-IGST-ACT-SEC10": {
+      "source_id": "GST-SRC-IGST-ACT-SEC10",
+      "title": "Integrated Goods and Services Tax Act, 2017 - Section 10: Place of supply of goods other than supply of goods imported into, or exported from India",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 10, IGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/Integrated-Goods-Services-Tax-Act-2017.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-PORTAL-GSTR1-MANUAL": {
+      "source_id": "GST-SRC-PORTAL-GSTR1-MANUAL",
+      "title": "GST Portal GSTR-1 Filing User Manual, Table Instructions and Aggregation Logic",
+      "authority": "Goods and Services Tax Network (GSTN)",
+      "source_type": "OFFICIAL_GUIDANCE",
+      "citation": "GSTN GSTR-1 User Manual & Offline Tool Instructions",
+      "url": "https://tutorial.gst.gov.in/userguide/returns/index.htm#t=Manual_GSTR1.htm",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-INTERNAL-PRECEDENCE-001": {
+      "source_id": "GST-SRC-INTERNAL-PRECEDENCE-001",
+      "title": "Agentic Compliance OS Deterministic Evaluation Precedence and Mandatory Slot Completeness Policy",
+      "authority": "Agentic Compliance OS",
+      "source_type": "INTERNAL_STANDARD",
+      "citation": "Core Readiness Engine Precedence Policy v1.0",
+      "url": "file://core/readiness_engine.py",
+      "status": "AUTHORITATIVE"
+    }
+  }
+}

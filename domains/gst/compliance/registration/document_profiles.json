@@ -1,0 +1,86 @@
+{
+  "module_id": "GST.REGISTRATION",
+  "domain": "GST",
+  "description": "Accepted document profiles and evidence classifications for the GST Registration compliance module.",
+  "profiles": {
+    "GST_REGISTRATION_CERTIFICATE": {
+      "display_name": "GST Registration Certificate (Form GST REG-06)",
+      "aliases": [
+        "REG_06",
+        "reg-06",
+        "form_gst_reg_06",
+        "gst_certificate",
+        "registration_certificate"
+      ],
+      "document_type": "CERTIFICATE",
+      "authority": "GSTN / CBIC",
+      "expected_pages": [1, 2, 3],
+      "primary_identifiers": [
+        "Registration Certificate",
+        "Form GST REG-06",
+        "Government of India",
+        "Goods and Services Tax"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "legal_name",
+        "trade_name",
+        "constitution_of_business",
+        "registration_date",
+        "taxpayer_type",
+        "principal_place_of_business",
+        "jurisdiction"
+      ],
+      "mandatory_for_registration": false
+    },
+    "REG_06": {
+      "display_name": "Form GST REG-06 Canonical Entry",
+      "aliases": [
+        "REG06",
+        "reg_06_pdf"
+      ],
+      "document_type": "CERTIFICATE",
+      "authority": "GSTN / CBIC",
+      "expected_pages": [1, 2, 3],
+      "primary_identifiers": [
+        "Form GST REG-06",
+        "Registration Certificate"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "legal_name",
+        "trade_name",
+        "registration_date",
+        "taxpayer_type"
+      ],
+      "mandatory_for_registration": false
+    },
+    "TAXPAYER_PROFILE": {
+      "display_name": "Taxpayer Portal Profile Snapshot",
+      "aliases": [
+        "portal_profile",
+        "taxpayer_detail",
+        "gstin_status_snapshot"
+      ],
+      "document_type": "PORTAL_SNAPSHOT",
+      "authority": "GST Portal",
+      "expected_pages": [1],
+      "primary_identifiers": [
+        "Taxpayer Details",
+        "Search Taxpayer",
+        "GSTIN Status"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "legal_name",
+        "trade_name",
+        "registration_status",
+        "taxpayer_type",
+        "state_code",
+        "filing_frequency"
+      ],
+      "mandatory_for_registration": false
+    }
+  }
+}
+

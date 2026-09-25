@@ -1,0 +1,214 @@
+{
+  "compliance": "AGM",
+  "phase": 6,
+  "implementation_status": "IMPLEMENTED",
+  "profiles": [
+    {
+      "profile_id": "AGM_NOTICE",
+      "condition": "s101 notice required for applicable meeting",
+      "source_ids": [
+        "AGM-S01"
+      ],
+      "statutory_evidence_requirement": "CONDITIONAL_STATUTORY",
+      "ss2_requirement": "Subject to full SS-2 verification",
+      "product_evidence_requirement": "Core notice content for applicable event",
+      "unconditionally_mandatory": false,
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "legal_review_gate_ids": [
+        "AGM-LR-06",
+        "AGM-LR-08",
+        "AGM-LR-09"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "intake_implementation_status": "IMPLEMENTED",
+      "extraction_implementation_status": "IMPLEMENTED",
+      "extraction_scope": "Supported labelled text and conservative explicit narrative patterns; unknown layouts remain reviewable."
+    },
+    {
+      "profile_id": "NOTICE_DISPATCH_PROOF",
+      "condition": "Electronic sending records under Rule 18; other mode evidence differs",
+      "source_ids": [
+        "AGM-R18"
+      ],
+      "statutory_evidence_requirement": "CONDITIONAL_ELECTRONIC_RECORDS",
+      "ss2_requirement": "Subject to full SS-2 verification",
+      "product_evidence_requirement": "Sending/service evidence; no universally prescribed separate PDF",
+      "unconditionally_mandatory": false,
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "legal_review_gate_ids": [
+        "AGM-LR-06",
+        "AGM-LR-07",
+        "AGM-LR-08"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "intake_implementation_status": "IMPLEMENTED",
+      "extraction_implementation_status": "IMPLEMENTED",
+      "extraction_scope": "Supported labelled text and conservative explicit narrative patterns; unknown layouts remain reviewable."
+    },
+    {
+      "profile_id": "SHORTER_NOTICE_CONSENT",
+      "condition": "Applicable AGM uses shorter notice",
+      "source_ids": [
+        "AGM-S01"
+      ],
+      "statutory_evidence_requirement": "CONDITIONAL_STATUTORY",
+      "ss2_requirement": "Subject to full SS-2 verification",
+      "product_evidence_requirement": "Consent headcount, denominator, date and resolution scope",
+      "unconditionally_mandatory": false,
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "legal_review_gate_ids": [
+        "AGM-LR-08",
+        "AGM-LR-09",
+        "AGM-LR-10"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "intake_implementation_status": "IMPLEMENTED",
+      "extraction_implementation_status": "IMPLEMENTED",
+      "extraction_scope": "Supported labelled text and conservative explicit narrative patterns; unknown layouts remain reviewable."
+    },
+    {
+      "profile_id": "AGM_MINUTES",
+      "condition": "Post-meeting minutes duty; class and stage matter",
+      "source_ids": [
+        "AGM-S01",
+        "AGM-R25"
+      ],
+      "statutory_evidence_requirement": "CONDITIONAL_STATUTORY",
+      "ss2_requirement": "Subject to full SS-2 verification",
+      "product_evidence_requirement": "Meeting record, entry/signature dates and book reference",
+      "unconditionally_mandatory": false,
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "legal_review_gate_ids": [
+        "AGM-LR-01",
+        "AGM-LR-06",
+        "AGM-LR-08"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "intake_implementation_status": "IMPLEMENTED",
+      "extraction_implementation_status": "IMPLEMENTED",
+      "extraction_scope": "Supported labelled text and conservative explicit narrative patterns; unknown layouts remain reviewable."
+    },
+    {
+      "profile_id": "ATTENDANCE_REGISTER",
+      "condition": "Quorum/attendance evidence; Rule 21 poll branch names register",
+      "source_ids": [
+        "AGM-S01",
+        "AGM-R21"
+      ],
+      "statutory_evidence_requirement": "CONDITIONAL_POLL_RECORD",
+      "ss2_requirement": "Subject to full SS-2 verification",
+      "product_evidence_requirement": "Personal attendance, proxies and representatives kept distinct",
+      "unconditionally_mandatory": false,
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "legal_review_gate_ids": [
+        "AGM-LR-06",
+        "AGM-LR-08",
+        "AGM-LR-10"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "intake_implementation_status": "IMPLEMENTED",
+      "extraction_implementation_status": "IMPLEMENTED",
+      "extraction_scope": "Supported labelled text and conservative explicit narrative patterns; unknown layouts remain reviewable."
+    },
+    {
+      "profile_id": "PROXY_EVIDENCE",
+      "condition": "Proxy appointed and permitted under applicable regime",
+      "source_ids": [
+        "AGM-S01",
+        "AGM-R19"
+      ],
+      "statutory_evidence_requirement": "CONDITIONAL_STATUTORY",
+      "ss2_requirement": "Subject to full SS-2 verification",
+      "product_evidence_requirement": "Signed authority, deposit time, represented members and MGT-11 identity",
+      "unconditionally_mandatory": false,
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "legal_review_gate_ids": [
+        "AGM-LR-01",
+        "AGM-LR-08",
+        "AGM-LR-09",
+        "AGM-LR-10"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "intake_implementation_status": "IMPLEMENTED",
+      "extraction_implementation_status": "IMPLEMENTED",
+      "extraction_scope": "Supported labelled text and conservative explicit narrative patterns; unknown layouts remain reviewable."
+    },
+    {
+      "profile_id": "BOARD_NOTICE_APPROVAL",
+      "condition": "Evidence of authority to convene/approve notice where relevant",
+      "source_ids": [],
+      "statutory_evidence_requirement": "NOT_ASSERTED_AS_UNIVERSAL",
+      "ss2_requirement": "NEEDS_LEGAL_REVIEW",
+      "product_evidence_requirement": "Product evidence of Board authority; not a universal statutory upload",
+      "unconditionally_mandatory": false,
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "legal_review_gate_ids": [
+        "AGM-LR-01",
+        "AGM-LR-06"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "intake_implementation_status": "IMPLEMENTED",
+      "extraction_implementation_status": "IMPLEMENTED",
+      "extraction_scope": "Supported labelled text and conservative explicit narrative patterns; unknown layouts remain reviewable."
+    },
+    {
+      "profile_id": "EXTENSION_ORDER",
+      "condition": "Registrar extension relied upon",
+      "source_ids": [
+        "AGM-S01"
+      ],
+      "statutory_evidence_requirement": "CONDITIONAL_ORDER_AUTHORITY",
+      "ss2_requirement": "NOT_ASSERTED",
+      "product_evidence_requirement": "Actual grant and scope required to support reliance; application is insufficient",
+      "unconditionally_mandatory": false,
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "legal_review_gate_ids": [
+        "AGM-LR-07",
+        "AGM-LR-08"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "intake_implementation_status": "IMPLEMENTED",
+      "extraction_implementation_status": "IMPLEMENTED",
+      "extraction_scope": "Supported labelled text and conservative explicit narrative patterns; unknown layouts remain reviewable."
+    },
+    {
+      "profile_id": "VOTING_SCRUTINIZER_REPORT",
+      "condition": "Applicable poll/electronic voting branch",
+      "source_ids": [
+        "AGM-S01",
+        "AGM-R20",
+        "AGM-R21"
+      ],
+      "statutory_evidence_requirement": "CONDITIONAL_RULE_REQUIREMENT",
+      "ss2_requirement": "Subject to full SS-2 verification",
+      "product_evidence_requirement": "Mode-specific results and scrutiny; not required for every show of hands",
+      "unconditionally_mandatory": false,
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "legal_review_gate_ids": [
+        "AGM-LR-01",
+        "AGM-LR-08",
+        "AGM-LR-10"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "intake_implementation_status": "IMPLEMENTED",
+      "extraction_implementation_status": "IMPLEMENTED",
+      "extraction_scope": "Supported labelled text and conservative explicit narrative patterns; unknown layouts remain reviewable."
+    },
+    {
+      "profile_id": "UNKNOWN",
+      "condition": "Document not yet identified",
+      "source_ids": [],
+      "statutory_evidence_requirement": "NOT_ASSERTED",
+      "ss2_requirement": "NOT_ASSERTED",
+      "product_evidence_requirement": "Retain identity uncertainty; cannot establish coverage",
+      "unconditionally_mandatory": false,
+      "form_attachment_requirement": "NOT_ASSERTED",
+      "legal_review_gate_ids": [],
+      "implementation_status": "IMPLEMENTED",
+      "intake_implementation_status": "IMPLEMENTED",
+      "extraction_implementation_status": "IMPLEMENTED",
+      "extraction_scope": "Supported labelled text and conservative explicit narrative patterns; unknown layouts remain reviewable."
+    }
+  ],
+  "notes": "Conditional product evidence role validation; no universal statutory upload requirement. All material source gates remain open globally."
+}

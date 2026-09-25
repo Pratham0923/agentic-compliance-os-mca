@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      Self-hosted. This used to point at https://www.icsi.edu/…/favicon.ico,
+      so every page load on every environment fetched an asset from the live
+      public site — including a load test, which would have aimed its whole
+      run at a site that was not under test. Same file, served from here.
+      (type was also declared image/svg+xml for what is a PNG.)
+    -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <!--
+      No preconnects. The API is served from this same origin now (see
+      VITE_API_BASE_URL in env.prod), so there is no second handshake to warm -
+      the connection that fetched this document is the one the API calls use.
+
+      They were not free: preconnect opens a TLS connection eagerly, whether or
+      not the page turns out to need it. Three origins x every visitor is three
+      handshakes and three held sockets, which is the right trade for latency and
+      the wrong one against an ingress that is failing to accept connections at
+      all. Uploaded media still comes from the object store, but it is fetched
+      well after first paint and does not justify a socket held from parse time.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+    <title>ICSI — The Institute of Company Secretaries of India</title>
+    <meta
+      name="description"
+      content="Official website of The Institute of Company Secretaries of India (ICSI), a statutory body under the Ministry of Corporate Affairs, Government of India."
+    />
+    <!--
+      Open Sans is self-hosted now — the @font-face rules live in src/index.css
+      and the files in public/fonts/. The two preconnects and the stylesheet
+      link that stood here made fonts.googleapis.com a render-blocking third
+      party on every first visit.
+    -->
+    <script type="module" crossorigin src="/assets/index-Cqjp4w5l.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BYhKOB4g.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

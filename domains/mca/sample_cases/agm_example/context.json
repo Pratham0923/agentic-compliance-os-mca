@@ -1,0 +1,17 @@
+{
+  "context": {
+    "context_id": "agm-example-incomplete",
+    "evaluation_date": "2026-09-08",
+    "legal_regime_date": "2026-09-08",
+    "declared": {
+      "meeting": {
+        "event": {
+          "event_id": "agm-2026",
+          "mode": "PHYSICAL",
+          "state": "PLANNED"
+        }
+      }
+    }
+  },
+  "documents": []
+}

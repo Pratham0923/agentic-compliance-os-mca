@@ -1,0 +1,79 @@
+{
+  "module_id": "GST.GSTR2B_RECON",
+  "domain": "GST",
+  "description": "Authoritative legal sources and statutory citations mapped to the GSTR-2B vs Purchase Register (PR) ITC Reconciliation compliance module.",
+  "sources": {
+    "GST-SRC-CGST-ACT-SEC16-1": {
+      "source_id": "GST-SRC-CGST-ACT-SEC16-1",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 16(1): Eligibility to take input tax credit",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 16(1), CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC16-2-AA": {
+      "source_id": "GST-SRC-CGST-ACT-SEC16-2-AA",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 16(2)(aa): Mandatory requirement of invoice reflection in GSTR-2B",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 16(2)(aa), CGST Act, 2017 (inserted via Finance Act, 2021 w.e.f. 01.01.2022)",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC16-4": {
+      "source_id": "GST-SRC-CGST-ACT-SEC16-4",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 16(4): Time limit for availing input tax credit",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 16(4), CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC17-5": {
+      "source_id": "GST-SRC-CGST-ACT-SEC17-5",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 17(5): Blocked Credits",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 17(5), CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC37": {
+      "source_id": "GST-SRC-CGST-ACT-SEC37",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 37: Furnishing details of outward supplies",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 37, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE36-4": {
+      "source_id": "GST-SRC-CGST-RULES-RULE36-4",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 36(4): Restriction on availment of ITC to auto-drafted Form GSTR-2B amounts",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 36(4), CGST Rules, 2017 (amended vide Notification No. 40/2021-CT w.e.f. 01.01.2022)",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-IGST-ACT-SEC12": {
+      "source_id": "GST-SRC-IGST-ACT-SEC12",
+      "title": "Integrated Goods and Services Tax Act, 2017 - Section 12: Place of supply of services where location of supplier and recipient is in India",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 12, IGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/igst-act.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-INTERNAL-PRECEDENCE-001": {
+      "source_id": "GST-SRC-INTERNAL-PRECEDENCE-001",
+      "title": "Agentic Compliance OS Deterministic Evaluation Precedence and Mandatory Slot Completeness Policy",
+      "authority": "Agentic Compliance OS",
+      "source_type": "INTERNAL_STANDARD",
+      "citation": "Core Readiness Engine Precedence Policy v1.0",
+      "url": "file://core/readiness_engine.py",
+      "status": "AUTHORITATIVE"
+    }
+  }
+}

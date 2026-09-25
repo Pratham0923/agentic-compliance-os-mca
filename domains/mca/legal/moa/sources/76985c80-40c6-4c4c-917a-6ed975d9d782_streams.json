@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "0859f6cd-4c31-4b2e-a9ea-41e14482d315",
+      "uuid" : "0859f6cd-4c31-4b2e-a9ea-41e14482d315",
+      "name" : "companies_(incorporation)_3rd_amdt_rules_2020_dt_24.12.2020_effect_from_26.01.2021.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "companies_(incorporation)_3rd_amdt_rules_2020_dt_24.12.2020_effect_from_26.01.2021.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 1264281,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "2260a89fd9eb06d754b3ec54a50c7e81"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0859f6cd-4c31-4b2e-a9ea-41e14482d315/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0859f6cd-4c31-4b2e-a9ea-41e14482d315/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0859f6cd-4c31-4b2e-a9ea-41e14482d315/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0859f6cd-4c31-4b2e-a9ea-41e14482d315/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0859f6cd-4c31-4b2e-a9ea-41e14482d315/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/0859f6cd-4c31-4b2e-a9ea-41e14482d315"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/53f7decf-57b4-44d6-8408-6e413e8ca087/bitstreams"
+    }
+  }
+}

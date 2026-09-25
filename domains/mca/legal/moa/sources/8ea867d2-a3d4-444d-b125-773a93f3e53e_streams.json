@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "b707f4cd-9c6d-44b7-81c1-01a49284f215",
+      "uuid" : "b707f4cd-9c6d-44b7-81c1-01a49284f215",
+      "name" : "Companies (Incorporation) Second Amendment rules, 2017.pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "Companies (Incorporation) Second Amendment rules, 2017.pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 1463696,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "11e506035ca128f0620f9c2e5e03cf6a"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b707f4cd-9c6d-44b7-81c1-01a49284f215/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b707f4cd-9c6d-44b7-81c1-01a49284f215/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b707f4cd-9c6d-44b7-81c1-01a49284f215/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b707f4cd-9c6d-44b7-81c1-01a49284f215/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b707f4cd-9c6d-44b7-81c1-01a49284f215/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/b707f4cd-9c6d-44b7-81c1-01a49284f215"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/19bc5ce4-39cc-419d-b5bc-c6c496ce9104/bitstreams"
+    }
+  }
+}

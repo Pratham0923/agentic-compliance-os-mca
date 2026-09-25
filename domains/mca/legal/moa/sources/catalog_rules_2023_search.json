@@ -1,0 +1,104 @@
+[
+  {
+    "artifact_id": "15dfa650-85e3-458f-a8fa-f86a0255eca4_bundles",
+    "url": "https://indiacode.gov.in/server/api/core/items/15dfa650-85e3-458f-a8fa-f86a0255eca4/bundles",
+    "retrieved_at": "2026-09-09T01:44:12.654540+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/15dfa650-85e3-458f-a8fa-f86a0255eca4/bundles",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "15dfa650-85e3-458f-a8fa-f86a0255eca4_bundles.json",
+    "sha256": "86598f368409b3c9eee745d12675a2332f94da8b301cdfb7bebc81448fea14e5",
+    "bytes": 3206,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "15dfa650-85e3-458f-a8fa-f86a0255eca4_streams",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/8502f9c5-9d15-4a99-bd03-fa0ed6a817ed/bitstreams",
+    "retrieved_at": "2026-09-09T01:44:12.797598+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/8502f9c5-9d15-4a99-bd03-fa0ed6a817ed/bitstreams",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "15dfa650-85e3-458f-a8fa-f86a0255eca4_streams.json",
+    "sha256": "f300e336cc4cd4b9ba6a3204ae452952f545a3070475a4422d8afeddd819a32c",
+    "bytes": 2008,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "rule_15dfa650-85e3-458f-a8fa-f86a0255eca4",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/17eda6b0-f6c7-46d9-ba1c-1f43f960a306/content",
+    "retrieved_at": "2026-09-09T01:44:13.923202+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/17eda6b0-f6c7-46d9-ba1c-1f43f960a306/content",
+    "content_type": "application/pdf;charset=UTF-8",
+    "local_file": "rule_15dfa650-85e3-458f-a8fa-f86a0255eca4.pdf",
+    "sha256": "18204fd4fb3169ab9e4c463aa3fbccba6a8c4a6ce7d141164f51e7fb26759604",
+    "bytes": 1149627,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED",
+    "catalog_title": "G.S.R 643(E) companies Incorporation Third Amendment Rules 2022 dated 18.08.2022"
+  },
+  {
+    "artifact_id": "1c59c012-f775-4083-9859-b23458cbe1a9_bundles",
+    "url": "https://indiacode.gov.in/server/api/core/items/1c59c012-f775-4083-9859-b23458cbe1a9/bundles",
+    "retrieved_at": "2026-09-09T01:44:24.482874+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/1c59c012-f775-4083-9859-b23458cbe1a9/bundles",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "1c59c012-f775-4083-9859-b23458cbe1a9_bundles.json",
+    "sha256": "3890ac403d4172370a176adb206faff7bc5968c7d93f3300daf79259a471670f",
+    "bytes": 3206,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "1c59c012-f775-4083-9859-b23458cbe1a9_streams",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/c3c93041-be37-4d8c-ae38-455d80f0d43d/bitstreams",
+    "retrieved_at": "2026-09-09T01:44:24.572986+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/c3c93041-be37-4d8c-ae38-455d80f0d43d/bitstreams",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "1c59c012-f775-4083-9859-b23458cbe1a9_streams.json",
+    "sha256": "279ac2d1c88c850b2c58d51a4cbe97a97c0cf3255557e5024231bbb29e981976",
+    "bytes": 2012,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "rule_1c59c012-f775-4083-9859-b23458cbe1a9",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/bb59bb5e-6418-4917-ac87-0a2d91878138/content",
+    "retrieved_at": "2026-09-09T01:44:24.695379+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/bb59bb5e-6418-4917-ac87-0a2d91878138/content",
+    "content_type": "application/pdf;charset=UTF-8",
+    "local_file": "rule_1c59c012-f775-4083-9859-b23458cbe1a9.pdf",
+    "sha256": "9a775e003642a92b4172c8dd2308482442317ad7de5e52b2332443e2d89be111",
+    "bytes": 1419287,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED",
+    "catalog_title": "G.S.R NO. 363 Companies (Incorporation) second Amendment Rules 2022 dated 20.05.2022"
+  },
+  {
+    "artifact_id": "eb33c4ec-0eaf-493d-9a7d-f3a13e17397c_bundles",
+    "url": "https://indiacode.gov.in/server/api/core/items/eb33c4ec-0eaf-493d-9a7d-f3a13e17397c/bundles",
+    "retrieved_at": "2026-09-09T01:44:33.914608+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/items/eb33c4ec-0eaf-493d-9a7d-f3a13e17397c/bundles",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "eb33c4ec-0eaf-493d-9a7d-f3a13e17397c_bundles.json",
+    "sha256": "8dddf72817d6522f6ba605b1ee33a7fdb97f0a1e9d3501f57d08ca768202d8f1",
+    "bytes": 3206,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "eb33c4ec-0eaf-493d-9a7d-f3a13e17397c_streams",
+    "url": "https://indiacode.gov.in/server/api/core/bundles/7df3e4f4-d708-49c3-a3cb-f9d20fffa36c/bitstreams",
+    "retrieved_at": "2026-09-09T01:44:34.012483+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bundles/7df3e4f4-d708-49c3-a3cb-f9d20fffa36c/bitstreams",
+    "content_type": "application/hal+json;charset=UTF-8",
+    "local_file": "eb33c4ec-0eaf-493d-9a7d-f3a13e17397c_streams.json",
+    "sha256": "73e3d82a44846420c7ba41aac9fb164ae18b870ec463cca70e99d2a32d711b61",
+    "bytes": 1994,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "rule_eb33c4ec-0eaf-493d-9a7d-f3a13e17397c",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/f4b1e141-9518-40e4-a395-eb8b7e003677/content",
+    "retrieved_at": "2026-09-09T01:44:34.095805+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/core/bitstreams/f4b1e141-9518-40e4-a395-eb8b7e003677/content",
+    "content_type": "application/pdf;charset=UTF-8",
+    "local_file": "rule_eb33c4ec-0eaf-493d-9a7d-f3a13e17397c.pdf",
+    "sha256": "e8ebe18e8cb591a03d5ea041fef2cc72c4a4e9092abfc689574c7d40e277a91a",
+    "bytes": 5855316,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED",
+    "catalog_title": "G.S.R No. 42(E) Companies Incorporation Amendment Rules 2013 dated 19.01.2023"
+  }
+]

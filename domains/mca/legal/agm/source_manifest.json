@@ -1,0 +1,1240 @@
+{
+  "purpose": "Phase 1 evidence package; no executable legal decisions",
+  "assessment_date": "2026-09-08",
+  "phase1_package_status": "COMPLETE_WITH_OPEN_LEGAL_GATES",
+  "legal_clearance": "PARTIAL",
+  "subsequent_amendment_search_exhaustive": false,
+  "sources": [
+    {
+      "source_id": "AGM-S01",
+      "title": "Companies Act, 2013, retained consolidated India Code text",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "publication_date": "2013-08-29",
+      "notification_date": "2013-08-29",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-05",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "s2(41)": [
+          20
+        ],
+        "s96-99": [
+          71,
+          72
+        ],
+        "s101-116": [
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78
+        ],
+        "s118-122": [
+          79,
+          80,
+          81
+        ],
+        "s146": [
+          104
+        ]
+      },
+      "verified_propositions": [
+        "Ordinary AGM requirement, OPC exclusion, timing and venue",
+        "Notice, quorum, representation, voting, resolution and minutes text",
+        "Tribunal remedy and default consequences; financial year definition"
+      ],
+      "supersession_amendment_notes": "Provision-specific commencement/amendments in PDF footnotes; no exhaustive 2026 consolidation claim.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/companies_act_consolidated.pdf",
+      "sha256": "d6e286d2a3feec89a7d432a5a572e91af9f0135411b03e57f72b7a8ef72139af",
+      "bytes": 3281971,
+      "pages": 370,
+      "download_url": null,
+      "copied_from": "domains/mca/legal/adt1/sources/companies_act_consolidated.pdf",
+      "retrieval_status": "REUSED_OFFICIAL_ARTIFACT"
+    },
+    {
+      "source_id": "AGM-S02",
+      "title": "GSR 415(E), management/administration amendment",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/508684",
+      "publication_date": "2014-06-23",
+      "notification_date": "2014-06-23",
+      "effective_from": "2014-06-23",
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "pdf_pages": [
+          2
+        ]
+      },
+      "verified_propositions": [
+        "Historical Rule 20 amendment; not current consolidated Rule 20"
+      ],
+      "supersession_amendment_notes": "Retained interrupted-session bytes. Index label is not a verified title; see legal report.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_3ebbd5cd-1215-42c5-ac4a-12d357ab1d84.pdf",
+      "sha256": "57cd3f41bde4aa332145e5a319ec3e61d8c37d18cbe9002be991dac47c8a2da5",
+      "bytes": 89656,
+      "pages": 2,
+      "download_url": null
+    },
+    {
+      "source_id": "AGM-S03",
+      "title": "Index purports July amendment; attachment is GSR 415(E)",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/508679",
+      "publication_date": "2014-06-23",
+      "notification_date": "2014-06-23",
+      "effective_from": "2014-06-23",
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "REJECTED_METADATA_CONTENT_MISMATCH",
+      "locators": {
+        "pdf_pages": []
+      },
+      "verified_propositions": [],
+      "supersession_amendment_notes": "Retained interrupted-session bytes. Index label is not a verified title; see legal report.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_dda087b0-d57c-4524-a825-51e8a5e6fcc2.pdf",
+      "sha256": "57cd3f41bde4aa332145e5a319ec3e61d8c37d18cbe9002be991dac47c8a2da5",
+      "bytes": 89656,
+      "pages": 2,
+      "download_url": null
+    },
+    {
+      "source_id": "AGM-S04",
+      "title": "GSR 908(E), management/administration amendment",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/508626",
+      "publication_date": "2016-09-23",
+      "notification_date": "2016-09-23",
+      "effective_from": "2016-09-23",
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "pdf_pages": [
+          9,
+          10
+        ]
+      },
+      "verified_propositions": [
+        "Rule 20(2) equity-listed/1000-member threshold and exceptions",
+        "Rule 25(1)(e) alternate storage wording omitted"
+      ],
+      "supersession_amendment_notes": "Retained interrupted-session bytes. Index label is not a verified title; see legal report.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_a7b0de72-de58-4753-b2b2-316c93d73c79.pdf",
+      "sha256": "8f7333cd376acc2d2cd6c319c2ec0d193ce20ec50c1de400c7e9f48304d07db1",
+      "bytes": 1914655,
+      "pages": 17,
+      "download_url": null
+    },
+    {
+      "source_id": "AGM-S05",
+      "title": "GSR 560(E), management/administration second amendment",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/508723",
+      "publication_date": "2018-06-13",
+      "notification_date": "2018-06-13",
+      "effective_from": "2018-06-14",
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "pdf_pages": [
+          3,
+          4
+        ]
+      },
+      "verified_propositions": [
+        "Rule 18 historical EGM-place explanation omitted; not general virtual-AGM authority"
+      ],
+      "supersession_amendment_notes": "Retained interrupted-session bytes. Index label is not a verified title; see legal report.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_6f2f139a-97e0-49bc-be87-dec666e4e6ec.pdf",
+      "sha256": "0a367408dadd8abfadf3e6ca52ac9cc5734f3d8e5144fad10395e5a6853f8613",
+      "bytes": 1814413,
+      "pages": 3,
+      "download_url": null
+    },
+    {
+      "source_id": "AGM-S06",
+      "title": "GSR 737(E), management/administration second amendment",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/508649",
+      "publication_date": "2015-09-24",
+      "notification_date": "2015-09-24",
+      "effective_from": "2015-09-24",
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "NOT_OPERATIVE_AGM_AUTHORITY",
+      "locators": {
+        "pdf_pages": []
+      },
+      "verified_propositions": [],
+      "supersession_amendment_notes": "Retained interrupted-session bytes. Index label is not a verified title; see legal report.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_e5ed6988-979b-4f4c-a223-a2209732a387.pdf",
+      "sha256": "9464c251753d4de150c811304faf1139d3c974e1ea17a119cda3992486fca221",
+      "bytes": 108572,
+      "pages": 2,
+      "download_url": null
+    },
+    {
+      "source_id": "AGM-S07",
+      "title": "GSR 279(E), member-record inspection amendment",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/508896",
+      "publication_date": "2022-04-06",
+      "notification_date": "2022-04-06",
+      "effective_from": "2022-04-06",
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "NOT_OPERATIVE_AGM_AUTHORITY",
+      "locators": {
+        "pdf_pages": []
+      },
+      "verified_propositions": [],
+      "supersession_amendment_notes": "Retained interrupted-session bytes. Index label is not a verified title; see legal report.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_fa72bcef-f562-4ebe-af20-14a91bd85f28.pdf",
+      "sha256": "7f2d835cb97f1bb0597d99a6e0226e42c655a7e8a783c947880a4ddbe2538b96",
+      "bytes": 1266117,
+      "pages": 3,
+      "download_url": null
+    },
+    {
+      "source_id": "AGM-S10",
+      "title": "GSR 464(E), private exemptions",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/500334",
+      "publication_date": "2015-06-05",
+      "notification_date": "2015-06-05",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "pdf_pages": [
+          3,
+          4
+        ]
+      },
+      "verified_propositions": [
+        "Item 7: ss101-107/109 subject to sections/articles"
+      ],
+      "supersession_amendment_notes": "Text inspected; eligibility and amendment completeness remain gated.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/official_43bb0c63-957f-4cb9-9657-bdd3cd07afdb_46b1b436-b411-4027-8e48-3acf684d8a65.pdf",
+      "sha256": "c53ad8ca37585cf6b01fe9d171124b77acdfbb45617c27302f0bb2868b8393de",
+      "bytes": 1119268,
+      "pages": 4,
+      "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/46b1b436-b411-4027-8e48-3acf684d8a65/content"
+    },
+    {
+      "source_id": "AGM-S11",
+      "title": "GSR 583(E), private exemption amendment",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/500243",
+      "publication_date": "2017-06-13",
+      "notification_date": "2017-06-13",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "pdf_pages": [
+          3,
+          5
+        ]
+      },
+      "verified_propositions": [
+        "Paragraph 7 adds s137/s92 filing-default eligibility condition"
+      ],
+      "supersession_amendment_notes": "Text inspected; eligibility and amendment completeness remain gated.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/official_d43214e9-b1ac-415e-9724-8545f8364ef4_699f8a7f-578a-41ef-97cb-da02d338ee7b.pdf",
+      "sha256": "046b8252307c5a99fd3063c384c615f31da644fe76a64b671b2da1503716da15",
+      "bytes": 1604592,
+      "pages": 5,
+      "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/699f8a7f-578a-41ef-97cb-da02d338ee7b/content"
+    },
+    {
+      "source_id": "AGM-S12",
+      "title": "GSR 463(E), government exemptions",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/500336",
+      "publication_date": "2015-06-05",
+      "notification_date": "2015-06-05",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "pdf_pages": [
+          5
+        ]
+      },
+      "verified_propositions": [
+        "Item 5 modifies s96(2) alternate venue with CG approval"
+      ],
+      "supersession_amendment_notes": "Text inspected; eligibility and amendment completeness remain gated.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/official_a4c42edb-0c2b-4a05-a2b6-5ecc52a3a06a_0e61c446-0232-4017-98f4-59fb09e9c1fa.pdf",
+      "sha256": "2b1fe7406cdc7e451951e8fce5625622319dc050c309eae37a7ac82b66b61d49",
+      "bytes": 2283124,
+      "pages": 8,
+      "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/0e61c446-0232-4017-98f4-59fb09e9c1fa/content"
+    },
+    {
+      "source_id": "AGM-S13",
+      "title": "GSR 466(E), Section 8 exemptions",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/500333",
+      "publication_date": "2015-06-05",
+      "notification_date": "2015-06-05",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "pdf_pages": [
+          3
+        ]
+      },
+      "verified_propositions": [
+        "Items 4-6 modify s96(2), s101(1), s118; articles caveat"
+      ],
+      "supersession_amendment_notes": "Text inspected; eligibility and amendment completeness remain gated.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/official_965bbc5f-f41b-49df-a492-349d30b01db1_b71308f0-96f5-4545-a332-59339b911275.pdf",
+      "sha256": "b911ae89cc661afdc259a8260971d26daae2c6c79780a3ad4c15ec7f17e8d28f",
+      "bytes": 1153747,
+      "pages": 4,
+      "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/b71308f0-96f5-4545-a332-59339b911275/content"
+    },
+    {
+      "source_id": "AGM-S14",
+      "title": "GSR 584(E), Section 8 exemption amendment",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/500240",
+      "publication_date": "2017-06-13",
+      "notification_date": "2017-06-13",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "pdf_pages": [
+          2,
+          3
+        ]
+      },
+      "verified_propositions": [
+        "Paragraph 4 adds s137/s92 filing-default eligibility condition"
+      ],
+      "supersession_amendment_notes": "Text inspected; eligibility and amendment completeness remain gated.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/official_beb1a1d9-4a3d-4943-ba29-612eb5a58e11_cf6e75c3-834d-499d-9add-bae98f4cad9c.pdf",
+      "sha256": "53892d4cc56a30e8f0507bd2d24bde023bc7b5d5036f23fce81eacc811d844c9",
+      "bytes": 1550809,
+      "pages": 3,
+      "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/cf6e75c3-834d-499d-9add-bae98f4cad9c/content"
+    },
+    {
+      "source_id": "AGM-S15",
+      "title": "Government index attachment actually private GSR 583(E)",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/500247",
+      "publication_date": "2017-06-13",
+      "notification_date": "2017-06-13",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "REJECTED_METADATA_CONTENT_MISMATCH",
+      "locators": {
+        "pdf_pages": []
+      },
+      "verified_propositions": [],
+      "supersession_amendment_notes": "Text inspected; eligibility and amendment completeness remain gated.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/official_e7c97848-b8c4-46ae-b96e-900d67414ede_301336c3-dd27-4d7e-a477-d7e7cdb6eee2.pdf",
+      "sha256": "046b8252307c5a99fd3063c384c615f31da644fe76a64b671b2da1503716da15",
+      "bytes": 1604592,
+      "pages": 5,
+      "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/301336c3-dd27-4d7e-a477-d7e7cdb6eee2/content"
+    },
+    {
+      "source_id": "AGM-S16",
+      "title": "IFSC index attachment actually Schedule VII GSR 130(E)",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/500275",
+      "publication_date": "2014-02-27",
+      "notification_date": "2014-02-27",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "REJECTED_METADATA_CONTENT_MISMATCH",
+      "locators": {
+        "pdf_pages": []
+      },
+      "verified_propositions": [],
+      "supersession_amendment_notes": "Text inspected; eligibility and amendment completeness remain gated.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/official_0900c66e-6554-4a27-9970-dbbb7cf69583_b5a4fafe-e9b2-4e7a-a2cc-01edb5d90711.pdf",
+      "sha256": "5d56035cae6118b1856c21920cf8e79423353b21c7ecac86e7575efb77853c3c",
+      "bytes": 692523,
+      "pages": 2,
+      "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/b5a4fafe-e9b2-4e7a-a2cc-01edb5d90711/content"
+    },
+    {
+      "source_id": "AGM-S17",
+      "title": "GSR 151(E), government exemption amendment",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/500394",
+      "publication_date": "2020-03-02",
+      "notification_date": "2020-03-02",
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "pdf_pages": [
+          2,
+          3
+        ]
+      },
+      "verified_propositions": [
+        "Amends definition/name and related-party entries; not a general AGM exemption"
+      ],
+      "supersession_amendment_notes": "Text inspected; eligibility and amendment completeness remain gated.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/official_561c9684-7f41-4f85-ad29-e787d8f712f1_95e8f2a8-25ff-45ce-84df-a24ff9aac717.pdf",
+      "sha256": "a7d124e813843208022883097b2739c0153b2288e6c961cb97a8dbfb2b57654f",
+      "bytes": 1221102,
+      "pages": 3,
+      "download_url": "https://indiacode.gov.in/server/api/core/bitstreams/95e8f2a8-25ff-45ce-84df-a24ff9aac717/content"
+    },
+    {
+      "source_id": "AGM-R18",
+      "title": "Management and Administration Rule 18 (ICSI official reproduction)",
+      "authority": "ICSI official e-book reproducing MCA Rules",
+      "source_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18034",
+      "publication_date": null,
+      "notification_date": null,
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "rule": "18",
+        "locator": "Numbered subrules and amendment notes in retained HTML"
+      },
+      "verified_propositions": [
+        "Electronic notice methods and retained sending/failure records"
+      ],
+      "supersession_amendment_notes": "Institutional reproduction; base Gazette and complete subsequent amendment chain not retrieved. AGM-LR-08.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_18_icsi.html",
+      "sha256": "c94e1268d2168106b53e39d7b3b23b4c8daf3294512b594856bfbea4db041db3",
+      "bytes": 18621,
+      "pages": null,
+      "download_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18034"
+    },
+    {
+      "source_id": "AGM-R19",
+      "title": "Management and Administration Rule 19 (ICSI official reproduction)",
+      "authority": "ICSI official e-book reproducing MCA Rules",
+      "source_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18035",
+      "publication_date": null,
+      "notification_date": null,
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "rule": "19",
+        "locator": "Numbered subrules and amendment notes in retained HTML"
+      },
+      "verified_propositions": [
+        "Proxy limits and exception; Section 8 member proxy; prescribed MGT-11"
+      ],
+      "supersession_amendment_notes": "Institutional reproduction; base Gazette and complete subsequent amendment chain not retrieved. AGM-LR-08.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_19_icsi.html",
+      "sha256": "8293a32ec22bf10a95d70aa6bb6dc2199de81a5054f6012adfb1e47c28a6c33b",
+      "bytes": 7623,
+      "pages": null,
+      "download_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18035"
+    },
+    {
+      "source_id": "AGM-R20",
+      "title": "Management and Administration Rule 20 (ICSI official reproduction)",
+      "authority": "ICSI official e-book reproducing MCA Rules",
+      "source_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18036",
+      "publication_date": null,
+      "notification_date": null,
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "rule": "20",
+        "locator": "Numbered subrules and amendment notes in retained HTML"
+      },
+      "verified_propositions": [
+        "Equity-listed/1000-member branch and exceptions; remote/meeting voting and scrutiny"
+      ],
+      "supersession_amendment_notes": "Institutional reproduction; base Gazette and complete subsequent amendment chain not retrieved. AGM-LR-08.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_20_icsi.html",
+      "sha256": "4eebfa155f25eca501205e31cd9b6c8d52b2b170edc25f90aea80960374c5aea",
+      "bytes": 56642,
+      "pages": null,
+      "download_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18036"
+    },
+    {
+      "source_id": "AGM-R21",
+      "title": "Management and Administration Rule 21 (ICSI official reproduction)",
+      "authority": "ICSI official e-book reproducing MCA Rules",
+      "source_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18037",
+      "publication_date": null,
+      "notification_date": null,
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "rule": "21",
+        "locator": "Numbered subrules and amendment notes in retained HTML"
+      },
+      "verified_propositions": [
+        "Poll evidence, scrutiny, MGT-12/MGT-13 and report"
+      ],
+      "supersession_amendment_notes": "Institutional reproduction; base Gazette and complete subsequent amendment chain not retrieved. AGM-LR-08.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_21_icsi.html",
+      "sha256": "926f52de7703637cd196624f26acd5fdefb794364e13b0b3e27ef8c25d3df105",
+      "bytes": 14215,
+      "pages": null,
+      "download_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18037"
+    },
+    {
+      "source_id": "AGM-R23",
+      "title": "Management and Administration Rule 23 (ICSI official reproduction)",
+      "authority": "ICSI official e-book reproducing MCA Rules",
+      "source_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18039",
+      "publication_date": null,
+      "notification_date": null,
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "rule": "23",
+        "locator": "Numbered subrules and amendment notes in retained HTML"
+      },
+      "verified_propositions": [
+        "Special-notice member thresholds and distinct member/company notice windows"
+      ],
+      "supersession_amendment_notes": "Institutional reproduction; base Gazette and complete subsequent amendment chain not retrieved. AGM-LR-08.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_23_icsi.html",
+      "sha256": "d9803c7b48add8a996bd7ff7453ec227173d1f50df80e01b4dc65c2fe775dbaf",
+      "bytes": 16555,
+      "pages": null,
+      "download_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18039"
+    },
+    {
+      "source_id": "AGM-R25",
+      "title": "Management and Administration Rule 25 (ICSI official reproduction)",
+      "authority": "ICSI official e-book reproducing MCA Rules",
+      "source_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18041",
+      "publication_date": null,
+      "notification_date": null,
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "VERIFIED_WITH_LIMITS",
+      "locators": {
+        "rule": "25",
+        "locator": "Numbered subrules and amendment notes in retained HTML"
+      },
+      "verified_propositions": [
+        "Minutes entry/signature, permanent preservation and custody"
+      ],
+      "supersession_amendment_notes": "Institutional reproduction; base Gazette and complete subsequent amendment chain not retrieved. AGM-LR-08.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/rule_25_icsi.html",
+      "sha256": "0f7cd9089f3481f665348611a5f7a75c39b0dd471a0b856d00fc16e5cdf91c5d",
+      "bytes": 16089,
+      "pages": null,
+      "download_url": "https://e-book.icsi.edu/Actpagedisplay.aspx?PAGENAME=18041"
+    },
+    {
+      "source_id": "AGM-SS2-OBS",
+      "title": "ICSI revised SS-2 approval/version announcement observation",
+      "authority": "ICSI",
+      "source_url": "https://www.icsi.edu/media/webmodules/CSJ/April_24/ICSI_April_2024.pdf",
+      "publication_date": null,
+      "notification_date": null,
+      "effective_from": "2024-04-01",
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "OFFICIAL_VERSION_OBSERVATION_ONLY",
+      "locators": {
+        "publication_page": [
+          148
+        ]
+      },
+      "verified_propositions": [
+        "Published announcement: CG approval and 1 April 2024 revised effective date"
+      ],
+      "supersession_amendment_notes": "Full operative standard not captured; announcement cannot establish detailed requirements or subsequent currency.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": "sources/ss2_version_observation.json",
+      "sha256": "d7cab4ccfe9168179aa028865f3956ee78b198423122ca1069a7bb31b54c81e3",
+      "bytes": 813,
+      "pages": null,
+      "download_url": null
+    },
+    {
+      "source_id": "AGM-SS2",
+      "title": "Revised SS-2 full operative text",
+      "authority": "ICSI",
+      "source_url": "https://www.icsi.edu/media/webmodules/SS-2_1_2024.pdf",
+      "publication_date": null,
+      "notification_date": null,
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "locators": {},
+      "verified_propositions": [],
+      "supersession_amendment_notes": "404 on retry and alternate Final_SS-2 URLs; full text unavailable.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": null,
+      "sha256": null,
+      "bytes": null,
+      "pages": null,
+      "download_url": null
+    },
+    {
+      "source_id": "AGM-VC",
+      "title": "Current VC/OAVM circular framework",
+      "authority": "MCA / Government of India / India Code",
+      "source_url": "https://www.mca.gov.in/bin/dms/getdocument?mds=NAGH59Yzumd2Z51xEw5kyg%253D%253D&type=open",
+      "publication_date": null,
+      "notification_date": null,
+      "effective_from": null,
+      "effective_to": null,
+      "retrieved_on": "2026-09-08",
+      "preserved_on": "2026-09-08",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "locators": {},
+      "verified_propositions": [],
+      "supersession_amendment_notes": "403; full current circular chain not verified; no virtual/hybrid authority activated.",
+      "review_status": "NEEDS_LEGAL_REVIEW",
+      "date_notes": "Null dates are unverified; never inferred from retrieval/index date.",
+      "local_file": null,
+      "sha256": null,
+      "bytes": null,
+      "pages": null,
+      "download_url": null
+    }
+  ],
+  "supporting_artifacts": [
+    {
+      "local_file": "sources/0900c66e-6554-4a27-9970-dbbb7cf69583_bundles.json",
+      "sha256": "779f91a7f3704fb9cb317e995317ba5944fa3cdce18669cac94ec5eb85401790",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/0900c66e-6554-4a27-9970-dbbb7cf69583/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/0900c66e-6554-4a27-9970-dbbb7cf69583_streams.json",
+      "sha256": "0043956d2fae717977f88d84ffba28a7cc61d54f9486890c1eeb447aa2b91da4",
+      "bytes": 1914,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/8da2b168-501a-45a3-8cac-b05d3d9a1056/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/2067aba3-1c47-48d6-b7dc-63e360a3758b_bundles.json",
+      "sha256": "3a92ef4f83836e7cfdd535d3887835078cfcf273fc079b6ae319485ad8320c3e",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/2067aba3-1c47-48d6-b7dc-63e360a3758b/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/2067aba3-1c47-48d6-b7dc-63e360a3758b_streams.json",
+      "sha256": "3f6f640042170420a01988dc5856055da01b10f79a540b34b78aeffe4a47dcbf",
+      "bytes": 1905,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/1c49c828-72be-4a6c-b329-5941d578ca7a/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/43bb0c63-957f-4cb9-9657-bdd3cd07afdb_bundles.json",
+      "sha256": "7f424b4cf2d3cb6a9f4282fc2175a50204fddf14828030361756f76fe34b01b2",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/43bb0c63-957f-4cb9-9657-bdd3cd07afdb/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/43bb0c63-957f-4cb9-9657-bdd3cd07afdb_streams.json",
+      "sha256": "22f39b9d463032e315565667bb2ece02c682fe667f1838c498f95c3f79b73d8f",
+      "bytes": 2011,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/36296595-23f0-4dad-abd7-c112a6b66153/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/561c9684-7f41-4f85-ad29-e787d8f712f1_bundles.json",
+      "sha256": "43f164e73572211fd944116fe759c02f013d41f0458efd349275de184524e222",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/561c9684-7f41-4f85-ad29-e787d8f712f1/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/561c9684-7f41-4f85-ad29-e787d8f712f1_streams.json",
+      "sha256": "ef26841baefe45262f83efb3977ebda8d1493bfc3dd832d2697d8dc6de4b5072",
+      "bytes": 2085,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/845065c8-9844-4fe6-82ce-6098f38a2fac/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/965bbc5f-f41b-49df-a492-349d30b01db1_bundles.json",
+      "sha256": "2d43db687d1feddb4cd7d223395511864a683295cdb1549b3e9367a605c7cc7a",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/965bbc5f-f41b-49df-a492-349d30b01db1/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/965bbc5f-f41b-49df-a492-349d30b01db1_streams.json",
+      "sha256": "aa0b2b35ac0ab06f287d09e6741b8ddbb56719a3514816351e40188a3d0e05e7",
+      "bytes": 2021,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/968b5d56-df58-48a9-9b7b-7ef6e2d1eab7/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/a4c42edb-0c2b-4a05-a2b6-5ecc52a3a06a_bundles.json",
+      "sha256": "7867d5a0d6686e4ee07e51486aa3d06137ef1c37c6b40dfff8b97370f438e548",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/a4c42edb-0c2b-4a05-a2b6-5ecc52a3a06a/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/a4c42edb-0c2b-4a05-a2b6-5ecc52a3a06a_streams.json",
+      "sha256": "40d765276c28807b1a03126f3d68502f4bdf48423b30897169a5c6a1c64881a6",
+      "bytes": 2017,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/3cec8ea8-8933-4afc-9fe7-8693162053ea/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/abaa50b7-d739-49b7-8cb5-4694d9746286_bundles.json",
+      "sha256": "8ee8415b823d99619f5a80cbcb1473757614b7a2d56b4eb1815472804ed943ba",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/abaa50b7-d739-49b7-8cb5-4694d9746286/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/abaa50b7-d739-49b7-8cb5-4694d9746286_streams.json",
+      "sha256": "52d9bba7d19922da56814363d586bbbff31bbc4a0861e6e0287bfdb7e82b230e",
+      "bytes": 1973,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/9b016b38-ea65-4650-8842-ad0c3c8a3887/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/ac7e76fe-28db-4979-80b8-27dc3c267e3c_bundles.json",
+      "sha256": "42eed68294bd33fc3f591b13dea86344cc88d4eba14f98c1e075589b6007b008",
+      "bytes": 1309,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/ac7e76fe-28db-4979-80b8-27dc3c267e3c/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/ac7e76fe-28db-4979-80b8-27dc3c267e3c_streams.json",
+      "sha256": "83f5a9cbb01ee5351e0ea43c5cd1c51c2a5677f38b92e0acbd8238db116f98fd",
+      "bytes": 317,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/99bdfa78-5cf4-4fab-82fe-8588fce00d6b/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/aed17675-f434-494d-a1aa-1080f32ba0ad_bundles.json",
+      "sha256": "d27e79c61d53727797d1ad2d6b6fa2202c11ae2be21f0db45d5902b96ae42cb1",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/aed17675-f434-494d-a1aa-1080f32ba0ad/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/aed17675-f434-494d-a1aa-1080f32ba0ad_streams.json",
+      "sha256": "ae6df39f6e03949c9110be1456f281c6ae9266a9a0a3c33caf5ccaa6684ca938",
+      "bytes": 2162,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/cda322e7-7504-46ec-9a03-b0ba4afeb275/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/beb1a1d9-4a3d-4943-ba29-612eb5a58e11_bundles.json",
+      "sha256": "8320ae694606e9f81e2b2a5983fe86a4573072847c4a78373ee8a06898bc3e02",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/beb1a1d9-4a3d-4943-ba29-612eb5a58e11/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/beb1a1d9-4a3d-4943-ba29-612eb5a58e11_streams.json",
+      "sha256": "d252cc03bc33b55370181544eedde2a45916fe0dc3687903373c2c68b43301aa",
+      "bytes": 2015,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/244d8566-0e66-4a91-9793-cf86e84070a5/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/d43214e9-b1ac-415e-9724-8545f8364ef4_bundles.json",
+      "sha256": "5edb90033bc0c93543cd683010960c8694b753e7eecccb1dd0dd01e6271ecfb6",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/d43214e9-b1ac-415e-9724-8545f8364ef4/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/d43214e9-b1ac-415e-9724-8545f8364ef4_streams.json",
+      "sha256": "a652f9cee5f7d4d9550df6b17c5965458d7074c3bb3a3982a6872cdde8b6d61e",
+      "bytes": 2011,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/fd4b0027-e266-4ea4-83de-62444b1b1974/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/e79c5c14-27b3-4e57-9a6d-c7885f3e96aa_bundles.json",
+      "sha256": "7b82073230c6fb05915175de917f8735ba880fc5ad11c0bd8a12ff8e2cf1ae6b",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/e79c5c14-27b3-4e57-9a6d-c7885f3e96aa/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/e79c5c14-27b3-4e57-9a6d-c7885f3e96aa_streams.json",
+      "sha256": "164a2f5f562ecbbccc5792472726db60e970fe7f1923ba3522ac1f9fcbf7da2c",
+      "bytes": 2045,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/bf77d8ac-300c-475d-bcb5-3c9d00d6dbec/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/e7c97848-b8c4-46ae-b96e-900d67414ede_bundles.json",
+      "sha256": "b39c42e947ec0dda3f012922ab3067e876fe33793d6cae493a79f7af1d4853bf",
+      "bytes": 3305,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/e7c97848-b8c4-46ae-b96e-900d67414ede/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/e7c97848-b8c4-46ae-b96e-900d67414ede_streams.json",
+      "sha256": "e26f30c03a015efda91370ab2ced595fb606bdc7d43d31ed5dc095c1a0066564",
+      "bytes": 2011,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/42e560f0-ae89-4f61-a6c7-4e75d4cd7141/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/eae06276-307c-4212-935b-6f78f202ab12_bundles.json",
+      "sha256": "a180ed6035c129a221d8bc1129f11da7d4eba05c90bfa8b240bf095173d34b77",
+      "bytes": 1309,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/items/eae06276-307c-4212-935b-6f78f202ab12/bundles",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/eae06276-307c-4212-935b-6f78f202ab12_streams.json",
+      "sha256": "34253fdcf2acf7c35ffe77d2835fe1887766b19dd50e804a6a76b019d7387b77",
+      "bytes": 317,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bundles/885383af-b8a2-4ee5-8e48-a0c92431818b/bitstreams",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/exemptions_search.json",
+      "sha256": "c6d15efcb46bb9774bfacf2adaf486a4444994400992612470da361270878933",
+      "bytes": 993049,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Exemption%20Companies&size=100",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/official_2067aba3-1c47-48d6-b7dc-63e360a3758b_3fb8a748-6a95-48e6-a03f-bc7641f54182.pdf",
+      "sha256": "196b80fda5db82d5ace43b908f0f733350e8eed1f9489f1e5739ecd38a430453",
+      "bytes": 1448120,
+      "pages": 6,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/3fb8a748-6a95-48e6-a03f-bc7641f54182/content",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/official_abaa50b7-d739-49b7-8cb5-4694d9746286_890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9.pdf",
+      "sha256": "4726ce25c9717c219644a80403a57b3d4594e6064b4d655523ce5b1076a5b4ff",
+      "bytes": 1330665,
+      "pages": 1,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9/content",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/official_aed17675-f434-494d-a1aa-1080f32ba0ad_8962a847-6267-4272-aa1e-55e48b579f08.pdf",
+      "sha256": "6fb53938c9332a4a3208ebeeb36cb171170859cd903ff603e8285a1d1d9f738c",
+      "bytes": 239849,
+      "pages": 1,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/8962a847-6267-4272-aa1e-55e48b579f08/content",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/official_e79c5c14-27b3-4e57-9a6d-c7885f3e96aa_df057feb-db08-4fe6-8a2e-18da71d43461.pdf",
+      "sha256": "e163b5d10d8bf5d395eb5c68f6c376ef02616246b770e357ef2a8f64a528b2b4",
+      "bytes": 1705261,
+      "pages": 2,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/df057feb-db08-4fe6-8a2e-18da71d43461/content",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/recovery_log.json",
+      "sha256": "8081f715ab8115dc54a4e619899a3e03b4299b21a5ffa21f716be83e8adf2842",
+      "bytes": 22682,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": null,
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/retrieval_log.json",
+      "sha256": "132e99b7936126cd9b433aaca6705b52be6e82ed17bca0373316249a0d83fbaa",
+      "bytes": 3541,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": null,
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/rules_search.json",
+      "sha256": "c6e87f2f4369e257bf39866dbdb625bfb6fe2edca84d83feab5f165098a7fd42",
+      "bytes": 873080,
+      "pages": null,
+      "status": "SUPPORTING_RETRIEVAL_ARTIFACT_ONLY",
+      "verified_propositions": [],
+      "source_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Management%20Administration&size=100",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/ss2_archive.html",
+      "sha256": "fd6755182a38c5aab64fe35756fb73c4f24fe1e48f7ddd5129492c46b9ff60f7",
+      "bytes": 2211,
+      "pages": null,
+      "status": "REJECTED_APPLICATION_SHELL",
+      "verified_propositions": [],
+      "source_url": "https://www.icsi.edu/ssb/archive_ss/",
+      "retrieved_on": "2026-09-08"
+    },
+    {
+      "local_file": "sources/ss2_index.html",
+      "sha256": "fd6755182a38c5aab64fe35756fb73c4f24fe1e48f7ddd5129492c46b9ff60f7",
+      "bytes": 2211,
+      "pages": null,
+      "status": "REJECTED_APPLICATION_SHELL",
+      "verified_propositions": [],
+      "source_url": "https://www.icsi.edu/secretarial_standars/",
+      "retrieved_on": "2026-09-08"
+    }
+  ],
+  "access_failures": [
+    {
+      "name": "ss2_2024",
+      "url": "https://www.icsi.edu/media/webmodules/Final_SS-2.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "act",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "rules_2014",
+      "url": "https://www.mca.gov.in/Ministry/pdf/NCARules_Chapter7.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "private_2015",
+      "url": "https://www.mca.gov.in/Ministry/pdf/Exemptions_to_private_companies_05062015.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "private_2017",
+      "url": "https://www.mca.gov.in/Ministry/pdf/ExemptionPrivateCompanies.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "section8_2015",
+      "url": "https://www.mca.gov.in/Ministry/pdf/Exemptions_to_Section8_companies_05062015.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "government_2015",
+      "url": "https://www.mca.gov.in/Ministry/pdf/Exemptions_to_govt_companies_05062015.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "vc_2025",
+      "url": "https://www.mca.gov.in/bin/dms/getdocument?mds=NAGH59Yzumd2Z51xEw5kyg%253D%253D&type=open",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "vc_2025_icsi_index",
+      "url": "https://www.icsi.edu/media/webmodules/infocapsule/Info_Capsule_23092025.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "name": "vc_2020",
+      "url": "https://www.mca.gov.in/Ministry/pdf/Circular20_05052020.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "file": "ss2_2024_retry.pdf",
+      "url": "https://www.icsi.edu/media/webmodules/SS-2_1_2024.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "ss2_approval_publication.pdf",
+      "url": "https://www.icsi.edu/media/webmodules/CSJ/April_24/ICSI_April_2024.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "ss2_official.pdf",
+      "url": "https://www.icsi.edu/webmodules/Final_SS-2.pdf",
+      "retrieved_on": "2026-09-08",
+      "status": "UNAVAILABLE",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "legal_review_gates": [
+    {
+      "gate_id": "AGM-LR-01",
+      "title": "Special classes, deemed-public status and exemption conditions",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "AGM-LR-02",
+      "title": "Current virtual/hybrid authority and mechanics",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "AGM-LR-03",
+      "title": "Historical relief and order scope",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "AGM-LR-04",
+      "title": "Adjournment, disputed and Tribunal meeting interpretation",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "AGM-LR-05",
+      "title": "Special venue and unanimous advance consent",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "AGM-LR-06",
+      "title": "SS-2 full text, version and class modifications",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "AGM-LR-07",
+      "title": "Time computation, financial year and extension interactions",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "AGM-LR-08",
+      "title": "Current Act/rules, voting/attendance and form completeness",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "AGM-LR-09",
+      "title": "Private articles, filing defaults and exemption eligibility",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    },
+    {
+      "gate_id": "AGM-LR-10",
+      "title": "Subjective disclosure, voting entitlement and disputed authority",
+      "status": "NEEDS_LEGAL_REVIEW",
+      "future_outcome_if_material": "REVIEW"
+    }
+  ],
+  "unresolvable_index_entries": [
+    "eae06276-307c-4212-935b-6f78f202ab12",
+    "ac7e76fe-28db-4979-80b8-27dc3c267e3c"
+  ]
+}

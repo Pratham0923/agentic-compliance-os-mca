@@ -1,0 +1,37 @@
+[
+  {
+    "artifact_id": "act_current",
+    "source_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+    "retrieved_at": "2026-09-10T01:43:31.713437+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "<urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+  },
+  {
+    "artifact_id": "rules_2018_catalog",
+    "source_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Incorporation%202018&size=100",
+    "retrieved_at": "2026-09-10T01:43:31.714182+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "<urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+  },
+  {
+    "artifact_id": "rules_2026_catalog",
+    "source_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Incorporation%202026&size=100",
+    "retrieved_at": "2026-09-10T01:43:31.714615+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "<urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+  },
+  {
+    "artifact_id": "inc34_kit",
+    "source_url": "https://www.mca.gov.in/Ministry/pdf/SPICe%2B_AoA_help.pdf",
+    "retrieved_at": "2026-09-10T01:43:31.714815+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "<urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+  },
+  {
+    "artifact_id": "v3_faq",
+    "source_url": "https://www.mca.gov.in/Ministry/pdf/SPICe%2Band_linked_filings_FAQs_V3_13%20Jan_2022_updated.pdf",
+    "retrieved_at": "2026-09-10T01:43:31.715113+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "<urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+  }
+]

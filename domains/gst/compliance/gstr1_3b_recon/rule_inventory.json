@@ -1,0 +1,99 @@
+{
+  "module_id": "GST.GSTR1_3B_RECON",
+  "domain": "GST",
+  "version": "1.0.0",
+  "description": "Deterministic rule inventory and statutory citations for Form GSTR-1 / IFF vs Form GSTR-3B outward liability reconciliation.",
+  "rules": [
+    {
+      "rule_id": "GST.GSTR1_3B_RECON.RULE88C.DRC01B_THRESHOLD",
+      "name": "Rule 88C Automated DRC-01B Liability Mismatch Threshold",
+      "description": "Enforces statutory limits under Rule 88C of the CGST Rules; triggers failure if net outward tax reported in Form GSTR-1/IFF exceeds tax paid in Form GSTR-3B by more than ₹25,00,000 and 20%, risking system-generated DRC-01B notices and GSTR-1 filing blocks.",
+      "inputs": ["facts.summary"],
+      "condition": "not (summary.net_tax_variance > 2500000.00 and summary.variance_percentage > 20.00)",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": [
+        "GST-SRC-CGST-ACT-SEC75-12",
+        "GST-SRC-CGST-RULES-RULE88C",
+        "GST-SRC-CGST-RULES-RULE59-6"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1_3b_recon.validators.validate_rule_88c_drc_01b_variance"
+    },
+    {
+      "rule_id": "GST.GSTR1_3B_RECON.HEAD_VARIANCE",
+      "name": "Tax Head-Level Parity Verification (IGST/CGST/SGST/Cess)",
+      "description": "Detects head-wise tax underpayments where outward tax declared in Form GSTR-1 exceeds tax discharged in Form GSTR-3B beyond the rounding tolerance.",
+      "inputs": ["facts.summary.igst_variance", "facts.summary.cgst_variance", "facts.summary.sgst_variance", "facts.summary.cess_variance"],
+      "condition": "all(not var.is_excess_liability_in_gstr1 for var in [summary.igst_variance, summary.cgst_variance, summary.sgst_variance, summary.cess_variance])",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": [
+        "GST-SRC-CGST-ACT-SEC39",
+        "GST-SRC-CGST-ACT-SEC49",
+        "GST-SRC-CGST-ACT-SEC75-12"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1_3b_recon.validators.validate_individual_tax_head_variances"
+    },
+    {
+      "rule_id": "GST.GSTR1_3B_RECON.TURNOVER_VARIANCE",
+      "name": "Taxable Turnover Reconciliation",
+      "description": "Reconciles net taxable outward supply turnover declared in Form GSTR-1 against taxable supplies declared in Form GSTR-3B Table 3.1(a) and 3.1(b).",
+      "inputs": ["facts.summary"],
+      "condition": "abs(summary.net_taxable_variance) <= 1.00",
+      "outcome": "REVIEW",
+      "severity": "MEDIUM",
+      "legal_source_ids": [
+        "GST-SRC-CGST-ACT-SEC37",
+        "GST-SRC-CGST-ACT-SEC39",
+        "GST-SRC-CGST-RULES-RULE61"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1_3b_recon.validators.validate_taxable_turnover_variance"
+    },
+    {
+      "rule_id": "GST.GSTR1_3B_RECON.EXCESS_TAX_PAID_3B",
+      "name": "GSTR-3B Excess Tax Payment Detection",
+      "description": "Identifies instances where aggregate tax paid in Form GSTR-3B exceeds the outward liability documented in Form GSTR-1, highlighting potential unmapped invoices or credit adjustment opportunities.",
+      "inputs": ["facts.summary"],
+      "condition": "summary.net_tax_variance >= -1.00",
+      "outcome": "INFO",
+      "severity": "LOW",
+      "legal_source_ids": [
+        "GST-SRC-CGST-ACT-SEC39",
+        "GST-SRC-CGST-ACT-SEC54"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1_3b_recon.validators.validate_excess_tax_paid_in_3b"
+    },
+    {
+      "rule_id": "GST.GSTR1_3B_RECON.MANDATORY.DUPLICATE_EVALUATION",
+      "name": "Mandatory Outward Recon Coverage - Unique Evaluation",
+      "description": "Verifies that each outward liability reconciliation validator executed exactly once without duplicate runs.",
+      "inputs": ["findings"],
+      "condition": "len(seen_rule_ids) == len(total_evaluated_rules)",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": [
+        "GST-SRC-INTERNAL-PRECEDENCE-001"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1_3b_recon.mandatory.verify_mandatory_gstr1_3b_recon_coverage"
+    },
+    {
+      "rule_id": "GST.GSTR1_3B_RECON.MANDATORY.MISSING_SLOTS",
+      "name": "Mandatory Outward Recon Coverage - Evaluation Slots Complete",
+      "description": "Ensures all statutory outward reconciliation evaluation slots (Rule 88C DRC-01B limits, individual tax heads, taxable turnover, and excess payment checks) were evaluated.",
+      "inputs": ["findings"],
+      "condition": "all_mandatory_gstr1_3b_recon_slots_satisfied(findings)",
+      "outcome": "REVIEW",
+      "severity": "HIGH",
+      "legal_source_ids": [
+        "GST-SRC-INTERNAL-PRECEDENCE-001"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1_3b_recon.mandatory.verify_mandatory_gstr1_3b_recon_coverage"
+    }
+  ]
+}

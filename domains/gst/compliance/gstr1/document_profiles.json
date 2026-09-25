@@ -1,0 +1,164 @@
+{
+  "module_id": "GST.GSTR1",
+  "domain": "GST",
+  "description": "Accepted document profiles and evidence classifications for the GSTR-1 Outward Supplies compliance module.",
+  "profiles": {
+    "GSTR1_RETURN": {
+      "display_name": "GSTR-1 Filed Return PDF",
+      "aliases": [
+        "gstr1",
+        "gstr_1",
+        "gstr1_pdf",
+        "form_gstr1",
+        "form_gstr_1"
+      ],
+      "document_type": "RETURN_FORM",
+      "authority": "GSTN / CBIC",
+      "expected_pages": [1, 2, 3, 4, 5],
+      "primary_identifiers": [
+        "Form GSTR-1",
+        "Details of outward supplies of goods or services",
+        "Goods and Services Tax",
+        "Application Reference Number (ARN)"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "legal_name",
+        "trade_name",
+        "tax_period",
+        "financial_year",
+        "arn",
+        "filing_date",
+        "filing_status"
+      ],
+      "extractable_tables": [
+        "b2b_invoices",
+        "b2cl_invoices",
+        "b2cs_supplies",
+        "credit_debit_notes_registered",
+        "credit_debit_notes_unregistered",
+        "export_invoices",
+        "nil_rated_supplies"
+      ],
+      "mandatory_for_gstr1": false
+    },
+    "GSTR1_SUMMARY": {
+      "display_name": "GSTR-1 Summary Statement / Table Aggregates",
+      "aliases": [
+        "gstr1_summary",
+        "gstr1_summary_pdf",
+        "outward_supplies_summary"
+      ],
+      "document_type": "SUMMARY_STATEMENT",
+      "authority": "GST Portal",
+      "expected_pages": [1, 2],
+      "primary_identifiers": [
+        "GSTR-1 Summary",
+        "Table-wise Summary",
+        "Outward Supplies Summary"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "tax_period",
+        "total_taxable_value",
+        "total_igst",
+        "total_cgst",
+        "total_sgst",
+        "total_cess",
+        "total_invoice_count"
+      ],
+      "extractable_tables": [
+        "table_summary"
+      ],
+      "mandatory_for_gstr1": false
+    },
+    "GSTR1_JSON": {
+      "display_name": "GSTR-1 Offline Tool / Portal Export JSON",
+      "aliases": [
+        "gstr1_json",
+        "gstr1_payload",
+        "offline_gstr1"
+      ],
+      "document_type": "DATA_EXPORT",
+      "authority": "GST Portal / ERP",
+      "expected_pages": [],
+      "primary_identifiers": [
+        "\"gstin\"",
+        "\"fp\"",
+        "\"b2b\"",
+        "\"b2cl\"",
+        "\"b2cs\"",
+        "\"cdnr\""
+      ],
+      "extractable_fields": [
+        "gstin",
+        "fp",
+        "gross_turnover"
+      ],
+      "extractable_tables": [
+        "b2b",
+        "cdnr",
+        "exp",
+        "b2cs"
+      ],
+      "mandatory_for_gstr1": false
+    },
+    "OUTWARD_INVOICE_REGISTER": {
+      "display_name": "Outward Sales / Invoice Register",
+      "aliases": [
+        "sales_register",
+        "sales_book",
+        "outward_register",
+        "invoice_register"
+      ],
+      "document_type": "ACCOUNTING_REGISTER",
+      "authority": "Taxpayer ERP / Books",
+      "expected_pages": [1],
+      "primary_identifiers": [
+        "Sales Register",
+        "Outward Invoices",
+        "Taxable Value",
+        "Invoice No",
+        "Buyer GSTIN"
+      ],
+      "extractable_fields": [
+        "supplier_gstin",
+        "period",
+        "total_taxable_amount",
+        "total_tax"
+      ],
+      "extractable_tables": [
+        "invoice_line_items"
+      ],
+      "mandatory_for_gstr1": false
+    },
+    "CREDIT_DEBIT_NOTES": {
+      "display_name": "Credit & Debit Note Register",
+      "aliases": [
+        "cdn_register",
+        "credit_notes",
+        "debit_notes",
+        "cdnr_export"
+      ],
+      "document_type": "ACCOUNTING_REGISTER",
+      "authority": "Taxpayer ERP / Books",
+      "expected_pages": [1],
+      "primary_identifiers": [
+        "Credit Note",
+        "Debit Note",
+        "Note Number",
+        "Original Invoice",
+        "Differential Value"
+      ],
+      "extractable_fields": [
+        "supplier_gstin",
+        "total_credit_value",
+        "total_debit_value"
+      ],
+      "extractable_tables": [
+        "notes_line_items"
+      ],
+      "mandatory_for_gstr1": false
+    }
+  }
+}

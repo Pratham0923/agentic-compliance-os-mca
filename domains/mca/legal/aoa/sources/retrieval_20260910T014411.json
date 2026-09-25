@@ -1,0 +1,46 @@
+[
+  {
+    "artifact_id": "act_current",
+    "source_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+    "retrieved_at": "2026-09-10T01:44:08.592516+00:00",
+    "resolved_url": "https://www.indiacode.nic.in/bitstream/123456789/2114/5/A2013-18.pdf",
+    "local_file": "sources/act_current.pdf",
+    "sha256": "d6e286d2a3feec89a7d432a5a572e91af9f0135411b03e57f72b7a8ef72139af",
+    "bytes": 3281971,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "rules_2018_catalog",
+    "source_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Incorporation%202018&size=100",
+    "retrieved_at": "2026-09-10T01:44:08.593156+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Incorporation%202018&size=100",
+    "local_file": "sources/rules_2018_catalog.json",
+    "sha256": "4c555f2980db28deb393756709caac9ffbcc1b793b3a95da714dbdf73bc41345",
+    "bytes": 1063497,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "rules_2026_catalog",
+    "source_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Incorporation%202026&size=100",
+    "retrieved_at": "2026-09-10T01:44:08.593564+00:00",
+    "resolved_url": "https://indiacode.gov.in/server/api/discover/search/objects?query=Companies%20Incorporation%202026&size=100",
+    "local_file": "sources/rules_2026_catalog.json",
+    "sha256": "42c49810397a3458bdc322ca05514549a1ed7f46a383add3add6e8cfbbfed223",
+    "bytes": 1014897,
+    "retrieval_status": "RETRIEVED_NOT_LEGALLY_VERIFIED"
+  },
+  {
+    "artifact_id": "inc34_kit",
+    "source_url": "https://www.mca.gov.in/Ministry/pdf/SPICe%2B_AoA_help.pdf",
+    "retrieved_at": "2026-09-10T01:44:08.594337+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "artifact_id": "v3_faq",
+    "source_url": "https://www.mca.gov.in/Ministry/pdf/SPICe%2Band_linked_filings_FAQs_V3_13%20Jan_2022_updated.pdf",
+    "retrieved_at": "2026-09-10T01:44:08.631735+00:00",
+    "retrieval_status": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

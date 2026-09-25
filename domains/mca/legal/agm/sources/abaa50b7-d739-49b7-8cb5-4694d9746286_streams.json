@@ -1,0 +1,58 @@
+{
+  "_embedded" : {
+    "bitstreams" : [ {
+      "id" : "890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9",
+      "uuid" : "890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9",
+      "name" : "Exemption to Private Company(corrigendum).pdf",
+      "handle" : null,
+      "metadata" : {
+        "dc.title" : [ {
+          "value" : "Exemption to Private Company(corrigendum).pdf",
+          "language" : null,
+          "authority" : null,
+          "confidence" : -1,
+          "place" : 0
+        } ]
+      },
+      "bundleName" : "ORIGINAL",
+      "sizeBytes" : 1321381,
+      "checkSum" : {
+        "checkSumAlgorithm" : "MD5",
+        "value" : "a5955ddfcf656a9123ab8af51b13bc8a"
+      },
+      "sequenceId" : 1,
+      "type" : "bitstream",
+      "_links" : {
+        "content" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9/content"
+        },
+        "bundle" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9/bundle"
+        },
+        "accessStatus" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9/accessStatus"
+        },
+        "format" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9/format"
+        },
+        "thumbnail" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9/thumbnail"
+        },
+        "self" : {
+          "href" : "https://indiacode.gov.in/server/api/core/bitstreams/890bb7f0-bdc9-4a69-8283-8e6e0d4df3d9"
+        }
+      }
+    } ]
+  },
+  "page" : {
+    "number" : 0,
+    "size" : 20,
+    "totalPages" : 1,
+    "totalElements" : 1
+  },
+  "_links" : {
+    "self" : {
+      "href" : "https://indiacode.gov.in/server/api/core/bundles/9b016b38-ea65-4650-8842-ad0c3c8a3887/bitstreams"
+    }
+  }
+}
