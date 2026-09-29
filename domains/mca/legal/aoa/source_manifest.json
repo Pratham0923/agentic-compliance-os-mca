@@ -881,8 +881,8 @@
     },
     {
       "local_file": "sources/retrieval_20260910T014331.json",
-      "sha256": "14dd9a5bc382bda07551b51c2f09797147d1092a4aa195b21da1bfb74c0bfa66",
-      "bytes": 1942,
+      "sha256": "66ce6311e4f04e638da566ca8700e69092bfcd4470b6a7d320056e323c6256e0",
+      "bytes": 1905,
       "source_ids": [],
       "source_url": null,
       "retrieved_at": null,
@@ -890,8 +890,8 @@
     },
     {
       "local_file": "sources/retrieval_20260910T014411.json",
-      "sha256": "5ec36a36996d0b3362ae900bca01bcaa3a4347c3d512d345e56306fe6b4a4d07",
-      "bytes": 2244,
+      "sha256": "5f6c4b5349ac1b85d42a35d016d35c3c2b7fa4a263a29ee87d49a66bd23be862",
+      "bytes": 2198,
       "source_ids": [],
       "source_url": null,
       "retrieved_at": null,
@@ -899,8 +899,8 @@
     },
     {
       "local_file": "sources/retrieval_20260910T014930.json",
-      "sha256": "4b75780ce237690e774f8d9eb1307149aa27db5b6146c688ed319b15b38a1580",
-      "bytes": 1674,
+      "sha256": "d1bfa027a4cf308425016789dbb49538da94860a009b501fd10a7be7670d7062",
+      "bytes": 1642,
       "source_ids": [],
       "source_url": null,
       "retrieved_at": null,

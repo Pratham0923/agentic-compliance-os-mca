@@ -1,0 +1,116 @@
+{
+  "module_id": "GST.GSTR1",
+  "domain": "GST",
+  "version": "1.0.0",
+  "description": "Deterministic rule inventory and statutory mappings for GSTR-1 Outward Supplies compliance.",
+  "rules": [
+    {
+      "rule_id": "GST.GSTR1.DUPLICATE_INVOICE",
+      "name": "Duplicate Invoice Serial Number Check",
+      "description": "Verifies that invoice serial numbers are unique within the outward supplies register for the tax period.",
+      "inputs": ["facts.invoices"],
+      "condition": "len(set(invoice_numbers)) == len(invoice_numbers)",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC31", "GST-SRC-CGST-RULES-RULE46"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1.validators.validate_invoice_duplicates"
+    },
+    {
+      "rule_id": "GST.GSTR1.INVALID_INVOICE_DATE",
+      "name": "Invoice Date and Return Period Consistency",
+      "description": "Validates that invoice dates are valid, not future-dated, and precede or correspond to the filing period end date.",
+      "inputs": ["facts.invoices", "current_period"],
+      "condition": "invoice_date <= period_end_date and invoice_date is not None",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC37", "GST-SRC-CGST-RULES-RULE59"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1.validators.validate_invoice_dates_and_period"
+    },
+    {
+      "rule_id": "GST.GSTR1.TAX_CALCULATION_MISMATCH",
+      "name": "Line-Item Tax Arithmetic and Component Split",
+      "description": "Verifies arithmetic calculation between taxable value, tax rate, and tax amounts, ensuring equal CGST/SGST split for intra-state supplies.",
+      "inputs": ["facts.invoices"],
+      "condition": "abs(taxable_value * rate - total_tax) <= tolerance and abs(cgst - sgst) <= tolerance",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC9", "GST-SRC-IGST-ACT-SEC5"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1.validators.validate_tax_calculation_consistency"
+    },
+    {
+      "rule_id": "GST.GSTR1.SUMMARY_DETAIL_MISMATCH",
+      "name": "GSTR-1 Summary vs Detailed Invoices Reconciliation",
+      "description": "Reconciles declared aggregate return summary totals against the sum of individual line-item invoice records.",
+      "inputs": ["facts.declared_summary", "facts.invoices", "facts.credit_debit_notes"],
+      "condition": "abs(declared_summary.total - computed_detail.total) <= tolerance",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-RULES-RULE59", "GST-SRC-PORTAL-GSTR1-MANUAL"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1.validators.validate_summary_vs_detail_totals"
+    },
+    {
+      "rule_id": "GST.GSTR1.CREDIT_DEBIT_NOTE_VALIDITY",
+      "name": "Credit and Debit Note Value and Reference Check",
+      "description": "Validates credit/debit notes for positive value reporting and valid document classification pursuant to Section 34.",
+      "inputs": ["facts.credit_debit_notes"],
+      "condition": "all(note.taxable_value > 0 for note in credit_debit_notes)",
+      "outcome": "REVIEW",
+      "severity": "MEDIUM",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC34"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1.validators.validate_credit_debit_notes"
+    },
+    {
+      "rule_id": "GST.GSTR1.CROSS.GSTIN_MATCH",
+      "name": "GSTR-1 Supplier GSTIN Registration Alignment",
+      "description": "Cross-validates that the supplier GSTIN extracted from GSTR-1 evidence matches the active taxpayer profile registration.",
+      "inputs": ["profile.gstin", "facts.gstin"],
+      "condition": "profile.gstin == facts.gstin",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC37"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1.cross_validators.cross_validate_gstr1_registration_identity"
+    },
+    {
+      "rule_id": "GST.GSTR1.CROSS.POS_TAX_TYPE",
+      "name": "Place of Supply Intra vs Inter-State Tax Component Consistency",
+      "description": "Cross-validates that Place of Supply (POS) determines tax type: Intra-state yields CGST+SGST, Inter-state yields IGST.",
+      "inputs": ["profile.state_code", "facts.invoices"],
+      "condition": "(pos == supplier_state and igst == 0) or (pos != supplier_state and cgst == 0 and sgst == 0)",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-IGST-ACT-SEC7", "GST-SRC-IGST-ACT-SEC8", "GST-SRC-IGST-ACT-SEC10"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1.cross_validators.cross_validate_place_of_supply_tax_type"
+    },
+    {
+      "rule_id": "GST.GSTR1.MANDATORY.DUPLICATE_EVALUATION",
+      "name": "Mandatory GSTR-1 Coverage - Unique Evaluation",
+      "description": "Verifies that each outward supply rule check was evaluated without duplicate invocations.",
+      "inputs": ["findings"],
+      "condition": "len(seen_rule_ids) == len(total_evaluated_rules)",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-INTERNAL-PRECEDENCE-001"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1.mandatory.verify_mandatory_gstr1_coverage"
+    },
+    {
+      "rule_id": "GST.GSTR1.MANDATORY.MISSING_SLOTS",
+      "name": "Mandatory GSTR-1 Coverage - Evaluation Slots Complete",
+      "description": "Ensures all statutory outward supply validation slots (duplicates, dates, arithmetic, summary, cross-checks) were executed.",
+      "inputs": ["findings"],
+      "condition": "all_mandatory_gstr1_slots_satisfied(findings)",
+      "outcome": "REVIEW",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-INTERNAL-PRECEDENCE-001"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr1.mandatory.verify_mandatory_gstr1_coverage"
+    }
+  ]
+}

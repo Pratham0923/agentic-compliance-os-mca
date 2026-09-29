@@ -14,14 +14,23 @@ from typing import Any, Mapping
 from core.compliance_domains import ComplianceDomain
 from core.models import DocumentRecord
 from core.orchestration_models import (
-    ApplicabilityStatus, AuditEvent, ConsolidatedAssessment, EvidenceReference,
+    ApplicabilityResult, ApplicabilityStatus, AuditEvent, ConsolidatedAssessment, EvidenceReference,
     ModuleExecutionError, ModuleExecutionPlan, ModuleExecutionResult,
     OrchestrationContext, OrchestrationRequest, OrchestrationWarning, PlanAction,
 )
+from domains.gst.orchestration import GST_DOCUMENT_TYPE_ALIASES
+from domains.gst.registry import DEFAULT_REGISTRY as GST_DEFAULT_REGISTRY
 from domains.mca.orchestration import CONTEXT_FACTS, DOCUMENT_TYPE_ALIASES
-from domains.mca.registry import DEFAULT_REGISTRY
+from domains.mca.registry import DEFAULT_REGISTRY as MCA_DEFAULT_REGISTRY
 from services.compliance_registry import ComplianceModule, ComplianceRegistry
 from services.consolidated_assessment import consolidate
+
+
+DEFAULT_REGISTRY = ComplianceRegistry((*MCA_DEFAULT_REGISTRY.all(), *GST_DEFAULT_REGISTRY.all()))
+PLATFORM_DOCUMENT_TYPE_ALIASES = {
+    **DOCUMENT_TYPE_ALIASES,
+    **{key.upper(): value for key, value in GST_DOCUMENT_TYPE_ALIASES.items()},
+}
 
 
 def _value(value):
@@ -81,7 +90,7 @@ def _doc_type(document) -> str:
     metadata_type = metadata.get("classification") or metadata.get("detected_document_type")
     candidate = predicted or metadata_type or _value(declared) or "UNKNOWN"
     candidate = str(candidate).upper().replace("-", "_").replace(" ", "_")
-    return DOCUMENT_TYPE_ALIASES.get(candidate, candidate)
+    return PLATFORM_DOCUMENT_TYPE_ALIASES.get(candidate, candidate)
 
 
 def _doc_path(document):
@@ -122,6 +131,18 @@ def _route(module: ComplianceModule, pool: list[tuple[Any, EvidenceReference]]):
     accepted = set(module.accepted_evidence_types)
     return [(document, reference) for document, reference in pool
             if reference.document_type in accepted]
+
+
+def _platform_applicability(result) -> tuple[ApplicabilityStatus, str]:
+    """Normalize domain-native applicability contracts for shared planning."""
+    if isinstance(result, ApplicabilityResult):
+        status = {
+            ApplicabilityStatus.APPLICABLE: ApplicabilityStatus.REQUIRED,
+            ApplicabilityStatus.NOT_APPLICABLE: ApplicabilityStatus.NOT_REQUIRED,
+            ApplicabilityStatus.REVIEW_REQUIRED: ApplicabilityStatus.UNRESOLVED,
+        }.get(result.status, result.status)
+        return status, result.reason
+    return result
 
 
 def _attach_core_documents(context, routed):
@@ -266,8 +287,8 @@ class OrchestrationService:
             module = self.registry.get(module_id)
             native_context = _context_for(module_id, context.module_contexts, self.registry)
             try:
-                applicability, reason = module.applicability(
-                    native_context, **context.module_options.get(module_id, {}))
+                applicability, reason = _platform_applicability(module.applicability(
+                    native_context, **context.module_options.get(module_id, {})))
             except Exception as exc:
                 applicability = ApplicabilityStatus.UNRESOLVED
                 reason = f"Applicability execution failed safely: {type(exc).__name__}: {exc}"

@@ -1,4 +1,8 @@
 .pytest_cache/
+.venv/
+.venv-*/
+venv/
+site-packages/
 .tmp/
 __pycache__/
 *.pyc

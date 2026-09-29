@@ -1,0 +1,3 @@
+# Legal source captures are integrity-checked byte-for-byte. Keep Git from
+# rewriting their line endings on Windows checkouts.
+domains/mca/legal/**/sources/** -text

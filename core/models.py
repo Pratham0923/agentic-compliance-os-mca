@@ -28,7 +28,8 @@ class DocumentRecord:
     """
 
     document_id: str
-    document_type: str
+    document_type: str = ""
+    document_role: Optional[str] = None
 
     file_name: Optional[str] = None
     file_path: Optional[str] = None
@@ -45,6 +46,14 @@ class DocumentRecord:
     metadata: Dict[str, Any] = field(
         default_factory=dict
     )
+
+    def __post_init__(self) -> None:
+        if not self.document_type and self.document_role:
+            self.document_type = self.document_role
+
+    @property
+    def filename(self) -> Optional[str]:
+        return self.file_name
 
 
 @dataclass
@@ -84,15 +93,15 @@ class Finding:
 
     finding_id: str
 
-    compliance: str
-    rule_id: str
-    rule_type: str
+    compliance: str = ""
+    rule_id: str = ""
+    rule_type: str = ""
 
-    status: str
-    severity: str
+    status: str = ""
+    severity: str = "INFO"
 
-    title: str
-    message: str
+    title: str = ""
+    message: str = ""
 
     evidence: Dict[str, Any] = field(
         default_factory=dict
@@ -105,6 +114,23 @@ class Finding:
     source: Dict[str, Any] = field(
         default_factory=dict
     )
+
+    domain: str = ""
+    compliance_id: str = ""
+    outcome: str = ""
+    remediation_hint: Optional[str] = None
+
+    def __post_init__(self) -> None:
+        if self.domain and not self.compliance:
+            self.compliance = self.domain
+        if self.compliance_id and not self.compliance:
+            self.compliance = self.compliance_id
+        if self.outcome and not self.status:
+            self.status = self.outcome
+        if self.status and not self.outcome:
+            self.outcome = self.status
+        if self.remediation_hint is None:
+            self.remediation_hint = self.remediation
 
 
 @dataclass

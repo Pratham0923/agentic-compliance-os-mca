@@ -14,6 +14,22 @@ class ApplicabilityStatus(str, Enum):
     REQUIRED = "REQUIRED"
     NOT_REQUIRED = "NOT_REQUIRED"
     UNRESOLVED = "UNRESOLVED"
+    APPLICABLE = "APPLICABLE"
+    NOT_APPLICABLE = "NOT_APPLICABLE"
+    REVIEW_REQUIRED = "REVIEW_REQUIRED"
+
+
+class ComplianceStatus(str, Enum):
+    COMPLIANT = "COMPLIANT"
+    REVIEW_REQUIRED = "REVIEW_REQUIRED"
+    NON_COMPLIANT = "NON_COMPLIANT"
+
+
+@dataclass(frozen=True)
+class ApplicabilityResult:
+    status: ApplicabilityStatus
+    reason: str
+    applicable_branches: tuple[str, ...] | list[str] = ()
 
 
 class PlanAction(str, Enum):

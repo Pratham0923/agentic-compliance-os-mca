@@ -1,0 +1,132 @@
+{
+  "module_id": "GST.GSTR3B",
+  "domain": "GST",
+  "description": "Accepted document profiles and evidence classifications for the GSTR-3B Monthly/Quarterly Return compliance module.",
+  "profiles": {
+    "GSTR3B_RETURN": {
+      "display_name": "Form GSTR-3B Filed Return PDF",
+      "aliases": [
+        "gstr3b",
+        "gstr_3b",
+        "gstr3b_pdf",
+        "form_gstr3b",
+        "form_gstr_3b"
+      ],
+      "document_type": "RETURN_FORM",
+      "authority": "GSTN / CBIC",
+      "expected_pages": [1, 2, 3, 4],
+      "primary_identifiers": [
+        "Form GSTR-3B",
+        "Details of Outward Supplies and inward supplies liable to reverse charge",
+        "Eligible ITC",
+        "Payment of Tax",
+        "Application Reference Number (ARN)"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "legal_name",
+        "trade_name",
+        "tax_period",
+        "financial_year",
+        "arn",
+        "filing_date",
+        "filing_status"
+      ],
+      "extractable_tables": [
+        "table_3_1_tax_on_outward_and_reverse_charge",
+        "table_3_2_inter_state_supplies",
+        "table_4_eligible_itc",
+        "table_5_exempt_nil_non_gst_inward",
+        "table_6_1_payment_of_tax"
+      ],
+      "mandatory_for_gstr3b": false
+    },
+    "GSTR3B_SUMMARY": {
+      "display_name": "GSTR-3B Summary Statement / Auto-Drafted Statement",
+      "aliases": [
+        "gstr3b_summary",
+        "gstr3b_summary_pdf",
+        "system_generated_3b"
+      ],
+      "document_type": "SUMMARY_STATEMENT",
+      "authority": "GST Portal",
+      "expected_pages": [1, 2],
+      "primary_identifiers": [
+        "GSTR-3B Summary",
+        "System Generated GSTR-3B",
+        "Auto-drafted liabilities and ITC"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "tax_period",
+        "total_taxable_value",
+        "total_tax_liability",
+        "net_itc_available",
+        "tax_paid_cash"
+      ],
+      "extractable_tables": [
+        "table_summary"
+      ],
+      "mandatory_for_gstr3b": false
+    },
+    "GSTR3B_JSON": {
+      "display_name": "GSTR-3B Offline Tool / Portal Export JSON",
+      "aliases": [
+        "gstr3b_json",
+        "gstr3b_payload",
+        "offline_gstr3b"
+      ],
+      "document_type": "DATA_EXPORT",
+      "authority": "GST Portal / ERP",
+      "expected_pages": [],
+      "primary_identifiers": [
+        "\"gstin\"",
+        "\"ret_period\"",
+        "\"sup_details\"",
+        "\"itc_elg\"",
+        "\"tx_pmt\""
+      ],
+      "extractable_fields": [
+        "gstin",
+        "ret_period"
+      ],
+      "extractable_tables": [
+        "sup_details",
+        "itc_elg",
+        "tx_pmt"
+      ],
+      "mandatory_for_gstr3b": false
+    },
+    "PMT_06_CHALLAN": {
+      "display_name": "Form GST PMT-06 Payment Challan / Cash Ledger Receipt",
+      "aliases": [
+        "pmt_06",
+        "pmt06",
+        "gst_challan",
+        "payment_receipt"
+      ],
+      "document_type": "PAYMENT_RECEIPT",
+      "authority": "GSTN / Authorized Banks",
+      "expected_pages": [1],
+      "primary_identifiers": [
+        "Form GST PMT-06",
+        "Challan Identification Number (CIN)",
+        "Electronic Cash Ledger"
+      ],
+      "extractable_fields": [
+        "gstin",
+        "cin",
+        "payment_date",
+        "total_challan_amount",
+        "igst_cash",
+        "cgst_cash",
+        "sgst_cash",
+        "cess_cash"
+      ],
+      "extractable_tables": [
+        "challan_breakup"
+      ],
+      "mandatory_for_gstr3b": false
+    }
+  }
+}

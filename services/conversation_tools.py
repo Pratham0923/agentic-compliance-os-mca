@@ -12,8 +12,8 @@ from core.decision_support_models import AgenticWorkflow
 from core.orchestration_models import OrchestrationRequest
 from llm.models import ToolDefinition
 from services.agentic_workflow_service import AgenticWorkflowService
-from domains.mca.registry import DEFAULT_REGISTRY
 from services.compliance_registry import ComplianceRegistry, UnknownComplianceError
+from services.orchestration_service import DEFAULT_REGISTRY
 
 
 class ToolValidationError(ValueError):

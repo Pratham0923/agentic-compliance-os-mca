@@ -59,7 +59,7 @@ def test_domain_registry_is_backward_compatible_and_canonical():
     assert DEFAULT_REGISTRY.get("MCA.AGM").canonical_id == "MCA.AGM"
 
 
-@pytest.mark.parametrize("domain", ["EPFO", "ESIC", "GST"])
+@pytest.mark.parametrize("domain", ["EPFO", "ESIC"])
 def test_future_domains_are_representable_but_have_no_pipeline(domain):
     assert ComplianceDomain.parse(domain).value == domain
     with pytest.raises(UnknownComplianceError, match="Unsupported compliance"):
@@ -67,6 +67,16 @@ def test_future_domains_are_representable_but_have_no_pipeline(domain):
     with pytest.raises(ValueError, match="not yet implemented"):
         OrchestrationService().validate_request(
             OrchestrationRequest(domain=domain, requested_compliances=[f"{domain}.ECR"]))
+
+
+def test_gst_domain_is_registered_without_changing_mca_defaults():
+    service = OrchestrationService()
+    assert len(service.registry.for_domain("MCA")) == 6
+    assert len(service.registry.for_domain("GST")) == 5
+    context = service.validate_request(OrchestrationRequest(
+        domain="GST", requested_compliances=["GST.GSTR1"],
+    ))
+    assert context.requested_compliances == ("GSTR1",)
 
 
 def test_domain_aware_orchestration_accepts_local_and_canonical_ids():
@@ -145,14 +155,17 @@ def test_unsupported_and_invalid_tool_calls_fail_safely():
     assert not tools.execute("assess_compliance", {"domain": 42}, context).ok
 
 
-def test_future_domain_catalog_is_explicitly_not_implemented():
+def test_gst_domain_catalog_is_implemented():
     tools = build_tool_registry()
     context = ToolContext(ConversationalAgent(MockProvider([])).new_session(), AssessmentStore(),
                           AgenticWorkflowService())
     result = tools.execute("list_supported_compliances", {"domain": "GST"}, context)
     assert result.ok
-    assert result.data["implementation_status"] == "NOT_YET_IMPLEMENTED"
-    assert result.data["entries"] == []
+    assert result.data["implementation_status"] == "IMPLEMENTED"
+    assert {entry["canonical_id"] for entry in result.data["entries"]} == {
+        "GST.REGISTRATION", "GST.GSTR1", "GST.GSTR3B",
+        "GST.GSTR2BRECON", "GST.GSTR13BRECON",
+    }
 
 
 def test_gemini_provider_requires_key_without_importing_optional_sdk(monkeypatch):

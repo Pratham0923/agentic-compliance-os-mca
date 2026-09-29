@@ -1,0 +1,88 @@
+{
+  "module_id": "GST.GSTR1_3B_RECON",
+  "domain": "GST",
+  "description": "Authoritative legal sources and statutory citations mapped to the GSTR-1 / IFF vs GSTR-3B Outward Liability Reconciliation compliance module.",
+  "sources": {
+    "GST-SRC-CGST-ACT-SEC37": {
+      "source_id": "GST-SRC-CGST-ACT-SEC37",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 37: Furnishing details of outward supplies",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 37, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC39": {
+      "source_id": "GST-SRC-CGST-ACT-SEC39",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 39: Furnishing of returns",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 39, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC49": {
+      "source_id": "GST-SRC-CGST-ACT-SEC49",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 49: Payment of tax, interest, penalty and other amounts",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 49, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC54": {
+      "source_id": "GST-SRC-CGST-ACT-SEC54",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 54: Refund of tax",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 54, CGST Act, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-ACT-SEC75-12": {
+      "source_id": "GST-SRC-CGST-ACT-SEC75-12",
+      "title": "Central Goods and Services Tax Act, 2017 - Section 75(12): Recovery of unpaid self-assessed tax",
+      "authority": "Parliament of India / CBIC",
+      "source_type": "PRIMARY_LEGISLATION",
+      "citation": "Section 75(12), CGST Act, 2017 (read with Explanation inserted via Finance Act, 2021)",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-act-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE59-6": {
+      "source_id": "GST-SRC-CGST-RULES-RULE59-6",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 59(6): Restrictions on furnishing details in Form GSTR-1 / IFF",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 59(6), CGST Rules, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE61": {
+      "source_id": "GST-SRC-CGST-RULES-RULE61",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 61: Form and manner of furnishing of return",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 61, CGST Rules, 2017",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-CGST-RULES-RULE88C": {
+      "source_id": "GST-SRC-CGST-RULES-RULE88C",
+      "title": "Central Goods and Services Tax Rules, 2017 - Rule 88C: Manner of dealing with difference in liability reported in statement of outward supplies and that reported in return",
+      "authority": "CBIC / Ministry of Finance",
+      "source_type": "STATUTORY_RULES",
+      "citation": "Rule 88C, CGST Rules, 2017 (Form GST DRC-01B notification mechanism)",
+      "url": "https://cbic-gst.gov.in/pdf/cgst-rules-revised.pdf",
+      "status": "AUTHORITATIVE"
+    },
+    "GST-SRC-INTERNAL-PRECEDENCE-001": {
+      "source_id": "GST-SRC-INTERNAL-PRECEDENCE-001",
+      "title": "Agentic Compliance OS Deterministic Evaluation Precedence and Mandatory Slot Completeness Policy",
+      "authority": "Agentic Compliance OS",
+      "source_type": "INTERNAL_STANDARD",
+      "citation": "Core Readiness Engine Precedence Policy v1.0",
+      "url": "file://core/readiness_engine.py",
+      "status": "AUTHORITATIVE"
+    }
+  }
+}

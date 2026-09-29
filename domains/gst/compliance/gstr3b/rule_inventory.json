@@ -1,0 +1,128 @@
+{
+  "module_id": "GST.GSTR3B",
+  "domain": "GST",
+  "version": "1.0.0",
+  "description": "Deterministic rule inventory and statutory citations for GSTR-3B summary liability, ITC, and payment compliance.",
+  "rules": [
+    {
+      "rule_id": "GST.GSTR3B.TABLE31.MATH_INTEGRITY",
+      "name": "Table 3.1 Non-Negative Liability Integrity",
+      "description": "Verifies that outward supplies and reverse charge tax heads in Table 3.1 do not contain negative values.",
+      "inputs": ["facts.liability"],
+      "condition": "all(taxable >= 0 and tax >= 0 across Table 3.1)",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC39", "GST-SRC-CGST-RULES-RULE61"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr3b.validators.validate_table_3_1_liability_math"
+    },
+    {
+      "rule_id": "GST.GSTR3B.TABLE31.CGST_SGST_SPLIT",
+      "name": "Table 3.1 Intra-State CGST and SGST Parity",
+      "description": "Ensures equal distribution between CGST and SGST amounts for intra-state outward supplies declared in Table 3.1(a).",
+      "inputs": ["facts.liability.outward_taxable"],
+      "condition": "abs(outward_taxable.cgst - outward_taxable.sgst) <= tolerance",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC9", "GST-SRC-SGST-ACT-SEC9"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr3b.validators.validate_table_3_1_liability_math"
+    },
+    {
+      "rule_id": "GST.GSTR3B.TABLE4.REVERSAL_EXCEEDS_AVAILABLE",
+      "name": "Table 4(B) ITC Reversal Cap",
+      "description": "Verifies that ITC reversals declared in Table 4(B) do not exceed the ITC available declared in Table 4(A) across individual tax heads.",
+      "inputs": ["facts.itc"],
+      "condition": "itc_reversed.head <= itc_available.head + tolerance",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC17", "GST-SRC-CGST-RULES-RULE42", "GST-SRC-CGST-RULES-RULE43"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr3b.validators.validate_table_4_itc_net_calculation"
+    },
+    {
+      "rule_id": "GST.GSTR3B.TABLE4.NET_ITC_CALCULATION",
+      "name": "Table 4(C) Net ITC Arithmetic Consistency",
+      "description": "Verifies that Net ITC in Table 4(C) matches the arithmetic difference between Table 4(A) available and Table 4(B) reversed credits.",
+      "inputs": ["facts.itc"],
+      "condition": "net_itc == total_itc_available - total_itc_reversed",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-RULES-RULE61"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr3b.validators.validate_table_4_itc_net_calculation"
+    },
+    {
+      "rule_id": "GST.GSTR3B.TABLE61.PAYMENT_OFFSET_CONSISTENCY",
+      "name": "Table 6.1 Tax Payable Discharge Reconciliation",
+      "description": "Reconciles that the tax payable in Table 6.1 is discharged in full by payments made through ITC offset and Cash Ledger.",
+      "inputs": ["facts.payment"],
+      "condition": "tax_payable == paid_through_itc + paid_in_cash",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC49", "GST-SRC-CGST-RULES-RULE88A"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr3b.validators.validate_table_6_1_payment_offsets"
+    },
+    {
+      "rule_id": "GST.GSTR3B.RCM.CASH_PAYMENT_MANDATORY",
+      "name": "Reverse Charge Cash Payment Restriction",
+      "description": "Enforces that tax liability on inward supplies liable to reverse charge (Table 3.1(d)) is discharged via Cash Ledger, not ITC.",
+      "inputs": ["facts.liability.inward_reverse_charge", "facts.payment.paid_in_cash"],
+      "condition": "total_paid_in_cash >= total_reverse_charge_liability - tolerance",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC49-4", "GST-SRC-CGST-ACT-SEC9-3"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr3b.validators.validate_reverse_charge_cash_payment_restriction"
+    },
+    {
+      "rule_id": "GST.GSTR3B.CROSS.GSTIN_MATCH",
+      "name": "GSTR-3B Taxpayer GSTIN Profile Alignment",
+      "description": "Cross-validates that the taxpayer GSTIN declared on Form GSTR-3B matches the active taxpayer profile registration.",
+      "inputs": ["profile.gstin", "facts.gstin"],
+      "condition": "profile.gstin == facts.gstin",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC39"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr3b.cross_validators.cross_validate_gstr3b_registration_identity"
+    },
+    {
+      "rule_id": "GST.GSTR3B.CROSS.ELIGIBILITY_CHECK",
+      "name": "Taxpayer Category Return Filing Eligibility",
+      "description": "Verifies that the taxpayer registration is not classified under an excluded category (e.g., Composition Scheme or ISD) for Form GSTR-3B.",
+      "inputs": ["profile.taxpayer_type"],
+      "condition": "taxpayer_type not in ['COMPOSITION', 'ISD', 'UNREGISTERED']",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-CGST-ACT-SEC10", "GST-SRC-CGST-ACT-SEC39"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr3b.cross_validators.cross_validate_taxpayer_filing_eligibility"
+    },
+    {
+      "rule_id": "GST.GSTR3B.MANDATORY.DUPLICATE_EVALUATION",
+      "name": "Mandatory GSTR-3B Coverage - Unique Evaluation",
+      "description": "Verifies that each GSTR-3B rule check was evaluated without duplicate invocations.",
+      "inputs": ["findings"],
+      "condition": "len(seen_rule_ids) == len(total_evaluated_rules)",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-INTERNAL-PRECEDENCE-001"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr3b.mandatory.verify_mandatory_gstr3b_coverage"
+    },
+    {
+      "rule_id": "GST.GSTR3B.MANDATORY.MISSING_SLOTS",
+      "name": "Mandatory GSTR-3B Coverage - Evaluation Slots Complete",
+      "description": "Ensures all statutory GSTR-3B validation slots (Table 3.1, Table 4, Table 6.1, RCM restriction, and cross-checks) were executed.",
+      "inputs": ["findings"],
+      "condition": "all_mandatory_gstr3b_slots_satisfied(findings)",
+      "outcome": "REVIEW",
+      "severity": "HIGH",
+      "legal_source_ids": ["GST-SRC-INTERNAL-PRECEDENCE-001"],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr3b.mandatory.verify_mandatory_gstr3b_coverage"
+    }
+  ]
+}

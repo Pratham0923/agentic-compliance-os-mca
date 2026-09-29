@@ -19,9 +19,10 @@ from legal_rag.service import get_default_legal_rag_service
 from llm.gemini_provider import GeminiProvider
 from llm.mock_provider import DeterministicDemoProvider
 from services.agentic_workflow_service import AgenticWorkflowService
-from domains.mca.registry import DEFAULT_REGISTRY
+from domains.mca.registry import DEFAULT_REGISTRY as MCA_DEFAULT_REGISTRY
 from services.conversation_tools import AssessmentStore
 from services.local_persistence import LocalPersistence
+from services.orchestration_service import DEFAULT_REGISTRY as PLATFORM_DEFAULT_REGISTRY
 from services.report_export_service import export_report_docx, export_report_pdf
 
 
@@ -133,7 +134,7 @@ class ProductService:
                            "REVIEW_REQUIRED": "REVIEW"}.get(execution.readiness, "REVIEW")
             modules.append({
                 "module_id": execution.module_id,
-                "canonical_id": DEFAULT_REGISTRY.get(execution.module_id).canonical_id,
+                "canonical_id": PLATFORM_DEFAULT_REGISTRY.get(execution.module_id).canonical_id,
                 "applicability": execution.plan.applicability_status.value,
                 "readiness": execution.readiness,
                 "outcome": outcome,
@@ -166,16 +167,23 @@ class ProductService:
         if payload.use_demo_data:
             from scripts.run_orchestration_demo import build_demo_request
             request = build_demo_request(workspace.upload_dir / "demo")
+            requested_compliances = (
+                tuple(payload.requested_compliances)
+                if payload.requested_compliances
+                else tuple(module.canonical_id for module in PLATFORM_DEFAULT_REGISTRY.for_domain(domain))
+                if domain is ComplianceDomain.GST
+                else request.requested_compliances
+            )
             request = replace(
                 request, domain=domain, company_context=workspace.company,
-                requested_compliances=(tuple(payload.requested_compliances)
-                                       if payload.requested_compliances else request.requested_compliances),
+                requested_compliances=requested_compliances,
+                module_contexts={} if domain is ComplianceDomain.GST else request.module_contexts,
                 documents=tuple(request.documents) + tuple(workspace.documents))
         else:
             from domains.mca.workflows.case_input import CONTEXT_TYPES, convert
             contexts = {}
             for identifier, value in payload.module_contexts.items():
-                entry = DEFAULT_REGISTRY.get(identifier)
+                entry = MCA_DEFAULT_REGISTRY.get(identifier)
                 context_type = CONTEXT_TYPES.get(entry.compliance_id.lower())
                 if context_type is None:
                     raise ValueError(f"No input schema is registered for {entry.canonical_id}")

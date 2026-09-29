@@ -1,0 +1,111 @@
+{
+  "module_id": "GST.GSTR2B_RECON",
+  "domain": "GST",
+  "version": "1.0.0",
+  "description": "Deterministic rule inventory and statutory citations for Form GSTR-2B vs Purchase Register (PR) ITC reconciliation.",
+  "rules": [
+    {
+      "rule_id": "GST.GSTR2B_RECON.SEC16_2_AA.MISSING_IN_2B",
+      "name": "Section 16(2)(aa) Auto-Drafted ITC Reflection Mandate",
+      "description": "Enforces that Input Tax Credit booked in internal purchase registers is communicated in Form GSTR-2B; flags missing invoices as at-risk of disallowance.",
+      "inputs": ["facts.reconciled_items", "facts.summary"],
+      "condition": "item.match_status != 'IN_PR_NOT_IN_2B'",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": [
+        "GST-SRC-CGST-ACT-SEC16-2-AA",
+        "GST-SRC-CGST-RULES-RULE36-4"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr2b_recon.validators.validate_missing_in_2b_itc_risk"
+    },
+    {
+      "rule_id": "GST.GSTR2B_RECON.VALUE_MISMATCH",
+      "name": "Tax and Taxable Value Consistency (Rule 36(4))",
+      "description": "Detects discrepancies where tax claimed in internal purchase registers exceeds auto-drafted tax in Form GSTR-2B beyond tolerance.",
+      "inputs": ["facts.reconciled_items"],
+      "condition": "purchase_item.tax <= gstr2b_item.tax + tolerance",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": [
+        "GST-SRC-CGST-ACT-SEC16-2-AA",
+        "GST-SRC-CGST-RULES-RULE36-4"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr2b_recon.validators.validate_itc_value_mismatches"
+    },
+    {
+      "rule_id": "GST.GSTR2B_RECON.INELIGIBLE_ITC",
+      "name": "GSTR-2B Ineligible Credit Restriction",
+      "description": "Ensures that inward supplies flagged with ITC Availability = 'N' in Form GSTR-2B (e.g., POS restrictions, Section 16(4) time-bar) are not claimed as eligible ITC.",
+      "inputs": ["facts.reconciled_items"],
+      "condition": "item.match_status != 'ITC_INELIGIBLE_IN_2B'",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": [
+        "GST-SRC-CGST-ACT-SEC16-4",
+        "GST-SRC-CGST-ACT-SEC17-5",
+        "GST-SRC-IGST-ACT-SEC12"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr2b_recon.validators.validate_ineligible_itc_flags"
+    },
+    {
+      "rule_id": "GST.GSTR2B_RECON.SUPPLIER_GSTR1_UNFILED",
+      "name": "Supplier Outward Return Filing Verification",
+      "description": "Verifies that the supplier has formally filed Form GSTR-1/IFF for invoices appearing in GSTR-2B before ITC is availed in Form GSTR-3B.",
+      "inputs": ["facts.reconciled_items"],
+      "condition": "gstr2b_item.supplier_filing_status in ['Y', 'YES']",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": [
+        "GST-SRC-CGST-ACT-SEC16-2-AA",
+        "GST-SRC-CGST-ACT-SEC37"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr2b_recon.validators.validate_supplier_filing_status"
+    },
+    {
+      "rule_id": "GST.GSTR2B_RECON.UNCLAIMED_IN_PR",
+      "name": "Unavailed Eligible ITC Opportunity Identification",
+      "description": "Identifies eligible supplies reflected in Form GSTR-2B that have not been recorded in internal purchase registers, flagging potential unclaimed tax credits.",
+      "inputs": ["facts.summary"],
+      "condition": "summary.unclaimed_itc_in_2b_not_in_pr <= tolerance",
+      "outcome": "INFO",
+      "severity": "LOW",
+      "legal_source_ids": [
+        "GST-SRC-CGST-ACT-SEC16-1"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr2b_recon.validators.validate_unclaimed_gstr2b_supplies"
+    },
+    {
+      "rule_id": "GST.GSTR2B_RECON.MANDATORY.DUPLICATE_EVALUATION",
+      "name": "Mandatory GSTR-2B Coverage - Unique Evaluation",
+      "description": "Verifies that each reconciliation validator executed exactly once without duplicate runs.",
+      "inputs": ["findings"],
+      "condition": "len(seen_rule_ids) == len(total_evaluated_rules)",
+      "outcome": "FAIL",
+      "severity": "HIGH",
+      "legal_source_ids": [
+        "GST-SRC-INTERNAL-PRECEDENCE-001"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr2b_recon.mandatory.verify_mandatory_gstr2b_recon_coverage"
+    },
+    {
+      "rule_id": "GST.GSTR2B_RECON.MANDATORY.MISSING_SLOTS",
+      "name": "Mandatory GSTR-2B Coverage - Evaluation Slots Complete",
+      "description": "Ensures all statutory reconciliation evaluation slots (Section 16(2)(aa) auto-drafting, Rule 36(4) value limits, ineligible ITC, and supplier filing verification) were executed.",
+      "inputs": ["findings"],
+      "condition": "all_mandatory_gstr2b_recon_slots_satisfied(findings)",
+      "outcome": "REVIEW",
+      "severity": "HIGH",
+      "legal_source_ids": [
+        "GST-SRC-INTERNAL-PRECEDENCE-001"
+      ],
+      "implementation_status": "IMPLEMENTED",
+      "evaluator": "domains.gst.compliance.gstr2b_recon.mandatory.verify_mandatory_gstr2b_recon_coverage"
+    }
+  ]
+}

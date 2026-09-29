@@ -87,7 +87,7 @@ class ComplianceRegistry:
         canonical = f"{domain.value}.{local}"
         aliases = tuple(self.normalize_local(alias) for alias in module.aliases)
         qualified_aliases = tuple(f"{domain.value}.{alias}" for alias in aliases)
-        local_keys = (local,) + aliases if domain is ComplianceDomain.MCA else ()
+        local_keys = (local,) + aliases
         keys = (canonical,) + qualified_aliases + local_keys
         if canonical in self._modules or any(key in self._lookup for key in keys):
             raise DuplicateComplianceError(f"Compliance already registered: {module.compliance_id}")

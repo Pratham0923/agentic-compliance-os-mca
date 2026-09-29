@@ -1,0 +1,280 @@
+{
+  "case_id": "GST-CASE-2026-08-COMPLIANT",
+  "domain": "GST",
+  "description": "Deterministic baseline test case: Fully compliant regular taxpayer filing monthly returns with parity across inward credit (PR vs GSTR-2B) and outward liability (GSTR-1 vs GSTR-3B). Zero Rule 88C or Section 16(2)(aa) breaches.",
+  "profile": {
+    "gstin": "29ABCDE1234F1Z5",
+    "legal_name": "Nexis Industrial Robotics Private Limited",
+    "trade_name": "Nexis Robotics",
+    "state_code": "29",
+    "taxpayer_type": "REGULAR",
+    "filing_frequency": "MONTHLY",
+    "is_e_invoicing_applicable": true
+  },
+  "period": {
+    "period_code": "082026",
+    "financial_year": "2026-27",
+    "month": 8,
+    "year": 2026
+  },
+  "outward_supplies": {
+    "gstr1": {
+      "arn": "AA2908260012341",
+      "filing_date": "2026-09-10",
+      "tables": {
+        "table_4_b2b": {
+          "taxable_value": "45000000.00",
+          "igst": "4500000.00",
+          "cgst": "1800000.00",
+          "sgst": "1800000.00",
+          "cess": "0.00"
+        },
+        "table_5_b2c_large": {
+          "taxable_value": "5000000.00",
+          "igst": "900000.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_6_zero_rated": {
+          "taxable_value": "10000000.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_7_b2c_others": {
+          "taxable_value": "2000000.00",
+          "igst": "0.00",
+          "cgst": "180000.00",
+          "sgst": "180000.00",
+          "cess": "0.00"
+        },
+        "table_8_nil_exempt": {
+          "total_value": "500000.00"
+        },
+        "table_9b_credit_notes": {
+          "taxable_value": "2000000.00",
+          "igst": "200000.00",
+          "cgst": "80000.00",
+          "sgst": "80000.00",
+          "cess": "0.00"
+        },
+        "table_9b_debit_notes": {
+          "taxable_value": "0.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_11_advances": {
+          "taxable_value": "0.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        }
+      },
+      "net_taxable_outward": "60000000.00",
+      "net_tax_breakup": {
+        "igst": "5200000.00",
+        "cgst": "1900000.00",
+        "sgst": "1900000.00",
+        "cess": "0.00",
+        "total_tax": "9000000.00"
+      }
+    },
+    "gstr3b": {
+      "arn": "AA2908260098762",
+      "filing_date": "2026-09-18",
+      "tables": {
+        "table_3_1_a_taxable_outward": {
+          "taxable_value": "50000000.00",
+          "igst": "5200000.00",
+          "cgst": "1900000.00",
+          "sgst": "1900000.00",
+          "cess": "0.00"
+        },
+        "table_3_1_b_zero_rated": {
+          "taxable_value": "10000000.00",
+          "igst": "0.00",
+          "cgst": "0.00",
+          "sgst": "0.00",
+          "cess": "0.00"
+        },
+        "table_3_1_c_nil_exempt": {
+          "taxable_value": "500000.00"
+        },
+        "table_3_1_d_inward_rcm": {
+          "taxable_value": "200000.00",
+          "igst": "0.00",
+          "cgst": "18000.00",
+          "sgst": "18000.00",
+          "cess": "0.00"
+        },
+        "table_3_1_e_non_gst": {
+          "taxable_value": "0.00"
+        }
+      },
+      "total_taxable_outward": "60000000.00",
+      "total_tax_liability": {
+        "igst": "5200000.00",
+        "cgst": "1900000.00",
+        "sgst": "1900000.00",
+        "cess": "0.00",
+        "total_tax": "9000000.00"
+      },
+      "table_6_1_payment": {
+        "paid_via_itc": {
+          "igst": "5200000.00",
+          "cgst": "1500000.00",
+          "sgst": "1500000.00",
+          "cess": "0.00"
+        },
+        "paid_in_cash": {
+          "igst": "0.00",
+          "cgst": "418000.00",
+          "sgst": "418000.00",
+          "cess": "0.00"
+        }
+      }
+    }
+  },
+  "inward_supplies": {
+    "purchase_register": {
+      "record_count": 3,
+      "items": [
+        {
+          "entry_id": "PR-2026-08-001",
+          "supplier_gstin": "27AAACB2234C1Z8",
+          "supplier_name": "Krupp Hydraulics Pvt Ltd",
+          "document_number": "INV/2026/0891",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-04",
+          "taxable_value": "15000000.00",
+          "igst_amount": "2700000.00",
+          "cgst_amount": "0.00",
+          "sgst_amount": "0.00",
+          "cess_amount": "0.00",
+          "total_value": "17700000.00",
+          "is_itc_eligible": true
+        },
+        {
+          "entry_id": "PR-2026-08-002",
+          "supplier_gstin": "29BBBCB3345D1Z2",
+          "supplier_name": "Bangalore Precision Tools Ltd",
+          "document_number": "BP-26-4402",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-11",
+          "taxable_value": "10000000.00",
+          "igst_amount": "0.00",
+          "cgst_amount": "900000.00",
+          "sgst_amount": "900000.00",
+          "cess_amount": "0.00",
+          "total_value": "11800000.00",
+          "is_itc_eligible": true
+        },
+        {
+          "entry_id": "PR-2026-08-003",
+          "supplier_gstin": "29BBBCB3345D1Z2",
+          "supplier_name": "Bangalore Precision Tools Ltd",
+          "document_number": "CN-26-0041",
+          "document_type": "CREDIT_NOTE",
+          "document_date": "2026-08-25",
+          "taxable_value": "1000000.00",
+          "igst_amount": "0.00",
+          "cgst_amount": "90000.00",
+          "sgst_amount": "90000.00",
+          "cess_amount": "0.00",
+          "total_value": "1180000.00",
+          "is_itc_eligible": true
+        }
+      ]
+    },
+    "gstr2b": {
+      "record_count": 3,
+      "items": [
+        {
+          "supplier_gstin": "27AAACB2234C1Z8",
+          "supplier_name": "Krupp Hydraulics Pvt Ltd",
+          "document_number": "INV20260891",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-04",
+          "taxable_value": "15000000.00",
+          "igst_amount": "2700000.00",
+          "cgst_amount": "0.00",
+          "sgst_amount": "0.00",
+          "cess_amount": "0.00",
+          "total_value": "17700000.00",
+          "itc_availability": "Y",
+          "itc_ineligibility_reason": null,
+          "supplier_filing_status": "Y"
+        },
+        {
+          "supplier_gstin": "29BBBCB3345D1Z2",
+          "supplier_name": "Bangalore Precision Tools Ltd",
+          "document_number": "BP264402",
+          "document_type": "INVOICE",
+          "document_date": "2026-08-11",
+          "taxable_value": "10000000.00",
+          "igst_amount": "0.00",
+          "cgst_amount": "900000.00",
+          "sgst_amount": "900000.00",
+          "cess_amount": "0.00",
+          "total_value": "11800000.00",
+          "itc_availability": "Y",
+          "itc_ineligibility_reason": null,
+          "supplier_filing_status": "Y"
+        },
+        {
+          "supplier_gstin": "29BBBCB3345D1Z2",
+          "supplier_name": "Bangalore Precision Tools Ltd",
+          "document_number": "CN260041",
+          "document_type": "CREDIT_NOTE",
+          "document_date": "2026-08-25",
+          "taxable_value": "1000000.00",
+          "igst_amount": "0.00",
+          "cgst_amount": "90000.00",
+          "sgst_amount": "90000.00",
+          "cess_amount": "0.00",
+          "total_value": "1180000.00",
+          "itc_availability": "Y",
+          "itc_ineligibility_reason": null,
+          "supplier_filing_status": "Y"
+        }
+      ]
+    }
+  },
+  "expected_outcomes": {
+    "gstr1_3b_recon": {
+      "net_tax_variance": "0.00",
+      "variance_percentage": "0.00",
+      "drc_01b_triggered": false,
+      "head_variances": {
+        "IGST": "0.00",
+        "CGST": "0.00",
+        "SGST": "0.00",
+        "CESS": "0.00"
+      },
+      "expected_validator_outcomes": {
+        "GST.GSTR1_3B_RECON.RULE88C.DRC01B_THRESHOLD": "PASS",
+        "GST.GSTR1_3B_RECON.HEAD_VARIANCE": "PASS",
+        "GST.GSTR1_3B_RECON.TURNOVER_VARIANCE": "PASS",
+        "GST.GSTR1_3B_RECON.EXCESS_TAX_PAID_3B": "PASS"
+      }
+    },
+    "gstr2b_recon": {
+      "unreconciled_items_count": 0,
+      "missing_in_2b_tax": "0.00",
+      "itc_value_mismatch_tax": "0.00",
+      "ineligible_claimed_tax": "0.00",
+      "expected_validator_outcomes": {
+        "GST.GSTR2B_RECON.SEC16_2_AA.MISSING_IN_2B": "PASS",
+        "GST.GSTR2B_RECON.VALUE_MISMATCH": "PASS",
+        "GST.GSTR2B_RECON.INELIGIBLE_ITC": "PASS",
+        "GST.GSTR2B_RECON.SUPPLIER_GSTR1_UNFILED": "PASS",
+        "GST.GSTR2B_RECON.UNCLAIMED_IN_PR": "PASS"
+      }
+    }
+  }
+}
