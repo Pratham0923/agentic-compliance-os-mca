@@ -19,7 +19,7 @@ from core.orchestration_models import (
     OrchestrationContext, OrchestrationRequest, OrchestrationWarning, PlanAction,
 )
 from domains.mca.orchestration import CONTEXT_FACTS, DOCUMENT_TYPE_ALIASES
-from domains.mca.registry import DEFAULT_REGISTRY
+from services.platform_registry import DEFAULT_REGISTRY
 from services.compliance_registry import ComplianceModule, ComplianceRegistry
 from services.consolidated_assessment import consolidate
 
@@ -112,7 +112,9 @@ def _context_for(module_id: str, contexts: Mapping[str, Any], registry: Complian
     normalized = {}
     for key, value in contexts.items():
         try:
-            normalized[registry.get(key).compliance_id] = value
+            module = registry.get(key)
+            normalized[module.compliance_id] = value
+            normalized[module.canonical_id] = value
         except Exception:
             continue
     return normalized.get(module_id)
@@ -226,12 +228,24 @@ class OrchestrationService:
         for item in requested:
             entry = self.registry.get(item)
             entry_domain = ComplianceDomain.parse(entry.domain)
+
             if entry_domain is not domain:
                 raise ValueError(
-                    f"Compliance {item} belongs to {entry_domain.value}, not requested domain {domain.value}")
-            module_id = entry.compliance_id
+                    f"Compliance {item} belongs to {entry_domain.value}, "
+                    f"not requested domain {domain.value}"
+                )
+
+            module_id = (
+                entry.canonical_id
+                if entry_domain is not ComplianceDomain.MCA
+                else entry.compliance_id
+            )
+
             if module_id in canonical:
-                raise ValueError(f"Duplicate compliance in requested scope: {item}")
+                raise ValueError(
+                    f"Duplicate compliance in requested scope: {item}"
+                )
+
             canonical.append(module_id)
             aliases[module_id] = item
         options = {}

@@ -23,6 +23,7 @@ class AssessmentRequest(BaseModel):
     requested_compliances: list[str] | None = None
     module_contexts: dict[str, dict[str, Any]] = Field(default_factory=dict)
     use_demo_data: bool = False
+    demo_case: str = "compliant"
 
 
 class ApprovalRequest(BaseModel):
@@ -46,4 +47,3 @@ class LegalSearchRequest(BaseModel):
     rule_id: str | None = None
     source_ids: list[str] = Field(default_factory=list)
     top_k: int = Field(default=5, ge=1, le=10)
-

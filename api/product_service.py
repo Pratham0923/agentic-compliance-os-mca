@@ -19,7 +19,8 @@ from legal_rag.service import get_default_legal_rag_service
 from llm.gemini_provider import GeminiProvider
 from llm.mock_provider import DeterministicDemoProvider
 from services.agentic_workflow_service import AgenticWorkflowService
-from domains.mca.registry import DEFAULT_REGISTRY
+from services.platform_registry import DEFAULT_REGISTRY
+from domains.esic.compliance.contribution.schema import ContributionContext
 from services.conversation_tools import AssessmentStore
 from services.local_persistence import LocalPersistence
 from services.report_export_service import export_report_docx, export_report_pdf
@@ -164,26 +165,84 @@ class ProductService:
         workspace = self.workspace(payload.workspace_id)
         domain = ComplianceDomain.parse(payload.domain)
         if payload.use_demo_data:
-            from scripts.run_orchestration_demo import build_demo_request
-            request = build_demo_request(workspace.upload_dir / "demo")
-            request = replace(
-                request, domain=domain, company_context=workspace.company,
-                requested_compliances=(tuple(payload.requested_compliances)
-                                       if payload.requested_compliances else request.requested_compliances),
-                documents=tuple(request.documents) + tuple(workspace.documents))
+            if domain is ComplianceDomain.ESIC:
+                from domains.esic.sample_cases import build_sample_case
+
+                request = OrchestrationRequest(
+                    company_context=workspace.company,
+                    module_contexts={
+                        "ESIC.CONTRIBUTION": build_sample_case(payload.demo_case)
+                    },
+                    requested_compliances=payload.requested_compliances
+                    or ["ESIC.CONTRIBUTION"],
+                    domain=domain,
+                )
+            else:
+                from scripts.run_orchestration_demo import build_demo_request
+
+                request = build_demo_request(workspace.upload_dir / "demo")
+                request = replace(
+                    request,
+                    domain=domain,
+                    company_context=workspace.company,
+                    requested_compliances=(
+                        tuple(payload.requested_compliances)
+                        if payload.requested_compliances
+                        else request.requested_compliances
+                    ),
+                    documents=tuple(request.documents) + tuple(workspace.documents),
+                )
         else:
-            from domains.mca.workflows.case_input import CONTEXT_TYPES, convert
             contexts = {}
-            for identifier, value in payload.module_contexts.items():
-                entry = DEFAULT_REGISTRY.get(identifier)
-                context_type = CONTEXT_TYPES.get(entry.compliance_id.lower())
-                if context_type is None:
-                    raise ValueError(f"No input schema is registered for {entry.canonical_id}")
-                contexts[entry.compliance_id] = convert(value, context_type)
+
+            if domain is ComplianceDomain.ESIC:
+                esic_documents = [
+                    document
+                    for document in workspace.documents
+                    if document.document_type.startswith("ESIC_")
+                ]
+                for identifier, value in payload.module_contexts.items():
+                    entry = DEFAULT_REGISTRY.get(identifier)
+
+                    if entry.domain != "ESIC":
+                        raise ValueError(
+                            f"Compliance {identifier} does not belong to ESIC"
+                        )
+
+                    contexts[entry.canonical_id] = ContributionContext.from_mapping(
+                        value,
+                        documents=esic_documents,
+                    )
+
+                if not contexts:
+                    contexts["ESIC.CONTRIBUTION"] = (
+                        ContributionContext.from_mapping(
+                            {},
+                            documents=esic_documents,
+                        )
+                    )
+
+            else:
+                from domains.mca.workflows.case_input import CONTEXT_TYPES, convert
+
+                for identifier, value in payload.module_contexts.items():
+                    entry = DEFAULT_REGISTRY.get(identifier)
+                    context_type = CONTEXT_TYPES.get(entry.compliance_id.lower())
+
+                    if context_type is None:
+                        raise ValueError(
+                            f"No input schema is registered for {entry.canonical_id}"
+                        )
+
+                    contexts[entry.compliance_id] = convert(value, context_type)
+
             request = OrchestrationRequest(
-                company_context=workspace.company, module_contexts=contexts,
+                company_context=workspace.company,
+                module_contexts=contexts,
                 documents=tuple(workspace.documents),
-                requested_compliances=payload.requested_compliances, domain=domain)
+                requested_compliances=payload.requested_compliances,
+                domain=domain,
+            )
         workflow = self.workflow_service.assess(request)
         assessment_id = self.assessments.put(workflow)
         workspace.current_assessment_id = assessment_id

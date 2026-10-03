@@ -8,7 +8,7 @@
 </head>
 <body>
   <aside class="sidebar">
-    <div class="brand"><span class="brand-mark">AC</span><div><strong>Compliance OS</strong><small>MCA workspace</small></div></div>
+    <div class="brand"><span class="brand-mark">AC</span><div><strong>Compliance OS</strong><small>Multi-domain workspace</small></div></div>
     <nav aria-label="Product sections">
       <button class="nav-item active" data-view="dashboard">Dashboard</button>
       <button class="nav-item" data-view="company">Company Profile</button>
@@ -34,7 +34,7 @@
 
     <section class="view active" id="dashboard">
       <div class="hero">
-        <div><p class="eyebrow">Current filing posture</p><h2 id="overall-status">No assessment yet</h2><p id="overall-copy">Create a company profile, add evidence, then run the deterministic MCA workflow.</p></div>
+        <div><p class="eyebrow">Current filing posture</p><h2 id="overall-status">No assessment yet</h2><p id="overall-copy">Create a company profile, add evidence, then run a deterministic assessment.</p></div>
         <div class="hero-seal">MCA<span>6 modules</span></div>
       </div>
       <div class="kpi-grid">
@@ -62,7 +62,7 @@
       <div class="panel form-panel"><div class="panel-head"><div><p class="eyebrow">Step 2</p><h2>Evidence workspace</h2></div></div>
         <form id="upload-form" class="upload-zone">
           <input id="document-file" name="file" type="file" accept="application/pdf" required>
-          <label>Document type<input name="document_type" value="SUPPORTING_DOCUMENT" required></label>
+          <label>Document type<select id="document-type" name="document_type" required><option value="SUPPORTING_DOCUMENT">SUPPORTING_DOCUMENT</option></select></label>
           <label>Module (optional)<input name="compliance_id" placeholder="AOC4"></label>
           <button class="primary" type="submit">Upload PDF</button>
           <small>PDF only, up to 20 MB. Full document text is not stored in conversation history.</small>
@@ -72,11 +72,23 @@
     </section>
 
     <section class="view" id="assessment">
-      <div class="panel form-panel"><div class="panel-head"><div><p class="eyebrow">Step 3</p><h2>Run MCA assessment</h2></div></div>
+      <div class="panel form-panel"><div class="panel-head"><div><p class="eyebrow">Step 3</p><h2>Run compliance assessment</h2></div></div>
         <form id="assessment-form">
-          <fieldset><legend>Compliance modules</legend><div id="module-options" class="checks"></div></fieldset>
+          <label>Compliance domain<select id="assessment-domain" name="domain"><option>MCA</option><option>EPFO</option><option>ESIC</option><option>GST</option></select></label>
+          <fieldset><legend>Compliance modules</legend><div id="module-options" class="checks"></div><p id="domain-unavailable" class="helper" hidden></p></fieldset>
+          <div id="esic-inputs" hidden>
+            <label>ESIC employer code<input id="esic-employer-code" autocomplete="off"></label>
+            <label>Contribution month<input id="esic-contribution-month" type="month"></label>
+          </div>
+          <div id="demo-case-field" hidden>
+            <label>ESIC synthetic case<select id="esic-demo-case">
+              <option value="compliant">Compliant</option>
+              <option value="contribution_mismatch">Contribution mismatch</option>
+              <option value="payment_challan_mismatch">Payment/challan mismatch</option>
+            </select></label>
+          </div>
           <label class="toggle"><input id="demo-data" type="checkbox" checked> Use bundled synthetic demonstration evidence</label>
-          <p class="helper">Turn demo data off to use typed module context supplied through the API. Uploaded documents are routed by the existing orchestrator.</p>
+          <p class="helper">Turn demo data off to assess uploaded evidence or typed module context through the existing orchestrator.</p>
           <button class="primary" type="submit">Run deterministic assessment</button>
         </form>
       </div>
@@ -107,6 +119,6 @@
 
     <section class="view" id="report"><div class="panel"><div class="panel-head"><div><p class="eyebrow">Final structured output</p><h2>Assessment report</h2></div><div class="report-actions"><button class="primary" id="report-button">Generate report</button><a class="secondary disabled" id="pdf-download">Download PDF</a><a class="secondary disabled" id="docx-download">Download DOCX</a></div></div><div id="report-content" class="empty">A report has not been generated.</div></div></section>
   </main>
-  <script src="/assets/app.js"></script>
+  <script src="/assets/app.js?v=3"></script>
 </body>
 </html>

@@ -24,7 +24,25 @@ class LegalRetriever:
             domain = ComplianceDomain.parse(query.domain)
         except ValueError as exc:
             return RetrievalResult(query, RetrievalStatus.INSUFFICIENT_LEGAL_SOURCE, message=str(exc))
-        if domain is not ComplianceDomain.MCA:
+        if query.compliance_id and "." in query.compliance_id:
+            try:
+                compliance_domain = ComplianceDomain.parse(
+                    query.compliance_id.split(".", 1)[0]
+                )
+            except ValueError as exc:
+                return RetrievalResult(
+                    query,
+                    RetrievalStatus.INSUFFICIENT_LEGAL_SOURCE,
+                    message=str(exc),
+                )
+            if domain not in (ComplianceDomain.MCA, compliance_domain):
+                return RetrievalResult(
+                    query,
+                    RetrievalStatus.INSUFFICIENT_LEGAL_SOURCE,
+                    message="The requested domain conflicts with the compliance ID",
+                )
+            domain = compliance_domain
+        if domain not in (ComplianceDomain.MCA, ComplianceDomain.ESIC):
             return RetrievalResult(query, RetrievalStatus.INSUFFICIENT_LEGAL_SOURCE,
                                    message=f"No authoritative legal corpus is implemented for {domain.value}")
         if not isinstance(query.text, str) or not query.text.strip() or not 1 <= query.top_k <= 20:
@@ -34,13 +52,56 @@ class LegalRetriever:
         rule_sources = self.corpus.rule_sources.get(query.rule_id or "", ())
         explicit = tuple(dict.fromkeys(
             self.corpus.source_aliases.get(item, item) for item in query.source_ids + rule_sources))
-        candidates = tuple(chunk for chunk in self.corpus.chunks
-                           if (not query.authoritative_only or
-                               chunk.authority_class is SourceAuthorityClass.AUTHORITATIVE))
+        def in_domain(chunk):
+            if not chunk.modules:
+                return True
+            if domain is ComplianceDomain.ESIC:
+                return any(module.upper().startswith("ESIC.") for module in chunk.modules)
+            return not any(
+                module.upper().startswith(("ESIC.", "EPFO.", "GST."))
+                for module in chunk.modules
+            )
+
+        candidates = tuple(
+            chunk
+            for chunk in self.corpus.chunks
+            if in_domain(chunk)
+            and (
+                not query.authoritative_only
+                or chunk.authority_class is SourceAuthorityClass.AUTHORITATIVE
+            )
+        )
+        if query.compliance_id:
+            requested_module = query.compliance_id.rsplit(".", 1)[-1]
+            requested_module = requested_module.upper().replace("-", "").replace("_", "")
+            scoped = tuple(
+                chunk
+                for chunk in candidates
+                if any(
+                    module.rsplit(".", 1)[-1]
+                    .upper()
+                    .replace("-", "")
+                    .replace("_", "")
+                    == requested_module
+                    for module in chunk.modules
+                )
+            )
+            if not scoped:
+                return RetrievalResult(
+                    query,
+                    RetrievalStatus.INSUFFICIENT_LEGAL_SOURCE,
+                    message="No authoritative repository source supports this compliance module",
+                )
+            candidates = scoped
         if explicit:
             linked = tuple(chunk for chunk in candidates if chunk.source_id in explicit)
-            if linked:
-                candidates = linked
+            if not linked:
+                return RetrievalResult(
+                    query,
+                    RetrievalStatus.INSUFFICIENT_LEGAL_SOURCE,
+                    message="No indexed authoritative passage is linked to the requested source or rule",
+                )
+            candidates = linked
         if len(tokens(query.text)) < 2 and not explicit and not query.rule_id:
             return RetrievalResult(query, RetrievalStatus.LEGAL_SOURCE_REVIEW_REQUIRED,
                                    message="The legal query is too ambiguous for safe source selection")
@@ -51,12 +112,24 @@ class LegalRetriever:
             searchable = " ".join(
                 f"{chunk.title} {chunk.section_or_rule or ''} {chunk.exact_text}" for chunk in candidates).lower()
             matched = sum(token in searchable for token in distinctive)
-            required_matches = min(2, len(distinctive))
+            required_matches = min(1 if query.compliance_id else 2, len(distinctive))
             if distinctive and matched < required_matches:
                 return RetrievalResult(query, RetrievalStatus.INSUFFICIENT_LEGAL_SOURCE,
                                        message="No authoritative repository source supports this query")
 
-        ranked = rank_chunks(candidates, query, source_ids=explicit)[:query.top_k]
+        ranked_all = rank_chunks(candidates, query, source_ids=explicit)
+        if query.compliance_id and not explicit and not query.rule_id:
+            distinct_sources = []
+            repeated_sources = []
+            seen_sources = set()
+            for item in ranked_all:
+                if item.chunk.source_id in seen_sources:
+                    repeated_sources.append(item)
+                else:
+                    seen_sources.add(item.chunk.source_id)
+                    distinct_sources.append(item)
+            ranked_all = tuple(distinct_sources + repeated_sources)
+        ranked = ranked_all[:query.top_k]
         if not ranked:
             return RetrievalResult(query, RetrievalStatus.INSUFFICIENT_LEGAL_SOURCE,
                                    message="No authoritative repository source supports this query")

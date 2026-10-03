@@ -1,0 +1,40 @@
+{
+  "compliance": "ESIC.CONTRIBUTION",
+  "sources": [
+    {
+      "source_id": "ESIC-ACT-1948",
+      "title": "Employees' State Insurance Act, 1948",
+      "source_authority": "Employees' State Insurance Corporation",
+      "source_type": "ACT",
+      "source_url": "https://esic.gov.in/Publications/ESIAct1948Amendedupto010610.htm",
+      "source_version_or_notification": "Official ESIC-hosted consolidated Act page",
+      "publication_date": "1948-04-19",
+      "status": "VERIFIED_WITH_LIMITS",
+      "limits": "The hosted consolidation's amendment cut-off must be checked for later amendments."
+    },
+    {
+      "source_id": "ESIC-OFFICIAL-EMPLOYER-GUIDE",
+      "title": "A Guide for Employers",
+      "source_authority": "Employees' State Insurance Corporation",
+      "source_type": "OFFICIAL_GUIDANCE",
+      "source_url": "https://www.esic.gov.in/attachments/publicationfile/6f673bcd3d6110170f790d2909767b4f.pdf",
+      "source_version_or_notification": "Official ESIC-hosted PDF; retrieved 2026-10-03",
+      "status": "VERIFIED_WITH_LIMITS",
+      "limits": "Publication date and exhaustive currentness were not established; obtain legal review before production use."
+    },
+    {
+      "source_id": "ESIC-CONTRIBUTION-RATES",
+      "title": "ESIC Official Contribution Rates and Collection Guidance",
+      "source_authority": "Employees' State Insurance Corporation",
+      "source_type": "OFFICIAL_GUIDANCE",
+      "source_url": "https://www.esic.gov.in/contribution",
+      "local_file": "sources/esic_contribution_excerpt.md",
+      "source_version_or_notification": "Official ESIC contribution page; retrieved 2026-10-03",
+      "publication_date": null,
+      "retrieved_on": "2026-10-03",
+      "effective_from": "2019-07-01",
+      "status": "VERIFIED_WITH_LIMITS",
+      "limits": "ESIC states rates are revised from time to time. Recheck this official page and subsequent notifications for periods or decisions after retrieval."
+    }
+  ]
+}

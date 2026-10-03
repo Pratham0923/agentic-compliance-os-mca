@@ -6,7 +6,7 @@ from enum import Enum
 
 
 class ComplianceDomain(str, Enum):
-    """Known platform domains; only MCA has registered pipelines in Phase I."""
+    """Known compliance domains with MCA and ESIC registered pipelines."""
 
     MCA = "MCA"
     EPFO = "EPFO"
@@ -25,5 +25,5 @@ class ComplianceDomain(str, Enum):
             raise ValueError(f"Unsupported compliance domain: {value}") from None
 
 
-IMPLEMENTED_DOMAINS = (ComplianceDomain.MCA,)
-FUTURE_DOMAINS = (ComplianceDomain.EPFO, ComplianceDomain.ESIC, ComplianceDomain.GST)
+IMPLEMENTED_DOMAINS = (ComplianceDomain.MCA, ComplianceDomain.ESIC)
+FUTURE_DOMAINS = (ComplianceDomain.EPFO, ComplianceDomain.GST)

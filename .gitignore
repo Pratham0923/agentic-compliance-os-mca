@@ -2,6 +2,9 @@
 .tmp/
 __pycache__/
 *.pyc
+.venv/
+.venv-*/
+venv/
 .env
 .local_data/
 exports/
