@@ -13,7 +13,7 @@ from core.orchestration_models import OrchestrationRequest
 from llm.models import ToolDefinition
 from services.agentic_workflow_service import AgenticWorkflowService
 from services.compliance_registry import ComplianceRegistry, UnknownComplianceError
-from services.orchestration_service import DEFAULT_REGISTRY
+from services.platform_registry import DEFAULT_REGISTRY
 
 
 class ToolValidationError(ValueError):
@@ -57,6 +57,24 @@ class DomainInput:
     def __post_init__(self):
         if not isinstance(self.domain, str) or not self.domain.strip():
             raise ToolValidationError("domain must be a non-empty string")
+
+
+@dataclass(frozen=True)
+class ESICContributionInput:
+    employer_id: str | None = None
+    contribution_period: str | None = None
+
+    def __post_init__(self):
+        if self.employer_id is not None and (
+                not isinstance(self.employer_id, str) or not self.employer_id.strip()):
+            raise ToolValidationError("employer_id must be a non-empty string")
+        if self.contribution_period is not None:
+            if (not isinstance(self.contribution_period, str)
+                    or not self.contribution_period.strip()):
+                raise ToolValidationError("contribution_period must be a non-empty string")
+            import re
+            if not re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])", self.contribution_period):
+                raise ToolValidationError("contribution_period must use YYYY-MM format")
 
 
 @dataclass(frozen=True)
@@ -274,6 +292,57 @@ def _assess(value: AssessComplianceInput, context: ToolContext):
         context.session.missing_input)
 
 
+def _check_esic_contribution(value: ESICContributionInput, context: ToolContext):
+    """Build candidate ESIC context, then invoke only the deterministic workflow."""
+
+    from copy import deepcopy
+    from domains.esic.compliance.contribution.schema import ContributionContext
+
+    module = context.compliance_registry.get("ESIC.CONTRIBUTION")
+    existing = context.session.module_contexts.get(module.canonical_id)
+    if existing is None:
+        existing = context.session.module_contexts.get(module.compliance_id)
+    documents = tuple(
+        document for document in context.session.documents
+        if getattr(document, "document_type", None) in module.accepted_evidence_types
+    )
+    if isinstance(existing, ContributionContext):
+        esic_context = deepcopy(existing)
+        esic_context.documents = list(documents)
+    elif isinstance(existing, Mapping):
+        esic_context = ContributionContext.from_mapping(existing, documents=documents)
+    else:
+        esic_context = ContributionContext.from_mapping({}, documents=documents)
+
+    for field_name, supplied, rule_id in (
+        ("employer_code", value.employer_id, "ESIC-CONT-XDOC-005"),
+        ("contribution_month", value.contribution_period, "ESIC-CONT-XDOC-006"),
+    ):
+        if supplied is None:
+            continue
+        current = getattr(esic_context, field_name)
+        if current and current != supplied:
+            esic_context.validation_issues.append({
+                "rule_id": rule_id,
+                "status": "FAIL",
+                "message": (
+                    "Tool input conflicts with the supplied "
+                    f"{field_name.replace('_', ' ')}."
+                ),
+            })
+        else:
+            setattr(esic_context, field_name, supplied)
+
+    contexts = dict(context.session.module_contexts)
+    contexts[module.canonical_id] = esic_context
+    context.session.module_contexts = contexts
+    return _assess(
+        AssessComplianceInput(
+            domain="ESIC", requested_compliances=(module.canonical_id,)),
+        context,
+    )
+
+
 def _summary(value: AssessmentQueryInput, context: ToolContext):
     assessment_id, workflow = _workflow(value, context)
     return AssessmentSummaryOutput(
@@ -475,6 +544,26 @@ def build_tool_registry() -> "ToolRegistry":
             _schema({"domain": {"type": "string", "enum": [item.value for item in ComplianceDomain]},
                      "requested_compliances": {"type": "array", "items": {"type": "string"}}})),
                  AssessComplianceInput, AssessmentOutput, _assess),
+        ToolSpec(
+            ToolDefinition(
+                "check_esic_contribution",
+                "Assess ESIC monthly contribution evidence using the deterministic ESIC pipeline; never make an independent legal decision.",
+                _schema({
+                    "employer_id": {
+                        "type": "string",
+                        "description": "Optional employer code from evidence or session context.",
+                    },
+                    "contribution_period": {
+                        "type": "string",
+                        "pattern": r"^\d{4}-(0[1-9]|1[0-2])$",
+                        "description": "Optional contribution month in YYYY-MM format.",
+                    },
+                }),
+            ),
+            ESICContributionInput,
+            AssessmentOutput,
+            _check_esic_contribution,
+        ),
         ToolSpec(ToolDefinition("get_assessment_summary", "Get authoritative readiness and module summaries.", query), AssessmentQueryInput, AssessmentSummaryOutput, _summary),
         ToolSpec(ToolDefinition("get_module_result", "Get one assessed module's deterministic result and findings.", query), AssessmentQueryInput, ModuleResultOutput, _module_result),
         ToolSpec(ToolDefinition("get_findings", "Get preserved deterministic findings; optionally filter by module.", query), AssessmentQueryInput, CollectionOutput, _findings),

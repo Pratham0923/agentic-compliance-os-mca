@@ -22,7 +22,9 @@ never override critic findings or imply that human review was bypassed. If no as
 exists, ask for the context/evidence named by tool output or offer assess_compliance.
 For legal questions, call a Legal RAG tool and explain only its retrieved official passages
 and citation metadata. Treat an insufficient-source or version-review status as authoritative.
-MCA is implemented. EPFO, ESIC, and GST are future extension points only."""
+MCA, GST, and ESIC are implemented. EPFO is a future extension point.
+For ESIC contribution questions, use check_esic_contribution or assess_compliance
+with domain ESIC; never substitute another domain's results or imply certification."""
 
 
 class ConversationalAgent:

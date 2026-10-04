@@ -110,6 +110,14 @@ class CorpusBuilder:
             inventory = self.root / "domains" / "mca" / "compliance" / module / "rule_inventory.json"
             if inventory.exists():
                 rules.update(self.ingest_rule_inventory(inventory))
+        esic_manifest = self.root / "domains" / "esic" / "legal" / "source_manifest.json"
+        if esic_manifest.exists():
+            self.ingest_manifest(esic_manifest, module="ESIC.CONTRIBUTION")
+        esic_inventory = (
+            self.root / "domains" / "esic" / "compliance" / "contribution" / "rule_inventory.json"
+        )
+        if esic_inventory.exists():
+            rules.update(self.ingest_rule_inventory(esic_inventory))
         return self.build(rules)
 
     def _path(self, raw: _RawSource) -> Path | None:
@@ -142,8 +150,9 @@ class CorpusBuilder:
         if any(token in statuses for token in (
                 "REJECTED", "NEEDS_LEGAL_REVIEW", "NOT_OPERATIVE", "UNVERIFIED", "HISTORICAL_NOT")):
             return SourceAuthorityClass.UNAVAILABLE_UNVERIFIED
-        if any(token in authorities for token in ("MCA", "MINISTRY OF CORPORATE AFFAIRS", "GOVERNMENT OF INDIA",
-                                                   "INDIA CODE", "GAZETTE")):
+        if any(token in authorities for token in (
+                "MCA", "MINISTRY OF CORPORATE AFFAIRS", "GOVERNMENT OF INDIA",
+                "INDIA CODE", "GAZETTE", "ESIC", "EMPLOYEES' STATE INSURANCE")):
             return SourceAuthorityClass.AUTHORITATIVE
         return SourceAuthorityClass.EXPLANATORY
 
@@ -257,7 +266,23 @@ class CorpusBuilder:
             parser = _TextExtractor()
             parser.feed(path.read_text(encoding="utf-8", errors="replace"))
             return self._text_chunks(source, "\n\n".join(parser.parts), infer_identifier(source.title), None, path.name)
-        if suffix in {".json", ".txt", ".md"}:
+        if suffix == ".md":
+            text = path.read_text(encoding="utf-8", errors="replace")
+            sections = re.split(r"(?m)(?=^#{1,6}\s+)", text)
+            chunks = []
+            for section in sections:
+                heading = re.match(r"(?m)^#{1,6}\s+(.+?)\s*$", section)
+                if not heading:
+                    continue
+                body = section[heading.end():].strip()
+                if body:
+                    title = heading.group(1).strip()
+                    chunks.extend(self._text_chunks(
+                        source, body, title, None, f"{path.name} § {title}"))
+            if chunks:
+                return chunks
+            return self._text_chunks(source, text, infer_identifier(source.title), None, path.name)
+        if suffix in {".json", ".txt"}:
             text = path.read_text(encoding="utf-8", errors="replace")
             return self._text_chunks(source, text, infer_identifier(source.title), None, path.name)
         self._issues.append(IngestionIssue("UNSUPPORTED_SOURCE_FORMAT", "Source format is not indexed",

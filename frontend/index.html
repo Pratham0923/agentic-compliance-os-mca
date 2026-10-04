@@ -28,7 +28,7 @@
   <main>
     <header class="topbar">
       <div><p class="eyebrow">Enterprise Compliance OS</p><h1 id="page-title">Assessment dashboard</h1></div>
-      <div class="top-actions"><label class="domain-switcher">Domain<select id="shell-domain-selector"><option value="MCA">MCA</option><option value="GST">GST</option></select></label><span id="workspace-label" class="workspace-label">No workspace</span><button class="primary" id="demo-button">Run demo assessment</button></div>
+      <div class="top-actions"><label class="domain-switcher">Domain<select id="shell-domain-selector"><option value="MCA">MCA</option><option value="GST">GST</option><option value="ESIC">ESIC</option></select></label><span id="workspace-label" class="workspace-label">No workspace</span><button class="primary" id="demo-button">Run demo assessment</button></div>
     </header>
     <div id="notice" role="status" aria-live="polite"></div>
 
@@ -74,9 +74,10 @@
     <section class="view" id="assessment">
       <div class="panel form-panel"><div class="panel-head"><div><p class="eyebrow">Step 3</p><h2>Run compliance assessment</h2></div></div>
         <form id="assessment-form">
-          <label>Domain<select id="domain-selector"><option value="MCA">MCA</option><option value="GST">GST</option></select></label>
+          <label>Domain<select id="domain-selector"><option value="MCA">MCA</option><option value="GST">GST</option><option value="ESIC">ESIC</option></select></label>
           <fieldset><legend>Compliance modules</legend><div id="module-options" class="checks"></div></fieldset>
           <label class="toggle"><input id="demo-data" type="checkbox" checked> Use bundled synthetic demonstration evidence</label>
+          <label id="demo-case-field" hidden>ESIC demonstration case<select id="demo-case"><option value="compliant">Compliant</option><option value="contribution_mismatch">Contribution mismatch</option><option value="payment_challan_mismatch">Payment/challan mismatch</option></select></label>
           <p class="helper">Turn demo data off to use typed module context supplied through the API. Uploaded documents are routed by the existing orchestrator.</p>
           <button class="primary" type="submit">Run deterministic assessment</button>
         </form>

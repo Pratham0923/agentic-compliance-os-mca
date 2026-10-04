@@ -25,5 +25,9 @@ class ComplianceDomain(str, Enum):
             raise ValueError(f"Unsupported compliance domain: {value}") from None
 
 
-IMPLEMENTED_DOMAINS = (ComplianceDomain.MCA, ComplianceDomain.GST)
-FUTURE_DOMAINS = (ComplianceDomain.EPFO, ComplianceDomain.ESIC)
+IMPLEMENTED_DOMAINS = (
+    ComplianceDomain.MCA,
+    ComplianceDomain.GST,
+    ComplianceDomain.ESIC,
+)
+FUTURE_DOMAINS = (ComplianceDomain.EPFO,)

@@ -41,6 +41,11 @@ def test_phase_k_end_to_end_product_flow():
     assert {row["canonical_id"] for row in catalog["compliances"]} == {
         "MCA.AOC4", "MCA.MGT7", "MCA.ADT1", "MCA.AGM", "MCA.MOA", "MCA.AOA"}
     assert client.get("/compliances", params={"domain": "EPFO"}).json()["compliances"] == []
+    esic_catalog = client.get("/compliances", params={"domain": "ESIC"}).json()
+    assert esic_catalog["implementation_status"] == "IMPLEMENTED"
+    assert [row["canonical_id"] for row in esic_catalog["compliances"]] == [
+        "ESIC.CONTRIBUTION"
+    ]
 
     assessed = client.post("/assessment", json={
         "workspace_id": workspace_id,
@@ -115,6 +120,32 @@ def test_phase_k_safe_errors_and_optional_provider():
     assert client.get("/compliances", params={"domain": "NOPE"}).status_code == 400
 
 
+def test_esic_demo_cases_are_available_through_assessment_api():
+    client = TestClient(app)
+    company = client.post("/company", json={"name": "Synthetic ESIC Test"})
+    assert company.status_code == 200
+    workspace_id = company.json()["workspace_id"]
+
+    for case, readiness in (
+        ("compliant", "READY_FOR_FILING"),
+        ("contribution_mismatch", "NOT_READY_FOR_FILING"),
+        ("payment_challan_mismatch", "NOT_READY_FOR_FILING"),
+    ):
+        response = client.post("/assessment", json={
+            "workspace_id": workspace_id,
+            "domain": "ESIC",
+            "requested_compliances": ["ESIC.CONTRIBUTION"],
+            "use_demo_data": True,
+            "demo_case": case,
+        })
+        assert response.status_code == 200, response.text
+        result = response.json()
+        assert result["overall_readiness"] == readiness
+        assert [module["canonical_id"] for module in result["modules"]] == [
+            "ESIC.CONTRIBUTION"
+        ]
+
+
 def test_frontend_exposes_required_product_screens():
     html = TestClient(app).get("/").text
     for label in (
@@ -123,3 +154,4 @@ def test_frontend_exposes_required_product_screens():
         "Legal Sources", "Chat Assistant", "Report",
     ):
         assert label in html
+    assert 'value="ESIC"' in html

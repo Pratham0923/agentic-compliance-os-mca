@@ -23,6 +23,7 @@ class AssessmentRequest(BaseModel):
     requested_compliances: list[str] | None = None
     module_contexts: dict[str, dict[str, Any]] = Field(default_factory=dict)
     use_demo_data: bool = False
+    demo_case: str = "compliant"
 
 
 class ApprovalRequest(BaseModel):

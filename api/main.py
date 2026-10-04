@@ -21,7 +21,7 @@ FRONTEND = ROOT / "frontend"
 MAX_UPLOAD_BYTES = 20 * 1024 * 1024
 
 app = FastAPI(title="Agentic Compliance OS", version="L.1",
-              description="MCA product API over deterministic compliance services")
+              description="MCA, GST, and ESIC decision support over deterministic compliance services")
 app.mount("/assets", StaticFiles(directory=FRONTEND), name="assets")
 product = ProductService()
 

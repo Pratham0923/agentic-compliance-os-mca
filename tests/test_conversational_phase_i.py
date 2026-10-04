@@ -8,6 +8,7 @@ from agents.conversational_agent import ConversationalAgent
 from core.compliance_domains import ComplianceDomain
 from core.models import ComplianceResult, Finding
 from core.orchestration_models import ApplicabilityStatus, OrchestrationRequest
+from domains.esic.sample_cases import build_sample_case
 from llm.base import LLMConfigurationError, LLMProviderError
 from llm.mock_provider import MockProvider
 from llm.models import LLMResponse, ToolCall
@@ -16,6 +17,7 @@ from domains.mca.registry import DEFAULT_REGISTRY
 from services.compliance_registry import ComplianceModule, ComplianceRegistry, UnknownComplianceError
 from services.conversation_tools import AssessmentStore, ToolContext, build_tool_registry
 from services.orchestration_service import OrchestrationService
+from services.platform_registry import DEFAULT_REGISTRY as PLATFORM_REGISTRY
 
 
 @dataclass
@@ -57,9 +59,10 @@ def test_domain_registry_is_backward_compatible_and_canonical():
     assert DEFAULT_REGISTRY.get("AOC4").canonical_id == "MCA.AOC4"
     assert DEFAULT_REGISTRY.get("MCA.AOC4") is DEFAULT_REGISTRY.get("AOC4")
     assert DEFAULT_REGISTRY.get("MCA.AGM").canonical_id == "MCA.AGM"
+    assert PLATFORM_REGISTRY.get("ESIC.CONTRIBUTION").domain == "ESIC"
 
 
-@pytest.mark.parametrize("domain", ["EPFO", "ESIC"])
+@pytest.mark.parametrize("domain", ["EPFO"])
 def test_future_domains_are_representable_but_have_no_pipeline(domain):
     assert ComplianceDomain.parse(domain).value == domain
     with pytest.raises(UnknownComplianceError, match="Unsupported compliance"):
@@ -77,6 +80,25 @@ def test_gst_domain_is_registered_without_changing_mca_defaults():
         domain="GST", requested_compliances=["GST.GSTR1"],
     ))
     assert context.requested_compliances == ("GSTR1",)
+
+
+def test_mca_gst_and_esic_requests_remain_domain_isolated():
+    service = OrchestrationService()
+    cases = (
+        ("MCA", "MCA.AOC4", "AOC4"),
+        ("GST", "GST.GSTR1", "GSTR1"),
+        ("ESIC", "ESIC.CONTRIBUTION", "CONTRIBUTION"),
+    )
+    for domain, requested, expected in cases:
+        context = service.validate_request(OrchestrationRequest(
+            domain=domain, requested_compliances=[requested]))
+        assert context.domain.value == domain
+        assert context.requested_compliances == (expected,)
+        assert service.registry.get(expected).canonical_id == requested
+
+    with pytest.raises(ValueError, match="belongs to GST, not requested domain MCA"):
+        service.validate_request(OrchestrationRequest(
+            domain="MCA", requested_compliances=["GST.GSTR1"]))
 
 
 def test_domain_aware_orchestration_accepts_local_and_canonical_ids():
@@ -166,6 +188,32 @@ def test_gst_domain_catalog_is_implemented():
         "GST.REGISTRATION", "GST.GSTR1", "GST.GSTR3B",
         "GST.GSTR2BRECON", "GST.GSTR13BRECON",
     }
+
+
+def test_esic_conversation_tool_uses_deterministic_pipeline():
+    session = ConversationalAgent(MockProvider([])).new_session(
+        module_contexts={"ESIC.CONTRIBUTION": build_sample_case()})
+    context = ToolContext(
+        session, AssessmentStore(), AgenticWorkflowService(), PLATFORM_REGISTRY)
+    result = build_tool_registry().execute(
+        "check_esic_contribution",
+        {"employer_id": "EMP-SYNTH-001", "contribution_period": "2024-03"},
+        context,
+    )
+    assert result.ok
+    assert result.data["domain"] == "ESIC"
+    assert result.data["overall_readiness"] == "READY_FOR_FILING"
+    assert result.data["modules"][0]["canonical_id"] == "ESIC.CONTRIBUTION"
+
+
+def test_esic_conversation_tool_rejects_invalid_contribution_period():
+    context = ToolContext(
+        ConversationalAgent(MockProvider([])).new_session(),
+        AssessmentStore(), AgenticWorkflowService(), PLATFORM_REGISTRY)
+    result = build_tool_registry().execute(
+        "check_esic_contribution", {"contribution_period": "2024-13"}, context)
+    assert not result.ok
+    assert "YYYY-MM" in result.error
 
 
 def test_gemini_provider_requires_key_without_importing_optional_sdk(monkeypatch):

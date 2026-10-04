@@ -19,14 +19,12 @@ from core.orchestration_models import (
     OrchestrationContext, OrchestrationRequest, OrchestrationWarning, PlanAction,
 )
 from domains.gst.orchestration import GST_DOCUMENT_TYPE_ALIASES
-from domains.gst.registry import DEFAULT_REGISTRY as GST_DEFAULT_REGISTRY
 from domains.mca.orchestration import CONTEXT_FACTS, DOCUMENT_TYPE_ALIASES
-from domains.mca.registry import DEFAULT_REGISTRY as MCA_DEFAULT_REGISTRY
 from services.compliance_registry import ComplianceModule, ComplianceRegistry
 from services.consolidated_assessment import consolidate
+from services.platform_registry import DEFAULT_REGISTRY
 
 
-DEFAULT_REGISTRY = ComplianceRegistry((*MCA_DEFAULT_REGISTRY.all(), *GST_DEFAULT_REGISTRY.all()))
 PLATFORM_DOCUMENT_TYPE_ALIASES = {
     **DOCUMENT_TYPE_ALIASES,
     **{key.upper(): value for key, value in GST_DOCUMENT_TYPE_ALIASES.items()},
