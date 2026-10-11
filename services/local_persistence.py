@@ -157,7 +157,8 @@ class LocalPersistence:
         return {"report_id": row[0], "report": json.loads(row[1]), "pdf_path": row[2],
                 "docx_path": row[3], "updated_at": row[4]}
 
-    def export_path(self, assessment_id: str, report_id: str, extension: str) -> Path:
+    def export_path(self, assessment_id: str, report_id: str, extension: str, *, domain: str = "MCA") -> Path:
         directory = self.export_root / assessment_id
         directory.mkdir(parents=True, exist_ok=True)
-        return directory / f"mca-compliance-{report_id[:16]}.{extension}"
+        prefix = "epfo" if domain == "EPFO" else "mca"
+        return directory / f"{prefix}-compliance-{report_id[:16]}.{extension}"

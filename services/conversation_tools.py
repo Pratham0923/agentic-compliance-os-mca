@@ -254,6 +254,9 @@ def _workflow(query: AssessmentQueryInput, context: ToolContext):
 
 
 def _canonical(module_id: str, registry: ComplianceRegistry):
+    # Historical EPFO assessments remain readable after disabling new assessments.
+    if module_id.startswith("EPFO_"):
+        return "EPFO." + module_id[5:]
     return registry.get(module_id).canonical_id
 
 
@@ -425,7 +428,7 @@ def _report(value: AssessmentQueryInput, context: ToolContext):
 
 
 def _domains(value: EmptyInput, context: ToolContext):
-    implemented = {item.value for item in IMPLEMENTED_DOMAINS}
+    implemented = {domain.value for domain in ComplianceDomain if context.compliance_registry.for_domain(domain)}
     return CatalogOutput("domains", tuple(
         {"domain": item.value, "status": "IMPLEMENTED" if item.value in implemented else "FUTURE"}
         for item in ComplianceDomain))

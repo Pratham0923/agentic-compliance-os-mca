@@ -23,7 +23,8 @@ from domains.mca.registry import DEFAULT_REGISTRY as MCA_DEFAULT_REGISTRY
 from domains.esic.compliance.contribution.schema import ContributionContext
 from services.conversation_tools import AssessmentStore
 from services.local_persistence import LocalPersistence
-from services.platform_registry import DEFAULT_REGISTRY as PLATFORM_DEFAULT_REGISTRY
+from services.platform_registry import DEFAULT_REGISTRY as PLATFORM_DEFAULT_REGISTRY, build_platform_registry
+from services.orchestration_service import OrchestrationService
 from services.report_export_service import export_report_docx, export_report_pdf
 
 
@@ -61,11 +62,12 @@ class Workspace:
 class ProductService:
     """Demo product composition with durable trusted-local state."""
 
-    def __init__(self, data_dir: str | Path | None = None):
+    def __init__(self, data_dir: str | Path | None = None, *, enable_epfo: bool | None = None):
         root = Path(__file__).resolve().parents[1]
         configured = data_dir or os.getenv("COMPLIANCE_DATA_DIR") or root / ".local_data"
         self.persistence = LocalPersistence(configured)
-        self.workflow_service = AgenticWorkflowService()
+        self.workflow_service = AgenticWorkflowService(OrchestrationService(
+            build_platform_registry(enable_epfo=enable_epfo)))
         self.assessments = AssessmentStore()
         self.assessments.workflows.update(self.persistence.load_workflows())
         self.workspaces: dict[str, Workspace] = {}
@@ -135,7 +137,8 @@ class ProductService:
                            "REVIEW_REQUIRED": "REVIEW"}.get(execution.readiness, "REVIEW")
             modules.append({
                 "module_id": execution.module_id,
-                "canonical_id": PLATFORM_DEFAULT_REGISTRY.get(execution.module_id).canonical_id,
+                "canonical_id": ("EPFO." + execution.module_id[5:] if execution.module_id.startswith("EPFO_")
+                                 else PLATFORM_DEFAULT_REGISTRY.get(execution.module_id).canonical_id),
                 "applicability": execution.plan.applicability_status.value,
                 "readiness": execution.readiness,
                 "outcome": outcome,
@@ -165,7 +168,10 @@ class ProductService:
     def assess(self, payload) -> tuple[str, Any]:
         workspace = self.workspace(payload.workspace_id)
         domain = ComplianceDomain.parse(payload.domain)
-        if payload.use_demo_data:
+        if domain is ComplianceDomain.EPFO:
+            from domains.epfo.product import build_request
+            request = build_request(payload, workspace, self.workflow_service.orchestrator.registry)
+        elif payload.use_demo_data:
             if domain is ComplianceDomain.ESIC:
                 from domains.esic.sample_cases import build_sample_case
 
@@ -277,7 +283,8 @@ class ProductService:
         extension = file_format.lower()
         if extension not in {"pdf", "docx"}:
             raise ValueError("Report format must be PDF or DOCX")
-        path = self.persistence.export_path(assessment_id, report.report_id, extension)
+        path = self.persistence.export_path(assessment_id, report.report_id, extension,
+            domain="EPFO" if any(str(m).startswith("EPFO_") for m in report.scope_assessed) else "MCA")
         if extension == "pdf":
             export_report_pdf(report, path)
             self.persistence.save_report(assessment_id, report, pdf_path=path)

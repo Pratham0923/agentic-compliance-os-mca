@@ -82,6 +82,11 @@ def generate_report(company_summary, assessment: ConsolidatedAssessment, critic:
         "audit_trail": tuple(_plain(item) for item in events),
         "limitations_disclaimer": DISCLAIMER,
     }
+    if any(plan.module_id.startswith("EPFO_") for plan in assessment.execution_plan):
+        from domains.epfo.privacy import redact
+        from domains.epfo.assessment_guard import LIMITATION
+        payload = redact(payload)
+        payload["limitations_disclaimer"] = LIMITATION + " No filing or payment is performed."
     digest = sha256(json.dumps(_plain(payload), sort_keys=True, separators=(",", ":")).encode()).hexdigest()
     return AgenticReport(digest, **payload)
 

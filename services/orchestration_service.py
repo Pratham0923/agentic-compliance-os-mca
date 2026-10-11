@@ -241,9 +241,18 @@ class OrchestrationService:
             raise ValueError(f"Compliance domain {domain.value} is known but not yet implemented")
         automatic = request.requested_compliances is None
         requested = tuple(item.compliance_id for item in implemented) if automatic else tuple(request.requested_compliances)
+        if domain is ComplianceDomain.EPFO and not requested:
+            raise ValueError("Select at least one EPFO module")
+        if domain is ComplianceDomain.EPFO and request.module_options:
+            raise ValueError("EPFO does not support pipeline override options")
         canonical, aliases = [], {}
         for item in requested:
-            entry = self.registry.get(item)
+            try:
+                entry = self.registry.get(item)
+            except ValueError:
+                if domain is ComplianceDomain.EPFO:
+                    raise ValueError("Unsupported EPFO compliance selection") from None
+                raise
             entry_domain = ComplianceDomain.parse(entry.domain)
             if entry_domain is not domain:
                 raise ValueError(
@@ -257,7 +266,8 @@ class OrchestrationService:
         for key, value in request.module_options.items():
             options[self.registry.get(key).compliance_id] = dict(value)
         return OrchestrationContext(
-            request.company_context, dict(request.module_contexts), tuple(request.documents),
+            request.company_context, dict(request.module_contexts),
+            () if domain is ComplianceDomain.EPFO else tuple(request.documents),
             tuple(canonical), aliases, automatic, options, dict(request.configuration),
             _fingerprint(request), domain,
         )
@@ -334,7 +344,8 @@ class OrchestrationService:
                 executions.append(ModuleExecutionResult(plan.module_id, plan, result.readiness, result))
                 event("MODULE_EXECUTION_COMPLETED", plan.module_id, readiness=result.readiness)
             except Exception as exc:  # module isolation boundary
-                error = ModuleExecutionError(type(exc).__name__, str(exc))
+                error = ModuleExecutionError(type(exc).__name__,
+                    "EPFO execution requires review" if context.domain is ComplianceDomain.EPFO else str(exc))
                 warning = OrchestrationWarning("MODULE_EXECUTION_ERROR",
                     f"{plan.module_id} execution failed and requires review.", "REVIEW", (plan.module_id,))
                 executions.append(ModuleExecutionResult(plan.module_id, plan, "REVIEW_REQUIRED",
@@ -344,6 +355,9 @@ class OrchestrationService:
         active_contexts = {module_id: _context_for(module_id, context.module_contexts, self.registry)
                            for module_id in context.requested_compliances}
         cross = detect_cross_module_inconsistencies(active_contexts)
+        if context.domain is ComplianceDomain.EPFO:
+            from domains.epfo.orchestration import detect_context_conflicts
+            cross = detect_context_conflicts(active_contexts)
         overall, blocking, review = consolidate(tuple(executions), cross_module_findings=cross)
         warnings = tuple(w for result in executions for w in result.warnings) + cross
         all_refs = tuple(reference for _, reference in pool)

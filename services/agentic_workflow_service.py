@@ -40,6 +40,9 @@ class AgenticWorkflowService:
                                approval.audit_trail)
 
     def record_human_action(self, workflow: AgenticWorkflow, **decision) -> AgenticWorkflow:
+        if any(plan.module_id.startswith("EPFO_") for plan in workflow.assessment.execution_plan):
+            from domains.epfo.privacy import redact
+            decision = redact(decision)
         approval = record_human_action(workflow.approval_state, **decision)
         return replace(workflow, approval_state=approval, audit_trail=approval.audit_trail)
 
@@ -55,4 +58,3 @@ class AgenticWorkflowService:
 
 def run_agentic_assessment(request: OrchestrationRequest):
     return AgenticWorkflowService().assess(request)
-

@@ -39,11 +39,12 @@ class ComplianceModule:
     aliases: tuple[str, ...] = ()
     module_version: str = "1"
     domain: ComplianceDomain | str = ComplianceDomain.MCA
+    canonical_local_id: str | None = None
 
     @property
     def canonical_id(self) -> str:
         domain = ComplianceDomain.parse(self.domain)
-        return f"{domain.value}.{ComplianceRegistry.normalize_local(self.compliance_id)}"
+        return f"{domain.value}.{ComplianceRegistry.normalize_local(self.canonical_local_id or self.compliance_id)}"
 
     @property
     def supported_evidence_roles(self) -> tuple[str, ...]:
@@ -84,7 +85,7 @@ class ComplianceRegistry:
     def register(self, module: ComplianceModule) -> None:
         domain = ComplianceDomain.parse(module.domain)
         local = self.normalize_local(module.compliance_id)
-        canonical = f"{domain.value}.{local}"
+        canonical = module.canonical_id
         aliases = tuple(self.normalize_local(alias) for alias in module.aliases)
         qualified_aliases = tuple(f"{domain.value}.{alias}" for alias in aliases)
         local_keys = (local,) + aliases

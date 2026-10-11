@@ -1,0 +1,1659 @@
+{
+  "version": "acos-epfo-1",
+  "rules": [
+    {
+      "rule_id": "EPFO.CONTRIBUTION.ASSESSMENT_ERROR",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.CHALLAN_AMOUNT_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.CHALLAN_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.CONTEXT_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.CROSS_IDENTITY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.CROSS_PERIOD",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.DECLARED_TOTAL_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.ECR_CHALLAN_MATCH",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.ECR_CHALLAN_MISMATCH",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.ECR_TOTAL_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.ECR_TOTAL_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.ECR_TOTAL_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.EDLI_WAGES_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.EMPLOYEE_SHARE_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.EMPLOYEE_TOTAL_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.EMPLOYER_SHARE_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.EMPLOYER_TOTAL_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.EPF_WAGES_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.EPS_WAGES_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.INPUT_KEY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.INPUT_LIMIT",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.INPUT_SCHEMA",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.INPUT_SHAPE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.INVALID_DATE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.INVALID_NCP",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.INVALID_NUMBER",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.INVALID_PERIOD",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.MEMBER_ESTABLISHMENT",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.MEMBER_IDENTITY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.MEMBER_SET_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PAID_AMOUNT_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PAYMENT_AMOUNT_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PAYMENT_AMOUNT_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PAYMENT_DATE_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PAYMENT_LINK_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PAYMENT_LINK_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PAYMENT_MATCH",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PAYMENT_MISMATCH",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PAYMENT_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PAYMENT_STATUS_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PERIOD_MISMATCH",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PERIOD_REQUIRED",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PROVENANCE_INVALID",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.RECONCILIATION_SUMMARY",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.TRRN_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.CONTRIBUTION.WAGES_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.AGGREGATE_SUMMARY",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.ASSESSMENT_ERROR",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.CHALLAN_AMOUNT_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.CHALLAN_AMOUNT_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.CONTEXT_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.CROSS_IDENTITY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.CROSS_PERIOD",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.DECLARED_TOTAL_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.DOCUMENT_MISSING",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.DUPLICATE_UAN",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.ECR_TOTAL_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.ECR_TOTAL_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.ECR_TOTAL_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EDLI_WAGES_EXCEED_WAGES",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EDLI_WAGES_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EDLI_WAGES_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EMPLOYEE_SHARE_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EMPLOYEE_SHARE_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EMPLOYEE_TOTAL_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EMPLOYEE_TOTAL_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EMPLOYER_SHARE_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EMPLOYER_SHARE_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EMPLOYER_TOTAL_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EMPLOYER_TOTAL_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EPF_WAGES_EXCEED_WAGES",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EPF_WAGES_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EPF_WAGES_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EPS_WAGES_EXCEED_WAGES",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EPS_WAGES_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EPS_WAGES_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.ESTABLISHMENT_CODE_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.ESTABLISHMENT_MISMATCH",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.EXPECTED_ESTABLISHMENT_MISMATCH",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.INPUT_KEY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.INPUT_LIMIT",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.INPUT_SCHEMA",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.INPUT_SHAPE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.INVALID_DATE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.INVALID_NCP",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.INVALID_NUMBER",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.INVALID_PERIOD",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.LEGAL_SCOPE_REVIEW",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.MEMBER_ESTABLISHMENT",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.MEMBER_IDENTITY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.MEMBER_RECON_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.MEMBER_SET_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.NAME_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.NCP_DAYS_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.NCP_DAYS_RANGE",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.NO_ROWS",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.PAID_AMOUNT_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.PAID_AMOUNT_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.PAYMENT_AMOUNT_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.PAYMENT_AMOUNT_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.PAYMENT_LINK_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.PAYMENT_LINK_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.PAYMENT_LINK_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.PAYMENT_STATUS_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.PERIOD_MISMATCH",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.PERIOD_REQUIRED",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.PROVENANCE_INVALID",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.PROVENANCE_MISSING",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.TOTAL_RECON_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.ECR.UAN_FORMAT",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.UAN_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.WAGES_INVALID",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.ECR.WAGES_MISSING",
+      "source_ids": [
+        "EPFO_ECR_REVAMP_2025",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.ASSESSMENT_ERROR",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.CODE_MATCH",
+      "source_ids": [
+        "EPFO_FORM_5A"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.CODE_MISSING",
+      "source_ids": [
+        "EPFO_FORM_5A"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.CONTEXT_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.COVERAGE_REQUIRED",
+      "source_ids": [
+        "EPFO_FORM_5A"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.COVERAGE_REVIEW",
+      "source_ids": [
+        "EPFO_FORM_5A"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.CROSS_IDENTITY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.CROSS_PERIOD",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.DECLARED_TOTAL_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.DOCUMENT_MISSING",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.ECR_TOTAL_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.INPUT_KEY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.INPUT_LIMIT",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.INPUT_SCHEMA",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.INPUT_SHAPE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.INVALID_DATE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.INVALID_NCP",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.INVALID_NUMBER",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.INVALID_PERIOD",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.LEGAL_SCOPE_REVIEW",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.MEMBER_ESTABLISHMENT",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.MEMBER_IDENTITY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.MEMBER_RECON_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.MEMBER_SET_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.NAME_MATCH",
+      "source_ids": [
+        "EPFO_FORM_5A"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.NAME_REQUIRED",
+      "source_ids": [
+        "EPFO_FORM_5A"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.PAN_FORMAT",
+      "source_ids": [
+        "EPFO_FORM_5A"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.PAN_MATCH",
+      "source_ids": [
+        "EPFO_FORM_5A"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.PAN_REQUIRED",
+      "source_ids": [
+        "EPFO_FORM_5A"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.PAYMENT_AMOUNT_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.PAYMENT_AMOUNT_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.PAYMENT_LINK_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.PAYMENT_LINK_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.PAYMENT_LINK_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.PAYMENT_STATUS_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.PROVENANCE_INVALID",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.PROVENANCE_MISSING",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.FORM5A.TOTAL_RECON_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.ASSESSMENT_ERROR",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.CONTEXT_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.COVERAGE_BASIS",
+      "source_ids": [
+        "EPFO_FORM_5A",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.COVERAGE_BASIS_UNKNOWN",
+      "source_ids": [
+        "EPFO_FORM_5A",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.CROSS_IDENTITY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.CROSS_PERIOD",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.DECLARED_TOTAL_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.DOCUMENT_MISSING",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.ECR_TOTAL_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.ESTABLISHMENT_CODE_CROSS_CHECK",
+      "source_ids": [
+        "EPFO_FORM_5A",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.ESTABLISHMENT_CODE_FORMAT",
+      "source_ids": [
+        "EPFO_FORM_5A",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.EVIDENCE_REQUIRED",
+      "source_ids": [
+        "EPFO_FORM_5A",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.INPUT_KEY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.INPUT_LIMIT",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.INPUT_SCHEMA",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.INPUT_SHAPE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.INVALID_DATE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.INVALID_NCP",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.INVALID_NUMBER",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.INVALID_PERIOD",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.LEGAL_SCOPE_REVIEW",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.MEMBER_ESTABLISHMENT",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.MEMBER_IDENTITY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.MEMBER_RECON_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.MEMBER_SET_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.NAME_CROSS_CHECK",
+      "source_ids": [
+        "EPFO_FORM_5A",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.PAN_CROSS_CHECK",
+      "source_ids": [
+        "EPFO_FORM_5A",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.PAN_FORMAT",
+      "source_ids": [
+        "EPFO_FORM_5A",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.PAYMENT_AMOUNT_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.PAYMENT_AMOUNT_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.PAYMENT_LINK_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.PAYMENT_LINK_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.PAYMENT_LINK_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.PAYMENT_STATUS_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.PROVENANCE_INVALID",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.PROVENANCE_MISSING",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.REQUIRED_ESTABLISHMENT_CODE",
+      "source_ids": [
+        "EPFO_FORM_5A",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.REQUIRED_ESTABLISHMENT_NAME",
+      "source_ids": [
+        "EPFO_FORM_5A",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.REQUIRED_PAN",
+      "source_ids": [
+        "EPFO_FORM_5A",
+        "EPFO_SCHEME_1952"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.REGISTRATION.TOTAL_RECON_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.ASSESSMENT_ERROR",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.CONTEXT_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.CROSS_IDENTITY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.CROSS_PERIOD",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.DATE_OF_JOINING_MISSING",
+      "source_ids": [
+        "EPFO_UAN_GUIDANCE"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.UAN.DECLARED_TOTAL_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.DOCUMENT_MISSING",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.DUPLICATE",
+      "source_ids": [
+        "EPFO_UAN_GUIDANCE"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.UAN.ECR_TOTAL_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.ESTABLISHMENT_CODE_MISSING",
+      "source_ids": [
+        "EPFO_UAN_GUIDANCE"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.UAN.ESTABLISHMENT_MISMATCH",
+      "source_ids": [
+        "EPFO_UAN_GUIDANCE"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.UAN.FORMAT",
+      "source_ids": [
+        "EPFO_UAN_GUIDANCE"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.UAN.INPUT_KEY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.INPUT_LIMIT",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.INPUT_SCHEMA",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.INPUT_SHAPE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.INVALID_DATE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.INVALID_NCP",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.INVALID_NUMBER",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.INVALID_PERIOD",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.LEGAL_SCOPE_REVIEW",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.MEMBER_ESTABLISHMENT",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.MEMBER_IDENTITY",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.MEMBER_RECON_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.MEMBER_SET_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.MISSING",
+      "source_ids": [
+        "EPFO_UAN_GUIDANCE"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.UAN.NAME_MISSING",
+      "source_ids": [
+        "EPFO_UAN_GUIDANCE"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.UAN.NO_RECORDS",
+      "source_ids": [
+        "EPFO_UAN_GUIDANCE"
+      ],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "STRUCTURED_VALIDATION"
+    },
+    {
+      "rule_id": "EPFO.UAN.PAYMENT_AMOUNT_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.PAYMENT_AMOUNT_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.PAYMENT_LINK_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.PAYMENT_LINK_MISMATCH",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.PAYMENT_LINK_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.PAYMENT_STATUS_UNVERIFIED",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.PROVENANCE_INVALID",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.PROVENANCE_MISSING",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    },
+    {
+      "rule_id": "EPFO.UAN.TOTAL_RECON_INCOMPLETE",
+      "source_ids": [],
+      "verification_status": "UNVERIFIED",
+      "rule_type": "ASSESSMENT_CONTROL"
+    }
+  ]
+}

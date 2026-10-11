@@ -8,6 +8,12 @@ from xml.sax.saxutils import escape
 from core.decision_support_models import AgenticReport
 
 
+def _report_title(report):
+    if any(str(module).startswith("EPFO_") for module in report.scope_assessed):
+        return "EPFO Structured Compliance Assessment"
+    return "MCA Compliance Assessment"
+
+
 def _require_report(report):
     if not isinstance(report, AgenticReport):
         raise TypeError("A generated AgenticReport is required")
@@ -24,7 +30,7 @@ def export_report_pdf(report: AgenticReport, path: str | Path) -> Path:
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     styles = getSampleStyleSheet()
-    story = [Paragraph("MCA Compliance Assessment", styles["Title"]),
+    story = [Paragraph(_report_title(report), styles["Title"]),
              Paragraph(f"Report ID: {escape(report.report_id)}", styles["BodyText"]), Spacer(1, 5 * mm),
              Paragraph("Overall readiness", styles["Heading2"]),
              Paragraph(escape(report.overall_readiness), styles["Heading1"]), Spacer(1, 4 * mm)]
@@ -68,7 +74,7 @@ def export_report_pdf(report: AgenticReport, path: str | Path) -> Path:
                   Paragraph(escape(report.limitations_disclaimer), styles["BodyText"])])
     SimpleDocTemplate(str(path), pagesize=A4, rightMargin=18 * mm, leftMargin=18 * mm,
                       topMargin=16 * mm, bottomMargin=16 * mm,
-                      title="MCA Compliance Assessment").build(story)
+                      title=_report_title(report)).build(story)
     return path
 
 
@@ -82,7 +88,7 @@ def export_report_docx(report: AgenticReport, path: str | Path) -> Path:
     document = Document()
     section = document.sections[0]
     section.top_margin = section.bottom_margin = Inches(.65)
-    document.add_heading("MCA Compliance Assessment", 0)
+    document.add_heading(_report_title(report), 0)
     document.add_paragraph(f"Report ID: {report.report_id}")
     document.add_heading("Overall readiness", level=1)
     document.add_paragraph(report.overall_readiness, style="Title")

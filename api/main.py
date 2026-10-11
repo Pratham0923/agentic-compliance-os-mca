@@ -8,6 +8,9 @@ from uuid import uuid4
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
+from fastapi.exceptions import RequestValidationError
+from fastapi.exception_handlers import request_validation_exception_handler
+from fastapi.responses import JSONResponse
 
 from api.models import ApprovalRequest, AssessmentRequest, ChatRequest, CompanyRequest, LegalSearchRequest
 from api.product_service import ProductService, plain
@@ -24,6 +27,14 @@ app = FastAPI(title="Agentic Compliance OS", version="L.1",
               description="MCA, GST, and ESIC decision support over deterministic compliance services")
 app.mount("/assets", StaticFiles(directory=FRONTEND), name="assets")
 product = ProductService()
+
+
+@app.exception_handler(RequestValidationError)
+async def safe_epfo_validation(request, exc):
+    body = exc.body
+    if isinstance(body, dict) and str(body.get("domain", "")).strip().upper() == "EPFO":
+        return JSONResponse(status_code=422, content={"detail": "Invalid EPFO request structure"})
+    return await request_validation_exception_handler(request, exc)
 
 
 def fail(exc: Exception, status: int = 400):
@@ -82,7 +93,8 @@ async def upload_document(workspace_id: str = Form(), document_type: str = Form(
         document_id = uuid4().hex
         target = workspace.upload_dir / f"{document_id}-{safe_name}"
         target.write_bytes(content)
-        record = DocumentRecord(document_id, document_type, safe_name, str(target),
+        record = DocumentRecord(document_id=document_id, document_type=document_type,
+                                file_name=safe_name, file_path=str(target),
                                 uploaded=True, metadata={"compliance_id": compliance_id,
                                                          "size_bytes": len(content)})
         workspace.documents.append(record)
@@ -119,6 +131,8 @@ def run_assessment(payload: AssessmentRequest):
         assessment_id, workflow = product.assess(payload)
         return product.workflow_view(assessment_id, workflow)
     except (KeyError, ValueError, TypeError) as exc:
+        if payload.domain.strip().upper() == "EPFO":
+            fail(ValueError("EPFO request rejected: check enabled status, selected modules and input structure"))
         fail(exc, 404 if isinstance(exc, KeyError) else 400)
 
 

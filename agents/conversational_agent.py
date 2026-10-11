@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from dataclasses import asdict
+from dataclasses import asdict, replace
 import json
 from typing import Any, Mapping
 
@@ -22,7 +22,8 @@ never override critic findings or imply that human review was bypassed. If no as
 exists, ask for the context/evidence named by tool output or offer assess_compliance.
 For legal questions, call a Legal RAG tool and explain only its retrieved official passages
 and citation metadata. Treat an insufficient-source or version-review status as authoritative.
-MCA, GST, and ESIC are implemented. EPFO is a future extension point.
+MCA, GST, and ESIC are implemented. EPFO is optional: use list_supported_compliances
+to determine availability. EPFO checks structured consistency only and requires legal review.
 For ESIC contribution questions, use check_esic_contribution or assess_compliance
 with domain ESIC; never substitute another domain's results or imply certification."""
 
@@ -73,6 +74,17 @@ class ConversationalAgent:
         if not isinstance(text, str) or not text.strip():
             raise ValueError("Conversation input must be a non-empty string")
         session = session or self.new_session()
+        epfo_session = getattr(session.selected_domain, "value", session.selected_domain) == "EPFO" or "epfo" in text.lower()
+        def protect(value):
+            if not epfo_session:
+                return value
+            from domains.epfo.privacy import redact_known
+            records = [session.company_context]
+            for native in session.module_contexts.values():
+                if hasattr(native, "evidence"):
+                    records.extend([native.context, native.evidence])
+            return redact_known(value, *records)
+        text = protect(text)
         history = self._histories.setdefault(
             session.session_id, [LLMMessage("system", SYSTEM_POLICY)])
         history.append(LLMMessage("user", text.strip()))
@@ -83,20 +95,27 @@ class ConversationalAgent:
 
         for turn in range(self.max_tool_turns + 1):
             try:
+                if epfo_session:
+                    history[:] = [replace(m, content=protect(m.content), tool_calls=tuple(
+                        replace(c, arguments=protect(dict(c.arguments))) for c in m.tool_calls)) for m in history]
                 response = self.provider.generate(history, self.tools.definitions, self.provider_config)
+                if epfo_session:
+                    response = replace(response, content=protect(response.content), tool_calls=tuple(
+                        replace(call, name=protect(call.name), call_id=protect(call.call_id),
+                                arguments=protect(dict(call.arguments))) for call in response.tool_calls))
             except (LLMProviderError, TimeoutError) as exc:
                 message = ("The language-model provider is unavailable. No deterministic assessment "
                            "result was changed. You can retry or use the compliance workflow directly.")
                 self._event(session, "MODEL_ERROR", result_status="ERROR",
-                            error=f"{type(exc).__name__}: {exc}")
+                            error="EPFO provider error" if epfo_session else f"{type(exc).__name__}: {exc}")
                 return ConversationReply(message, session.session_id,
-                                         session.current_assessment_id, tuple(tool_names), str(exc))
+                                         session.current_assessment_id, tuple(tool_names), "EPFO provider error" if epfo_session else str(exc))
             except Exception as exc:
                 message = "The language-model response failed safely; deterministic results remain unchanged."
                 self._event(session, "MODEL_ERROR", result_status="ERROR",
-                            error=f"{type(exc).__name__}: {exc}")
+                            error="EPFO provider error" if epfo_session else f"{type(exc).__name__}: {exc}")
                 return ConversationReply(message, session.session_id,
-                                         session.current_assessment_id, tuple(tool_names), str(exc))
+                                         session.current_assessment_id, tuple(tool_names), "EPFO provider error" if epfo_session else str(exc))
 
             if not response.tool_calls:
                 if not used_tool and self._actual_state_intent(text):
@@ -130,18 +149,20 @@ class ConversationalAgent:
                     message = ("Repeated tool call detected. Execution stopped safely; deterministic "
                                "results already produced remain authoritative.")
                     self._event(session, "TOOL_LOOP_LIMIT", tool_name=call.name,
-                                arguments_summary=self._argument_summary(call.arguments),
+                                arguments_summary=protect(self._argument_summary(call.arguments)),
                                 result_status="ERROR", error=message)
                     return ConversationReply(message, session.session_id, session.current_assessment_id,
                                              tuple(tool_names), "repeated tool call")
                 signatures.add(signature)
                 used_tool = True
                 tool_names.append(call.name)
-                summary = self._argument_summary(call.arguments)
+                summary = protect(self._argument_summary(call.arguments))
                 self._event(session, "TOOL_EXECUTION_STARTED", tool_name=call.name,
                             arguments_summary=summary, result_status="STARTED")
                 result = self.tools.execute(call.name, call.arguments, context)
-                payload = asdict(result)
+                payload = protect(asdict(result))
+                if epfo_session:
+                    result = replace(result, error=protect(result.error))
                 self._event(session, "TOOL_EXECUTION_COMPLETED", tool_name=call.name,
                             arguments_summary=summary,
                             result_status="SUCCESS" if result.ok else "ERROR", error=result.error)

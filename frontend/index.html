@@ -78,6 +78,10 @@
           <fieldset><legend>Compliance modules</legend><div id="module-options" class="checks"></div></fieldset>
           <label class="toggle"><input id="demo-data" type="checkbox" checked> Use bundled synthetic demonstration evidence</label>
           <label id="demo-case-field" hidden>ESIC demonstration case<select id="demo-case"><option value="compliant">Compliant</option><option value="contribution_mismatch">Contribution mismatch</option><option value="payment_challan_mismatch">Payment/challan mismatch</option></select></label>
+          <label id="epfo-input-field" hidden>EPFO structured evidence (JSON)
+            <textarea id="epfo-input" rows="12" spellcheck="false">{"context": {}, "evidence": {}}</textarea>
+            <small>Turn demo data off to use this input. Provide context and evidence objects. EPFO currently checks structured records only; uploaded PDFs are not extracted. Source verification and statutory checks require professional review.</small>
+          </label>
           <p class="helper">Turn demo data off to use typed module context supplied through the API. Uploaded documents are routed by the existing orchestrator.</p>
           <button class="primary" type="submit">Run deterministic assessment</button>
         </form>
