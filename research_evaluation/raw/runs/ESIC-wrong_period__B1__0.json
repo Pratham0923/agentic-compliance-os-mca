@@ -1,0 +1,19 @@
+{
+  "case_id": "ESIC-wrong_period",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:35.688767+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.9839670000001206,
+  "attempts": 1,
+  "preparation_seconds": 3.499999365885742e-06,
+  "prompt_sha256": "2ffa96d2efad8963d5be1a713c2c3ffdc5d1cbdabc4113aae1afd38504405e9b"
+}

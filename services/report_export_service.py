@@ -8,10 +8,21 @@ from xml.sax.saxutils import escape
 from core.decision_support_models import AgenticReport
 
 
-def _report_title(report):
+def report_domain(report):
     if any(str(module).startswith("EPFO_") for module in report.scope_assessed):
-        return "EPFO Structured Compliance Assessment"
-    return "MCA Compliance Assessment"
+        return "EPFO"
+    if "CONTRIBUTION" in report.scope_assessed:
+        return "ESIC"
+    if any(module in {"REGISTRATION", "GSTR1", "GSTR3B", "GSTR2B_RECON", "GSTR1_3B_RECON"}
+           for module in report.scope_assessed):
+        return "GST"
+    return "MCA"
+
+
+def _report_title(report):
+    domain = report_domain(report)
+    return ("EPFO Structured Compliance Assessment" if domain == "EPFO"
+            else f"{domain} Compliance Assessment")
 
 
 def _require_report(report):
@@ -67,6 +78,19 @@ def export_report_pdf(report: AgenticReport, path: str | Path) -> Path:
         story.append(Spacer(1, 2 * mm))
     if not report.remediation_plan:
         story.append(Paragraph("No remediation actions.", styles["BodyText"]))
+    story.append(Paragraph("Evidence references", styles["Heading2"]))
+    for evidence in report.evidence_summary:
+        story.append(Paragraph(escape(
+            f"{evidence['document_id']}: {evidence['document_type']} "
+            f"({evidence.get('file_name') or 'structured evidence'}); "
+            f"SHA256: {evidence.get('sha256') or 'not recorded'}"), styles["BodyText"]))
+    if not report.evidence_summary:
+        story.append(Paragraph("No document references recorded.", styles["BodyText"]))
+    story.append(Paragraph("Audit trail", styles["Heading2"]))
+    for event in report.audit_trail:
+        story.append(Paragraph(escape(
+            f"{event['sequence']}: {event['event_type']} / {event.get('actor')} / "
+            f"{event.get('timestamp') or 'timestamp not recorded'}"), styles["BodyText"]))
     decision = report.human_decision or {"action": "AWAITING_HUMAN_REVIEW"}
     story.extend([Paragraph("Human review", styles["Heading2"]),
                   Paragraph(escape(str(decision.get("action"))), styles["BodyText"]),
@@ -117,6 +141,19 @@ def export_report_docx(report: AgenticReport, path: str | Path) -> Path:
             f"{action['priority']} — {action['module']}: {action['required_action']}", style="List Bullet")
     if not report.remediation_plan:
         document.add_paragraph("No remediation actions.")
+    document.add_heading("Evidence references", level=1)
+    for evidence in report.evidence_summary:
+        document.add_paragraph(
+            f"{evidence['document_id']}: {evidence['document_type']} "
+            f"({evidence.get('file_name') or 'structured evidence'}); "
+            f"SHA256: {evidence.get('sha256') or 'not recorded'}", style="List Bullet")
+    if not report.evidence_summary:
+        document.add_paragraph("No document references recorded.")
+    document.add_heading("Audit trail", level=1)
+    for event in report.audit_trail:
+        document.add_paragraph(
+            f"{event['sequence']}: {event['event_type']} / {event.get('actor')} / "
+            f"{event.get('timestamp') or 'timestamp not recorded'}", style="List Bullet")
     document.add_heading("Human review", level=1)
     document.add_paragraph(str((report.human_decision or {}).get("action", "AWAITING_HUMAN_REVIEW")))
     document.add_heading("Limitations", level=1)

@@ -1,0 +1,28 @@
+{
+  "case_id": "GST-summary_mismatch",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B3",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:35:19.915018+00:00",
+  "status": "ok",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "summary mismatch"
+    ],
+    "citations": [],
+    "scope": "BOUNDED_STRUCTURED_REFERENCE"
+  },
+  "seconds": 1.8199998521595262e-05,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

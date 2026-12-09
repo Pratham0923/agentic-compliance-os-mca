@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-turnover_mismatch",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:42:58.047058+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "Supplied invoice taxable value (10000) does not match summary taxable value (20000).",
+      "Invoice tax amount (1800) calculated at 18% on taxable value of 10000 is incorrect (should be 1800 on 10000? Wait: 18% of 10000 is 1800. But taxable values do not match: invoice taxable is 10000, summary taxable is 20000)."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"Supplied invoice taxable value (10000) does not match summary taxable value (20000).\",\n    \"Invoice tax amount (1800) calculated at 18% on taxable value of 10000 is incorrect (should be 1800 on 10000? Wait: 18% of 10000 is 1800. But taxable values do not match: invoice taxable is 10000, summary taxable is 20000).\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 150,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 395,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 395
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 545,
+    "traffic_type": null
+  },
+  "seconds": 1.7445289000006596,
+  "api_cost_usd": null,
+  "attempts": 1
+}

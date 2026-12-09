@@ -1,0 +1,28 @@
+{
+  "case_id": "GST-tax_mismatch",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B3",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:35:21.615354+00:00",
+  "status": "ok",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "stipulated tax arithmetic mismatch"
+    ],
+    "citations": [],
+    "scope": "BOUNDED_STRUCTURED_REFERENCE"
+  },
+  "seconds": 1.4300001566880383e-05,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

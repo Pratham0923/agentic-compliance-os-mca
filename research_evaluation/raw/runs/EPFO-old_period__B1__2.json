@@ -1,0 +1,19 @@
+{
+  "case_id": "EPFO-old_period",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B1",
+  "run": 2,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:06.060804+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.0485988000000361,
+  "attempts": 1,
+  "preparation_seconds": 1.8000009731622413e-06,
+  "prompt_sha256": "834b815f28d443462528adc0314e761c5a0b920f64d7481b02eda2bb637c7b4f"
+}

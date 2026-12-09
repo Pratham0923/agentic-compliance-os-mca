@@ -283,5 +283,6 @@ class TestGSTR1PipelineEndToEnd:
 
         assert res.is_success is True
         assert res.net_taxable_turnover == Decimal("48000000.00")
-        assert res.total_outward_tax == Decimal("8740000.00")  # (45L+9L-2L IGST) + (18L-80K CGST) + (18L-80K SGST)
+        # 5,200,000 IGST + 1,720,000 CGST + 1,720,000 SGST.
+        assert res.total_outward_tax == Decimal("8640000.00")
         assert not any(f.outcome == "FAIL" for f in res.findings)

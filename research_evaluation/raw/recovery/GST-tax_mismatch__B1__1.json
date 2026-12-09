@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-tax_mismatch",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:50:51.387753+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "No source documents were provided to verify the invoice-to-summary consistency.",
+      "Summary tax of 1700 does not match the 18% stipulated rate on the taxable value of 10000 (expected tax is 1800)."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"No source documents were provided to verify the invoice-to-summary consistency.\",\n    \"Summary tax of 1700 does not match the 18% stipulated rate on the taxable value of 10000 (expected tax is 1800).\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 88,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 395,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 395
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 483,
+    "traffic_type": null
+  },
+  "seconds": 2.526737399999547,
+  "api_cost_usd": null,
+  "attempts": 1
+}

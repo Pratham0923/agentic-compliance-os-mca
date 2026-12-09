@@ -1,0 +1,28 @@
+{
+  "case_id": "MCA-wrong_entity",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B3",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:35:19.148286+00:00",
+  "status": "ok",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "entity mismatch"
+    ],
+    "citations": [],
+    "scope": "BOUNDED_STRUCTURED_REFERENCE"
+  },
+  "seconds": 1.700000029813964e-05,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

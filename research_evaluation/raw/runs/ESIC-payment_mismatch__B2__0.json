@@ -1,0 +1,19 @@
+{
+  "case_id": "ESIC-payment_mismatch",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:20.673820+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.8168750000004366,
+  "attempts": 1,
+  "preparation_seconds": 0.0004440000011527445,
+  "prompt_sha256": "9c7c2ada3f420a144028d5579150a8a64a851e66c886f355ab32b8badb824785"
+}

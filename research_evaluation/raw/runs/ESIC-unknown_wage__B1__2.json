@@ -1,0 +1,19 @@
+{
+  "case_id": "ESIC-unknown_wage",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 2,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:01.015157+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.8189683999989938,
+  "attempts": 1,
+  "preparation_seconds": 1.4999986888142303e-06,
+  "prompt_sha256": "535be0005726f8c2bfdffba18c5cc920c88a942316a5b766ddc377d7d210313a"
+}

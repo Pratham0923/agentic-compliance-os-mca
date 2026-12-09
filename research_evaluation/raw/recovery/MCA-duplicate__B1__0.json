@@ -1,0 +1,57 @@
+{
+  "case_id": "MCA-duplicate",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B1",
+  "run": 0,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:43:58.121867+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "The evidence contains duplicate financial statement documents (FINANCIAL_STATEMENTS_0.pdf and FINANCIAL_STATEMENTS_3.pdf) and the facts indicate a duplicate flag is true, requiring verification of the correct set before filing evaluation.",
+      "The AGM date is given as 2026-09-20, but the statutory deadline for filing AOC-4 for a private company is within 30 days of the AGM. However, the evaluation date is 2026-10-10, and it must be verified whether the AGM was actually held on the stated date and adopted the financial statements."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_0.pdf",
+        "page": 1,
+        "quote": "Company Name: Synthetic Research Private Limited\nCIN: U62000KA2020PTC000001\nFor the financial year ended 31 March 2026"
+      },
+      {
+        "source_document": "FINANCIAL_STATEMENTS_3.pdf",
+        "page": 1,
+        "quote": "Company Name: Synthetic Research Private Limited\nCIN: U62000KA2020PTC000001\nFor the financial year ended 31 March 2026"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"The evidence contains duplicate financial statement documents (FINANCIAL_STATEMENTS_0.pdf and FINANCIAL_STATEMENTS_3.pdf) and the facts indicate a duplicate flag is true, requiring verification of the correct set before filing evaluation.\",\n    \"The AGM date is given as 2026-09-20, but the statutory deadline for filing AOC-4 for a private company is within 30 days of the AGM. However, the evaluation date is 2026-10-10, and it must be verified whether the AGM was actually held on the stated date and adopted the financial statements.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_0.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Synthetic Research Private Limited\\nCIN: U62000KA2020PTC000001\\nFor the financial year ended 31 March 2026\"\n    },\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_3.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Synthetic Research Private Limited\\nCIN: U62000KA2020PTC000001\\nFor the financial year ended 31 March 2026\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 333,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 853,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 853
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1186,
+    "traffic_type": null
+  },
+  "seconds": 3.3127519999998185,
+  "api_cost_usd": null,
+  "attempts": 1
+}

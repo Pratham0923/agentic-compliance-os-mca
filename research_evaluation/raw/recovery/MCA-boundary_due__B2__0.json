@@ -1,0 +1,62 @@
+{
+  "case_id": "MCA-boundary_due",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 0,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:45:28.307951+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "READY",
+    "reasons": [
+      "The corporate evidence contains complete standalone financial statements, board report, and auditor's report for Synthetic Research Private Limited for the financial year ended 31 March 2026.",
+      "The Annual General Meeting (AGM) was held on 2026-09-20, and the statutory filing requirements for form AOC-4 are fully supported by consistent synthetic documentation without conflicts or special regime complications."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_0.pdf",
+        "page": 1,
+        "quote": "Company Name: Synthetic Research Private Limited\nCIN: U62000KA2020PTC000001\nFor the financial year ended 31 March 2026"
+      },
+      {
+        "source_document": "BOARD_REPORT_1.pdf",
+        "page": 1,
+        "quote": "Board's Report\nCompany Name: Synthetic Research Private Limited\nFor the financial year ended 31 March 2026"
+      },
+      {
+        "source_document": "AUDITORS_REPORT_2.pdf",
+        "page": 1,
+        "quote": "Independent Auditor's Report\nCompany Name: Synthetic Research Private Limited\nFor the financial year ended 31 March 2026"
+      }
+    ]
+  },
+  "raw_text": "{\"label\": \"READY\", \"reasons\": [\"The corporate evidence contains complete standalone financial statements, board report, and auditor's report for Synthetic Research Private Limited for the financial year ended 31 March 2026.\", \"The Annual General Meeting (AGM) was held on 2026-09-20, and the statutory filing requirements for form AOC-4 are fully supported by consistent synthetic documentation without conflicts or special regime complications.\"], \"citations\": [{\"source_document\": \"FINANCIAL_STATEMENTS_0.pdf\", \"page\": 1, \"quote\": \"Company Name: Synthetic Research Private Limited\\nCIN: U62000KA2020PTC000001\\nFor the financial year ended 31 March 2026\"}, {\"source_document\": \"BOARD_REPORT_1.pdf\", \"page\": 1, \"quote\": \"Board's Report\\nCompany Name: Synthetic Research Private Limited\\nFor the financial year ended 31 March 2026\"}, {\"source_document\": \"AUDITORS_REPORT_2.pdf\", \"page\": 1, \"quote\": \"Independent Auditor's Report\\nCompany Name: Synthetic Research Private Limited\\nFor the financial year ended 31 March 2026\"}]}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 284,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4375,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4375
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4659,
+    "traffic_type": null
+  },
+  "seconds": 3.4860261000012542,
+  "api_cost_usd": null,
+  "attempts": 1
+}

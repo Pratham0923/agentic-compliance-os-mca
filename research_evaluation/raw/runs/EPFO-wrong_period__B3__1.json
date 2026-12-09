@@ -1,0 +1,29 @@
+{
+  "case_id": "EPFO-wrong_period",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B3",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:35:21.902309+00:00",
+  "status": "ok",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "entity or period mismatch",
+      "linkage or legal scope unverified"
+    ],
+    "citations": [],
+    "scope": "BOUNDED_STRUCTURED_REFERENCE"
+  },
+  "seconds": 1.720000000204891e-05,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

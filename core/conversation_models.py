@@ -23,6 +23,7 @@ class ConversationSession:
     requested_modules: tuple[str, ...] = ()
     recent_tool_results: list[Mapping[str, Any]] = field(default_factory=list)
     missing_input: tuple[str, ...] = ()
+    document_audit_trail: tuple[Any, ...] = ()
 
 
 @dataclass(frozen=True)

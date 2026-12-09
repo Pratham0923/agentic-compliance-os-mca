@@ -1,0 +1,655 @@
+{
+  "case_id": "GST-wrong_entity",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B4",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:35:19.250199+00:00",
+  "status": "ok",
+  "output": {
+    "label": "BLOCKED",
+    "workflow": {
+      "assessment": {
+        "overall_readiness": "REVIEW_REQUIRED",
+        "execution_plan": [
+          {
+            "module_id": "GSTR1",
+            "requested_as": "GSTR1",
+            "applicability_status": "REQUIRED",
+            "reason": "Regular taxpayer with monthly filing frequency.",
+            "evidence_routed": [],
+            "missing_required_context": [],
+            "action": "EXECUTE"
+          }
+        ],
+        "module_results": [
+          {
+            "module_id": "GSTR1",
+            "plan": {
+              "module_id": "GSTR1",
+              "requested_as": "GSTR1",
+              "applicability_status": "REQUIRED",
+              "reason": "Regular taxpayer with monthly filing frequency.",
+              "evidence_routed": [],
+              "missing_required_context": [],
+              "action": "EXECUTE"
+            },
+            "readiness": "REVIEW_REQUIRED",
+            "compliance_result": null,
+            "execution_error": {
+              "error_type": "TypeError",
+              "message": "run_gstr1_pipeline() missing 2 required positional arguments: 'period' and 'documents'"
+            },
+            "warnings": [
+              {
+                "code": "MODULE_EXECUTION_ERROR",
+                "message": "GSTR1 execution failed and requires review.",
+                "severity": "REVIEW",
+                "module_ids": [
+                  "GSTR1"
+                ],
+                "evidence_references": []
+              }
+            ]
+          }
+        ],
+        "blocking_findings": [],
+        "review_findings": [
+          {
+            "finding_id": "ORCHESTRATION:GSTR1:ORCH-EXECUTION-ERROR",
+            "compliance": "GSTR1",
+            "rule_id": "ORCH-EXECUTION-ERROR",
+            "rule_type": "ORCHESTRATION_CONTROL",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "Orchestration review required",
+            "message": "TypeError: run_gstr1_pipeline() missing 2 required positional arguments: 'period' and 'documents'",
+            "evidence": {},
+            "remediation": null,
+            "confidence": 1.0,
+            "source": {
+              "layer": "ORCHESTRATION"
+            },
+            "domain": "",
+            "compliance_id": "",
+            "outcome": "REVIEW",
+            "remediation_hint": null
+          }
+        ],
+        "cross_module_findings": [],
+        "warnings": [
+          {
+            "code": "MODULE_EXECUTION_ERROR",
+            "message": "GSTR1 execution failed and requires review.",
+            "severity": "REVIEW",
+            "module_ids": [
+              "GSTR1"
+            ],
+            "evidence_references": []
+          }
+        ],
+        "evidence_references": [],
+        "audit_trail": [
+          {
+            "sequence": 1,
+            "event_type": "REQUEST_RECEIVED",
+            "module_id": null,
+            "details": {
+              "requested_scope": [
+                "GSTR1"
+              ],
+              "automatic_scope": false,
+              "input_fingerprint": "e3fa02994bf2b16e5b250df9d5be8f24021377e2cb84a8647045d2eaef1e363d",
+              "domain": "GST"
+            }
+          },
+          {
+            "sequence": 2,
+            "event_type": "MODULES_CONSIDERED",
+            "module_id": null,
+            "details": {
+              "modules": [
+                "GSTR1"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event_type": "APPLICABILITY_RESULT",
+            "module_id": "GSTR1",
+            "details": {
+              "status": "REQUIRED",
+              "reason": "Regular taxpayer with monthly filing frequency."
+            }
+          },
+          {
+            "sequence": 4,
+            "event_type": "DOCUMENTS_ROUTED",
+            "module_id": "GSTR1",
+            "details": {
+              "document_ids": [],
+              "document_types": []
+            }
+          },
+          {
+            "sequence": 5,
+            "event_type": "MODULE_EXECUTION_STARTED",
+            "module_id": "GSTR1",
+            "details": {}
+          },
+          {
+            "sequence": 6,
+            "event_type": "MODULE_EXECUTION_ERROR",
+            "module_id": "GSTR1",
+            "details": {
+              "error_type": "TypeError",
+              "message": "run_gstr1_pipeline() missing 2 required positional arguments: 'period' and 'documents'"
+            }
+          },
+          {
+            "sequence": 7,
+            "event_type": "CONSOLIDATED_RESULT_GENERATED",
+            "module_id": null,
+            "details": {
+              "overall_readiness": "REVIEW_REQUIRED",
+              "blocking_findings": 0,
+              "review_findings": 1,
+              "cross_module_findings": 0
+            }
+          }
+        ],
+        "input_fingerprint": "e3fa02994bf2b16e5b250df9d5be8f24021377e2cb84a8647045d2eaef1e363d"
+      },
+      "critic_result": {
+        "verdict": "BLOCKED",
+        "original_readiness": "REVIEW_REQUIRED",
+        "effective_readiness": "NOT_READY_FOR_FILING",
+        "issues": [
+          {
+            "issue_id": "CRITIC:REQUIRED_MODULE_EXECUTION_ERROR:GSTR1",
+            "code": "REQUIRED_MODULE_EXECUTION_ERROR",
+            "message": "A required or unresolved module failed execution.",
+            "severity": "CRITICAL",
+            "recommended_action": "Resolve the execution error and rerun the deterministic module.",
+            "affected_modules": [
+              "GSTR1"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": []
+          }
+        ],
+        "severity": "CRITICAL",
+        "recommended_action": "Resolve the execution error and rerun the deterministic module.",
+        "affected_modules": [
+          "GSTR1"
+        ],
+        "evidence_refs": [],
+        "assessment_fingerprint": "e3fa02994bf2b16e5b250df9d5be8f24021377e2cb84a8647045d2eaef1e363d"
+      },
+      "remediation_plan": {
+        "actions": [
+          {
+            "action_id": "REMEDIATE:GSTR1:CRITIC:REQUIRED_MODULE_EXECUTION_ERROR",
+            "module": "GSTR1",
+            "priority": "CRITICAL",
+            "issue": "A required or unresolved module failed execution.",
+            "required_action": "Resolve the preserved deterministic finding and rerun the affected module.",
+            "evidence_needed": [],
+            "human_role": "Compliance reviewer",
+            "blocking": true,
+            "source_rule_ids": [
+              "REQUIRED_MODULE_EXECUTION_ERROR"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:GSTR1:EXECUTION_ERROR",
+            "module": "GSTR1",
+            "priority": "CRITICAL",
+            "issue": "run_gstr1_pipeline() missing 2 required positional arguments: 'period' and 'documents'",
+            "required_action": "Correct the execution failure and rerun the deterministic compliance pipeline.",
+            "evidence_needed": [],
+            "human_role": "Technical operator",
+            "blocking": true,
+            "source_rule_ids": [
+              "ORCH-EXECUTION-ERROR"
+            ],
+            "evidence_refs": []
+          }
+        ],
+        "has_blocking_actions": true,
+        "assessment_fingerprint": "e3fa02994bf2b16e5b250df9d5be8f24021377e2cb84a8647045d2eaef1e363d"
+      },
+      "approval_state": {
+        "machine_assessment": {
+          "overall_readiness": "REVIEW_REQUIRED",
+          "execution_plan": [
+            {
+              "module_id": "GSTR1",
+              "requested_as": "GSTR1",
+              "applicability_status": "REQUIRED",
+              "reason": "Regular taxpayer with monthly filing frequency.",
+              "evidence_routed": [],
+              "missing_required_context": [],
+              "action": "EXECUTE"
+            }
+          ],
+          "module_results": [
+            {
+              "module_id": "GSTR1",
+              "plan": {
+                "module_id": "GSTR1",
+                "requested_as": "GSTR1",
+                "applicability_status": "REQUIRED",
+                "reason": "Regular taxpayer with monthly filing frequency.",
+                "evidence_routed": [],
+                "missing_required_context": [],
+                "action": "EXECUTE"
+              },
+              "readiness": "REVIEW_REQUIRED",
+              "compliance_result": null,
+              "execution_error": {
+                "error_type": "TypeError",
+                "message": "run_gstr1_pipeline() missing 2 required positional arguments: 'period' and 'documents'"
+              },
+              "warnings": [
+                {
+                  "code": "MODULE_EXECUTION_ERROR",
+                  "message": "GSTR1 execution failed and requires review.",
+                  "severity": "REVIEW",
+                  "module_ids": [
+                    "GSTR1"
+                  ],
+                  "evidence_references": []
+                }
+              ]
+            }
+          ],
+          "blocking_findings": [],
+          "review_findings": [
+            {
+              "finding_id": "ORCHESTRATION:GSTR1:ORCH-EXECUTION-ERROR",
+              "compliance": "GSTR1",
+              "rule_id": "ORCH-EXECUTION-ERROR",
+              "rule_type": "ORCHESTRATION_CONTROL",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "Orchestration review required",
+              "message": "TypeError: run_gstr1_pipeline() missing 2 required positional arguments: 'period' and 'documents'",
+              "evidence": {},
+              "remediation": null,
+              "confidence": 1.0,
+              "source": {
+                "layer": "ORCHESTRATION"
+              },
+              "domain": "",
+              "compliance_id": "",
+              "outcome": "REVIEW",
+              "remediation_hint": null
+            }
+          ],
+          "cross_module_findings": [],
+          "warnings": [
+            {
+              "code": "MODULE_EXECUTION_ERROR",
+              "message": "GSTR1 execution failed and requires review.",
+              "severity": "REVIEW",
+              "module_ids": [
+                "GSTR1"
+              ],
+              "evidence_references": []
+            }
+          ],
+          "evidence_references": [],
+          "audit_trail": [
+            {
+              "sequence": 1,
+              "event_type": "REQUEST_RECEIVED",
+              "module_id": null,
+              "details": {
+                "requested_scope": [
+                  "GSTR1"
+                ],
+                "automatic_scope": false,
+                "input_fingerprint": "e3fa02994bf2b16e5b250df9d5be8f24021377e2cb84a8647045d2eaef1e363d",
+                "domain": "GST"
+              }
+            },
+            {
+              "sequence": 2,
+              "event_type": "MODULES_CONSIDERED",
+              "module_id": null,
+              "details": {
+                "modules": [
+                  "GSTR1"
+                ]
+              }
+            },
+            {
+              "sequence": 3,
+              "event_type": "APPLICABILITY_RESULT",
+              "module_id": "GSTR1",
+              "details": {
+                "status": "REQUIRED",
+                "reason": "Regular taxpayer with monthly filing frequency."
+              }
+            },
+            {
+              "sequence": 4,
+              "event_type": "DOCUMENTS_ROUTED",
+              "module_id": "GSTR1",
+              "details": {
+                "document_ids": [],
+                "document_types": []
+              }
+            },
+            {
+              "sequence": 5,
+              "event_type": "MODULE_EXECUTION_STARTED",
+              "module_id": "GSTR1",
+              "details": {}
+            },
+            {
+              "sequence": 6,
+              "event_type": "MODULE_EXECUTION_ERROR",
+              "module_id": "GSTR1",
+              "details": {
+                "error_type": "TypeError",
+                "message": "run_gstr1_pipeline() missing 2 required positional arguments: 'period' and 'documents'"
+              }
+            },
+            {
+              "sequence": 7,
+              "event_type": "CONSOLIDATED_RESULT_GENERATED",
+              "module_id": null,
+              "details": {
+                "overall_readiness": "REVIEW_REQUIRED",
+                "blocking_findings": 0,
+                "review_findings": 1,
+                "cross_module_findings": 0
+              }
+            }
+          ],
+          "input_fingerprint": "e3fa02994bf2b16e5b250df9d5be8f24021377e2cb84a8647045d2eaef1e363d"
+        },
+        "critic_result": {
+          "verdict": "BLOCKED",
+          "original_readiness": "REVIEW_REQUIRED",
+          "effective_readiness": "NOT_READY_FOR_FILING",
+          "issues": [
+            {
+              "issue_id": "CRITIC:REQUIRED_MODULE_EXECUTION_ERROR:GSTR1",
+              "code": "REQUIRED_MODULE_EXECUTION_ERROR",
+              "message": "A required or unresolved module failed execution.",
+              "severity": "CRITICAL",
+              "recommended_action": "Resolve the execution error and rerun the deterministic module.",
+              "affected_modules": [
+                "GSTR1"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": []
+            }
+          ],
+          "severity": "CRITICAL",
+          "recommended_action": "Resolve the execution error and rerun the deterministic module.",
+          "affected_modules": [
+            "GSTR1"
+          ],
+          "evidence_refs": [],
+          "assessment_fingerprint": "e3fa02994bf2b16e5b250df9d5be8f24021377e2cb84a8647045d2eaef1e363d"
+        },
+        "workflow_status": "AWAITING_HUMAN_REVIEW",
+        "decisions": [],
+        "audit_trail": [
+          {
+            "sequence": 1,
+            "event_type": "REQUEST_RECEIVED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "requested_scope": [
+                "GSTR1"
+              ],
+              "automatic_scope": false,
+              "input_fingerprint": "e3fa02994bf2b16e5b250df9d5be8f24021377e2cb84a8647045d2eaef1e363d",
+              "domain": "GST"
+            }
+          },
+          {
+            "sequence": 2,
+            "event_type": "MODULES_CONSIDERED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "modules": [
+                "GSTR1"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event_type": "APPLICABILITY_RESULT",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "status": "REQUIRED",
+              "reason": "Regular taxpayer with monthly filing frequency."
+            }
+          },
+          {
+            "sequence": 4,
+            "event_type": "DOCUMENTS_ROUTED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "document_ids": [],
+              "document_types": []
+            }
+          },
+          {
+            "sequence": 5,
+            "event_type": "MODULE_EXECUTION_STARTED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {}
+          },
+          {
+            "sequence": 6,
+            "event_type": "MODULE_EXECUTION_ERROR",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "error_type": "TypeError",
+              "message": "run_gstr1_pipeline() missing 2 required positional arguments: 'period' and 'documents'"
+            }
+          },
+          {
+            "sequence": 7,
+            "event_type": "CONSOLIDATED_RESULT_GENERATED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "overall_readiness": "REVIEW_REQUIRED",
+              "blocking_findings": 0,
+              "review_findings": 1,
+              "cross_module_findings": 0
+            }
+          },
+          {
+            "sequence": 8,
+            "event_type": "CRITIC_STARTED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "machine_readiness": "REVIEW_REQUIRED"
+            }
+          },
+          {
+            "sequence": 9,
+            "event_type": "CRITIC_COMPLETED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "verdict": "BLOCKED",
+              "effective_readiness": "NOT_READY_FOR_FILING",
+              "issue_count": 1
+            }
+          },
+          {
+            "sequence": 10,
+            "event_type": "REMEDIATION_GENERATED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "action_count": 2,
+              "blocking": true
+            }
+          },
+          {
+            "sequence": 11,
+            "event_type": "HUMAN_REVIEW_REQUESTED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "machine_readiness": "REVIEW_REQUIRED",
+              "critic_verdict": "BLOCKED"
+            }
+          }
+        ]
+      },
+      "audit_trail": [
+        {
+          "sequence": 1,
+          "event_type": "REQUEST_RECEIVED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "requested_scope": [
+              "GSTR1"
+            ],
+            "automatic_scope": false,
+            "input_fingerprint": "e3fa02994bf2b16e5b250df9d5be8f24021377e2cb84a8647045d2eaef1e363d",
+            "domain": "GST"
+          }
+        },
+        {
+          "sequence": 2,
+          "event_type": "MODULES_CONSIDERED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "modules": [
+              "GSTR1"
+            ]
+          }
+        },
+        {
+          "sequence": 3,
+          "event_type": "APPLICABILITY_RESULT",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "status": "REQUIRED",
+            "reason": "Regular taxpayer with monthly filing frequency."
+          }
+        },
+        {
+          "sequence": 4,
+          "event_type": "DOCUMENTS_ROUTED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "document_ids": [],
+            "document_types": []
+          }
+        },
+        {
+          "sequence": 5,
+          "event_type": "MODULE_EXECUTION_STARTED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {}
+        },
+        {
+          "sequence": 6,
+          "event_type": "MODULE_EXECUTION_ERROR",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "error_type": "TypeError",
+            "message": "run_gstr1_pipeline() missing 2 required positional arguments: 'period' and 'documents'"
+          }
+        },
+        {
+          "sequence": 7,
+          "event_type": "CONSOLIDATED_RESULT_GENERATED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "overall_readiness": "REVIEW_REQUIRED",
+            "blocking_findings": 0,
+            "review_findings": 1,
+            "cross_module_findings": 0
+          }
+        },
+        {
+          "sequence": 8,
+          "event_type": "CRITIC_STARTED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "machine_readiness": "REVIEW_REQUIRED"
+          }
+        },
+        {
+          "sequence": 9,
+          "event_type": "CRITIC_COMPLETED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "verdict": "BLOCKED",
+            "effective_readiness": "NOT_READY_FOR_FILING",
+            "issue_count": 1
+          }
+        },
+        {
+          "sequence": 10,
+          "event_type": "REMEDIATION_GENERATED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "action_count": 2,
+            "blocking": true
+          }
+        },
+        {
+          "sequence": 11,
+          "event_type": "HUMAN_REVIEW_REQUESTED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "machine_readiness": "REVIEW_REQUIRED",
+            "critic_verdict": "BLOCKED"
+          }
+        }
+      ],
+      "report": null,
+      "company_summary": null
+    },
+    "citations": [],
+    "scope": "NORMAL_SELECTED_MODULE_WORKFLOW",
+    "execution_errors": 1,
+    "findings_count": 0
+  },
+  "seconds": 0.0008974000011221506,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

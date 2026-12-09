@@ -1,0 +1,52 @@
+{
+  "case_id": "ESIC-old_period",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:47.704094+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "The task specifies checking the rate regime from July 2019, but the payment period and contribution period under evaluation is 2019-06 (June 2019), which falls under the older period requiring review.",
+      "The wage is 10000 for 25 days, resulting in a daily average wage that must be checked against the exemption threshold, and older periods require specific review as per scope instructions."
+    ],
+    "citations": [
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "The rates are revised from time to time. Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period."
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"The task specifies checking the rate regime from July 2019, but the payment period and contribution period under evaluation is 2019-06 (June 2019), which falls under the older period requiring review.\",\n    \"The wage is 10000 for 25 days, resulting in a daily average wage that must be checked against the exemption threshold, and older periods require specific review as per scope instructions.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"The rates are revised from time to time. Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 238,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1642,
+    "traffic_type": null
+  },
+  "seconds": 2.048257599999488,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 0.0004619000010279706,
+  "prompt_sha256": "e4091dc642fa1fc4da373958ed6b307752cc033b9d32a3c334ec0b66590095bc"
+}

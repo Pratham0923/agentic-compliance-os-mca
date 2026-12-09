@@ -1,0 +1,19 @@
+{
+  "case_id": "MCA-future_date",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 0,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:18.831805+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.8176554000001488,
+  "attempts": 1,
+  "preparation_seconds": 0.06035640000118292,
+  "prompt_sha256": "6b42dc2cc09a32bb1ddc9647397c235fdc827bad2f93ced4d42a94981757b9a5"
+}

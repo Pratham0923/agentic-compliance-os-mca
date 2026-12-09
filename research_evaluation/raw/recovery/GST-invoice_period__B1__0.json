@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-invoice_period",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:41:10.052932+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "Invoice month (2026-08) does not match the document period (2026-09), indicating a period mismatch for GSTR-1 reporting.",
+      "No supporting documents or source texts were provided to verify the structured record claims."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"Invoice month (2026-08) does not match the document period (2026-09), indicating a period mismatch for GSTR-1 reporting.\",\n    \"No supporting documents or source texts were provided to verify the structured record claims.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 86,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 395,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 395
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 481,
+    "traffic_type": null
+  },
+  "seconds": 1.763270299999931,
+  "api_cost_usd": null,
+  "attempts": 1
+}

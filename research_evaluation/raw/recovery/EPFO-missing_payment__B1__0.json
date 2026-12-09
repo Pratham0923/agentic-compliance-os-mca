@@ -1,0 +1,48 @@
+{
+  "case_id": "EPFO-missing_payment",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B1",
+  "run": 0,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:45:09.153620+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "Legal scope has not been verified (legal_scope_verified is false).",
+      "Membership, rates, ceilings, due dates and source authenticity have not been independently verified.",
+      "Matching money alone cannot establish READY as per the task constraints.",
+      "No source documents were provided to verify the evidence."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"Legal scope has not been verified (legal_scope_verified is false).\",\n    \"Membership, rates, ceilings, due dates and source authenticity have not been independently verified.\",\n    \"Matching money alone cannot establish READY as per the task constraints.\",\n    \"No source documents were provided to verify the evidence.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 95,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 390,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 390
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 485,
+    "traffic_type": null
+  },
+  "seconds": 2.336387499999546,
+  "api_cost_usd": null,
+  "attempts": 1
+}

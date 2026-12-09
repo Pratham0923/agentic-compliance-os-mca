@@ -1,0 +1,28 @@
+{
+  "case_id": "MCA-missing_document",
+  "domain": "MCA",
+  "split": "development",
+  "family": "MCA",
+  "system": "B3",
+  "run": 0,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:34:47.842332+00:00",
+  "status": "ok",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "evidence or authority unresolved"
+    ],
+    "citations": [],
+    "scope": "BOUNDED_STRUCTURED_REFERENCE"
+  },
+  "seconds": 2.010000025620684e-05,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

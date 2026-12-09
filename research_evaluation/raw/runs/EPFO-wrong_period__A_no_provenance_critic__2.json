@@ -1,0 +1,2649 @@
+{
+  "case_id": "EPFO-wrong_period",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "A_no_provenance_critic",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:35:20.485130+00:00",
+  "status": "ok",
+  "output": {
+    "label": "BLOCKED",
+    "workflow": {
+      "assessment": {
+        "overall_readiness": "NOT_READY_FOR_FILING",
+        "execution_plan": [
+          {
+            "module_id": "EPFO_CONTRIBUTION",
+            "requested_as": "EPFO_CONTRIBUTION",
+            "applicability_status": "REQUIRED",
+            "reason": "Explicit structured evidence assessment only; statutory applicability requires review",
+            "evidence_routed": [],
+            "missing_required_context": [],
+            "action": "EXECUTE"
+          }
+        ],
+        "module_results": [
+          {
+            "module_id": "EPFO_CONTRIBUTION",
+            "plan": {
+              "module_id": "EPFO_CONTRIBUTION",
+              "requested_as": "EPFO_CONTRIBUTION",
+              "applicability_status": "REQUIRED",
+              "reason": "Explicit structured evidence assessment only; statutory applicability requires review",
+              "evidence_routed": [],
+              "missing_required_context": [],
+              "action": "EXECUTE"
+            },
+            "readiness": "NOT_READY_FOR_FILING",
+            "compliance_result": {
+              "compliance": "EPFO_CONTRIBUTION",
+              "readiness": "NOT_READY_FOR_FILING",
+              "findings": [
+                {
+                  "finding_id": "EPFO:7a85a486f23f364ef5ce540e",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.PERIOD_MISMATCH",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "FAIL",
+                  "severity": "ERROR",
+                  "title": "EPFO.CONTRIBUTION.PERIOD_MISMATCH",
+                  "message": "Contribution period does not match the assessment period.",
+                  "evidence": {
+                    "field_paths": [
+                      "contribution.period",
+                      "context.assessment_period"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": "Verify that the contribution evidence belongs to the intended period.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "EPFO_ECR_REVAMP_2025",
+                      "EPFO_SCHEME_1952"
+                    ],
+                    "sources": [
+                      {
+                        "source_id": "EPFO_ECR_REVAMP_2025",
+                        "title": "Revamped Electronic Challan-cum-Return (ECR)",
+                        "authority": "Employees' Provident Fund Organisation",
+                        "source_type": "OFFICIAL_EPFO_CIRCULAR",
+                        "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2025-2026/ECRRevamp_26092025.pdf",
+                        "description": "EPFO Circular No. Compliance/ECR Revamp/2025/12997 dated 26 September 2025 introducing the revamped ECR system for wage month September 2025 onwards.",
+                        "status": "UNVERIFIED",
+                        "effective_from": "2025-09-01",
+                        "effective_to": null,
+                        "last_verified": "2026-10-05"
+                      },
+                      {
+                        "source_id": "EPFO_SCHEME_1952",
+                        "title": "Employees' Provident Funds Scheme, 1952",
+                        "authority": "Government of India / Employees' Provident Fund Organisation",
+                        "source_type": "STATUTORY_SCHEME",
+                        "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFScheme.pdf",
+                        "description": "Official text of the Employees' Provident Funds Scheme, 1952. Used as the principal statutory reference for EPF scheme requirements.",
+                        "status": "UNVERIFIED",
+                        "effective_from": null,
+                        "effective_to": null,
+                        "last_verified": "2026-10-05"
+                      }
+                    ],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "FAIL",
+                  "remediation_hint": "Verify that the contribution evidence belongs to the intended period."
+                },
+                {
+                  "finding_id": "EPFO:80734d19c78aabe55c1bc844",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.ECR_CHALLAN_MATCH",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "EPFO.CONTRIBUTION.ECR_CHALLAN_MATCH",
+                  "message": "ECR contribution total matches the challan amount.",
+                  "evidence": {
+                    "field_paths": [
+                      "contribution.ecr_total",
+                      "contribution.challan_amount"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "EPFO_ECR_REVAMP_2025",
+                      "EPFO_SCHEME_1952"
+                    ],
+                    "sources": [
+                      {
+                        "source_id": "EPFO_ECR_REVAMP_2025",
+                        "title": "Revamped Electronic Challan-cum-Return (ECR)",
+                        "authority": "Employees' Provident Fund Organisation",
+                        "source_type": "OFFICIAL_EPFO_CIRCULAR",
+                        "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2025-2026/ECRRevamp_26092025.pdf",
+                        "description": "EPFO Circular No. Compliance/ECR Revamp/2025/12997 dated 26 September 2025 introducing the revamped ECR system for wage month September 2025 onwards.",
+                        "status": "UNVERIFIED",
+                        "effective_from": "2025-09-01",
+                        "effective_to": null,
+                        "last_verified": "2026-10-05"
+                      },
+                      {
+                        "source_id": "EPFO_SCHEME_1952",
+                        "title": "Employees' Provident Funds Scheme, 1952",
+                        "authority": "Government of India / Employees' Provident Fund Organisation",
+                        "source_type": "STATUTORY_SCHEME",
+                        "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFScheme.pdf",
+                        "description": "Official text of the Employees' Provident Funds Scheme, 1952. Used as the principal statutory reference for EPF scheme requirements.",
+                        "status": "UNVERIFIED",
+                        "effective_from": null,
+                        "effective_to": null,
+                        "last_verified": "2026-10-05"
+                      }
+                    ],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "EPFO:55a5e234e3a0c9614305dd67",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.PAYMENT_MATCH",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "EPFO.CONTRIBUTION.PAYMENT_MATCH",
+                  "message": "Payment amount matches the challan amount.",
+                  "evidence": {
+                    "field_paths": [
+                      "contribution.challan_amount",
+                      "contribution.paid_amount"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "EPFO_ECR_REVAMP_2025",
+                      "EPFO_SCHEME_1952"
+                    ],
+                    "sources": [
+                      {
+                        "source_id": "EPFO_ECR_REVAMP_2025",
+                        "title": "Revamped Electronic Challan-cum-Return (ECR)",
+                        "authority": "Employees' Provident Fund Organisation",
+                        "source_type": "OFFICIAL_EPFO_CIRCULAR",
+                        "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2025-2026/ECRRevamp_26092025.pdf",
+                        "description": "EPFO Circular No. Compliance/ECR Revamp/2025/12997 dated 26 September 2025 introducing the revamped ECR system for wage month September 2025 onwards.",
+                        "status": "UNVERIFIED",
+                        "effective_from": "2025-09-01",
+                        "effective_to": null,
+                        "last_verified": "2026-10-05"
+                      },
+                      {
+                        "source_id": "EPFO_SCHEME_1952",
+                        "title": "Employees' Provident Funds Scheme, 1952",
+                        "authority": "Government of India / Employees' Provident Fund Organisation",
+                        "source_type": "STATUTORY_SCHEME",
+                        "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFScheme.pdf",
+                        "description": "Official text of the Employees' Provident Funds Scheme, 1952. Used as the principal statutory reference for EPF scheme requirements.",
+                        "status": "UNVERIFIED",
+                        "effective_from": null,
+                        "effective_to": null,
+                        "last_verified": "2026-10-05"
+                      }
+                    ],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "EPFO:5d25af16432a464ddd92a18d",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.RECONCILIATION_SUMMARY",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "EPFO.CONTRIBUTION.RECONCILIATION_SUMMARY",
+                  "message": "Contribution reconciliation values were processed.",
+                  "evidence": {
+                    "field_paths": [
+                      "contribution.ecr_total",
+                      "contribution.challan_amount",
+                      "contribution.paid_amount"
+                    ],
+                    "details": {
+                      "ecr_total": "2400",
+                      "challan_amount": "2400",
+                      "paid_amount": "2400"
+                    },
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "EPFO_ECR_REVAMP_2025",
+                      "EPFO_SCHEME_1952"
+                    ],
+                    "sources": [
+                      {
+                        "source_id": "EPFO_ECR_REVAMP_2025",
+                        "title": "Revamped Electronic Challan-cum-Return (ECR)",
+                        "authority": "Employees' Provident Fund Organisation",
+                        "source_type": "OFFICIAL_EPFO_CIRCULAR",
+                        "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2025-2026/ECRRevamp_26092025.pdf",
+                        "description": "EPFO Circular No. Compliance/ECR Revamp/2025/12997 dated 26 September 2025 introducing the revamped ECR system for wage month September 2025 onwards.",
+                        "status": "UNVERIFIED",
+                        "effective_from": "2025-09-01",
+                        "effective_to": null,
+                        "last_verified": "2026-10-05"
+                      },
+                      {
+                        "source_id": "EPFO_SCHEME_1952",
+                        "title": "Employees' Provident Funds Scheme, 1952",
+                        "authority": "Government of India / Employees' Provident Fund Organisation",
+                        "source_type": "STATUTORY_SCHEME",
+                        "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFScheme.pdf",
+                        "description": "Official text of the Employees' Provident Funds Scheme, 1952. Used as the principal statutory reference for EPF scheme requirements.",
+                        "status": "UNVERIFIED",
+                        "effective_from": null,
+                        "effective_to": null,
+                        "last_verified": "2026-10-05"
+                      }
+                    ],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "EPFO:d60bd993a867dc0efc2715a7",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.CROSS_PERIOD",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "FAIL",
+                  "severity": "ERROR",
+                  "title": "EPFO.CONTRIBUTION.CROSS_PERIOD",
+                  "message": "Wage periods conflict across supplied records.",
+                  "evidence": {
+                    "field_paths": [
+                      "input"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": "Correct the structured input or supply traceable evidence.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [],
+                    "sources": [],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "FAIL",
+                  "remediation_hint": "Correct the structured input or supply traceable evidence."
+                },
+                {
+                  "finding_id": "EPFO:c8030b6c536f3a1f0f7300d3",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE",
+                  "message": "ECR rows and member records are needed for reconciliation.",
+                  "evidence": {
+                    "field_paths": [
+                      "input"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": "Correct the structured input or supply traceable evidence.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [],
+                    "sources": [],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Correct the structured input or supply traceable evidence."
+                },
+                {
+                  "finding_id": "EPFO:a546fafcdf6078c558dbcc66",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE",
+                  "message": "Complete ECR contribution rows are needed for reconciliation.",
+                  "evidence": {
+                    "field_paths": [
+                      "input"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": "Correct the structured input or supply traceable evidence.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [],
+                    "sources": [],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Correct the structured input or supply traceable evidence."
+                },
+                {
+                  "finding_id": "EPFO:e057a758765637bff75ea087",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED",
+                  "message": "Independent challan and payment records are needed to verify payment linkage.",
+                  "evidence": {
+                    "field_paths": [
+                      "input"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": "Correct the structured input or supply traceable evidence.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [],
+                    "sources": [],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Correct the structured input or supply traceable evidence."
+                },
+                {
+                  "finding_id": "EPFO:cc61cf67b21974e7b72d5b0b",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+                  "message": "Required evidence is missing: CHALLAN",
+                  "evidence": {
+                    "field_paths": [
+                      "input"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": "Correct the structured input or supply traceable evidence.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [],
+                    "sources": [],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Correct the structured input or supply traceable evidence."
+                },
+                {
+                  "finding_id": "EPFO:2e3755157f830842c91fe1a8",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+                  "message": "Required evidence is missing: PAYMENT_RECEIPT",
+                  "evidence": {
+                    "field_paths": [
+                      "input"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": "Correct the structured input or supply traceable evidence.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [],
+                    "sources": [],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Correct the structured input or supply traceable evidence."
+                },
+                {
+                  "finding_id": "EPFO:9ac732ce49d2c03c0ec9dbc1",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+                  "message": "Traceable document hash and page/row are required for CHALLAN",
+                  "evidence": {
+                    "field_paths": [
+                      "input"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": "Correct the structured input or supply traceable evidence.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [],
+                    "sources": [],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Correct the structured input or supply traceable evidence."
+                },
+                {
+                  "finding_id": "EPFO:d18d5a2c2e9e9df7d005d4de",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+                  "message": "Traceable document hash and page/row are required for PAYMENT_RECEIPT",
+                  "evidence": {
+                    "field_paths": [
+                      "input"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": "Correct the structured input or supply traceable evidence.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [],
+                    "sources": [],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Correct the structured input or supply traceable evidence."
+                },
+                {
+                  "finding_id": "EPFO:7f3a887fe772e0760639df12",
+                  "compliance": "EPFO_CONTRIBUTION",
+                  "rule_id": "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW",
+                  "rule_type": "STRUCTURED_VALIDATION",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW",
+                  "message": "Structured consistency checks only. Statutory applicability, contribution rates, ceilings, deadlines and source authenticity are not verified; professional review is required.",
+                  "evidence": {
+                    "field_paths": [
+                      "input"
+                    ],
+                    "details": {},
+                    "evidence_refs": [],
+                    "requires_provenance": true
+                  },
+                  "remediation": "Correct the structured input or supply traceable evidence.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [],
+                    "sources": [],
+                    "rule_version": "acos-epfo-1",
+                    "verification_status": "UNVERIFIED",
+                    "provenance": []
+                  },
+                  "domain": "EPFO",
+                  "compliance_id": "EPFO.CONTRIBUTION",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Correct the structured input or supply traceable evidence."
+                }
+              ],
+              "rules_evaluated": 13,
+              "rules_passed": 3,
+              "rules_failed": 2,
+              "rules_review": 8,
+              "rules_not_applicable": 0,
+              "metadata": {
+                "mandatory_rules_complete": false,
+                "rule_version": "acos-epfo-1",
+                "assessment_scope": "STRUCTURED_CONSISTENCY_ONLY",
+                "evidence_references": []
+              }
+            },
+            "execution_error": null,
+            "warnings": []
+          }
+        ],
+        "blocking_findings": [
+          {
+            "finding_id": "EPFO:7a85a486f23f364ef5ce540e",
+            "compliance": "EPFO_CONTRIBUTION",
+            "rule_id": "EPFO.CONTRIBUTION.PERIOD_MISMATCH",
+            "rule_type": "STRUCTURED_VALIDATION",
+            "status": "FAIL",
+            "severity": "ERROR",
+            "title": "EPFO.CONTRIBUTION.PERIOD_MISMATCH",
+            "message": "Contribution period does not match the assessment period.",
+            "evidence": {
+              "field_paths": [
+                "contribution.period",
+                "context.assessment_period"
+              ],
+              "details": {},
+              "evidence_refs": [],
+              "requires_provenance": true
+            },
+            "remediation": "Verify that the contribution evidence belongs to the intended period.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [
+                "EPFO_ECR_REVAMP_2025",
+                "EPFO_SCHEME_1952"
+              ],
+              "sources": [
+                {
+                  "source_id": "EPFO_ECR_REVAMP_2025",
+                  "title": "Revamped Electronic Challan-cum-Return (ECR)",
+                  "authority": "Employees' Provident Fund Organisation",
+                  "source_type": "OFFICIAL_EPFO_CIRCULAR",
+                  "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2025-2026/ECRRevamp_26092025.pdf",
+                  "description": "EPFO Circular No. Compliance/ECR Revamp/2025/12997 dated 26 September 2025 introducing the revamped ECR system for wage month September 2025 onwards.",
+                  "status": "UNVERIFIED",
+                  "effective_from": "2025-09-01",
+                  "effective_to": null,
+                  "last_verified": "2026-10-05"
+                },
+                {
+                  "source_id": "EPFO_SCHEME_1952",
+                  "title": "Employees' Provident Funds Scheme, 1952",
+                  "authority": "Government of India / Employees' Provident Fund Organisation",
+                  "source_type": "STATUTORY_SCHEME",
+                  "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFScheme.pdf",
+                  "description": "Official text of the Employees' Provident Funds Scheme, 1952. Used as the principal statutory reference for EPF scheme requirements.",
+                  "status": "UNVERIFIED",
+                  "effective_from": null,
+                  "effective_to": null,
+                  "last_verified": "2026-10-05"
+                }
+              ],
+              "rule_version": "acos-epfo-1",
+              "verification_status": "UNVERIFIED",
+              "provenance": []
+            },
+            "domain": "EPFO",
+            "compliance_id": "EPFO.CONTRIBUTION",
+            "outcome": "FAIL",
+            "remediation_hint": "Verify that the contribution evidence belongs to the intended period."
+          },
+          {
+            "finding_id": "EPFO:d60bd993a867dc0efc2715a7",
+            "compliance": "EPFO_CONTRIBUTION",
+            "rule_id": "EPFO.CONTRIBUTION.CROSS_PERIOD",
+            "rule_type": "STRUCTURED_VALIDATION",
+            "status": "FAIL",
+            "severity": "ERROR",
+            "title": "EPFO.CONTRIBUTION.CROSS_PERIOD",
+            "message": "Wage periods conflict across supplied records.",
+            "evidence": {
+              "field_paths": [
+                "input"
+              ],
+              "details": {},
+              "evidence_refs": [],
+              "requires_provenance": true
+            },
+            "remediation": "Correct the structured input or supply traceable evidence.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [],
+              "sources": [],
+              "rule_version": "acos-epfo-1",
+              "verification_status": "UNVERIFIED",
+              "provenance": []
+            },
+            "domain": "EPFO",
+            "compliance_id": "EPFO.CONTRIBUTION",
+            "outcome": "FAIL",
+            "remediation_hint": "Correct the structured input or supply traceable evidence."
+          }
+        ],
+        "review_findings": [
+          {
+            "finding_id": "EPFO:c8030b6c536f3a1f0f7300d3",
+            "compliance": "EPFO_CONTRIBUTION",
+            "rule_id": "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE",
+            "rule_type": "STRUCTURED_VALIDATION",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE",
+            "message": "ECR rows and member records are needed for reconciliation.",
+            "evidence": {
+              "field_paths": [
+                "input"
+              ],
+              "details": {},
+              "evidence_refs": [],
+              "requires_provenance": true
+            },
+            "remediation": "Correct the structured input or supply traceable evidence.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [],
+              "sources": [],
+              "rule_version": "acos-epfo-1",
+              "verification_status": "UNVERIFIED",
+              "provenance": []
+            },
+            "domain": "EPFO",
+            "compliance_id": "EPFO.CONTRIBUTION",
+            "outcome": "REVIEW",
+            "remediation_hint": "Correct the structured input or supply traceable evidence."
+          },
+          {
+            "finding_id": "EPFO:a546fafcdf6078c558dbcc66",
+            "compliance": "EPFO_CONTRIBUTION",
+            "rule_id": "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE",
+            "rule_type": "STRUCTURED_VALIDATION",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE",
+            "message": "Complete ECR contribution rows are needed for reconciliation.",
+            "evidence": {
+              "field_paths": [
+                "input"
+              ],
+              "details": {},
+              "evidence_refs": [],
+              "requires_provenance": true
+            },
+            "remediation": "Correct the structured input or supply traceable evidence.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [],
+              "sources": [],
+              "rule_version": "acos-epfo-1",
+              "verification_status": "UNVERIFIED",
+              "provenance": []
+            },
+            "domain": "EPFO",
+            "compliance_id": "EPFO.CONTRIBUTION",
+            "outcome": "REVIEW",
+            "remediation_hint": "Correct the structured input or supply traceable evidence."
+          },
+          {
+            "finding_id": "EPFO:e057a758765637bff75ea087",
+            "compliance": "EPFO_CONTRIBUTION",
+            "rule_id": "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED",
+            "rule_type": "STRUCTURED_VALIDATION",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED",
+            "message": "Independent challan and payment records are needed to verify payment linkage.",
+            "evidence": {
+              "field_paths": [
+                "input"
+              ],
+              "details": {},
+              "evidence_refs": [],
+              "requires_provenance": true
+            },
+            "remediation": "Correct the structured input or supply traceable evidence.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [],
+              "sources": [],
+              "rule_version": "acos-epfo-1",
+              "verification_status": "UNVERIFIED",
+              "provenance": []
+            },
+            "domain": "EPFO",
+            "compliance_id": "EPFO.CONTRIBUTION",
+            "outcome": "REVIEW",
+            "remediation_hint": "Correct the structured input or supply traceable evidence."
+          },
+          {
+            "finding_id": "EPFO:cc61cf67b21974e7b72d5b0b",
+            "compliance": "EPFO_CONTRIBUTION",
+            "rule_id": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+            "rule_type": "STRUCTURED_VALIDATION",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+            "message": "Required evidence is missing: CHALLAN",
+            "evidence": {
+              "field_paths": [
+                "input"
+              ],
+              "details": {},
+              "evidence_refs": [],
+              "requires_provenance": true
+            },
+            "remediation": "Correct the structured input or supply traceable evidence.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [],
+              "sources": [],
+              "rule_version": "acos-epfo-1",
+              "verification_status": "UNVERIFIED",
+              "provenance": []
+            },
+            "domain": "EPFO",
+            "compliance_id": "EPFO.CONTRIBUTION",
+            "outcome": "REVIEW",
+            "remediation_hint": "Correct the structured input or supply traceable evidence."
+          },
+          {
+            "finding_id": "EPFO:2e3755157f830842c91fe1a8",
+            "compliance": "EPFO_CONTRIBUTION",
+            "rule_id": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+            "rule_type": "STRUCTURED_VALIDATION",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+            "message": "Required evidence is missing: PAYMENT_RECEIPT",
+            "evidence": {
+              "field_paths": [
+                "input"
+              ],
+              "details": {},
+              "evidence_refs": [],
+              "requires_provenance": true
+            },
+            "remediation": "Correct the structured input or supply traceable evidence.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [],
+              "sources": [],
+              "rule_version": "acos-epfo-1",
+              "verification_status": "UNVERIFIED",
+              "provenance": []
+            },
+            "domain": "EPFO",
+            "compliance_id": "EPFO.CONTRIBUTION",
+            "outcome": "REVIEW",
+            "remediation_hint": "Correct the structured input or supply traceable evidence."
+          },
+          {
+            "finding_id": "EPFO:9ac732ce49d2c03c0ec9dbc1",
+            "compliance": "EPFO_CONTRIBUTION",
+            "rule_id": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+            "rule_type": "STRUCTURED_VALIDATION",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+            "message": "Traceable document hash and page/row are required for CHALLAN",
+            "evidence": {
+              "field_paths": [
+                "input"
+              ],
+              "details": {},
+              "evidence_refs": [],
+              "requires_provenance": true
+            },
+            "remediation": "Correct the structured input or supply traceable evidence.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [],
+              "sources": [],
+              "rule_version": "acos-epfo-1",
+              "verification_status": "UNVERIFIED",
+              "provenance": []
+            },
+            "domain": "EPFO",
+            "compliance_id": "EPFO.CONTRIBUTION",
+            "outcome": "REVIEW",
+            "remediation_hint": "Correct the structured input or supply traceable evidence."
+          },
+          {
+            "finding_id": "EPFO:d18d5a2c2e9e9df7d005d4de",
+            "compliance": "EPFO_CONTRIBUTION",
+            "rule_id": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+            "rule_type": "STRUCTURED_VALIDATION",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+            "message": "Traceable document hash and page/row are required for PAYMENT_RECEIPT",
+            "evidence": {
+              "field_paths": [
+                "input"
+              ],
+              "details": {},
+              "evidence_refs": [],
+              "requires_provenance": true
+            },
+            "remediation": "Correct the structured input or supply traceable evidence.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [],
+              "sources": [],
+              "rule_version": "acos-epfo-1",
+              "verification_status": "UNVERIFIED",
+              "provenance": []
+            },
+            "domain": "EPFO",
+            "compliance_id": "EPFO.CONTRIBUTION",
+            "outcome": "REVIEW",
+            "remediation_hint": "Correct the structured input or supply traceable evidence."
+          },
+          {
+            "finding_id": "EPFO:7f3a887fe772e0760639df12",
+            "compliance": "EPFO_CONTRIBUTION",
+            "rule_id": "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW",
+            "rule_type": "STRUCTURED_VALIDATION",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW",
+            "message": "Structured consistency checks only. Statutory applicability, contribution rates, ceilings, deadlines and source authenticity are not verified; professional review is required.",
+            "evidence": {
+              "field_paths": [
+                "input"
+              ],
+              "details": {},
+              "evidence_refs": [],
+              "requires_provenance": true
+            },
+            "remediation": "Correct the structured input or supply traceable evidence.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [],
+              "sources": [],
+              "rule_version": "acos-epfo-1",
+              "verification_status": "UNVERIFIED",
+              "provenance": []
+            },
+            "domain": "EPFO",
+            "compliance_id": "EPFO.CONTRIBUTION",
+            "outcome": "REVIEW",
+            "remediation_hint": "Correct the structured input or supply traceable evidence."
+          }
+        ],
+        "cross_module_findings": [],
+        "warnings": [],
+        "evidence_references": [],
+        "audit_trail": [
+          {
+            "sequence": 1,
+            "event_type": "REQUEST_RECEIVED",
+            "module_id": null,
+            "details": {
+              "requested_scope": [
+                "EPFO_CONTRIBUTION"
+              ],
+              "automatic_scope": false,
+              "input_fingerprint": "3f06c02b17ad57f780cbdbf89542c6644bd7332e665db6e702eae4a7bd3ba9d4",
+              "domain": "EPFO"
+            }
+          },
+          {
+            "sequence": 2,
+            "event_type": "MODULES_CONSIDERED",
+            "module_id": null,
+            "details": {
+              "modules": [
+                "EPFO_CONTRIBUTION"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event_type": "APPLICABILITY_RESULT",
+            "module_id": "EPFO_CONTRIBUTION",
+            "details": {
+              "status": "REQUIRED",
+              "reason": "Explicit structured evidence assessment only; statutory applicability requires review"
+            }
+          },
+          {
+            "sequence": 4,
+            "event_type": "DOCUMENTS_ROUTED",
+            "module_id": "EPFO_CONTRIBUTION",
+            "details": {
+              "document_ids": [],
+              "document_types": []
+            }
+          },
+          {
+            "sequence": 5,
+            "event_type": "MODULE_EXECUTION_STARTED",
+            "module_id": "EPFO_CONTRIBUTION",
+            "details": {}
+          },
+          {
+            "sequence": 6,
+            "event_type": "MODULE_EXECUTION_COMPLETED",
+            "module_id": "EPFO_CONTRIBUTION",
+            "details": {
+              "readiness": "NOT_READY_FOR_FILING"
+            }
+          },
+          {
+            "sequence": 7,
+            "event_type": "CONSOLIDATED_RESULT_GENERATED",
+            "module_id": null,
+            "details": {
+              "overall_readiness": "NOT_READY_FOR_FILING",
+              "blocking_findings": 2,
+              "review_findings": 8,
+              "cross_module_findings": 0
+            }
+          }
+        ],
+        "input_fingerprint": "3f06c02b17ad57f780cbdbf89542c6644bd7332e665db6e702eae4a7bd3ba9d4"
+      },
+      "critic_result": {
+        "verdict": "BLOCKED",
+        "original_readiness": "NOT_READY_FOR_FILING",
+        "effective_readiness": "NOT_READY_FOR_FILING",
+        "issues": [
+          {
+            "issue_id": "CRITIC:BLOCKING_FAIL_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.CROSS_PERIOD",
+            "code": "BLOCKING_FAIL_PRESENT",
+            "message": "Wage periods conflict across supplied records.",
+            "severity": "CRITICAL",
+            "recommended_action": "Resolve the deterministic blocking finding before filing.",
+            "affected_modules": [
+              "EPFO_CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.CROSS_PERIOD"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:BLOCKING_FAIL_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.PERIOD_MISMATCH",
+            "code": "BLOCKING_FAIL_PRESENT",
+            "message": "Contribution period does not match the assessment period.",
+            "severity": "CRITICAL",
+            "recommended_action": "Resolve the deterministic blocking finding before filing.",
+            "affected_modules": [
+              "EPFO_CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.PERIOD_MISMATCH"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "Required evidence is missing: PAYMENT_RECEIPT",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "EPFO_CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.DOCUMENT_MISSING"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "Structured consistency checks only. Statutory applicability, contribution rates, ceilings, deadlines and source authenticity are not verified; professional review is required.",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "EPFO_CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "ECR rows and member records are needed for reconciliation.",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "EPFO_CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "Independent challan and payment records are needed to verify payment linkage.",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "EPFO_CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "Traceable document hash and page/row are required for PAYMENT_RECEIPT",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "EPFO_CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.PROVENANCE_MISSING"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "Complete ECR contribution rows are needed for reconciliation.",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "EPFO_CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE"
+            ]
+          }
+        ],
+        "severity": "CRITICAL",
+        "recommended_action": "Resolve the deterministic blocking finding before filing.",
+        "affected_modules": [
+          "EPFO_CONTRIBUTION"
+        ],
+        "evidence_refs": [],
+        "assessment_fingerprint": "3f06c02b17ad57f780cbdbf89542c6644bd7332e665db6e702eae4a7bd3ba9d4"
+      },
+      "remediation_plan": {
+        "actions": [
+          {
+            "action_id": "REMEDIATE:EPFO_CONTRIBUTION:EPFO:2e3755157f830842c91fe1a8",
+            "module": "EPFO_CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "Required evidence is missing: PAYMENT_RECEIPT",
+            "required_action": "Supply the identified missing or corrected source document and rerun the deterministic module.",
+            "evidence_needed": [
+              "Requested source document with traceable provenance"
+            ],
+            "human_role": "Compliance reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.DOCUMENT_MISSING"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:EPFO_CONTRIBUTION:EPFO:7a85a486f23f364ef5ce540e",
+            "module": "EPFO_CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "Contribution period does not match the assessment period.",
+            "required_action": "Resolve the preserved deterministic finding and rerun the affected module.",
+            "evidence_needed": [],
+            "human_role": "Compliance reviewer",
+            "blocking": true,
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.PERIOD_MISMATCH"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:EPFO_CONTRIBUTION:EPFO:7f3a887fe772e0760639df12",
+            "module": "EPFO_CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "Structured consistency checks only. Statutory applicability, contribution rates, ceilings, deadlines and source authenticity are not verified; professional review is required.",
+            "required_action": "Verify the controlling date evidence and rerun the module deadline calculation.",
+            "evidence_needed": [
+              "Dated event and filing records"
+            ],
+            "human_role": "Company Secretary",
+            "blocking": false,
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:EPFO_CONTRIBUTION:EPFO:a546fafcdf6078c558dbcc66",
+            "module": "EPFO_CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "Complete ECR contribution rows are needed for reconciliation.",
+            "required_action": "Resolve the preserved deterministic finding and rerun the affected module.",
+            "evidence_needed": [],
+            "human_role": "Compliance reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:EPFO_CONTRIBUTION:EPFO:c8030b6c536f3a1f0f7300d3",
+            "module": "EPFO_CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "ECR rows and member records are needed for reconciliation.",
+            "required_action": "Resolve the preserved deterministic finding and rerun the affected module.",
+            "evidence_needed": [],
+            "human_role": "Compliance reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:EPFO_CONTRIBUTION:EPFO:cc61cf67b21974e7b72d5b0b",
+            "module": "EPFO_CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "Required evidence is missing: CHALLAN",
+            "required_action": "Supply the identified missing or corrected source document and rerun the deterministic module.",
+            "evidence_needed": [
+              "Requested source document with traceable provenance"
+            ],
+            "human_role": "Compliance reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.DOCUMENT_MISSING"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:EPFO_CONTRIBUTION:EPFO:d60bd993a867dc0efc2715a7",
+            "module": "EPFO_CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "Wage periods conflict across supplied records.",
+            "required_action": "Resolve the preserved deterministic finding and rerun the affected module.",
+            "evidence_needed": [],
+            "human_role": "Compliance reviewer",
+            "blocking": true,
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.CROSS_PERIOD"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:EPFO_CONTRIBUTION:EPFO:e057a758765637bff75ea087",
+            "module": "EPFO_CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "Independent challan and payment records are needed to verify payment linkage.",
+            "required_action": "Resolve the preserved deterministic finding and rerun the affected module.",
+            "evidence_needed": [],
+            "human_role": "Compliance reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:EPFO_CONTRIBUTION:EPFO:9ac732ce49d2c03c0ec9dbc1",
+            "module": "EPFO_CONTRIBUTION",
+            "priority": "MEDIUM",
+            "issue": "Traceable document hash and page/row are required for CHALLAN",
+            "required_action": "Verify extraction against the source document and attach page-level provenance.",
+            "evidence_needed": [
+              "Readable source document",
+              "Page-level provenance"
+            ],
+            "human_role": "Evidence reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.PROVENANCE_MISSING"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:EPFO_CONTRIBUTION:EPFO:d18d5a2c2e9e9df7d005d4de",
+            "module": "EPFO_CONTRIBUTION",
+            "priority": "MEDIUM",
+            "issue": "Traceable document hash and page/row are required for PAYMENT_RECEIPT",
+            "required_action": "Verify extraction against the source document and attach page-level provenance.",
+            "evidence_needed": [
+              "Readable source document",
+              "Page-level provenance"
+            ],
+            "human_role": "Evidence reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "EPFO.CONTRIBUTION.PROVENANCE_MISSING"
+            ],
+            "evidence_refs": []
+          }
+        ],
+        "has_blocking_actions": true,
+        "assessment_fingerprint": "3f06c02b17ad57f780cbdbf89542c6644bd7332e665db6e702eae4a7bd3ba9d4"
+      },
+      "approval_state": {
+        "machine_assessment": {
+          "overall_readiness": "NOT_READY_FOR_FILING",
+          "execution_plan": [
+            {
+              "module_id": "EPFO_CONTRIBUTION",
+              "requested_as": "EPFO_CONTRIBUTION",
+              "applicability_status": "REQUIRED",
+              "reason": "Explicit structured evidence assessment only; statutory applicability requires review",
+              "evidence_routed": [],
+              "missing_required_context": [],
+              "action": "EXECUTE"
+            }
+          ],
+          "module_results": [
+            {
+              "module_id": "EPFO_CONTRIBUTION",
+              "plan": {
+                "module_id": "EPFO_CONTRIBUTION",
+                "requested_as": "EPFO_CONTRIBUTION",
+                "applicability_status": "REQUIRED",
+                "reason": "Explicit structured evidence assessment only; statutory applicability requires review",
+                "evidence_routed": [],
+                "missing_required_context": [],
+                "action": "EXECUTE"
+              },
+              "readiness": "NOT_READY_FOR_FILING",
+              "compliance_result": {
+                "compliance": "EPFO_CONTRIBUTION",
+                "readiness": "NOT_READY_FOR_FILING",
+                "findings": [
+                  {
+                    "finding_id": "EPFO:7a85a486f23f364ef5ce540e",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.PERIOD_MISMATCH",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "FAIL",
+                    "severity": "ERROR",
+                    "title": "EPFO.CONTRIBUTION.PERIOD_MISMATCH",
+                    "message": "Contribution period does not match the assessment period.",
+                    "evidence": {
+                      "field_paths": [
+                        "contribution.period",
+                        "context.assessment_period"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": "Verify that the contribution evidence belongs to the intended period.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "EPFO_ECR_REVAMP_2025",
+                        "EPFO_SCHEME_1952"
+                      ],
+                      "sources": [
+                        {
+                          "source_id": "EPFO_ECR_REVAMP_2025",
+                          "title": "Revamped Electronic Challan-cum-Return (ECR)",
+                          "authority": "Employees' Provident Fund Organisation",
+                          "source_type": "OFFICIAL_EPFO_CIRCULAR",
+                          "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2025-2026/ECRRevamp_26092025.pdf",
+                          "description": "EPFO Circular No. Compliance/ECR Revamp/2025/12997 dated 26 September 2025 introducing the revamped ECR system for wage month September 2025 onwards.",
+                          "status": "UNVERIFIED",
+                          "effective_from": "2025-09-01",
+                          "effective_to": null,
+                          "last_verified": "2026-10-05"
+                        },
+                        {
+                          "source_id": "EPFO_SCHEME_1952",
+                          "title": "Employees' Provident Funds Scheme, 1952",
+                          "authority": "Government of India / Employees' Provident Fund Organisation",
+                          "source_type": "STATUTORY_SCHEME",
+                          "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFScheme.pdf",
+                          "description": "Official text of the Employees' Provident Funds Scheme, 1952. Used as the principal statutory reference for EPF scheme requirements.",
+                          "status": "UNVERIFIED",
+                          "effective_from": null,
+                          "effective_to": null,
+                          "last_verified": "2026-10-05"
+                        }
+                      ],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "FAIL",
+                    "remediation_hint": "Verify that the contribution evidence belongs to the intended period."
+                  },
+                  {
+                    "finding_id": "EPFO:80734d19c78aabe55c1bc844",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.ECR_CHALLAN_MATCH",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "EPFO.CONTRIBUTION.ECR_CHALLAN_MATCH",
+                    "message": "ECR contribution total matches the challan amount.",
+                    "evidence": {
+                      "field_paths": [
+                        "contribution.ecr_total",
+                        "contribution.challan_amount"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "EPFO_ECR_REVAMP_2025",
+                        "EPFO_SCHEME_1952"
+                      ],
+                      "sources": [
+                        {
+                          "source_id": "EPFO_ECR_REVAMP_2025",
+                          "title": "Revamped Electronic Challan-cum-Return (ECR)",
+                          "authority": "Employees' Provident Fund Organisation",
+                          "source_type": "OFFICIAL_EPFO_CIRCULAR",
+                          "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2025-2026/ECRRevamp_26092025.pdf",
+                          "description": "EPFO Circular No. Compliance/ECR Revamp/2025/12997 dated 26 September 2025 introducing the revamped ECR system for wage month September 2025 onwards.",
+                          "status": "UNVERIFIED",
+                          "effective_from": "2025-09-01",
+                          "effective_to": null,
+                          "last_verified": "2026-10-05"
+                        },
+                        {
+                          "source_id": "EPFO_SCHEME_1952",
+                          "title": "Employees' Provident Funds Scheme, 1952",
+                          "authority": "Government of India / Employees' Provident Fund Organisation",
+                          "source_type": "STATUTORY_SCHEME",
+                          "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFScheme.pdf",
+                          "description": "Official text of the Employees' Provident Funds Scheme, 1952. Used as the principal statutory reference for EPF scheme requirements.",
+                          "status": "UNVERIFIED",
+                          "effective_from": null,
+                          "effective_to": null,
+                          "last_verified": "2026-10-05"
+                        }
+                      ],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "EPFO:55a5e234e3a0c9614305dd67",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.PAYMENT_MATCH",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "EPFO.CONTRIBUTION.PAYMENT_MATCH",
+                    "message": "Payment amount matches the challan amount.",
+                    "evidence": {
+                      "field_paths": [
+                        "contribution.challan_amount",
+                        "contribution.paid_amount"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "EPFO_ECR_REVAMP_2025",
+                        "EPFO_SCHEME_1952"
+                      ],
+                      "sources": [
+                        {
+                          "source_id": "EPFO_ECR_REVAMP_2025",
+                          "title": "Revamped Electronic Challan-cum-Return (ECR)",
+                          "authority": "Employees' Provident Fund Organisation",
+                          "source_type": "OFFICIAL_EPFO_CIRCULAR",
+                          "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2025-2026/ECRRevamp_26092025.pdf",
+                          "description": "EPFO Circular No. Compliance/ECR Revamp/2025/12997 dated 26 September 2025 introducing the revamped ECR system for wage month September 2025 onwards.",
+                          "status": "UNVERIFIED",
+                          "effective_from": "2025-09-01",
+                          "effective_to": null,
+                          "last_verified": "2026-10-05"
+                        },
+                        {
+                          "source_id": "EPFO_SCHEME_1952",
+                          "title": "Employees' Provident Funds Scheme, 1952",
+                          "authority": "Government of India / Employees' Provident Fund Organisation",
+                          "source_type": "STATUTORY_SCHEME",
+                          "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFScheme.pdf",
+                          "description": "Official text of the Employees' Provident Funds Scheme, 1952. Used as the principal statutory reference for EPF scheme requirements.",
+                          "status": "UNVERIFIED",
+                          "effective_from": null,
+                          "effective_to": null,
+                          "last_verified": "2026-10-05"
+                        }
+                      ],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "EPFO:5d25af16432a464ddd92a18d",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.RECONCILIATION_SUMMARY",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "EPFO.CONTRIBUTION.RECONCILIATION_SUMMARY",
+                    "message": "Contribution reconciliation values were processed.",
+                    "evidence": {
+                      "field_paths": [
+                        "contribution.ecr_total",
+                        "contribution.challan_amount",
+                        "contribution.paid_amount"
+                      ],
+                      "details": {
+                        "ecr_total": "2400",
+                        "challan_amount": "2400",
+                        "paid_amount": "2400"
+                      },
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "EPFO_ECR_REVAMP_2025",
+                        "EPFO_SCHEME_1952"
+                      ],
+                      "sources": [
+                        {
+                          "source_id": "EPFO_ECR_REVAMP_2025",
+                          "title": "Revamped Electronic Challan-cum-Return (ECR)",
+                          "authority": "Employees' Provident Fund Organisation",
+                          "source_type": "OFFICIAL_EPFO_CIRCULAR",
+                          "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2025-2026/ECRRevamp_26092025.pdf",
+                          "description": "EPFO Circular No. Compliance/ECR Revamp/2025/12997 dated 26 September 2025 introducing the revamped ECR system for wage month September 2025 onwards.",
+                          "status": "UNVERIFIED",
+                          "effective_from": "2025-09-01",
+                          "effective_to": null,
+                          "last_verified": "2026-10-05"
+                        },
+                        {
+                          "source_id": "EPFO_SCHEME_1952",
+                          "title": "Employees' Provident Funds Scheme, 1952",
+                          "authority": "Government of India / Employees' Provident Fund Organisation",
+                          "source_type": "STATUTORY_SCHEME",
+                          "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFScheme.pdf",
+                          "description": "Official text of the Employees' Provident Funds Scheme, 1952. Used as the principal statutory reference for EPF scheme requirements.",
+                          "status": "UNVERIFIED",
+                          "effective_from": null,
+                          "effective_to": null,
+                          "last_verified": "2026-10-05"
+                        }
+                      ],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "EPFO:d60bd993a867dc0efc2715a7",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.CROSS_PERIOD",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "FAIL",
+                    "severity": "ERROR",
+                    "title": "EPFO.CONTRIBUTION.CROSS_PERIOD",
+                    "message": "Wage periods conflict across supplied records.",
+                    "evidence": {
+                      "field_paths": [
+                        "input"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": "Correct the structured input or supply traceable evidence.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [],
+                      "sources": [],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "FAIL",
+                    "remediation_hint": "Correct the structured input or supply traceable evidence."
+                  },
+                  {
+                    "finding_id": "EPFO:c8030b6c536f3a1f0f7300d3",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE",
+                    "message": "ECR rows and member records are needed for reconciliation.",
+                    "evidence": {
+                      "field_paths": [
+                        "input"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": "Correct the structured input or supply traceable evidence.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [],
+                      "sources": [],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Correct the structured input or supply traceable evidence."
+                  },
+                  {
+                    "finding_id": "EPFO:a546fafcdf6078c558dbcc66",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE",
+                    "message": "Complete ECR contribution rows are needed for reconciliation.",
+                    "evidence": {
+                      "field_paths": [
+                        "input"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": "Correct the structured input or supply traceable evidence.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [],
+                      "sources": [],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Correct the structured input or supply traceable evidence."
+                  },
+                  {
+                    "finding_id": "EPFO:e057a758765637bff75ea087",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED",
+                    "message": "Independent challan and payment records are needed to verify payment linkage.",
+                    "evidence": {
+                      "field_paths": [
+                        "input"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": "Correct the structured input or supply traceable evidence.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [],
+                      "sources": [],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Correct the structured input or supply traceable evidence."
+                  },
+                  {
+                    "finding_id": "EPFO:cc61cf67b21974e7b72d5b0b",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+                    "message": "Required evidence is missing: CHALLAN",
+                    "evidence": {
+                      "field_paths": [
+                        "input"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": "Correct the structured input or supply traceable evidence.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [],
+                      "sources": [],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Correct the structured input or supply traceable evidence."
+                  },
+                  {
+                    "finding_id": "EPFO:2e3755157f830842c91fe1a8",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+                    "message": "Required evidence is missing: PAYMENT_RECEIPT",
+                    "evidence": {
+                      "field_paths": [
+                        "input"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": "Correct the structured input or supply traceable evidence.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [],
+                      "sources": [],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Correct the structured input or supply traceable evidence."
+                  },
+                  {
+                    "finding_id": "EPFO:9ac732ce49d2c03c0ec9dbc1",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+                    "message": "Traceable document hash and page/row are required for CHALLAN",
+                    "evidence": {
+                      "field_paths": [
+                        "input"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": "Correct the structured input or supply traceable evidence.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [],
+                      "sources": [],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Correct the structured input or supply traceable evidence."
+                  },
+                  {
+                    "finding_id": "EPFO:d18d5a2c2e9e9df7d005d4de",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+                    "message": "Traceable document hash and page/row are required for PAYMENT_RECEIPT",
+                    "evidence": {
+                      "field_paths": [
+                        "input"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": "Correct the structured input or supply traceable evidence.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [],
+                      "sources": [],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Correct the structured input or supply traceable evidence."
+                  },
+                  {
+                    "finding_id": "EPFO:7f3a887fe772e0760639df12",
+                    "compliance": "EPFO_CONTRIBUTION",
+                    "rule_id": "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW",
+                    "rule_type": "STRUCTURED_VALIDATION",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW",
+                    "message": "Structured consistency checks only. Statutory applicability, contribution rates, ceilings, deadlines and source authenticity are not verified; professional review is required.",
+                    "evidence": {
+                      "field_paths": [
+                        "input"
+                      ],
+                      "details": {},
+                      "evidence_refs": [],
+                      "requires_provenance": true
+                    },
+                    "remediation": "Correct the structured input or supply traceable evidence.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [],
+                      "sources": [],
+                      "rule_version": "acos-epfo-1",
+                      "verification_status": "UNVERIFIED",
+                      "provenance": []
+                    },
+                    "domain": "EPFO",
+                    "compliance_id": "EPFO.CONTRIBUTION",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Correct the structured input or supply traceable evidence."
+                  }
+                ],
+                "rules_evaluated": 13,
+                "rules_passed": 3,
+                "rules_failed": 2,
+                "rules_review": 8,
+                "rules_not_applicable": 0,
+                "metadata": {
+                  "mandatory_rules_complete": false,
+                  "rule_version": "acos-epfo-1",
+                  "assessment_scope": "STRUCTURED_CONSISTENCY_ONLY",
+                  "evidence_references": []
+                }
+              },
+              "execution_error": null,
+              "warnings": []
+            }
+          ],
+          "blocking_findings": [
+            {
+              "finding_id": "EPFO:7a85a486f23f364ef5ce540e",
+              "compliance": "EPFO_CONTRIBUTION",
+              "rule_id": "EPFO.CONTRIBUTION.PERIOD_MISMATCH",
+              "rule_type": "STRUCTURED_VALIDATION",
+              "status": "FAIL",
+              "severity": "ERROR",
+              "title": "EPFO.CONTRIBUTION.PERIOD_MISMATCH",
+              "message": "Contribution period does not match the assessment period.",
+              "evidence": {
+                "field_paths": [
+                  "contribution.period",
+                  "context.assessment_period"
+                ],
+                "details": {},
+                "evidence_refs": [],
+                "requires_provenance": true
+              },
+              "remediation": "Verify that the contribution evidence belongs to the intended period.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [
+                  "EPFO_ECR_REVAMP_2025",
+                  "EPFO_SCHEME_1952"
+                ],
+                "sources": [
+                  {
+                    "source_id": "EPFO_ECR_REVAMP_2025",
+                    "title": "Revamped Electronic Challan-cum-Return (ECR)",
+                    "authority": "Employees' Provident Fund Organisation",
+                    "source_type": "OFFICIAL_EPFO_CIRCULAR",
+                    "url": "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2025-2026/ECRRevamp_26092025.pdf",
+                    "description": "EPFO Circular No. Compliance/ECR Revamp/2025/12997 dated 26 September 2025 introducing the revamped ECR system for wage month September 2025 onwards.",
+                    "status": "UNVERIFIED",
+                    "effective_from": "2025-09-01",
+                    "effective_to": null,
+                    "last_verified": "2026-10-05"
+                  },
+                  {
+                    "source_id": "EPFO_SCHEME_1952",
+                    "title": "Employees' Provident Funds Scheme, 1952",
+                    "authority": "Government of India / Employees' Provident Fund Organisation",
+                    "source_type": "STATUTORY_SCHEME",
+                    "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFScheme.pdf",
+                    "description": "Official text of the Employees' Provident Funds Scheme, 1952. Used as the principal statutory reference for EPF scheme requirements.",
+                    "status": "UNVERIFIED",
+                    "effective_from": null,
+                    "effective_to": null,
+                    "last_verified": "2026-10-05"
+                  }
+                ],
+                "rule_version": "acos-epfo-1",
+                "verification_status": "UNVERIFIED",
+                "provenance": []
+              },
+              "domain": "EPFO",
+              "compliance_id": "EPFO.CONTRIBUTION",
+              "outcome": "FAIL",
+              "remediation_hint": "Verify that the contribution evidence belongs to the intended period."
+            },
+            {
+              "finding_id": "EPFO:d60bd993a867dc0efc2715a7",
+              "compliance": "EPFO_CONTRIBUTION",
+              "rule_id": "EPFO.CONTRIBUTION.CROSS_PERIOD",
+              "rule_type": "STRUCTURED_VALIDATION",
+              "status": "FAIL",
+              "severity": "ERROR",
+              "title": "EPFO.CONTRIBUTION.CROSS_PERIOD",
+              "message": "Wage periods conflict across supplied records.",
+              "evidence": {
+                "field_paths": [
+                  "input"
+                ],
+                "details": {},
+                "evidence_refs": [],
+                "requires_provenance": true
+              },
+              "remediation": "Correct the structured input or supply traceable evidence.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [],
+                "sources": [],
+                "rule_version": "acos-epfo-1",
+                "verification_status": "UNVERIFIED",
+                "provenance": []
+              },
+              "domain": "EPFO",
+              "compliance_id": "EPFO.CONTRIBUTION",
+              "outcome": "FAIL",
+              "remediation_hint": "Correct the structured input or supply traceable evidence."
+            }
+          ],
+          "review_findings": [
+            {
+              "finding_id": "EPFO:c8030b6c536f3a1f0f7300d3",
+              "compliance": "EPFO_CONTRIBUTION",
+              "rule_id": "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE",
+              "rule_type": "STRUCTURED_VALIDATION",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE",
+              "message": "ECR rows and member records are needed for reconciliation.",
+              "evidence": {
+                "field_paths": [
+                  "input"
+                ],
+                "details": {},
+                "evidence_refs": [],
+                "requires_provenance": true
+              },
+              "remediation": "Correct the structured input or supply traceable evidence.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [],
+                "sources": [],
+                "rule_version": "acos-epfo-1",
+                "verification_status": "UNVERIFIED",
+                "provenance": []
+              },
+              "domain": "EPFO",
+              "compliance_id": "EPFO.CONTRIBUTION",
+              "outcome": "REVIEW",
+              "remediation_hint": "Correct the structured input or supply traceable evidence."
+            },
+            {
+              "finding_id": "EPFO:a546fafcdf6078c558dbcc66",
+              "compliance": "EPFO_CONTRIBUTION",
+              "rule_id": "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE",
+              "rule_type": "STRUCTURED_VALIDATION",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE",
+              "message": "Complete ECR contribution rows are needed for reconciliation.",
+              "evidence": {
+                "field_paths": [
+                  "input"
+                ],
+                "details": {},
+                "evidence_refs": [],
+                "requires_provenance": true
+              },
+              "remediation": "Correct the structured input or supply traceable evidence.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [],
+                "sources": [],
+                "rule_version": "acos-epfo-1",
+                "verification_status": "UNVERIFIED",
+                "provenance": []
+              },
+              "domain": "EPFO",
+              "compliance_id": "EPFO.CONTRIBUTION",
+              "outcome": "REVIEW",
+              "remediation_hint": "Correct the structured input or supply traceable evidence."
+            },
+            {
+              "finding_id": "EPFO:e057a758765637bff75ea087",
+              "compliance": "EPFO_CONTRIBUTION",
+              "rule_id": "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED",
+              "rule_type": "STRUCTURED_VALIDATION",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED",
+              "message": "Independent challan and payment records are needed to verify payment linkage.",
+              "evidence": {
+                "field_paths": [
+                  "input"
+                ],
+                "details": {},
+                "evidence_refs": [],
+                "requires_provenance": true
+              },
+              "remediation": "Correct the structured input or supply traceable evidence.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [],
+                "sources": [],
+                "rule_version": "acos-epfo-1",
+                "verification_status": "UNVERIFIED",
+                "provenance": []
+              },
+              "domain": "EPFO",
+              "compliance_id": "EPFO.CONTRIBUTION",
+              "outcome": "REVIEW",
+              "remediation_hint": "Correct the structured input or supply traceable evidence."
+            },
+            {
+              "finding_id": "EPFO:cc61cf67b21974e7b72d5b0b",
+              "compliance": "EPFO_CONTRIBUTION",
+              "rule_id": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+              "rule_type": "STRUCTURED_VALIDATION",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+              "message": "Required evidence is missing: CHALLAN",
+              "evidence": {
+                "field_paths": [
+                  "input"
+                ],
+                "details": {},
+                "evidence_refs": [],
+                "requires_provenance": true
+              },
+              "remediation": "Correct the structured input or supply traceable evidence.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [],
+                "sources": [],
+                "rule_version": "acos-epfo-1",
+                "verification_status": "UNVERIFIED",
+                "provenance": []
+              },
+              "domain": "EPFO",
+              "compliance_id": "EPFO.CONTRIBUTION",
+              "outcome": "REVIEW",
+              "remediation_hint": "Correct the structured input or supply traceable evidence."
+            },
+            {
+              "finding_id": "EPFO:2e3755157f830842c91fe1a8",
+              "compliance": "EPFO_CONTRIBUTION",
+              "rule_id": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+              "rule_type": "STRUCTURED_VALIDATION",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+              "message": "Required evidence is missing: PAYMENT_RECEIPT",
+              "evidence": {
+                "field_paths": [
+                  "input"
+                ],
+                "details": {},
+                "evidence_refs": [],
+                "requires_provenance": true
+              },
+              "remediation": "Correct the structured input or supply traceable evidence.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [],
+                "sources": [],
+                "rule_version": "acos-epfo-1",
+                "verification_status": "UNVERIFIED",
+                "provenance": []
+              },
+              "domain": "EPFO",
+              "compliance_id": "EPFO.CONTRIBUTION",
+              "outcome": "REVIEW",
+              "remediation_hint": "Correct the structured input or supply traceable evidence."
+            },
+            {
+              "finding_id": "EPFO:9ac732ce49d2c03c0ec9dbc1",
+              "compliance": "EPFO_CONTRIBUTION",
+              "rule_id": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+              "rule_type": "STRUCTURED_VALIDATION",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+              "message": "Traceable document hash and page/row are required for CHALLAN",
+              "evidence": {
+                "field_paths": [
+                  "input"
+                ],
+                "details": {},
+                "evidence_refs": [],
+                "requires_provenance": true
+              },
+              "remediation": "Correct the structured input or supply traceable evidence.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [],
+                "sources": [],
+                "rule_version": "acos-epfo-1",
+                "verification_status": "UNVERIFIED",
+                "provenance": []
+              },
+              "domain": "EPFO",
+              "compliance_id": "EPFO.CONTRIBUTION",
+              "outcome": "REVIEW",
+              "remediation_hint": "Correct the structured input or supply traceable evidence."
+            },
+            {
+              "finding_id": "EPFO:d18d5a2c2e9e9df7d005d4de",
+              "compliance": "EPFO_CONTRIBUTION",
+              "rule_id": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+              "rule_type": "STRUCTURED_VALIDATION",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+              "message": "Traceable document hash and page/row are required for PAYMENT_RECEIPT",
+              "evidence": {
+                "field_paths": [
+                  "input"
+                ],
+                "details": {},
+                "evidence_refs": [],
+                "requires_provenance": true
+              },
+              "remediation": "Correct the structured input or supply traceable evidence.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [],
+                "sources": [],
+                "rule_version": "acos-epfo-1",
+                "verification_status": "UNVERIFIED",
+                "provenance": []
+              },
+              "domain": "EPFO",
+              "compliance_id": "EPFO.CONTRIBUTION",
+              "outcome": "REVIEW",
+              "remediation_hint": "Correct the structured input or supply traceable evidence."
+            },
+            {
+              "finding_id": "EPFO:7f3a887fe772e0760639df12",
+              "compliance": "EPFO_CONTRIBUTION",
+              "rule_id": "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW",
+              "rule_type": "STRUCTURED_VALIDATION",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW",
+              "message": "Structured consistency checks only. Statutory applicability, contribution rates, ceilings, deadlines and source authenticity are not verified; professional review is required.",
+              "evidence": {
+                "field_paths": [
+                  "input"
+                ],
+                "details": {},
+                "evidence_refs": [],
+                "requires_provenance": true
+              },
+              "remediation": "Correct the structured input or supply traceable evidence.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [],
+                "sources": [],
+                "rule_version": "acos-epfo-1",
+                "verification_status": "UNVERIFIED",
+                "provenance": []
+              },
+              "domain": "EPFO",
+              "compliance_id": "EPFO.CONTRIBUTION",
+              "outcome": "REVIEW",
+              "remediation_hint": "Correct the structured input or supply traceable evidence."
+            }
+          ],
+          "cross_module_findings": [],
+          "warnings": [],
+          "evidence_references": [],
+          "audit_trail": [
+            {
+              "sequence": 1,
+              "event_type": "REQUEST_RECEIVED",
+              "module_id": null,
+              "details": {
+                "requested_scope": [
+                  "EPFO_CONTRIBUTION"
+                ],
+                "automatic_scope": false,
+                "input_fingerprint": "3f06c02b17ad57f780cbdbf89542c6644bd7332e665db6e702eae4a7bd3ba9d4",
+                "domain": "EPFO"
+              }
+            },
+            {
+              "sequence": 2,
+              "event_type": "MODULES_CONSIDERED",
+              "module_id": null,
+              "details": {
+                "modules": [
+                  "EPFO_CONTRIBUTION"
+                ]
+              }
+            },
+            {
+              "sequence": 3,
+              "event_type": "APPLICABILITY_RESULT",
+              "module_id": "EPFO_CONTRIBUTION",
+              "details": {
+                "status": "REQUIRED",
+                "reason": "Explicit structured evidence assessment only; statutory applicability requires review"
+              }
+            },
+            {
+              "sequence": 4,
+              "event_type": "DOCUMENTS_ROUTED",
+              "module_id": "EPFO_CONTRIBUTION",
+              "details": {
+                "document_ids": [],
+                "document_types": []
+              }
+            },
+            {
+              "sequence": 5,
+              "event_type": "MODULE_EXECUTION_STARTED",
+              "module_id": "EPFO_CONTRIBUTION",
+              "details": {}
+            },
+            {
+              "sequence": 6,
+              "event_type": "MODULE_EXECUTION_COMPLETED",
+              "module_id": "EPFO_CONTRIBUTION",
+              "details": {
+                "readiness": "NOT_READY_FOR_FILING"
+              }
+            },
+            {
+              "sequence": 7,
+              "event_type": "CONSOLIDATED_RESULT_GENERATED",
+              "module_id": null,
+              "details": {
+                "overall_readiness": "NOT_READY_FOR_FILING",
+                "blocking_findings": 2,
+                "review_findings": 8,
+                "cross_module_findings": 0
+              }
+            }
+          ],
+          "input_fingerprint": "3f06c02b17ad57f780cbdbf89542c6644bd7332e665db6e702eae4a7bd3ba9d4"
+        },
+        "critic_result": {
+          "verdict": "BLOCKED",
+          "original_readiness": "NOT_READY_FOR_FILING",
+          "effective_readiness": "NOT_READY_FOR_FILING",
+          "issues": [
+            {
+              "issue_id": "CRITIC:BLOCKING_FAIL_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.CROSS_PERIOD",
+              "code": "BLOCKING_FAIL_PRESENT",
+              "message": "Wage periods conflict across supplied records.",
+              "severity": "CRITICAL",
+              "recommended_action": "Resolve the deterministic blocking finding before filing.",
+              "affected_modules": [
+                "EPFO_CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "EPFO.CONTRIBUTION.CROSS_PERIOD"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:BLOCKING_FAIL_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.PERIOD_MISMATCH",
+              "code": "BLOCKING_FAIL_PRESENT",
+              "message": "Contribution period does not match the assessment period.",
+              "severity": "CRITICAL",
+              "recommended_action": "Resolve the deterministic blocking finding before filing.",
+              "affected_modules": [
+                "EPFO_CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "EPFO.CONTRIBUTION.PERIOD_MISMATCH"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.DOCUMENT_MISSING",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "Required evidence is missing: PAYMENT_RECEIPT",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "EPFO_CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "EPFO.CONTRIBUTION.DOCUMENT_MISSING"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "Structured consistency checks only. Statutory applicability, contribution rates, ceilings, deadlines and source authenticity are not verified; professional review is required.",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "EPFO_CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "EPFO.CONTRIBUTION.LEGAL_SCOPE_REVIEW"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "ECR rows and member records are needed for reconciliation.",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "EPFO_CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "EPFO.CONTRIBUTION.MEMBER_RECON_INCOMPLETE"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "Independent challan and payment records are needed to verify payment linkage.",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "EPFO_CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "EPFO.CONTRIBUTION.PAYMENT_LINK_UNVERIFIED"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.PROVENANCE_MISSING",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "Traceable document hash and page/row are required for PAYMENT_RECEIPT",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "EPFO_CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "EPFO.CONTRIBUTION.PROVENANCE_MISSING"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:EPFO_CONTRIBUTION:EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "Complete ECR contribution rows are needed for reconciliation.",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "EPFO_CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "EPFO.CONTRIBUTION.TOTAL_RECON_INCOMPLETE"
+              ]
+            }
+          ],
+          "severity": "CRITICAL",
+          "recommended_action": "Resolve the deterministic blocking finding before filing.",
+          "affected_modules": [
+            "EPFO_CONTRIBUTION"
+          ],
+          "evidence_refs": [],
+          "assessment_fingerprint": "3f06c02b17ad57f780cbdbf89542c6644bd7332e665db6e702eae4a7bd3ba9d4"
+        },
+        "workflow_status": "AWAITING_HUMAN_REVIEW",
+        "decisions": [],
+        "audit_trail": [
+          {
+            "sequence": 1,
+            "event_type": "REQUEST_RECEIVED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "requested_scope": [
+                "EPFO_CONTRIBUTION"
+              ],
+              "automatic_scope": false,
+              "input_fingerprint": "3f06c02b17ad57f780cbdbf89542c6644bd7332e665db6e702eae4a7bd3ba9d4",
+              "domain": "EPFO"
+            }
+          },
+          {
+            "sequence": 2,
+            "event_type": "MODULES_CONSIDERED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "modules": [
+                "EPFO_CONTRIBUTION"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event_type": "APPLICABILITY_RESULT",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "status": "REQUIRED",
+              "reason": "Explicit structured evidence assessment only; statutory applicability requires review"
+            }
+          },
+          {
+            "sequence": 4,
+            "event_type": "DOCUMENTS_ROUTED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "document_ids": [],
+              "document_types": []
+            }
+          },
+          {
+            "sequence": 5,
+            "event_type": "MODULE_EXECUTION_STARTED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {}
+          },
+          {
+            "sequence": 6,
+            "event_type": "MODULE_EXECUTION_COMPLETED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "readiness": "NOT_READY_FOR_FILING"
+            }
+          },
+          {
+            "sequence": 7,
+            "event_type": "CONSOLIDATED_RESULT_GENERATED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "overall_readiness": "NOT_READY_FOR_FILING",
+              "blocking_findings": 2,
+              "review_findings": 8,
+              "cross_module_findings": 0
+            }
+          },
+          {
+            "sequence": 8,
+            "event_type": "CRITIC_STARTED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "machine_readiness": "NOT_READY_FOR_FILING"
+            }
+          },
+          {
+            "sequence": 9,
+            "event_type": "CRITIC_COMPLETED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "verdict": "BLOCKED",
+              "effective_readiness": "NOT_READY_FOR_FILING",
+              "issue_count": 8
+            }
+          },
+          {
+            "sequence": 10,
+            "event_type": "REMEDIATION_GENERATED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "action_count": 10,
+              "blocking": true
+            }
+          },
+          {
+            "sequence": 11,
+            "event_type": "HUMAN_REVIEW_REQUESTED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "machine_readiness": "NOT_READY_FOR_FILING",
+              "critic_verdict": "BLOCKED"
+            }
+          }
+        ]
+      },
+      "audit_trail": [
+        {
+          "sequence": 1,
+          "event_type": "REQUEST_RECEIVED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "requested_scope": [
+              "EPFO_CONTRIBUTION"
+            ],
+            "automatic_scope": false,
+            "input_fingerprint": "3f06c02b17ad57f780cbdbf89542c6644bd7332e665db6e702eae4a7bd3ba9d4",
+            "domain": "EPFO"
+          }
+        },
+        {
+          "sequence": 2,
+          "event_type": "MODULES_CONSIDERED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "modules": [
+              "EPFO_CONTRIBUTION"
+            ]
+          }
+        },
+        {
+          "sequence": 3,
+          "event_type": "APPLICABILITY_RESULT",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "status": "REQUIRED",
+            "reason": "Explicit structured evidence assessment only; statutory applicability requires review"
+          }
+        },
+        {
+          "sequence": 4,
+          "event_type": "DOCUMENTS_ROUTED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "document_ids": [],
+            "document_types": []
+          }
+        },
+        {
+          "sequence": 5,
+          "event_type": "MODULE_EXECUTION_STARTED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {}
+        },
+        {
+          "sequence": 6,
+          "event_type": "MODULE_EXECUTION_COMPLETED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "readiness": "NOT_READY_FOR_FILING"
+          }
+        },
+        {
+          "sequence": 7,
+          "event_type": "CONSOLIDATED_RESULT_GENERATED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "overall_readiness": "NOT_READY_FOR_FILING",
+            "blocking_findings": 2,
+            "review_findings": 8,
+            "cross_module_findings": 0
+          }
+        },
+        {
+          "sequence": 8,
+          "event_type": "CRITIC_STARTED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "machine_readiness": "NOT_READY_FOR_FILING"
+          }
+        },
+        {
+          "sequence": 9,
+          "event_type": "CRITIC_COMPLETED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "verdict": "BLOCKED",
+            "effective_readiness": "NOT_READY_FOR_FILING",
+            "issue_count": 8
+          }
+        },
+        {
+          "sequence": 10,
+          "event_type": "REMEDIATION_GENERATED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "action_count": 10,
+            "blocking": true
+          }
+        },
+        {
+          "sequence": 11,
+          "event_type": "HUMAN_REVIEW_REQUESTED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "machine_readiness": "NOT_READY_FOR_FILING",
+            "critic_verdict": "BLOCKED"
+          }
+        }
+      ],
+      "report": null,
+      "company_summary": null
+    },
+    "citations": [],
+    "scope": "NORMAL_SELECTED_MODULE_WORKFLOW",
+    "execution_errors": 0,
+    "findings_count": 13
+  },
+  "seconds": 0.0042441000005055685,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

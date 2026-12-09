@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-turnover_mismatch",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B2",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:36:57.937804+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "Taxable value in the invoice record (10000) does not match the summary taxable value (20000).",
+      "There is a discrepancy between the invoice-level data and the summary-level data provided in the facts."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"Taxable value in the invoice record (10000) does not match the summary taxable value (20000).\",\n    \"There is a discrepancy between the invoice-level data and the summary-level data provided in the facts.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 84,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 533,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 533
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 617,
+    "traffic_type": null
+  },
+  "seconds": 4.698386300000493,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 5.160000000614673e-05,
+  "prompt_sha256": "4a34fde32ae365bc9ddc69b206c98eb5a961bda28a274e3988c71337c27a4b37"
+}

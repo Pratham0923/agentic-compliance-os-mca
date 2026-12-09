@@ -1,0 +1,28 @@
+{
+  "case_id": "ESIC-payment_mismatch",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B3",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:35:17.404227+00:00",
+  "status": "ok",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "payment reconciliation mismatch"
+    ],
+    "citations": [],
+    "scope": "BOUNDED_STRUCTURED_REFERENCE"
+  },
+  "seconds": 5.559999954130035e-05,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

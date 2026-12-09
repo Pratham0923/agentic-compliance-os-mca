@@ -1,0 +1,57 @@
+{
+  "case_id": "MCA-wrong_period",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:06.745158+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "The evaluation requires verifying the filing deadline and correctness of standalone AOC-4 for an ordinary private company, but the provided financial statements and board report cite different financial years (2024-05 vs 2026), creating a temporal inconsistency in the synthetic corporate evidence.",
+      "Specific statutory provisions governing the exact filing timeline for AOC-4 under the Companies Act, 2013 were not retrieved in the legal snippet results to conclusively verify deadlines against the evaluation date."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_0.pdf",
+        "page": 1,
+        "quote": "For the financial year ended 31 March 2025"
+      },
+      {
+        "source_document": "BOARD_REPORT_1.pdf",
+        "page": 1,
+        "quote": "For the financial year ended 31 March 2026"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"The evaluation requires verifying the filing deadline and correctness of standalone AOC-4 for an ordinary private company, but the provided financial statements and board report cite different financial years (2024-05 vs 2026), creating a temporal inconsistency in the synthetic corporate evidence.\",\n    \"Specific statutory provisions governing the exact filing timeline for AOC-4 under the Companies Act, 2013 were not retrieved in the legal snippet results to conclusively verify deadlines against the evaluation date.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_0.pdf\",\n      \"page\": 1,\n      \"quote\": \"For the financial year ended 31 March 2025\"\n    },\n    {\n      \"source_document\": \"BOARD_REPORT_1.pdf\",\n      \"page\": 1,\n      \"quote\": \"For the financial year ended 31 March 2026\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 236,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4375,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4375
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4611,
+    "traffic_type": null
+  },
+  "seconds": 2.967636400000629,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 0.05835619999925257,
+  "prompt_sha256": "c210a5d6cfb1ca5ae2e858b34dd39154edab91c4cd91c17be7ebeb8be8ece237"
+}

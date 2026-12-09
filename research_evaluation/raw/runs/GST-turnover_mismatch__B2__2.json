@@ -1,0 +1,19 @@
+{
+  "case_id": "GST-turnover_mismatch",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B2",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:03.062334+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.125817800000732,
+  "attempts": 1,
+  "preparation_seconds": 5.160000000614673e-05,
+  "prompt_sha256": "4a34fde32ae365bc9ddc69b206c98eb5a961bda28a274e3988c71337c27a4b37"
+}

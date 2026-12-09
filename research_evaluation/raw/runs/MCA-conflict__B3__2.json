@@ -1,0 +1,28 @@
+{
+  "case_id": "MCA-conflict",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B3",
+  "run": 2,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:35:18.270396+00:00",
+  "status": "ok",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "evidence or authority unresolved"
+    ],
+    "citations": [],
+    "scope": "BOUNDED_STRUCTURED_REFERENCE"
+  },
+  "seconds": 1.1899999663000926e-05,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

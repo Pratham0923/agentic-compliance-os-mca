@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-summary_mismatch",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:06.130499+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "Mismatch found between the invoice tax amount (1800) and the summary tax amount (1900) for the 18% rate.",
+      "Invoice-to-summary consistency check failed as taxable values match (10000) but tax amounts differ."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"Mismatch found between the invoice tax amount (1800) and the summary tax amount (1900) for the 18% rate.\",\n    \"Invoice-to-summary consistency check failed as taxable values match (10000) but tax amounts differ.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 90,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 395,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 395
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 485,
+    "traffic_type": null
+  },
+  "seconds": 2.252867700000934,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 1.6999983927235007e-06,
+  "prompt_sha256": "14f17eb6c8c8d35d12a39e90d766199100bf9c9d620e4f5dde9b8b1cba514955"
+}

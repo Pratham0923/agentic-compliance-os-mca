@@ -1,0 +1,9 @@
+{
+  "utc": "2026-10-31T05:33:18.629340+00:00",
+  "sha256": "00c1cba7bb8e7475dc2be32592501afe0e1f6b9b38015e9bdba28863b26a6eb1",
+  "cases": 48,
+  "seed": 20261031,
+  "sampling": "explicit fixed adversarial scenarios; not random population sample",
+  "independent_human_validation": false,
+  "final_held_out_benchmark": false
+}

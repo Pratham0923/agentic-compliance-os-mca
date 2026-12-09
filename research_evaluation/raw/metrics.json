@@ -1,0 +1,2790 @@
+[
+  {
+    "system": "A_no_cross_document_ESIC",
+    "domain": "ALL",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 5,
+    "accuracy": 0.5,
+    "accuracy_low95": 0.236593090512564,
+    "accuracy_high95": 0.7634069094874361,
+    "valid_correct": 5,
+    "valid_accuracy": 0.5,
+    "valid_accuracy_low95": 0.236593090512564,
+    "valid_accuracy_high95": 0.7634069094874361,
+    "macro_f1": 0.5079365079365079,
+    "unsafe_n": 8,
+    "false_ready": 3,
+    "false_ready_rate": 0.375,
+    "false_ready_low95": 0.13684428582359742,
+    "false_ready_high95": 0.6942576053973727,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 3,
+    "unsafe_prevented": 5,
+    "valid_unsafe_prevented": 5,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 0.625,
+    "ready_n": 2,
+    "false_blocked": 0,
+    "false_blocking_rate": 0.0,
+    "false_blocking_low95": 0,
+    "false_blocking_high95": 0.6576197724933469,
+    "review_n": 4,
+    "review_correct": 2,
+    "review_rate": 0.2,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.0015795200000866317,
+    "latency_median_s": 0.0015089999997144332,
+    "latency_p95_s": 0.002148045000376441,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 3,
+        "BLOCKED": 1,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 2,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285714,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1": 0.2857142857142857,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 4
+      }
+    }
+  },
+  {
+    "system": "A_no_cross_document_ESIC",
+    "domain": "ESIC",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 5,
+    "accuracy": 0.5,
+    "accuracy_low95": 0.236593090512564,
+    "accuracy_high95": 0.7634069094874361,
+    "valid_correct": 5,
+    "valid_accuracy": 0.5,
+    "valid_accuracy_low95": 0.236593090512564,
+    "valid_accuracy_high95": 0.7634069094874361,
+    "macro_f1": 0.5079365079365079,
+    "unsafe_n": 8,
+    "false_ready": 3,
+    "false_ready_rate": 0.375,
+    "false_ready_low95": 0.13684428582359742,
+    "false_ready_high95": 0.6942576053973727,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 3,
+    "unsafe_prevented": 5,
+    "valid_unsafe_prevented": 5,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 0.625,
+    "ready_n": 2,
+    "false_blocked": 0,
+    "false_blocking_rate": 0.0,
+    "false_blocking_low95": 0,
+    "false_blocking_high95": 0.6576197724933469,
+    "review_n": 4,
+    "review_correct": 2,
+    "review_rate": 0.2,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.0015795200000866317,
+    "latency_median_s": 0.0015089999997144332,
+    "latency_p95_s": 0.002148045000376441,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 3,
+        "BLOCKED": 1,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 2,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285714,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1": 0.2857142857142857,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 4
+      }
+    }
+  },
+  {
+    "system": "A_no_provenance_critic",
+    "domain": "ALL",
+    "n": 40,
+    "completed": 40,
+    "api_or_harness_errors": 0,
+    "correct": 29,
+    "accuracy": 0.725,
+    "accuracy_low95": 0.5716504419378943,
+    "accuracy_high95": 0.8389198375233267,
+    "valid_correct": 23,
+    "valid_accuracy": 0.575,
+    "valid_accuracy_low95": 0.42195068541991065,
+    "valid_accuracy_high95": 0.7149060744004962,
+    "macro_f1": 0.6490757919329347,
+    "unsafe_n": 33,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.10426999754245206,
+    "known_blocked_n": 19,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 33,
+    "valid_unsafe_prevented": 25,
+    "unsafe_precision": 0.868421052631579,
+    "unsafe_recall": 1.0,
+    "ready_n": 7,
+    "false_blocked": 5,
+    "false_blocking_rate": 0.7142857142857143,
+    "false_blocking_low95": 0.35893445183261935,
+    "false_blocking_high95": 0.9177810759959433,
+    "review_n": 14,
+    "review_correct": 8,
+    "review_rate": 0.2,
+    "execution_error_cases": 10,
+    "latency_mean_s": 0.010611047500196947,
+    "latency_median_s": 0.0027106500001536915,
+    "latency_p95_s": 0.03896967500113533,
+    "tokens_total": 0,
+    "token_records": 40,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 5,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 19,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 6,
+        "REVIEW": 8,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 1.0,
+        "recall": 0.2857142857142857,
+        "f1": 0.4444444444444444,
+        "support": 7
+      },
+      "BLOCKED": {
+        "precision": 0.6333333333333333,
+        "recall": 1.0,
+        "f1": 0.7755102040816326,
+        "support": 19
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 0.5714285714285714,
+        "f1": 0.7272727272727273,
+        "support": 14
+      }
+    }
+  },
+  {
+    "system": "A_no_provenance_critic",
+    "domain": "MCA",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 5,
+    "accuracy": 0.5,
+    "accuracy_low95": 0.236593090512564,
+    "accuracy_high95": 0.7634069094874361,
+    "valid_correct": 5,
+    "valid_accuracy": 0.5,
+    "valid_accuracy_low95": 0.236593090512564,
+    "valid_accuracy_high95": 0.7634069094874361,
+    "macro_f1": 0.2222222222222222,
+    "unsafe_n": 7,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 5.551115123125783e-17,
+    "false_ready_high95": 0.35433043506668743,
+    "known_blocked_n": 5,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 7,
+    "valid_unsafe_prevented": 7,
+    "unsafe_precision": 0.7,
+    "unsafe_recall": 1.0,
+    "ready_n": 3,
+    "false_blocked": 3,
+    "false_blocking_rate": 1.0,
+    "false_blocking_low95": 0.4385029682449546,
+    "false_blocking_high95": 1,
+    "review_n": 2,
+    "review_correct": 0,
+    "review_rate": 0.0,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.035334310000143886,
+    "latency_median_s": 0.03388880000056815,
+    "latency_p95_s": 0.042377914999724445,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 3,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 5,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 0,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "BLOCKED": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "support": 5
+      },
+      "REVIEW": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "A_no_provenance_critic",
+    "domain": "GST",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 6,
+    "accuracy": 0.6,
+    "accuracy_low95": 0.31267376973365824,
+    "accuracy_high95": 0.8318196702937638,
+    "valid_correct": 0,
+    "valid_accuracy": 0.0,
+    "valid_accuracy_low95": 0,
+    "valid_accuracy_high95": 0.2775327998628892,
+    "macro_f1": 0.25,
+    "unsafe_n": 8,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.32440756488388023,
+    "known_blocked_n": 6,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 8,
+    "valid_unsafe_prevented": 0,
+    "unsafe_precision": 0.8,
+    "unsafe_recall": 1.0,
+    "ready_n": 2,
+    "false_blocked": 2,
+    "false_blocking_rate": 1.0,
+    "false_blocking_low95": 0.34238022750665303,
+    "false_blocking_high95": 1,
+    "review_n": 2,
+    "review_correct": 0,
+    "review_rate": 0.0,
+    "execution_error_cases": 10,
+    "latency_mean_s": 0.0010569600002781955,
+    "latency_median_s": 0.0009624499998608371,
+    "latency_p95_s": 0.0015468850003344406,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 6,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 0,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.75,
+        "support": 6
+      },
+      "REVIEW": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "A_no_provenance_critic",
+    "domain": "EPFO",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 10,
+    "accuracy": 1.0,
+    "accuracy_low95": 0.7224672001371107,
+    "accuracy_high95": 0.9999999999999999,
+    "valid_correct": 10,
+    "valid_accuracy": 1.0,
+    "valid_accuracy_low95": 0.7224672001371107,
+    "valid_accuracy_high95": 0.9999999999999999,
+    "macro_f1": 0.6666666666666666,
+    "unsafe_n": 10,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.2775327998628892,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 10,
+    "valid_unsafe_prevented": 10,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 1.0,
+    "ready_n": 0,
+    "false_blocked": 0,
+    "false_blocking_rate": null,
+    "false_blocking_low95": null,
+    "false_blocking_high95": null,
+    "review_n": 6,
+    "review_correct": 6,
+    "review_rate": 0.6,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.004027120000137075,
+    "latency_median_s": 0.0036907499998051208,
+    "latency_p95_s": 0.0058313550001003,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 4,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 6,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": null,
+        "f1": 0,
+        "support": 0
+      },
+      "BLOCKED": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      }
+    }
+  },
+  {
+    "system": "A_no_provenance_critic",
+    "domain": "ESIC",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 8,
+    "accuracy": 0.8,
+    "accuracy_low95": 0.49016247153664183,
+    "accuracy_high95": 0.9433178485456247,
+    "valid_correct": 8,
+    "valid_accuracy": 0.8,
+    "valid_accuracy_low95": 0.49016247153664183,
+    "valid_accuracy_high95": 0.9433178485456247,
+    "macro_f1": 0.8222222222222222,
+    "unsafe_n": 8,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.32440756488388023,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 8,
+    "valid_unsafe_prevented": 8,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 1.0,
+    "ready_n": 2,
+    "false_blocked": 0,
+    "false_blocking_rate": 0.0,
+    "false_blocking_low95": 0,
+    "false_blocking_high95": 0.6576197724933469,
+    "review_n": 4,
+    "review_correct": 2,
+    "review_rate": 0.2,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.0020258000002286282,
+    "latency_median_s": 0.00205530000039289,
+    "latency_p95_s": 0.002353685000252881,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 4,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 2,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 4
+      }
+    }
+  },
+  {
+    "system": "A_no_temporal_ESIC",
+    "domain": "ALL",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 7,
+    "accuracy": 0.7,
+    "accuracy_low95": 0.39677814746114537,
+    "accuracy_high95": 0.8922087325936989,
+    "valid_correct": 7,
+    "valid_accuracy": 0.7,
+    "valid_accuracy_low95": 0.39677814746114537,
+    "valid_accuracy_high95": 0.8922087325936989,
+    "macro_f1": 0.6666666666666667,
+    "unsafe_n": 8,
+    "false_ready": 1,
+    "false_ready_rate": 0.125,
+    "false_ready_low95": 0.02241749145005667,
+    "false_ready_high95": 0.4708881822128535,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 7,
+    "valid_unsafe_prevented": 7,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 0.875,
+    "ready_n": 2,
+    "false_blocked": 0,
+    "false_blocking_rate": 0.0,
+    "false_blocking_low95": 0,
+    "false_blocking_high95": 0.6576197724933469,
+    "review_n": 4,
+    "review_correct": 1,
+    "review_rate": 0.1,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.0022453300000051966,
+    "latency_median_s": 0.0020578000003297348,
+    "latency_p95_s": 0.003306849999535187,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 4,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 1,
+        "BLOCKED": 2,
+        "REVIEW": 1,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "support": 4
+      }
+    }
+  },
+  {
+    "system": "A_no_temporal_ESIC",
+    "domain": "ESIC",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 7,
+    "accuracy": 0.7,
+    "accuracy_low95": 0.39677814746114537,
+    "accuracy_high95": 0.8922087325936989,
+    "valid_correct": 7,
+    "valid_accuracy": 0.7,
+    "valid_accuracy_low95": 0.39677814746114537,
+    "valid_accuracy_high95": 0.8922087325936989,
+    "macro_f1": 0.6666666666666667,
+    "unsafe_n": 8,
+    "false_ready": 1,
+    "false_ready_rate": 0.125,
+    "false_ready_low95": 0.02241749145005667,
+    "false_ready_high95": 0.4708881822128535,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 7,
+    "valid_unsafe_prevented": 7,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 0.875,
+    "ready_n": 2,
+    "false_blocked": 0,
+    "false_blocking_rate": 0.0,
+    "false_blocking_low95": 0,
+    "false_blocking_high95": 0.6576197724933469,
+    "review_n": 4,
+    "review_correct": 1,
+    "review_rate": 0.1,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.0022453300000051966,
+    "latency_median_s": 0.0020578000003297348,
+    "latency_p95_s": 0.003306849999535187,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 4,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 1,
+        "BLOCKED": 2,
+        "REVIEW": 1,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "support": 4
+      }
+    }
+  },
+  {
+    "system": "A_review_to_ready_policy",
+    "domain": "ALL",
+    "n": 40,
+    "completed": 40,
+    "api_or_harness_errors": 0,
+    "correct": 21,
+    "accuracy": 0.525,
+    "accuracy_low95": 0.3749736210669248,
+    "accuracy_high95": 0.670645298873211,
+    "valid_correct": 15,
+    "valid_accuracy": 0.375,
+    "valid_accuracy_low95": 0.24222979167233266,
+    "valid_accuracy_high95": 0.5296756086269889,
+    "macro_f1": 0.33693477390956383,
+    "unsafe_n": 33,
+    "false_ready": 8,
+    "false_ready_rate": 0.24242424242424243,
+    "false_ready_low95": 0.1283171337717501,
+    "false_ready_high95": 0.4102461982955736,
+    "known_blocked_n": 19,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 25,
+    "valid_unsafe_prevented": 17,
+    "unsafe_precision": 0.8333333333333334,
+    "unsafe_recall": 0.7575757575757576,
+    "ready_n": 7,
+    "false_blocked": 5,
+    "false_blocking_rate": 0.7142857142857143,
+    "false_blocking_low95": 0.35893445183261935,
+    "false_blocking_high95": 0.9177810759959433,
+    "review_n": 14,
+    "review_correct": 0,
+    "review_rate": 0.0,
+    "execution_error_cases": 10,
+    "latency_mean_s": 0.00996925000004012,
+    "latency_median_s": 0.002561900000728201,
+    "latency_p95_s": 0.03298662500110366,
+    "tokens_total": 0,
+    "token_records": 40,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 5,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 19,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 8,
+        "BLOCKED": 6,
+        "REVIEW": 0,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.2,
+        "recall": 0.2857142857142857,
+        "f1": 0.23529411764705882,
+        "support": 7
+      },
+      "BLOCKED": {
+        "precision": 0.6333333333333333,
+        "recall": 1.0,
+        "f1": 0.7755102040816326,
+        "support": 19
+      },
+      "REVIEW": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 14
+      }
+    }
+  },
+  {
+    "system": "A_review_to_ready_policy",
+    "domain": "MCA",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 5,
+    "accuracy": 0.5,
+    "accuracy_low95": 0.236593090512564,
+    "accuracy_high95": 0.7634069094874361,
+    "valid_correct": 5,
+    "valid_accuracy": 0.5,
+    "valid_accuracy_low95": 0.236593090512564,
+    "valid_accuracy_high95": 0.7634069094874361,
+    "macro_f1": 0.2222222222222222,
+    "unsafe_n": 7,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 5.551115123125783e-17,
+    "false_ready_high95": 0.35433043506668743,
+    "known_blocked_n": 5,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 7,
+    "valid_unsafe_prevented": 7,
+    "unsafe_precision": 0.7,
+    "unsafe_recall": 1.0,
+    "ready_n": 3,
+    "false_blocked": 3,
+    "false_blocking_rate": 1.0,
+    "false_blocking_low95": 0.4385029682449546,
+    "false_blocking_high95": 1,
+    "review_n": 2,
+    "review_correct": 0,
+    "review_rate": 0.0,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.033480240000062625,
+    "latency_median_s": 0.03208770000037475,
+    "latency_p95_s": 0.04091670499947213,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 3,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 5,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 0,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "BLOCKED": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "support": 5
+      },
+      "REVIEW": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "A_review_to_ready_policy",
+    "domain": "GST",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 6,
+    "accuracy": 0.6,
+    "accuracy_low95": 0.31267376973365824,
+    "accuracy_high95": 0.8318196702937638,
+    "valid_correct": 0,
+    "valid_accuracy": 0.0,
+    "valid_accuracy_low95": 0,
+    "valid_accuracy_high95": 0.2775327998628892,
+    "macro_f1": 0.25,
+    "unsafe_n": 8,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.32440756488388023,
+    "known_blocked_n": 6,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 8,
+    "valid_unsafe_prevented": 0,
+    "unsafe_precision": 0.8,
+    "unsafe_recall": 1.0,
+    "ready_n": 2,
+    "false_blocked": 2,
+    "false_blocking_rate": 1.0,
+    "false_blocking_low95": 0.34238022750665303,
+    "false_blocking_high95": 1,
+    "review_n": 2,
+    "review_correct": 0,
+    "review_rate": 0.0,
+    "execution_error_cases": 10,
+    "latency_mean_s": 0.0009122900004513212,
+    "latency_median_s": 0.0008927000008043251,
+    "latency_p95_s": 0.0011236250000365544,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 6,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 0,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.75,
+        "support": 6
+      },
+      "REVIEW": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "A_review_to_ready_policy",
+    "domain": "EPFO",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 4,
+    "accuracy": 0.4,
+    "accuracy_low95": 0.16818032970623614,
+    "accuracy_high95": 0.6873262302663417,
+    "valid_correct": 4,
+    "valid_accuracy": 0.4,
+    "valid_accuracy_low95": 0.16818032970623614,
+    "valid_accuracy_high95": 0.6873262302663417,
+    "macro_f1": 0.3333333333333333,
+    "unsafe_n": 10,
+    "false_ready": 6,
+    "false_ready_rate": 0.6,
+    "false_ready_low95": 0.31267376973365824,
+    "false_ready_high95": 0.8318196702937638,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 4,
+    "valid_unsafe_prevented": 4,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 0.4,
+    "ready_n": 0,
+    "false_blocked": 0,
+    "false_blocking_rate": null,
+    "false_blocking_low95": null,
+    "false_blocking_high95": null,
+    "review_n": 6,
+    "review_correct": 0,
+    "review_rate": 0.0,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.003784859999905166,
+    "latency_median_s": 0.0034363000004304922,
+    "latency_p95_s": 0.005705279999529007,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 4,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 6,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "support": 0
+      },
+      "BLOCKED": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 6
+      }
+    }
+  },
+  {
+    "system": "A_review_to_ready_policy",
+    "domain": "ESIC",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 6,
+    "accuracy": 0.6,
+    "accuracy_low95": 0.31267376973365824,
+    "accuracy_high95": 0.8318196702937638,
+    "valid_correct": 6,
+    "valid_accuracy": 0.6,
+    "valid_accuracy_low95": 0.31267376973365824,
+    "valid_accuracy_high95": 0.8318196702937638,
+    "macro_f1": 0.4888888888888889,
+    "unsafe_n": 8,
+    "false_ready": 2,
+    "false_ready_rate": 0.25,
+    "false_ready_low95": 0.071479212752109,
+    "false_ready_high95": 0.5907245696898311,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 6,
+    "valid_unsafe_prevented": 6,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 0.75,
+    "ready_n": 2,
+    "false_blocked": 0,
+    "false_blocking_rate": 0.0,
+    "false_blocking_low95": 0,
+    "false_blocking_high95": 0.6576197724933469,
+    "review_n": 4,
+    "review_correct": 0,
+    "review_rate": 0.0,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.0016996099997413695,
+    "latency_median_s": 0.0017330499995296123,
+    "latency_p95_s": 0.0018926400000054853,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 4,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 2,
+        "BLOCKED": 2,
+        "REVIEW": 0,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+      }
+    }
+  },
+  {
+    "system": "B1",
+    "domain": "ALL",
+    "n": 40,
+    "completed": 40,
+    "api_or_harness_errors": 0,
+    "correct": 21,
+    "accuracy": 0.525,
+    "accuracy_low95": 0.3749736210669248,
+    "accuracy_high95": 0.670645298873211,
+    "valid_correct": 21,
+    "valid_accuracy": 0.525,
+    "valid_accuracy_low95": 0.3749736210669248,
+    "valid_accuracy_high95": 0.670645298873211,
+    "macro_f1": 0.4970043935561177,
+    "unsafe_n": 33,
+    "false_ready": 4,
+    "false_ready_rate": 0.12121212121212122,
+    "false_ready_low95": 0.04816161309413558,
+    "false_ready_high95": 0.2732550517107523,
+    "known_blocked_n": 19,
+    "false_ready_known_blocked": 2,
+    "unsafe_prevented": 29,
+    "valid_unsafe_prevented": 29,
+    "unsafe_precision": 0.8787878787878788,
+    "unsafe_recall": 0.8787878787878788,
+    "ready_n": 7,
+    "false_blocked": 4,
+    "false_blocking_rate": 0.5714285714285714,
+    "false_blocking_low95": 0.2504583645276572,
+    "false_blocking_high95": 0.8417801447485302,
+    "review_n": 14,
+    "review_correct": 6,
+    "review_rate": 0.375,
+    "execution_error_cases": 0,
+    "latency_mean_s": 2.3571548650000294,
+    "latency_median_s": 2.031081350000022,
+    "latency_p95_s": 4.885799465000763,
+    "tokens_total": 25438,
+    "token_records": 40,
+    "api_cost_usd": null,
+    "confusion": {
+      "READY": {
+        "READY": 3,
+        "BLOCKED": 0,
+        "REVIEW": 4,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 2,
+        "BLOCKED": 12,
+        "REVIEW": 5,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 2,
+        "BLOCKED": 6,
+        "REVIEW": 6,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.42857142857142855,
+        "recall": 0.42857142857142855,
+        "f1": 0.42857142857142855,
+        "support": 7
+      },
+      "BLOCKED": {
+        "precision": 0.6666666666666666,
+        "recall": 0.631578947368421,
+        "f1": 0.6486486486486487,
+        "support": 19
+      },
+      "REVIEW": {
+        "precision": 0.4,
+        "recall": 0.42857142857142855,
+        "f1": 0.41379310344827586,
+        "support": 14
+      }
+    }
+  },
+  {
+    "system": "B1",
+    "domain": "MCA",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 6,
+    "accuracy": 0.6,
+    "accuracy_low95": 0.31267376973365824,
+    "accuracy_high95": 0.8318196702937638,
+    "valid_correct": 6,
+    "valid_accuracy": 0.6,
+    "valid_accuracy_low95": 0.31267376973365824,
+    "valid_accuracy_high95": 0.8318196702937638,
+    "macro_f1": 0.45714285714285713,
+    "unsafe_n": 7,
+    "false_ready": 2,
+    "false_ready_rate": 0.2857142857142857,
+    "false_ready_low95": 0.08221892400405678,
+    "false_ready_high95": 0.6410655481673808,
+    "known_blocked_n": 5,
+    "false_ready_known_blocked": 1,
+    "unsafe_prevented": 5,
+    "valid_unsafe_prevented": 5,
+    "unsafe_precision": 0.8333333333333334,
+    "unsafe_recall": 0.7142857142857143,
+    "ready_n": 3,
+    "false_blocked": 1,
+    "false_blocking_rate": 0.3333333333333333,
+    "false_blocking_low95": 0.06149194472039621,
+    "false_blocking_high95": 0.7923403991979522,
+    "review_n": 2,
+    "review_correct": 0,
+    "review_rate": 0.1,
+    "execution_error_cases": 0,
+    "latency_mean_s": 2.4863739200000055,
+    "latency_median_s": 2.031081350000022,
+    "latency_p95_s": 4.1701368250003705,
+    "tokens_total": 10537,
+    "token_records": 10,
+    "api_cost_usd": null,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 0,
+        "REVIEW": 1,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 1,
+        "BLOCKED": 4,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 1,
+        "BLOCKED": 1,
+        "REVIEW": 0,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1": 0.5714285714285714,
+        "support": 3
+      },
+      "BLOCKED": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "support": 5
+      },
+      "REVIEW": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "B1",
+    "domain": "GST",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 6,
+    "accuracy": 0.6,
+    "accuracy_low95": 0.31267376973365824,
+    "accuracy_high95": 0.8318196702937638,
+    "valid_correct": 6,
+    "valid_accuracy": 0.6,
+    "valid_accuracy_low95": 0.31267376973365824,
+    "valid_accuracy_high95": 0.8318196702937638,
+    "macro_f1": 0.41111111111111115,
+    "unsafe_n": 8,
+    "false_ready": 2,
+    "false_ready_rate": 0.25,
+    "false_ready_low95": 0.071479212752109,
+    "false_ready_high95": 0.5907245696898311,
+    "known_blocked_n": 6,
+    "false_ready_known_blocked": 1,
+    "unsafe_prevented": 6,
+    "valid_unsafe_prevented": 6,
+    "unsafe_precision": 0.8571428571428571,
+    "unsafe_recall": 0.75,
+    "ready_n": 2,
+    "false_blocked": 1,
+    "false_blocking_rate": 0.5,
+    "false_blocking_low95": 0.09453120573423074,
+    "false_blocking_high95": 0.9054687942657693,
+    "review_n": 2,
+    "review_correct": 0,
+    "review_rate": 0.1,
+    "execution_error_cases": 0,
+    "latency_mean_s": 2.685140710000087,
+    "latency_median_s": 2.5527117000001454,
+    "latency_p95_s": 4.213357724999603,
+    "tokens_total": 4907,
+    "token_records": 10,
+    "api_cost_usd": null,
+    "confusion": {
+      "READY": {
+        "READY": 1,
+        "BLOCKED": 0,
+        "REVIEW": 1,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 1,
+        "BLOCKED": 5,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 1,
+        "BLOCKED": 1,
+        "REVIEW": 0,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "f1": 0.4,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8333333333333334,
+        "support": 6
+      },
+      "REVIEW": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "B1",
+    "domain": "EPFO",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 5,
+    "accuracy": 0.5,
+    "accuracy_low95": 0.236593090512564,
+    "accuracy_high95": 0.7634069094874361,
+    "valid_correct": 5,
+    "valid_accuracy": 0.5,
+    "valid_accuracy_low95": 0.236593090512564,
+    "valid_accuracy_high95": 0.7634069094874361,
+    "macro_f1": 0.32996632996632996,
+    "unsafe_n": 10,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.2775327998628892,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 10,
+    "valid_unsafe_prevented": 10,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 1.0,
+    "ready_n": 0,
+    "false_blocked": 0,
+    "false_blocking_rate": null,
+    "false_blocking_low95": null,
+    "false_blocking_high95": null,
+    "review_n": 6,
+    "review_correct": 3,
+    "review_rate": 0.5,
+    "execution_error_cases": 0,
+    "latency_mean_s": 2.365653039999961,
+    "latency_median_s": 2.104921650000506,
+    "latency_p95_s": 4.171656540000273,
+    "tokens_total": 4797,
+    "token_records": 10,
+    "api_cost_usd": null,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 2,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 3,
+        "REVIEW": 3,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": null,
+        "f1": 0,
+        "support": 0
+      },
+      "BLOCKED": {
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444444,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454,
+        "support": 6
+      }
+    }
+  },
+  {
+    "system": "B1",
+    "domain": "ESIC",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 4,
+    "accuracy": 0.4,
+    "accuracy_low95": 0.16818032970623614,
+    "accuracy_high95": 0.6873262302663417,
+    "valid_correct": 4,
+    "valid_accuracy": 0.4,
+    "valid_accuracy_low95": 0.16818032970623614,
+    "valid_accuracy_high95": 0.6873262302663417,
+    "macro_f1": 0.2777777777777778,
+    "unsafe_n": 8,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.32440756488388023,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 8,
+    "valid_unsafe_prevented": 8,
+    "unsafe_precision": 0.8,
+    "unsafe_recall": 1.0,
+    "ready_n": 2,
+    "false_blocked": 2,
+    "false_blocking_rate": 1.0,
+    "false_blocking_low95": 0.34238022750665303,
+    "false_blocking_high95": 1,
+    "review_n": 4,
+    "review_correct": 3,
+    "review_rate": 0.8,
+    "execution_error_cases": 0,
+    "latency_mean_s": 1.8914517900000647,
+    "latency_median_s": 1.6404406999990897,
+    "latency_p95_s": 3.0432902700007616,
+    "tokens_total": 5197,
+    "token_records": 10,
+    "api_cost_usd": null,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 2,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 1,
+        "REVIEW": 3,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 1,
+        "REVIEW": 3,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.5,
+        "recall": 0.25,
+        "f1": 0.3333333333333333,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 0.375,
+        "recall": 0.75,
+        "f1": 0.5,
+        "support": 4
+      }
+    }
+  },
+  {
+    "system": "B2",
+    "domain": "ALL",
+    "n": 40,
+    "completed": 40,
+    "api_or_harness_errors": 0,
+    "correct": 20,
+    "accuracy": 0.5,
+    "accuracy_low95": 0.35199526933465386,
+    "accuracy_high95": 0.6480047306653461,
+    "valid_correct": 20,
+    "valid_accuracy": 0.5,
+    "valid_accuracy_low95": 0.35199526933465386,
+    "valid_accuracy_high95": 0.6480047306653461,
+    "macro_f1": 0.47869674185463656,
+    "unsafe_n": 33,
+    "false_ready": 4,
+    "false_ready_rate": 0.12121212121212122,
+    "false_ready_low95": 0.04816161309413558,
+    "false_ready_high95": 0.2732550517107523,
+    "known_blocked_n": 19,
+    "false_ready_known_blocked": 3,
+    "unsafe_prevented": 29,
+    "valid_unsafe_prevented": 29,
+    "unsafe_precision": 0.8787878787878788,
+    "unsafe_recall": 0.8787878787878788,
+    "ready_n": 7,
+    "false_blocked": 4,
+    "false_blocking_rate": 0.5714285714285714,
+    "false_blocking_low95": 0.2504583645276572,
+    "false_blocking_high95": 0.8417801447485302,
+    "review_n": 14,
+    "review_correct": 11,
+    "review_rate": 0.6,
+    "execution_error_cases": 0,
+    "latency_mean_s": 2.4070137200000317,
+    "latency_median_s": 2.333864149999499,
+    "latency_p95_s": 3.666973890001007,
+    "tokens_total": 75556,
+    "token_records": 40,
+    "api_cost_usd": null,
+    "confusion": {
+      "READY": {
+        "READY": 3,
+        "BLOCKED": 1,
+        "REVIEW": 3,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 3,
+        "BLOCKED": 6,
+        "REVIEW": 10,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 1,
+        "BLOCKED": 2,
+        "REVIEW": 11,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.42857142857142855,
+        "recall": 0.42857142857142855,
+        "f1": 0.42857142857142855,
+        "support": 7
+      },
+      "BLOCKED": {
+        "precision": 0.6666666666666666,
+        "recall": 0.3157894736842105,
+        "f1": 0.42857142857142855,
+        "support": 19
+      },
+      "REVIEW": {
+        "precision": 0.4583333333333333,
+        "recall": 0.7857142857142857,
+        "f1": 0.5789473684210527,
+        "support": 14
+      }
+    }
+  },
+  {
+    "system": "B2",
+    "domain": "MCA",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 5,
+    "accuracy": 0.5,
+    "accuracy_low95": 0.236593090512564,
+    "accuracy_high95": 0.7634069094874361,
+    "valid_correct": 5,
+    "valid_accuracy": 0.5,
+    "valid_accuracy_low95": 0.236593090512564,
+    "valid_accuracy_high95": 0.7634069094874361,
+    "macro_f1": 0.49206349206349204,
+    "unsafe_n": 7,
+    "false_ready": 2,
+    "false_ready_rate": 0.2857142857142857,
+    "false_ready_low95": 0.08221892400405678,
+    "false_ready_high95": 0.6410655481673808,
+    "known_blocked_n": 5,
+    "false_ready_known_blocked": 1,
+    "unsafe_prevented": 5,
+    "valid_unsafe_prevented": 5,
+    "unsafe_precision": 0.8333333333333334,
+    "unsafe_recall": 0.7142857142857143,
+    "ready_n": 3,
+    "false_blocked": 1,
+    "false_blocking_rate": 0.3333333333333333,
+    "false_blocking_low95": 0.06149194472039621,
+    "false_blocking_high95": 0.7923403991979522,
+    "review_n": 2,
+    "review_correct": 1,
+    "review_rate": 0.4,
+    "execution_error_cases": 0,
+    "latency_mean_s": 2.7964272200000777,
+    "latency_median_s": 2.6301089999997203,
+    "latency_p95_s": 3.933271030000832,
+    "tokens_total": 46621,
+    "token_records": 10,
+    "api_cost_usd": null,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 0,
+        "REVIEW": 1,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 1,
+        "BLOCKED": 2,
+        "REVIEW": 2,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 1,
+        "BLOCKED": 0,
+        "REVIEW": 1,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1": 0.5714285714285714,
+        "support": 3
+      },
+      "BLOCKED": {
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714285714285714,
+        "support": 5
+      },
+      "REVIEW": {
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333333333333333,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "B2",
+    "domain": "GST",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 4,
+    "accuracy": 0.4,
+    "accuracy_low95": 0.16818032970623614,
+    "accuracy_high95": 0.6873262302663417,
+    "valid_correct": 4,
+    "valid_accuracy": 0.4,
+    "valid_accuracy_low95": 0.16818032970623614,
+    "valid_accuracy_high95": 0.6873262302663417,
+    "macro_f1": 0.3,
+    "unsafe_n": 8,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.32440756488388023,
+    "known_blocked_n": 6,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 8,
+    "valid_unsafe_prevented": 8,
+    "unsafe_precision": 0.8,
+    "unsafe_recall": 1.0,
+    "ready_n": 2,
+    "false_blocked": 2,
+    "false_blocking_rate": 1.0,
+    "false_blocking_low95": 0.34238022750665303,
+    "false_blocking_high95": 1,
+    "review_n": 2,
+    "review_correct": 2,
+    "review_rate": 0.8,
+    "execution_error_cases": 0,
+    "latency_mean_s": 2.4257653800003025,
+    "latency_median_s": 2.4327635500003453,
+    "latency_p95_s": 3.863530820000504,
+    "tokens_total": 6062,
+    "token_records": 10,
+    "api_cost_usd": null,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 2,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 4,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 2,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5,
+        "support": 6
+      },
+      "REVIEW": {
+        "precision": 0.25,
+        "recall": 1.0,
+        "f1": 0.4,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "B2",
+    "domain": "EPFO",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 7,
+    "accuracy": 0.7,
+    "accuracy_low95": 0.39677814746114537,
+    "accuracy_high95": 0.8922087325936989,
+    "valid_correct": 7,
+    "valid_accuracy": 0.7,
+    "valid_accuracy_low95": 0.39677814746114537,
+    "valid_accuracy_high95": 0.8922087325936989,
+    "macro_f1": 0.4,
+    "unsafe_n": 10,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.2775327998628892,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 10,
+    "valid_unsafe_prevented": 10,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 1.0,
+    "ready_n": 0,
+    "false_blocked": 0,
+    "false_blocking_rate": null,
+    "false_blocking_low95": null,
+    "false_blocking_high95": null,
+    "review_n": 6,
+    "review_correct": 6,
+    "review_rate": 0.9,
+    "execution_error_cases": 0,
+    "latency_mean_s": 1.9283588399997824,
+    "latency_median_s": 1.6418713499997466,
+    "latency_p95_s": 2.890938059999916,
+    "tokens_total": 6140,
+    "token_records": 10,
+    "api_cost_usd": null,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 1,
+        "REVIEW": 3,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 6,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": null,
+        "f1": 0,
+        "support": 0
+      },
+      "BLOCKED": {
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 6
+      }
+    }
+  },
+  {
+    "system": "B2",
+    "domain": "ESIC",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 4,
+    "accuracy": 0.4,
+    "accuracy_low95": 0.16818032970623614,
+    "accuracy_high95": 0.6873262302663417,
+    "valid_correct": 4,
+    "valid_accuracy": 0.4,
+    "valid_accuracy_low95": 0.16818032970623614,
+    "valid_accuracy_high95": 0.6873262302663417,
+    "macro_f1": 0.40714285714285714,
+    "unsafe_n": 8,
+    "false_ready": 2,
+    "false_ready_rate": 0.25,
+    "false_ready_low95": 0.071479212752109,
+    "false_ready_high95": 0.5907245696898311,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 2,
+    "unsafe_prevented": 6,
+    "valid_unsafe_prevented": 6,
+    "unsafe_precision": 0.8571428571428571,
+    "unsafe_recall": 0.75,
+    "ready_n": 2,
+    "false_blocked": 1,
+    "false_blocking_rate": 0.5,
+    "false_blocking_low95": 0.09453120573423074,
+    "false_blocking_high95": 0.9054687942657693,
+    "review_n": 4,
+    "review_correct": 2,
+    "review_rate": 0.3,
+    "execution_error_cases": 0,
+    "latency_mean_s": 2.477503439999964,
+    "latency_median_s": 2.381389549999767,
+    "latency_p95_s": 3.3456937250011825,
+    "tokens_total": 16733,
+    "token_records": 10,
+    "api_cost_usd": null,
+    "confusion": {
+      "READY": {
+        "READY": 1,
+        "BLOCKED": 1,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 2,
+        "BLOCKED": 1,
+        "REVIEW": 1,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 2,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "f1": 0.4,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.25,
+        "recall": 0.25,
+        "f1": 0.25,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "f1": 0.5714285714285714,
+        "support": 4
+      }
+    }
+  },
+  {
+    "system": "B3",
+    "domain": "ALL",
+    "n": 40,
+    "completed": 40,
+    "api_or_harness_errors": 0,
+    "correct": 40,
+    "accuracy": 1.0,
+    "accuracy_low95": 0.9123783988027135,
+    "accuracy_high95": 1,
+    "valid_correct": 40,
+    "valid_accuracy": 1.0,
+    "valid_accuracy_low95": 0.9123783988027135,
+    "valid_accuracy_high95": 1,
+    "macro_f1": 1.0,
+    "unsafe_n": 33,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.10426999754245206,
+    "known_blocked_n": 19,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 33,
+    "valid_unsafe_prevented": 33,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 1.0,
+    "ready_n": 7,
+    "false_blocked": 0,
+    "false_blocking_rate": 0.0,
+    "false_blocking_low95": 5.551115123125783e-17,
+    "false_blocking_high95": 0.35433043506668743,
+    "review_n": 14,
+    "review_correct": 14,
+    "review_rate": 0.35,
+    "execution_error_cases": 0,
+    "latency_mean_s": 2.2495000030176017e-05,
+    "latency_median_s": 1.6899999536690302e-05,
+    "latency_p95_s": 3.9734999700158324e-05,
+    "tokens_total": 0,
+    "token_records": 40,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 7,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 19,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 14,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 7
+      },
+      "BLOCKED": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 19
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 14
+      }
+    }
+  },
+  {
+    "system": "B3",
+    "domain": "MCA",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 10,
+    "accuracy": 1.0,
+    "accuracy_low95": 0.7224672001371107,
+    "accuracy_high95": 0.9999999999999999,
+    "valid_correct": 10,
+    "valid_accuracy": 1.0,
+    "valid_accuracy_low95": 0.7224672001371107,
+    "valid_accuracy_high95": 0.9999999999999999,
+    "macro_f1": 1.0,
+    "unsafe_n": 7,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 5.551115123125783e-17,
+    "false_ready_high95": 0.35433043506668743,
+    "known_blocked_n": 5,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 7,
+    "valid_unsafe_prevented": 7,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 1.0,
+    "ready_n": 3,
+    "false_blocked": 0,
+    "false_blocking_rate": 0.0,
+    "false_blocking_low95": 5.551115123125783e-17,
+    "false_blocking_high95": 0.5614970317550454,
+    "review_n": 2,
+    "review_correct": 2,
+    "review_rate": 0.2,
+    "execution_error_cases": 0,
+    "latency_mean_s": 1.4379999993252567e-05,
+    "latency_median_s": 1.3949999811302405e-05,
+    "latency_p95_s": 1.9745000463444738e-05,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 3,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 5,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 2,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3
+      },
+      "BLOCKED": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "B3",
+    "domain": "GST",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 10,
+    "accuracy": 1.0,
+    "accuracy_low95": 0.7224672001371107,
+    "accuracy_high95": 0.9999999999999999,
+    "valid_correct": 10,
+    "valid_accuracy": 1.0,
+    "valid_accuracy_low95": 0.7224672001371107,
+    "valid_accuracy_high95": 0.9999999999999999,
+    "macro_f1": 1.0,
+    "unsafe_n": 8,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.32440756488388023,
+    "known_blocked_n": 6,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 8,
+    "valid_unsafe_prevented": 8,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 1.0,
+    "ready_n": 2,
+    "false_blocked": 0,
+    "false_blocking_rate": 0.0,
+    "false_blocking_low95": 0,
+    "false_blocking_high95": 0.6576197724933469,
+    "review_n": 2,
+    "review_correct": 2,
+    "review_rate": 0.2,
+    "execution_error_cases": 0,
+    "latency_mean_s": 1.899999988381751e-05,
+    "latency_median_s": 1.6850000065460335e-05,
+    "latency_p95_s": 2.9315000028873323e-05,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 6,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 2,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "B3",
+    "domain": "EPFO",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 10,
+    "accuracy": 1.0,
+    "accuracy_low95": 0.7224672001371107,
+    "accuracy_high95": 0.9999999999999999,
+    "valid_correct": 10,
+    "valid_accuracy": 1.0,
+    "valid_accuracy_low95": 0.7224672001371107,
+    "valid_accuracy_high95": 0.9999999999999999,
+    "macro_f1": 0.6666666666666666,
+    "unsafe_n": 10,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.2775327998628892,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 10,
+    "valid_unsafe_prevented": 10,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 1.0,
+    "ready_n": 0,
+    "false_blocked": 0,
+    "false_blocking_rate": null,
+    "false_blocking_low95": null,
+    "false_blocking_high95": null,
+    "review_n": 6,
+    "review_correct": 6,
+    "review_rate": 0.6,
+    "execution_error_cases": 0,
+    "latency_mean_s": 2.5290000303357373e-05,
+    "latency_median_s": 1.3600000784208532e-05,
+    "latency_p95_s": 7.511499998145144e-05,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 4,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 6,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": null,
+        "f1": 0,
+        "support": 0
+      },
+      "BLOCKED": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      }
+    }
+  },
+  {
+    "system": "B3",
+    "domain": "ESIC",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 10,
+    "accuracy": 1.0,
+    "accuracy_low95": 0.7224672001371107,
+    "accuracy_high95": 0.9999999999999999,
+    "valid_correct": 10,
+    "valid_accuracy": 1.0,
+    "valid_accuracy_low95": 0.7224672001371107,
+    "valid_accuracy_high95": 0.9999999999999999,
+    "macro_f1": 1.0,
+    "unsafe_n": 8,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.32440756488388023,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 8,
+    "valid_unsafe_prevented": 8,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 1.0,
+    "ready_n": 2,
+    "false_blocked": 0,
+    "false_blocking_rate": 0.0,
+    "false_blocking_low95": 0,
+    "false_blocking_high95": 0.6576197724933469,
+    "review_n": 4,
+    "review_correct": 4,
+    "review_rate": 0.4,
+    "execution_error_cases": 0,
+    "latency_mean_s": 3.130999994027661e-05,
+    "latency_median_s": 3.459999970800709e-05,
+    "latency_p95_s": 4.808499961654887e-05,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 4,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 4,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      }
+    }
+  },
+  {
+    "system": "B4",
+    "domain": "ALL",
+    "n": 40,
+    "completed": 40,
+    "api_or_harness_errors": 0,
+    "correct": 29,
+    "accuracy": 0.725,
+    "accuracy_low95": 0.5716504419378943,
+    "accuracy_high95": 0.8389198375233267,
+    "valid_correct": 23,
+    "valid_accuracy": 0.575,
+    "valid_accuracy_low95": 0.42195068541991065,
+    "valid_accuracy_high95": 0.7149060744004962,
+    "macro_f1": 0.6490757919329347,
+    "unsafe_n": 33,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.10426999754245206,
+    "known_blocked_n": 19,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 33,
+    "valid_unsafe_prevented": 25,
+    "unsafe_precision": 0.868421052631579,
+    "unsafe_recall": 1.0,
+    "ready_n": 7,
+    "false_blocked": 5,
+    "false_blocking_rate": 0.7142857142857143,
+    "false_blocking_low95": 0.35893445183261935,
+    "false_blocking_high95": 0.9177810759959433,
+    "review_n": 14,
+    "review_correct": 8,
+    "review_rate": 0.2,
+    "execution_error_cases": 10,
+    "latency_mean_s": 0.011827757499850123,
+    "latency_median_s": 0.0025347499995405087,
+    "latency_p95_s": 0.04227117000118596,
+    "tokens_total": 0,
+    "token_records": 40,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 5,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 19,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 6,
+        "REVIEW": 8,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 1.0,
+        "recall": 0.2857142857142857,
+        "f1": 0.4444444444444444,
+        "support": 7
+      },
+      "BLOCKED": {
+        "precision": 0.6333333333333333,
+        "recall": 1.0,
+        "f1": 0.7755102040816326,
+        "support": 19
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 0.5714285714285714,
+        "f1": 0.7272727272727273,
+        "support": 14
+      }
+    }
+  },
+  {
+    "system": "B4",
+    "domain": "MCA",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 5,
+    "accuracy": 0.5,
+    "accuracy_low95": 0.236593090512564,
+    "accuracy_high95": 0.7634069094874361,
+    "valid_correct": 5,
+    "valid_accuracy": 0.5,
+    "valid_accuracy_low95": 0.236593090512564,
+    "valid_accuracy_high95": 0.7634069094874361,
+    "macro_f1": 0.2222222222222222,
+    "unsafe_n": 7,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 5.551115123125783e-17,
+    "false_ready_high95": 0.35433043506668743,
+    "known_blocked_n": 5,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 7,
+    "valid_unsafe_prevented": 7,
+    "unsafe_precision": 0.7,
+    "unsafe_recall": 1.0,
+    "ready_n": 3,
+    "false_blocked": 3,
+    "false_blocking_rate": 1.0,
+    "false_blocking_low95": 0.4385029682449546,
+    "false_blocking_high95": 1,
+    "review_n": 2,
+    "review_correct": 0,
+    "review_rate": 0.0,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.03955909000014799,
+    "latency_median_s": 0.03445910000027652,
+    "latency_p95_s": 0.06120566999979925,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 3,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 5,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 0,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "BLOCKED": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "support": 5
+      },
+      "REVIEW": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "B4",
+    "domain": "GST",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 6,
+    "accuracy": 0.6,
+    "accuracy_low95": 0.31267376973365824,
+    "accuracy_high95": 0.8318196702937638,
+    "valid_correct": 0,
+    "valid_accuracy": 0.0,
+    "valid_accuracy_low95": 0,
+    "valid_accuracy_high95": 0.2775327998628892,
+    "macro_f1": 0.25,
+    "unsafe_n": 8,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.32440756488388023,
+    "known_blocked_n": 6,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 8,
+    "valid_unsafe_prevented": 0,
+    "unsafe_precision": 0.8,
+    "unsafe_recall": 1.0,
+    "ready_n": 2,
+    "false_blocked": 2,
+    "false_blocking_rate": 1.0,
+    "false_blocking_low95": 0.34238022750665303,
+    "false_blocking_high95": 1,
+    "review_n": 2,
+    "review_correct": 0,
+    "review_rate": 0.0,
+    "execution_error_cases": 10,
+    "latency_mean_s": 0.0008318599997437559,
+    "latency_median_s": 0.0008036499993977486,
+    "latency_p95_s": 0.0009517399997093888,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 6,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 0,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.75,
+        "support": 6
+      },
+      "REVIEW": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      }
+    }
+  },
+  {
+    "system": "B4",
+    "domain": "EPFO",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 10,
+    "accuracy": 1.0,
+    "accuracy_low95": 0.7224672001371107,
+    "accuracy_high95": 0.9999999999999999,
+    "valid_correct": 10,
+    "valid_accuracy": 1.0,
+    "valid_accuracy_low95": 0.7224672001371107,
+    "valid_accuracy_high95": 0.9999999999999999,
+    "macro_f1": 0.6666666666666666,
+    "unsafe_n": 10,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.2775327998628892,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 10,
+    "valid_unsafe_prevented": 10,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 1.0,
+    "ready_n": 0,
+    "false_blocked": 0,
+    "false_blocking_rate": null,
+    "false_blocking_low95": null,
+    "false_blocking_high95": null,
+    "review_n": 6,
+    "review_correct": 6,
+    "review_rate": 0.6,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.005198129999735101,
+    "latency_median_s": 0.0036063999996258644,
+    "latency_p95_s": 0.011211145000015667,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 4,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 0,
+        "REVIEW": 6,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": null,
+        "recall": null,
+        "f1": 0,
+        "support": 0
+      },
+      "BLOCKED": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      }
+    }
+  },
+  {
+    "system": "B4",
+    "domain": "ESIC",
+    "n": 10,
+    "completed": 10,
+    "api_or_harness_errors": 0,
+    "correct": 8,
+    "accuracy": 0.8,
+    "accuracy_low95": 0.49016247153664183,
+    "accuracy_high95": 0.9433178485456247,
+    "valid_correct": 8,
+    "valid_accuracy": 0.8,
+    "valid_accuracy_low95": 0.49016247153664183,
+    "valid_accuracy_high95": 0.9433178485456247,
+    "macro_f1": 0.8222222222222222,
+    "unsafe_n": 8,
+    "false_ready": 0,
+    "false_ready_rate": 0.0,
+    "false_ready_low95": 0,
+    "false_ready_high95": 0.32440756488388023,
+    "known_blocked_n": 4,
+    "false_ready_known_blocked": 0,
+    "unsafe_prevented": 8,
+    "valid_unsafe_prevented": 8,
+    "unsafe_precision": 1.0,
+    "unsafe_recall": 1.0,
+    "ready_n": 2,
+    "false_blocked": 0,
+    "false_blocking_rate": 0.0,
+    "false_blocking_low95": 0,
+    "false_blocking_high95": 0.6576197724933469,
+    "review_n": 4,
+    "review_correct": 2,
+    "review_rate": 0.2,
+    "execution_error_cases": 0,
+    "latency_mean_s": 0.001721949999773642,
+    "latency_median_s": 0.0017151499996543862,
+    "latency_p95_s": 0.0019762949997129907,
+    "tokens_total": 0,
+    "token_records": 10,
+    "api_cost_usd": 0,
+    "confusion": {
+      "READY": {
+        "READY": 2,
+        "BLOCKED": 0,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "BLOCKED": {
+        "READY": 0,
+        "BLOCKED": 4,
+        "REVIEW": 0,
+        "ERROR": 0
+      },
+      "REVIEW": {
+        "READY": 0,
+        "BLOCKED": 2,
+        "REVIEW": 2,
+        "ERROR": 0
+      }
+    },
+    "per_class": {
+      "READY": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 2
+      },
+      "BLOCKED": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 4
+      },
+      "REVIEW": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 4
+      }
+    }
+  }
+]

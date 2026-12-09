@@ -1,0 +1,4714 @@
+{
+  "verified_date": "2026-10-20",
+  "branch": "feature/epfo-integration",
+  "commit": "1bdbb23272de899c1ce0706624bdb1f6b9e01d71",
+  "baseline_worktree": "clean",
+  "test_runs": {
+    "baseline": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "1",
+      "tests": "1241",
+      "time": "55.500",
+      "timestamp": "2026-10-20T17:18:21.326154+05:30",
+      "hostname": "Pratham",
+      "collected_by_filename_category": {
+        "EPFO": 96,
+        "MCA": 805,
+        "shared": 206,
+        "ESIC": 20,
+        "GST": 114
+      }
+    },
+    "new_regressions_before_fixes": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "11",
+      "skipped": "0",
+      "tests": "12",
+      "time": "1.042",
+      "timestamp": "2026-10-20T17:27:17.630444+05:30",
+      "hostname": "Pratham",
+      "collected_by_filename_category": {
+        "shared": 12
+      }
+    },
+    "affected_final": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "67",
+      "time": "1.070",
+      "timestamp": "2026-10-20T17:32:42.316804+05:30",
+      "hostname": "Pratham",
+      "collected_by_filename_category": {
+        "shared": 41,
+        "GST": 26
+      }
+    },
+    "full_final": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "1",
+      "tests": "1257",
+      "time": "51.325",
+      "timestamp": "2026-10-20T17:33:10.847991+05:30",
+      "hostname": "Pratham",
+      "collected_by_filename_category": {
+        "EPFO": 96,
+        "MCA": 805,
+        "shared": 222,
+        "ESIC": 20,
+        "GST": 114
+      }
+    },
+    "epfo_enabled": {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "96",
+      "time": "1.045",
+      "timestamp": "2026-10-20T17:35:45.491730+05:30",
+      "hostname": "Pratham",
+      "collected_by_filename_category": {
+        "EPFO": 96
+      }
+    }
+  },
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\.venv\\Scripts\\python.exe",
+        "scripts/run_compliance_demo.py",
+        "--all"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-0.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\.venv\\Scripts\\python.exe",
+        "scripts/run_orchestration_demo.py"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-1.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\.venv\\Scripts\\python.exe",
+        "scripts/run_agentic_demo.py"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-2.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\.venv\\Scripts\\python.exe",
+        "scripts/run_conversational_demo.py"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-3.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\.venv\\Scripts\\python.exe",
+        "scripts/run_legal_rag_demo.py"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-4.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\.venv\\Scripts\\python.exe",
+        "scripts/run_final_product_demo.py"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-5.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\.venv\\Scripts\\python.exe",
+        "scripts/run_report_export_smoke.py"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-6.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\.venv\\Scripts\\python.exe",
+        "scripts/run_persistence_smoke.py"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-7.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\.venv\\Scripts\\python.exe",
+        "scripts/run_api_frontend_smoke.py"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-8.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\.venv\\Scripts\\python.exe",
+        "-m",
+        "compileall",
+        "-q",
+        "agents",
+        "api",
+        "core",
+        "domains",
+        "document_ai",
+        "frontend",
+        "legal_rag",
+        "llm",
+        "services",
+        "scripts",
+        "tests"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-9.log"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "frontend/app.js"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-10.log"
+    },
+    {
+      "command": [
+        "C:\\Users\\prath\\PycharmProjects\\PythonProject4\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-11.log"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log": ".tmp\\verification\\check-12.log"
+    }
+  ],
+  "live_baseline": {
+    "health": {
+      "http": 200,
+      "status": "ok"
+    },
+    "catalog_MCA": {
+      "http": 200
+    },
+    "catalog_GST": {
+      "http": 200
+    },
+    "catalog_ESIC": {
+      "http": 200
+    },
+    "catalog_EPFO": {
+      "http": 200
+    },
+    "company_a": {
+      "http": 200
+    },
+    "company_b": {
+      "http": 200
+    },
+    "invalid_company_dates": {
+      "http": 200
+    },
+    "upload_valid": {
+      "http": 200
+    },
+    "upload_duplicate": {
+      "http": 200
+    },
+    "upload_invalid_pdf": {
+      "http": 200
+    },
+    "entity_b_documents": {
+      "http": 200
+    },
+    "empty_MCA": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "fe628a82b4c0ef849d85b506e83cf75db89ef726e6c034934548fbb603c46971",
+      "modules": [
+        {
+          "canonical_id": "MCA.ADT1",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.AGM",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.AOA",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.AOC4",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.MGT7",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.MOA",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "empty_scope_MCA": {
+      "http": 200,
+      "overall_readiness": "READY_FOR_FILING",
+      "input_fingerprint": "e016ac45edaaca32241f144767caf601932d78627f143bbcf3f60b6337944b1e",
+      "modules": []
+    },
+    "empty_scope_approval_MCA": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "APPROVED_FOR_REPORT"
+    },
+    "unsupported_MCA": {
+      "http": 400,
+      "detail": "Unsupported compliance: MCA.DOES_NOT_EXIST"
+    },
+    "demo_MCA": {
+      "http": 200,
+      "overall_readiness": "NOT_READY_FOR_FILING",
+      "input_fingerprint": "ca495722d1e68a1223ebd2a1df419cda22fc63b483a768c94bf92d684eaa25ef",
+      "modules": [
+        {
+          "canonical_id": "MCA.AGM",
+          "applicability": "REQUIRED",
+          "readiness": "READY_FOR_FILING",
+          "rules": {
+            "evaluated": 53,
+            "passed": 33,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 20
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.AOC4",
+          "applicability": "REQUIRED",
+          "readiness": "READY_FOR_FILING",
+          "rules": {
+            "evaluated": 27,
+            "passed": 15,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 12
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.MGT7",
+          "applicability": "REQUIRED",
+          "readiness": "NOT_READY_FOR_FILING",
+          "rules": {
+            "evaluated": 19,
+            "passed": 15,
+            "failed": 1,
+            "review": 2,
+            "not_applicable": 1
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.ADT1",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.MOA",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 20,
+            "passed": 13,
+            "failed": 0,
+            "review": 2,
+            "not_applicable": 4
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.AOA",
+          "applicability": "REQUIRED",
+          "readiness": "READY_FOR_FILING",
+          "rules": {
+            "evaluated": 42,
+            "passed": 26,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 16
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "findings_MCA": {
+      "http": 200
+    },
+    "remediation_MCA": {
+      "http": 200
+    },
+    "critic_MCA": {
+      "http": 200
+    },
+    "approve_MCA": {
+      "http": 400,
+      "detail": "Only a critic-verified READY assessment may be approved for report"
+    },
+    "report_MCA": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "AGM",
+        "AOC4",
+        "MGT7",
+        "ADT1",
+        "MOA",
+        "AOA"
+      ],
+      "human_action": null,
+      "evidence_count": 20,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "export_MCA": {
+      "pdf_http": 200,
+      "docx_http": 200,
+      "filename": "attachment; filename=\"mca-compliance-fde6b9c89e1f5321.pdf\"",
+      "evidence_ids_in_pdf": {
+        "e192562929b7460aa3e3ce823f61a53d": false,
+        "5a8077c5c5da4810bb674c264ac8a1ae": false,
+        "05e11d112b6c4dc6afe300f586d6fd70": false,
+        "AGM_NOTICE": false,
+        "NOTICE_DISPATCH_PROOF": false,
+        "AGM_MINUTES": false,
+        "ATTENDANCE_REGISTER": false,
+        "BOARD_NOTICE_APPROVAL": false,
+        "FS-1": false,
+        "BR-1": false,
+        "AUD-1": false,
+        "draft": false,
+        "ADT1_DRAFT": false,
+        "AUDITOR_CONSENT": false,
+        "COMPANY_INTIMATION": false,
+        "ELIGIBILITY_CERTIFICATE": false,
+        "MEMBER_AGM_RESOLUTION": false,
+        "BOARD_RESOLUTION": false,
+        "moa-doc": true,
+        "doc-aoa": false
+      }
+    },
+    "subsequent_review_MCA": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "ESCALATED"
+    },
+    "retry_review_MCA": {
+      "http": 200,
+      "decision_count": 2,
+      "workflow_status": "ESCALATED"
+    },
+    "report_after_review_MCA": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "AGM",
+        "AOC4",
+        "MGT7",
+        "ADT1",
+        "MOA",
+        "AOA"
+      ],
+      "human_action": null,
+      "evidence_count": 20,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "chat_MCA": {
+      "http": 200
+    },
+    "empty_GST": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "dadda3bc8727f6121537139395b952adc89c4de8b4a42801f0296cc959ae5def",
+      "modules": [
+        {
+          "canonical_id": "GST.GSTR1",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR13BRECON",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR2BRECON",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR3B",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.REGISTRATION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "empty_scope_GST": {
+      "http": 200,
+      "overall_readiness": "READY_FOR_FILING",
+      "input_fingerprint": "a69ab50fa3ff12a3c289e9edd3d38655714d3fd892d5a900c048001227786d4a",
+      "modules": []
+    },
+    "empty_scope_approval_GST": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "APPROVED_FOR_REPORT"
+    },
+    "unsupported_GST": {
+      "http": 400,
+      "detail": "Unsupported compliance: GST.DOES_NOT_EXIST"
+    },
+    "demo_GST": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "ac41c69ee42ec73944ac6b0945c961a36794c4f8300fe66310a5143dd335ee38",
+      "modules": [
+        {
+          "canonical_id": "GST.GSTR1",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR13BRECON",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR2BRECON",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR3B",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.REGISTRATION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "findings_GST": {
+      "http": 200
+    },
+    "remediation_GST": {
+      "http": 200
+    },
+    "critic_GST": {
+      "http": 200
+    },
+    "approve_GST": {
+      "http": 400,
+      "detail": "Only a critic-verified READY assessment may be approved for report"
+    },
+    "report_GST": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "GSTR1",
+        "GSTR1_3B_RECON",
+        "GSTR2B_RECON",
+        "GSTR3B",
+        "REGISTRATION"
+      ],
+      "human_action": null,
+      "evidence_count": 3,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "export_GST": {
+      "pdf_http": 200,
+      "docx_http": 200,
+      "filename": "attachment; filename=\"mca-compliance-89123cfefb68c888.pdf\"",
+      "evidence_ids_in_pdf": {
+        "e192562929b7460aa3e3ce823f61a53d": false,
+        "5a8077c5c5da4810bb674c264ac8a1ae": false,
+        "05e11d112b6c4dc6afe300f586d6fd70": false
+      }
+    },
+    "subsequent_review_GST": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "ESCALATED"
+    },
+    "retry_review_GST": {
+      "http": 200,
+      "decision_count": 2,
+      "workflow_status": "ESCALATED"
+    },
+    "report_after_review_GST": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "GSTR1",
+        "GSTR1_3B_RECON",
+        "GSTR2B_RECON",
+        "GSTR3B",
+        "REGISTRATION"
+      ],
+      "human_action": null,
+      "evidence_count": 3,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "chat_GST": {
+      "http": 200
+    },
+    "empty_ESIC": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "ebe125a2ce63dd2d1ad8ed9c6f70b5e48742623363bbbacd69ce0db1482713c9",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "empty_scope_ESIC": {
+      "http": 200,
+      "overall_readiness": "READY_FOR_FILING",
+      "input_fingerprint": "708fd6a593e6f5e78bd94efc1afbaef613579305159218f8c7d44be9416b266f",
+      "modules": []
+    },
+    "empty_scope_approval_ESIC": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "APPROVED_FOR_REPORT"
+    },
+    "unsupported_ESIC": {
+      "http": 400,
+      "detail": "Unsupported compliance: ESIC.DOES_NOT_EXIST"
+    },
+    "demo_ESIC": {
+      "http": 200,
+      "overall_readiness": "READY_FOR_FILING",
+      "input_fingerprint": "8024e30eb8592c1ae94eed11c2416c19eb545b340357e9dd5c2a12cfabc51220",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "READY_FOR_FILING",
+          "rules": {
+            "evaluated": 23,
+            "passed": 23,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "findings_ESIC": {
+      "http": 200
+    },
+    "remediation_ESIC": {
+      "http": 200
+    },
+    "critic_ESIC": {
+      "http": 200
+    },
+    "approve_ESIC": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "APPROVED_FOR_REPORT"
+    },
+    "report_ESIC": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "CONTRIBUTION"
+      ],
+      "human_action": "APPROVE_REPORT",
+      "evidence_count": 3,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "export_ESIC": {
+      "pdf_http": 200,
+      "docx_http": 200,
+      "filename": "attachment; filename=\"mca-compliance-db8c94d1604329f3.pdf\"",
+      "evidence_ids_in_pdf": {
+        "e192562929b7460aa3e3ce823f61a53d": false,
+        "5a8077c5c5da4810bb674c264ac8a1ae": false,
+        "05e11d112b6c4dc6afe300f586d6fd70": false
+      }
+    },
+    "subsequent_review_ESIC": {
+      "http": 200,
+      "decision_count": 2,
+      "workflow_status": "ESCALATED"
+    },
+    "retry_review_ESIC": {
+      "http": 200,
+      "decision_count": 3,
+      "workflow_status": "ESCALATED"
+    },
+    "report_after_review_ESIC": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "CONTRIBUTION"
+      ],
+      "human_action": "APPROVE_REPORT",
+      "evidence_count": 3,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "chat_ESIC": {
+      "http": 200
+    },
+    "empty_EPFO": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "45bfc63141a3cc59d0e8b350ce56adb9512fb5289abb8d51575b4a70a532bb30",
+      "modules": [
+        {
+          "canonical_id": "EPFO.CONTRIBUTION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.ECR",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.FORM5A",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.REGISTRATION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.UAN",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "empty_scope_EPFO": {
+      "http": 400,
+      "detail": "EPFO request rejected: check enabled status, selected modules and input structure"
+    },
+    "unsupported_EPFO": {
+      "http": 400,
+      "detail": "EPFO request rejected: check enabled status, selected modules and input structure"
+    },
+    "demo_EPFO": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "6a859526913ed78e0623f7fe70a3807c8ab7d14a9dae6996982507802ed3fe81",
+      "modules": [
+        {
+          "canonical_id": "EPFO.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 9,
+            "passed": 3,
+            "failed": 0,
+            "review": 6,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.ECR",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 5,
+            "passed": 1,
+            "failed": 0,
+            "review": 4,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.FORM5A",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 3,
+            "passed": 0,
+            "failed": 0,
+            "review": 3,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.REGISTRATION",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 14,
+            "passed": 9,
+            "failed": 0,
+            "review": 5,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.UAN",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 3,
+            "passed": 0,
+            "failed": 0,
+            "review": 3,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "findings_EPFO": {
+      "http": 200
+    },
+    "remediation_EPFO": {
+      "http": 200
+    },
+    "critic_EPFO": {
+      "http": 200
+    },
+    "approve_EPFO": {
+      "http": 400,
+      "detail": "Only a critic-verified READY assessment may be approved for report"
+    },
+    "report_EPFO": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "EPFO_CONTRIBUTION",
+        "EPFO_ECR",
+        "EPFO_FORM5A",
+        "EPFO_REGISTRATION",
+        "EPFO_UAN"
+      ],
+      "human_action": null,
+      "evidence_count": 0,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "export_EPFO": {
+      "pdf_http": 200,
+      "docx_http": 200,
+      "filename": "attachment; filename=\"epfo-compliance-cbabb3ff47ffcc2f.pdf\"",
+      "evidence_ids_in_pdf": {}
+    },
+    "subsequent_review_EPFO": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "ESCALATED"
+    },
+    "retry_review_EPFO": {
+      "http": 200,
+      "decision_count": 2,
+      "workflow_status": "ESCALATED"
+    },
+    "report_after_review_EPFO": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "EPFO_CONTRIBUTION",
+        "EPFO_ECR",
+        "EPFO_FORM5A",
+        "EPFO_REGISTRATION",
+        "EPFO_UAN"
+      ],
+      "human_action": null,
+      "evidence_count": 0,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "chat_EPFO": {
+      "http": 200
+    },
+    "historical_report_MCA": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {},
+      "scope": [
+        "AGM",
+        "AOC4",
+        "MGT7",
+        "ADT1",
+        "MOA",
+        "AOA"
+      ],
+      "human_action": "ESCALATE_LEGAL_REVIEW",
+      "evidence_count": 20,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "HUMAN_ACTION_RECORDED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "historical_report_GST": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {},
+      "scope": [
+        "GSTR1",
+        "GSTR1_3B_RECON",
+        "GSTR2B_RECON",
+        "GSTR3B",
+        "REGISTRATION"
+      ],
+      "human_action": "ESCALATE_LEGAL_REVIEW",
+      "evidence_count": 3,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "HUMAN_ACTION_RECORDED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "historical_report_ESIC": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {},
+      "scope": [
+        "CONTRIBUTION"
+      ],
+      "human_action": "ESCALATE_LEGAL_REVIEW",
+      "evidence_count": 3,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "HUMAN_ACTION_RECORDED",
+        "HUMAN_ACTION_RECORDED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "historical_report_EPFO": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "EPFO_CONTRIBUTION",
+        "EPFO_ECR",
+        "EPFO_FORM5A",
+        "EPFO_REGISTRATION",
+        "EPFO_UAN"
+      ],
+      "human_action": "ESCALATE_LEGAL_REVIEW",
+      "evidence_count": 0,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "HUMAN_ACTION_RECORDED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "esic_structured_contribution_mismatch": {
+      "http": 200,
+      "overall_readiness": "NOT_READY_FOR_FILING",
+      "input_fingerprint": "70c7bee61870fde6aa85d261b9678db4d3e438bc4c5db58940e87d29f9c2f1b0",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "NOT_READY_FOR_FILING",
+          "rules": {
+            "evaluated": 23,
+            "passed": 20,
+            "failed": 3,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "esic_structured_compliant": {
+      "http": 200,
+      "overall_readiness": "READY_FOR_FILING",
+      "input_fingerprint": "e37010b08df53cc5d67a2fd1811bbc2ec8c706c0d7cfae190e3c522f5b816e89",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "READY_FOR_FILING",
+          "rules": {
+            "evaluated": 23,
+            "passed": 23,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "esic_structured_payment_challan_mismatch": {
+      "http": 200,
+      "overall_readiness": "NOT_READY_FOR_FILING",
+      "input_fingerprint": "62fa24a25e98a3d75bef37b201d72736b5debf68d5ad104112b03e46dab49a64",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "NOT_READY_FOR_FILING",
+          "rules": {
+            "evaluated": 23,
+            "passed": 22,
+            "failed": 1,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "esic_invalid_date": {
+      "http": 200,
+      "overall_readiness": "NOT_READY_FOR_FILING",
+      "input_fingerprint": "ee1c2f7418e048f2f362f6fd9ac9264861d36ec00bb510690d1e1000b1a8a8cf",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "NOT_READY_FOR_FILING",
+          "rules": {
+            "evaluated": 24,
+            "passed": 19,
+            "failed": 3,
+            "review": 2,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "gst_context_one": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "07f9374040a2de18fc34ea99a39707ca2b492bb3004875c20a2e626482c61866",
+      "modules": [
+        {
+          "canonical_id": "GST.REGISTRATION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "gst_context_two": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "07f9374040a2de18fc34ea99a39707ca2b492bb3004875c20a2e626482c61866",
+      "modules": [
+        {
+          "canonical_id": "GST.REGISTRATION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "cross_domain_scope": {
+      "http": 400,
+      "detail": "Compliance MCA.AOC4 belongs to MCA, not requested domain ESIC"
+    },
+    "chat_missing_provider": {
+      "http": 503,
+      "detail": "GEMINI_API_KEY is not configured"
+    }
+  },
+  "live_after": {
+    "health": {
+      "http": 200,
+      "status": "ok"
+    },
+    "catalog_MCA": {
+      "http": 200
+    },
+    "catalog_GST": {
+      "http": 200
+    },
+    "catalog_ESIC": {
+      "http": 200
+    },
+    "catalog_EPFO": {
+      "http": 200
+    },
+    "company_a": {
+      "http": 200
+    },
+    "company_b": {
+      "http": 200
+    },
+    "invalid_company_dates": {
+      "http": 422,
+      "detail": [
+        {
+          "type": "value_error",
+          "loc": [
+            "body",
+            "financial_year_start"
+          ],
+          "msg": "Value error, Invalid isoformat string: 'not-a-date'",
+          "input": "not-a-date",
+          "ctx": {
+            "error": {}
+          }
+        },
+        {
+          "type": "value_error",
+          "loc": [
+            "body",
+            "financial_year_end"
+          ],
+          "msg": "Value error, day 30 must be in range 1..29 for month 2 in year 2024",
+          "input": "2024-02-30",
+          "ctx": {
+            "error": {}
+          }
+        }
+      ]
+    },
+    "upload_valid": {
+      "http": 200
+    },
+    "upload_duplicate": {
+      "http": 200
+    },
+    "upload_invalid_pdf": {
+      "http": 400,
+      "detail": "Upload must contain a readable, unencrypted PDF"
+    },
+    "entity_b_documents": {
+      "http": 200
+    },
+    "empty_MCA": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "866eefa5edba8e7fa9eb1643a98b3371da8bda449f43454ccf273516848c25ec",
+      "modules": [
+        {
+          "canonical_id": "MCA.ADT1",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.AGM",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.AOA",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.AOC4",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.MGT7",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.MOA",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "empty_scope_MCA": {
+      "http": 400,
+      "detail": "Select at least one MCA module"
+    },
+    "unsupported_MCA": {
+      "http": 400,
+      "detail": "Unsupported compliance: MCA.DOES_NOT_EXIST"
+    },
+    "demo_MCA": {
+      "http": 200,
+      "overall_readiness": "NOT_READY_FOR_FILING",
+      "input_fingerprint": "6d4c5b07df856654286adcc1f43170d24ecdc5c871ca1c113925c050ba3c2e7b",
+      "modules": [
+        {
+          "canonical_id": "MCA.AGM",
+          "applicability": "REQUIRED",
+          "readiness": "READY_FOR_FILING",
+          "rules": {
+            "evaluated": 53,
+            "passed": 33,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 20
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.AOC4",
+          "applicability": "REQUIRED",
+          "readiness": "READY_FOR_FILING",
+          "rules": {
+            "evaluated": 27,
+            "passed": 15,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 12
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.MGT7",
+          "applicability": "REQUIRED",
+          "readiness": "NOT_READY_FOR_FILING",
+          "rules": {
+            "evaluated": 19,
+            "passed": 15,
+            "failed": 1,
+            "review": 2,
+            "not_applicable": 1
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.ADT1",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.MOA",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 20,
+            "passed": 13,
+            "failed": 0,
+            "review": 2,
+            "not_applicable": 4
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "MCA.AOA",
+          "applicability": "REQUIRED",
+          "readiness": "READY_FOR_FILING",
+          "rules": {
+            "evaluated": 42,
+            "passed": 26,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 16
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "findings_MCA": {
+      "http": 200
+    },
+    "remediation_MCA": {
+      "http": 200
+    },
+    "critic_MCA": {
+      "http": 200
+    },
+    "approve_MCA": {
+      "http": 400,
+      "detail": "Only a critic-verified READY assessment may be approved for report"
+    },
+    "report_MCA": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "AGM",
+        "AOC4",
+        "MGT7",
+        "ADT1",
+        "MOA",
+        "AOA"
+      ],
+      "human_action": null,
+      "evidence_count": 19,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "export_MCA": {
+      "pdf_http": 200,
+      "docx_http": 200,
+      "filename": "attachment; filename=\"mca-compliance-8247226a295acc67.pdf\"",
+      "evidence_ids_in_pdf": {
+        "8903978d0dea48a5aaaa3024e5ba804c": true,
+        "dae4063bc029479aa63eacbf65e34d16": true,
+        "AGM_NOTICE": true,
+        "NOTICE_DISPATCH_PROOF": true,
+        "AGM_MINUTES": true,
+        "ATTENDANCE_REGISTER": true,
+        "BOARD_NOTICE_APPROVAL": true,
+        "FS-1": true,
+        "BR-1": true,
+        "AUD-1": true,
+        "draft": true,
+        "ADT1_DRAFT": true,
+        "AUDITOR_CONSENT": true,
+        "COMPANY_INTIMATION": true,
+        "ELIGIBILITY_CERTIFICATE": true,
+        "MEMBER_AGM_RESOLUTION": true,
+        "BOARD_RESOLUTION": true,
+        "moa-doc": true,
+        "doc-aoa": true
+      }
+    },
+    "subsequent_review_MCA": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "ESCALATED"
+    },
+    "retry_review_MCA": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "ESCALATED"
+    },
+    "report_after_review_MCA": {
+      "http": 200,
+      "status": "NOT_GENERATED"
+    },
+    "chat_MCA": {
+      "http": 200
+    },
+    "empty_GST": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "b2d024b9c9841bea2d6856471d1eae2a89faf26eb5cd3bac41c26fdfd14add1c",
+      "modules": [
+        {
+          "canonical_id": "GST.GSTR1",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR13BRECON",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR2BRECON",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR3B",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.REGISTRATION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "empty_scope_GST": {
+      "http": 400,
+      "detail": "Select at least one GST module"
+    },
+    "unsupported_GST": {
+      "http": 400,
+      "detail": "Unsupported compliance: GST.DOES_NOT_EXIST"
+    },
+    "demo_GST": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "73facbea2d276630044493aaa44c1683125e04e6c0e4b59ebc623ceeec93f8fd",
+      "modules": [
+        {
+          "canonical_id": "GST.GSTR1",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR13BRECON",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR2BRECON",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.GSTR3B",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "GST.REGISTRATION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "findings_GST": {
+      "http": 200
+    },
+    "remediation_GST": {
+      "http": 200
+    },
+    "critic_GST": {
+      "http": 200
+    },
+    "approve_GST": {
+      "http": 400,
+      "detail": "Only a critic-verified READY assessment may be approved for report"
+    },
+    "report_GST": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "GSTR1",
+        "GSTR1_3B_RECON",
+        "GSTR2B_RECON",
+        "GSTR3B",
+        "REGISTRATION"
+      ],
+      "human_action": null,
+      "evidence_count": 2,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "export_GST": {
+      "pdf_http": 200,
+      "docx_http": 200,
+      "filename": "attachment; filename=\"gst-compliance-c7c09e023c41dcfa.pdf\"",
+      "evidence_ids_in_pdf": {
+        "8903978d0dea48a5aaaa3024e5ba804c": true,
+        "dae4063bc029479aa63eacbf65e34d16": true
+      }
+    },
+    "subsequent_review_GST": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "ESCALATED"
+    },
+    "retry_review_GST": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "ESCALATED"
+    },
+    "report_after_review_GST": {
+      "http": 200,
+      "status": "NOT_GENERATED"
+    },
+    "chat_GST": {
+      "http": 200
+    },
+    "empty_ESIC": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "94b3805a4e6cc42e15c50858c53033ca4dafca81f90742138402670aa9e36e9c",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "empty_scope_ESIC": {
+      "http": 400,
+      "detail": "Select at least one ESIC module"
+    },
+    "unsupported_ESIC": {
+      "http": 400,
+      "detail": "Unsupported compliance: ESIC.DOES_NOT_EXIST"
+    },
+    "demo_ESIC": {
+      "http": 200,
+      "overall_readiness": "READY_FOR_FILING",
+      "input_fingerprint": "c35ff3165cb0f97236fcdfacb1f5e05665c1eee953dd8da79b6c322f088b5403",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "READY_FOR_FILING",
+          "rules": {
+            "evaluated": 23,
+            "passed": 23,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "findings_ESIC": {
+      "http": 200
+    },
+    "remediation_ESIC": {
+      "http": 200
+    },
+    "critic_ESIC": {
+      "http": 200
+    },
+    "approve_ESIC": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "APPROVED_FOR_REPORT"
+    },
+    "report_ESIC": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "CONTRIBUTION"
+      ],
+      "human_action": "APPROVE_REPORT",
+      "evidence_count": 2,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "export_ESIC": {
+      "pdf_http": 200,
+      "docx_http": 200,
+      "filename": "attachment; filename=\"esic-compliance-316bd3ac823bc521.pdf\"",
+      "evidence_ids_in_pdf": {
+        "8903978d0dea48a5aaaa3024e5ba804c": true,
+        "dae4063bc029479aa63eacbf65e34d16": true
+      }
+    },
+    "subsequent_review_ESIC": {
+      "http": 200,
+      "decision_count": 2,
+      "workflow_status": "ESCALATED"
+    },
+    "retry_review_ESIC": {
+      "http": 200,
+      "decision_count": 2,
+      "workflow_status": "ESCALATED"
+    },
+    "report_after_review_ESIC": {
+      "http": 200,
+      "status": "NOT_GENERATED"
+    },
+    "chat_ESIC": {
+      "http": 200
+    },
+    "empty_EPFO": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "3e6ac7a7ed15a73dfe7fad15f638e7f7e31a71860e7441e99608293eec907b4d",
+      "modules": [
+        {
+          "canonical_id": "EPFO.CONTRIBUTION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.ECR",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.FORM5A",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.REGISTRATION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.UAN",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "empty_scope_EPFO": {
+      "http": 400,
+      "detail": "EPFO request rejected: check enabled status, selected modules and input structure"
+    },
+    "unsupported_EPFO": {
+      "http": 400,
+      "detail": "EPFO request rejected: check enabled status, selected modules and input structure"
+    },
+    "demo_EPFO": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "7b0f2ee424e23bf3e84526acb71f604c6a2261cb58f967f175b0e21fc70cc985",
+      "modules": [
+        {
+          "canonical_id": "EPFO.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 9,
+            "passed": 3,
+            "failed": 0,
+            "review": 6,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.ECR",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 5,
+            "passed": 1,
+            "failed": 0,
+            "review": 4,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.FORM5A",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 3,
+            "passed": 0,
+            "failed": 0,
+            "review": 3,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.REGISTRATION",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 14,
+            "passed": 9,
+            "failed": 0,
+            "review": 5,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        },
+        {
+          "canonical_id": "EPFO.UAN",
+          "applicability": "REQUIRED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 3,
+            "passed": 0,
+            "failed": 0,
+            "review": 3,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "findings_EPFO": {
+      "http": 200
+    },
+    "remediation_EPFO": {
+      "http": 200
+    },
+    "critic_EPFO": {
+      "http": 200
+    },
+    "approve_EPFO": {
+      "http": 400,
+      "detail": "Only a critic-verified READY assessment may be approved for report"
+    },
+    "report_EPFO": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "EPFO_CONTRIBUTION",
+        "EPFO_ECR",
+        "EPFO_FORM5A",
+        "EPFO_REGISTRATION",
+        "EPFO_UAN"
+      ],
+      "human_action": null,
+      "evidence_count": 0,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "export_EPFO": {
+      "pdf_http": 200,
+      "docx_http": 200,
+      "filename": "attachment; filename=\"epfo-compliance-0231d7617cc834d4.pdf\"",
+      "evidence_ids_in_pdf": {}
+    },
+    "subsequent_review_EPFO": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "ESCALATED"
+    },
+    "retry_review_EPFO": {
+      "http": 200,
+      "decision_count": 1,
+      "workflow_status": "ESCALATED"
+    },
+    "report_after_review_EPFO": {
+      "http": 200,
+      "status": "NOT_GENERATED"
+    },
+    "chat_EPFO": {
+      "http": 200
+    },
+    "historical_report_MCA": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "AGM",
+        "AOC4",
+        "MGT7",
+        "ADT1",
+        "MOA",
+        "AOA"
+      ],
+      "human_action": "ESCALATE_LEGAL_REVIEW",
+      "evidence_count": 19,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "historical_report_GST": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "GSTR1",
+        "GSTR1_3B_RECON",
+        "GSTR2B_RECON",
+        "GSTR3B",
+        "REGISTRATION"
+      ],
+      "human_action": "ESCALATE_LEGAL_REVIEW",
+      "evidence_count": 2,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "historical_report_ESIC": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "CONTRIBUTION"
+      ],
+      "human_action": "ESCALATE_LEGAL_REVIEW",
+      "evidence_count": 2,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "historical_report_EPFO": {
+      "http": 200,
+      "status": "AVAILABLE",
+      "company_summary": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "scope": [
+        "EPFO_CONTRIBUTION",
+        "EPFO_ECR",
+        "EPFO_FORM5A",
+        "EPFO_REGISTRATION",
+        "EPFO_UAN"
+      ],
+      "human_action": "ESCALATE_LEGAL_REVIEW",
+      "evidence_count": 0,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    },
+    "esic_structured_contribution_mismatch": {
+      "http": 200,
+      "overall_readiness": "NOT_READY_FOR_FILING",
+      "input_fingerprint": "627ea800e6ae23b1c28425bfe0a3982387c416285c24edfe4b664087fed574f6",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "NOT_READY_FOR_FILING",
+          "rules": {
+            "evaluated": 23,
+            "passed": 20,
+            "failed": 3,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "esic_structured_compliant": {
+      "http": 200,
+      "overall_readiness": "READY_FOR_FILING",
+      "input_fingerprint": "e35135b6dd9dc7f029610833d222acdd47e51360bec74bad2f7858788bf57ab8",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "READY_FOR_FILING",
+          "rules": {
+            "evaluated": 23,
+            "passed": 23,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "esic_structured_payment_challan_mismatch": {
+      "http": 200,
+      "overall_readiness": "NOT_READY_FOR_FILING",
+      "input_fingerprint": "df1740ebd82e4517d1023189cc55dea1fe136b1561b0ff154e45eac797ad2099",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "NOT_READY_FOR_FILING",
+          "rules": {
+            "evaluated": 23,
+            "passed": 22,
+            "failed": 1,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "esic_invalid_date": {
+      "http": 200,
+      "overall_readiness": "NOT_READY_FOR_FILING",
+      "input_fingerprint": "adfc6db7caf5b3dcde2109477bd244040b84874c76511bff6feb6d4b523fe798",
+      "modules": [
+        {
+          "canonical_id": "ESIC.CONTRIBUTION",
+          "applicability": "REQUIRED",
+          "readiness": "NOT_READY_FOR_FILING",
+          "rules": {
+            "evaluated": 24,
+            "passed": 19,
+            "failed": 3,
+            "review": 2,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "gst_context_one": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "b695a37b035aafe74256fa869b26c1c2389ead210bfa903ac35d84f6ed54a112",
+      "modules": [
+        {
+          "canonical_id": "GST.REGISTRATION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "gst_context_two": {
+      "http": 200,
+      "overall_readiness": "REVIEW_REQUIRED",
+      "input_fingerprint": "b695a37b035aafe74256fa869b26c1c2389ead210bfa903ac35d84f6ed54a112",
+      "modules": [
+        {
+          "canonical_id": "GST.REGISTRATION",
+          "applicability": "UNRESOLVED",
+          "readiness": "REVIEW_REQUIRED",
+          "rules": {
+            "evaluated": 0,
+            "passed": 0,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "cross_domain_scope": {
+      "http": 400,
+      "detail": "Compliance MCA.AOC4 belongs to MCA, not requested domain ESIC"
+    },
+    "chat_missing_provider": {
+      "http": 503,
+      "detail": "GEMINI_API_KEY is not configured"
+    }
+  },
+  "browser_baseline": {
+    "title": "Agentic Compliance OS",
+    "domains": [
+      "MCA",
+      "GST",
+      "ESIC",
+      "EPFO"
+    ],
+    "navigation": [
+      {
+        "view": "dashboard",
+        "active": "dashboard",
+        "title": "Dashboard"
+      },
+      {
+        "view": "company",
+        "active": "company",
+        "title": "Company Profile"
+      },
+      {
+        "view": "documents",
+        "active": "documents",
+        "title": "Document Upload"
+      },
+      {
+        "view": "assessment",
+        "active": "assessment",
+        "title": "Compliance Assessment"
+      },
+      {
+        "view": "detail",
+        "active": "detail",
+        "title": "Compliance Detail"
+      },
+      {
+        "view": "findings",
+        "active": "findings",
+        "title": "Findings & Evidence Gaps"
+      },
+      {
+        "view": "remediation",
+        "active": "remediation",
+        "title": "Remediation"
+      },
+      {
+        "view": "review",
+        "active": "review",
+        "title": "Human Review"
+      },
+      {
+        "view": "legal",
+        "active": "legal",
+        "title": "Legal Sources"
+      },
+      {
+        "view": "chat",
+        "active": "chat",
+        "title": "Chat Assistant"
+      },
+      {
+        "view": "report",
+        "active": "report",
+        "title": "Report"
+      }
+    ],
+    "MCA": {
+      "readiness": "NOT_READY_FOR_FILING",
+      "modules": [
+        "MCA.ADT1",
+        "MCA.AGM",
+        "MCA.AOA",
+        "MCA.AOC4",
+        "MCA.MGT7",
+        "MCA.MOA"
+      ],
+      "notice": "Deterministic assessment completed.",
+      "download": {
+        "status": 200,
+        "type": "application/pdf",
+        "bytes": 4551
+      }
+    },
+    "GST": {
+      "readiness": "REVIEW_REQUIRED",
+      "modules": [
+        "GST.GSTR1",
+        "GST.GSTR13BRECON",
+        "GST.GSTR2BRECON",
+        "GST.GSTR3B",
+        "GST.REGISTRATION"
+      ],
+      "notice": "Deterministic assessment completed.",
+      "download": {
+        "status": 200,
+        "type": "application/pdf",
+        "bytes": 3814
+      }
+    },
+    "ESIC": {
+      "readiness": "READY_FOR_FILING",
+      "modules": [
+        "ESIC.CONTRIBUTION"
+      ],
+      "notice": "Deterministic assessment completed.",
+      "download": {
+        "status": 200,
+        "type": "application/pdf",
+        "bytes": 3180
+      }
+    },
+    "EPFO": {
+      "readiness": "REVIEW_REQUIRED",
+      "modules": [
+        "EPFO.CONTRIBUTION",
+        "EPFO.ECR",
+        "EPFO.FORM5A",
+        "EPFO.REGISTRATION",
+        "EPFO.UAN"
+      ],
+      "notice": "Deterministic assessment completed.",
+      "download": {
+        "status": 200,
+        "type": "application/pdf",
+        "bytes": 6773
+      }
+    },
+    "after_domain_switch": {
+      "selected": "ESIC",
+      "oldModules": [
+        "EPFO.CONTRIBUTION",
+        "EPFO.ECR",
+        "EPFO.FORM5A",
+        "EPFO.REGISTRATION",
+        "EPFO.UAN"
+      ],
+      "reportStillAvailable": true
+    },
+    "invalid_json": "Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+    "console_network_errors": []
+  },
+  "browser_final": {
+    "title": "Agentic Compliance OS",
+    "domains": [
+      "MCA",
+      "GST",
+      "ESIC",
+      "EPFO"
+    ],
+    "navigation": [
+      {
+        "view": "dashboard",
+        "active": "dashboard",
+        "title": "Dashboard"
+      },
+      {
+        "view": "company",
+        "active": "company",
+        "title": "Company Profile"
+      },
+      {
+        "view": "documents",
+        "active": "documents",
+        "title": "Document Upload"
+      },
+      {
+        "view": "assessment",
+        "active": "assessment",
+        "title": "Compliance Assessment"
+      },
+      {
+        "view": "detail",
+        "active": "detail",
+        "title": "Compliance Detail"
+      },
+      {
+        "view": "findings",
+        "active": "findings",
+        "title": "Findings & Evidence Gaps"
+      },
+      {
+        "view": "remediation",
+        "active": "remediation",
+        "title": "Remediation"
+      },
+      {
+        "view": "review",
+        "active": "review",
+        "title": "Human Review"
+      },
+      {
+        "view": "legal",
+        "active": "legal",
+        "title": "Legal Sources"
+      },
+      {
+        "view": "chat",
+        "active": "chat",
+        "title": "Chat Assistant"
+      },
+      {
+        "view": "report",
+        "active": "report",
+        "title": "Report"
+      }
+    ],
+    "MCA": {
+      "readiness": "NOT_READY_FOR_FILING",
+      "modules": [
+        "MCA.ADT1",
+        "MCA.AGM",
+        "MCA.AOA",
+        "MCA.AOC4",
+        "MCA.MGT7",
+        "MCA.MOA"
+      ],
+      "notice": "Deterministic assessment completed.",
+      "download": {
+        "status": 200,
+        "type": "application/pdf",
+        "bytes": 6850
+      }
+    },
+    "GST": {
+      "readiness": "REVIEW_REQUIRED",
+      "modules": [
+        "GST.GSTR1",
+        "GST.GSTR13BRECON",
+        "GST.GSTR2BRECON",
+        "GST.GSTR3B",
+        "GST.REGISTRATION"
+      ],
+      "notice": "Deterministic assessment completed.",
+      "download": {
+        "status": 200,
+        "type": "application/pdf",
+        "bytes": 4286
+      }
+    },
+    "ESIC": {
+      "readiness": "READY_FOR_FILING",
+      "modules": [
+        "ESIC.CONTRIBUTION"
+      ],
+      "notice": "Deterministic assessment completed.",
+      "download": {
+        "status": 200,
+        "type": "application/pdf",
+        "bytes": 3609
+      }
+    },
+    "EPFO": {
+      "readiness": "REVIEW_REQUIRED",
+      "modules": [
+        "EPFO.CONTRIBUTION",
+        "EPFO.ECR",
+        "EPFO.FORM5A",
+        "EPFO.REGISTRATION",
+        "EPFO.UAN"
+      ],
+      "notice": "Deterministic assessment completed.",
+      "download": {
+        "status": 200,
+        "type": "application/pdf",
+        "bytes": 7838
+      }
+    },
+    "after_domain_switch": {
+      "selected": "ESIC",
+      "reportStillAvailable": false
+    },
+    "invalid_json": "Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+    "console_network_errors": []
+  },
+  "restart": {
+    "MCA": {
+      "http": 200,
+      "readiness_matches": true,
+      "fingerprint_matches": true,
+      "company": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "pdf_http": 200
+    },
+    "GST": {
+      "http": 200,
+      "readiness_matches": true,
+      "fingerprint_matches": true,
+      "company": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "pdf_http": 200
+    },
+    "ESIC": {
+      "http": 200,
+      "readiness_matches": true,
+      "fingerprint_matches": true,
+      "company": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "pdf_http": 200
+    },
+    "EPFO": {
+      "http": 200,
+      "readiness_matches": true,
+      "fingerprint_matches": true,
+      "company": {
+        "cin": "U62000MH2018PLC123456",
+        "context": {},
+        "financial_year_end": "2025-03-31",
+        "financial_year_start": "2024-04-01",
+        "name": "Verification Entity A"
+      },
+      "pdf_http": 200
+    },
+    "epfo_disabled_catalog": {
+      "domain": "EPFO",
+      "implementation_status": "NOT_YET_IMPLEMENTED",
+      "compliances": []
+    },
+    "epfo_disabled_assessment": 400,
+    "sqlite_integrity": "ok",
+    "tables": {
+      "workspaces": 10,
+      "assessments": 48,
+      "reports": 22
+    },
+    "schema_version": "1"
+  },
+  "extra_workflows": {
+    "esic_documents_only": {
+      "readiness": "READY_FOR_FILING",
+      "modules": [
+        {
+          "module": "CONTRIBUTION",
+          "rules": {
+            "evaluated": 31,
+            "passed": 31,
+            "failed": 0,
+            "review": 0,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "esic_documents_and_structured": {
+      "readiness": "REVIEW_REQUIRED",
+      "modules": [
+        {
+          "module": "CONTRIBUTION",
+          "rules": {
+            "evaluated": 32,
+            "passed": 31,
+            "failed": 0,
+            "review": 1,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "epfo_invalid": {
+      "readiness": "NOT_READY_FOR_FILING",
+      "modules": [
+        {
+          "module": "EPFO_ECR",
+          "rules": {
+            "evaluated": 3,
+            "passed": 0,
+            "failed": 2,
+            "review": 1,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "epfo_invalid_repeated": {
+      "readiness": "NOT_READY_FOR_FILING",
+      "modules": [
+        {
+          "module": "EPFO_ECR",
+          "rules": {
+            "evaluated": 3,
+            "passed": 0,
+            "failed": 2,
+            "review": 1,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "epfo_corrected": {
+      "readiness": "REVIEW_REQUIRED",
+      "modules": [
+        {
+          "module": "EPFO_ECR",
+          "rules": {
+            "evaluated": 5,
+            "passed": 1,
+            "failed": 0,
+            "review": 4,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "epfo_corrected_repeated": {
+      "readiness": "REVIEW_REQUIRED",
+      "modules": [
+        {
+          "module": "EPFO_ECR",
+          "rules": {
+            "evaluated": 5,
+            "passed": 1,
+            "failed": 0,
+            "review": 4,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "esic_period_2024-03": {
+      "readiness": "REVIEW_REQUIRED",
+      "modules": [
+        {
+          "module": "CONTRIBUTION",
+          "rules": {
+            "evaluated": 32,
+            "passed": 31,
+            "failed": 0,
+            "review": 1,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "esic_period_2024-04": {
+      "readiness": "REVIEW_REQUIRED",
+      "modules": [
+        {
+          "module": "CONTRIBUTION",
+          "rules": {
+            "evaluated": 33,
+            "passed": 31,
+            "failed": 0,
+            "review": 2,
+            "not_applicable": 0
+          },
+          "execution_error": null
+        }
+      ]
+    },
+    "unauthenticated_read_http": 200
+  },
+  "deep_probes_final": {
+    "gst_typed_shared_orchestration": {
+      "overall_readiness": "REVIEW_REQUIRED",
+      "execution_plan": [
+        {
+          "module_id": "REGISTRATION",
+          "requested_as": "GST.REGISTRATION",
+          "applicability_status": "REQUIRED",
+          "reason": "Taxpayer has active or declared registration as REGULAR.",
+          "evidence_routed": [],
+          "missing_required_context": [],
+          "action": "EXECUTE"
+        }
+      ],
+      "module_results": [
+        {
+          "module_id": "REGISTRATION",
+          "plan": {
+            "module_id": "REGISTRATION",
+            "requested_as": "GST.REGISTRATION",
+            "applicability_status": "REQUIRED",
+            "reason": "Taxpayer has active or declared registration as REGULAR.",
+            "evidence_routed": [],
+            "missing_required_context": [],
+            "action": "EXECUTE"
+          },
+          "readiness": "REVIEW_REQUIRED",
+          "compliance_result": null,
+          "execution_error": {
+            "error_type": "AttributeError",
+            "message": "'GSTRegistrationContext' object has no attribute 'gstin'"
+          },
+          "warnings": [
+            {
+              "code": "MODULE_EXECUTION_ERROR",
+              "message": "REGISTRATION execution failed and requires review.",
+              "severity": "REVIEW",
+              "module_ids": [
+                "REGISTRATION"
+              ],
+              "evidence_references": []
+            }
+          ]
+        }
+      ],
+      "blocking_findings": [],
+      "review_findings": [
+        {
+          "finding_id": "ORCHESTRATION:REGISTRATION:ORCH-EXECUTION-ERROR",
+          "compliance": "REGISTRATION",
+          "rule_id": "ORCH-EXECUTION-ERROR",
+          "rule_type": "ORCHESTRATION_CONTROL",
+          "status": "REVIEW",
+          "severity": "REVIEW",
+          "title": "Orchestration review required",
+          "message": "AttributeError: 'GSTRegistrationContext' object has no attribute 'gstin'",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {
+            "layer": "ORCHESTRATION"
+          },
+          "domain": "",
+          "compliance_id": "",
+          "outcome": "REVIEW",
+          "remediation_hint": null
+        }
+      ],
+      "cross_module_findings": [],
+      "warnings": [
+        {
+          "code": "MODULE_EXECUTION_ERROR",
+          "message": "REGISTRATION execution failed and requires review.",
+          "severity": "REVIEW",
+          "module_ids": [
+            "REGISTRATION"
+          ],
+          "evidence_references": []
+        }
+      ],
+      "evidence_references": [],
+      "audit_trail": [
+        {
+          "sequence": 1,
+          "event_type": "REQUEST_RECEIVED",
+          "module_id": null,
+          "details": {
+            "requested_scope": [
+              "REGISTRATION"
+            ],
+            "automatic_scope": false,
+            "input_fingerprint": "5bfeeb83cab6958aa43bda81d2c568dbb012477b86c6da0b96eaaf23efcd63a7",
+            "domain": "GST"
+          }
+        },
+        {
+          "sequence": 2,
+          "event_type": "MODULES_CONSIDERED",
+          "module_id": null,
+          "details": {
+            "modules": [
+              "REGISTRATION"
+            ]
+          }
+        },
+        {
+          "sequence": 3,
+          "event_type": "APPLICABILITY_RESULT",
+          "module_id": "REGISTRATION",
+          "details": {
+            "status": "REQUIRED",
+            "reason": "Taxpayer has active or declared registration as REGULAR."
+          }
+        },
+        {
+          "sequence": 4,
+          "event_type": "DOCUMENTS_ROUTED",
+          "module_id": "REGISTRATION",
+          "details": {
+            "document_ids": [],
+            "document_types": []
+          }
+        },
+        {
+          "sequence": 5,
+          "event_type": "MODULE_EXECUTION_STARTED",
+          "module_id": "REGISTRATION",
+          "details": {}
+        },
+        {
+          "sequence": 6,
+          "event_type": "MODULE_EXECUTION_ERROR",
+          "module_id": "REGISTRATION",
+          "details": {
+            "error_type": "AttributeError",
+            "message": "'GSTRegistrationContext' object has no attribute 'gstin'"
+          }
+        },
+        {
+          "sequence": 7,
+          "event_type": "CONSOLIDATED_RESULT_GENERATED",
+          "module_id": null,
+          "details": {
+            "overall_readiness": "REVIEW_REQUIRED",
+            "blocking_findings": 0,
+            "review_findings": 1,
+            "cross_module_findings": 0
+          }
+        }
+      ],
+      "input_fingerprint": "5bfeeb83cab6958aa43bda81d2c568dbb012477b86c6da0b96eaaf23efcd63a7"
+    },
+    "gst_period_None": {
+      "is_valid": false,
+      "profile": {
+        "gstin": "29ABCDE1234F1Z5",
+        "legal_name": "Synthetic Entity",
+        "trade_name": "Synthetic Entity",
+        "registration_status": "UNKNOWN",
+        "taxpayer_type": "REGULAR",
+        "filing_frequency": "MONTHLY",
+        "is_e_invoicing_applicable": false,
+        "state_code": "29",
+        "state_name": null,
+        "registration_date": null,
+        "cancellation_date": null,
+        "principal_place_of_business": null,
+        "jurisdiction": null
+      },
+      "period": null,
+      "validation_findings": [
+        {
+          "finding_id": "GST-REG-PERIOD-001",
+          "compliance": "GST",
+          "rule_id": "GST.REGISTRATION.PERIOD_REQUIRED",
+          "rule_type": "",
+          "status": "REVIEW",
+          "severity": "REVIEW",
+          "title": "",
+          "message": "A valid, explicit tax period is required; no period has been inferred.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.REGISTRATION",
+          "outcome": "REVIEW",
+          "remediation_hint": null
+        }
+      ],
+      "applicability_summary": {}
+    },
+    "gst_empty_audit_None": {
+      "overall_status": "REVIEW_REQUIRED",
+      "registration_result": {
+        "is_valid": false,
+        "profile": {
+          "gstin": "29ABCDE1234F1Z5",
+          "legal_name": "Synthetic Entity",
+          "trade_name": "Synthetic Entity",
+          "registration_status": "UNKNOWN",
+          "taxpayer_type": "REGULAR",
+          "filing_frequency": "MONTHLY",
+          "is_e_invoicing_applicable": false,
+          "state_code": "29",
+          "state_name": null,
+          "registration_date": null,
+          "cancellation_date": null,
+          "principal_place_of_business": null,
+          "jurisdiction": null
+        },
+        "period": null,
+        "validation_findings": [
+          {
+            "finding_id": "GST-REG-PERIOD-001",
+            "compliance": "GST",
+            "rule_id": "GST.REGISTRATION.PERIOD_REQUIRED",
+            "rule_type": "",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "",
+            "message": "A valid, explicit tax period is required; no period has been inferred.",
+            "evidence": {},
+            "remediation": null,
+            "confidence": 1.0,
+            "source": {},
+            "domain": "GST",
+            "compliance_id": "GST.REGISTRATION",
+            "outcome": "REVIEW",
+            "remediation_hint": null
+          }
+        ],
+        "applicability_summary": {}
+      },
+      "module_results": {},
+      "findings": [
+        {
+          "finding_id": "GST-REG-PERIOD-001",
+          "compliance": "GST",
+          "rule_id": "GST.REGISTRATION.PERIOD_REQUIRED",
+          "rule_type": "",
+          "status": "REVIEW",
+          "severity": "REVIEW",
+          "title": "",
+          "message": "A valid, explicit tax period is required; no period has been inferred.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.REGISTRATION",
+          "outcome": "REVIEW",
+          "remediation_hint": null
+        }
+      ]
+    },
+    "gst_period_not-a-period": {
+      "is_valid": false,
+      "profile": {
+        "gstin": "29ABCDE1234F1Z5",
+        "legal_name": "Synthetic Entity",
+        "trade_name": "Synthetic Entity",
+        "registration_status": "UNKNOWN",
+        "taxpayer_type": "REGULAR",
+        "filing_frequency": "MONTHLY",
+        "is_e_invoicing_applicable": false,
+        "state_code": "29",
+        "state_name": null,
+        "registration_date": null,
+        "cancellation_date": null,
+        "principal_place_of_business": null,
+        "jurisdiction": null
+      },
+      "period": null,
+      "validation_findings": [
+        {
+          "finding_id": "GST-REG-PERIOD-001",
+          "compliance": "GST",
+          "rule_id": "GST.REGISTRATION.PERIOD_REQUIRED",
+          "rule_type": "",
+          "status": "REVIEW",
+          "severity": "REVIEW",
+          "title": "",
+          "message": "A valid, explicit tax period is required; no period has been inferred.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.REGISTRATION",
+          "outcome": "REVIEW",
+          "remediation_hint": null
+        }
+      ],
+      "applicability_summary": {}
+    },
+    "gst_empty_audit_not-a-period": {
+      "overall_status": "REVIEW_REQUIRED",
+      "registration_result": {
+        "is_valid": false,
+        "profile": {
+          "gstin": "29ABCDE1234F1Z5",
+          "legal_name": "Synthetic Entity",
+          "trade_name": "Synthetic Entity",
+          "registration_status": "UNKNOWN",
+          "taxpayer_type": "REGULAR",
+          "filing_frequency": "MONTHLY",
+          "is_e_invoicing_applicable": false,
+          "state_code": "29",
+          "state_name": null,
+          "registration_date": null,
+          "cancellation_date": null,
+          "principal_place_of_business": null,
+          "jurisdiction": null
+        },
+        "period": null,
+        "validation_findings": [
+          {
+            "finding_id": "GST-REG-PERIOD-001",
+            "compliance": "GST",
+            "rule_id": "GST.REGISTRATION.PERIOD_REQUIRED",
+            "rule_type": "",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "",
+            "message": "A valid, explicit tax period is required; no period has been inferred.",
+            "evidence": {},
+            "remediation": null,
+            "confidence": 1.0,
+            "source": {},
+            "domain": "GST",
+            "compliance_id": "GST.REGISTRATION",
+            "outcome": "REVIEW",
+            "remediation_hint": null
+          }
+        ],
+        "applicability_summary": {}
+      },
+      "module_results": {},
+      "findings": [
+        {
+          "finding_id": "GST-REG-PERIOD-001",
+          "compliance": "GST",
+          "rule_id": "GST.REGISTRATION.PERIOD_REQUIRED",
+          "rule_type": "",
+          "status": "REVIEW",
+          "severity": "REVIEW",
+          "title": "",
+          "message": "A valid, explicit tax period is required; no period has been inferred.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.REGISTRATION",
+          "outcome": "REVIEW",
+          "remediation_hint": null
+        }
+      ]
+    },
+    "gst_period_132026": {
+      "is_valid": false,
+      "profile": {
+        "gstin": "29ABCDE1234F1Z5",
+        "legal_name": "Synthetic Entity",
+        "trade_name": "Synthetic Entity",
+        "registration_status": "UNKNOWN",
+        "taxpayer_type": "REGULAR",
+        "filing_frequency": "MONTHLY",
+        "is_e_invoicing_applicable": false,
+        "state_code": "29",
+        "state_name": null,
+        "registration_date": null,
+        "cancellation_date": null,
+        "principal_place_of_business": null,
+        "jurisdiction": null
+      },
+      "period": null,
+      "validation_findings": [
+        {
+          "finding_id": "GST-REG-PERIOD-001",
+          "compliance": "GST",
+          "rule_id": "GST.REGISTRATION.PERIOD_REQUIRED",
+          "rule_type": "",
+          "status": "REVIEW",
+          "severity": "REVIEW",
+          "title": "",
+          "message": "A valid, explicit tax period is required; no period has been inferred.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.REGISTRATION",
+          "outcome": "REVIEW",
+          "remediation_hint": null
+        }
+      ],
+      "applicability_summary": {}
+    },
+    "gst_empty_audit_132026": {
+      "overall_status": "REVIEW_REQUIRED",
+      "registration_result": {
+        "is_valid": false,
+        "profile": {
+          "gstin": "29ABCDE1234F1Z5",
+          "legal_name": "Synthetic Entity",
+          "trade_name": "Synthetic Entity",
+          "registration_status": "UNKNOWN",
+          "taxpayer_type": "REGULAR",
+          "filing_frequency": "MONTHLY",
+          "is_e_invoicing_applicable": false,
+          "state_code": "29",
+          "state_name": null,
+          "registration_date": null,
+          "cancellation_date": null,
+          "principal_place_of_business": null,
+          "jurisdiction": null
+        },
+        "period": null,
+        "validation_findings": [
+          {
+            "finding_id": "GST-REG-PERIOD-001",
+            "compliance": "GST",
+            "rule_id": "GST.REGISTRATION.PERIOD_REQUIRED",
+            "rule_type": "",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "",
+            "message": "A valid, explicit tax period is required; no period has been inferred.",
+            "evidence": {},
+            "remediation": null,
+            "confidence": 1.0,
+            "source": {},
+            "domain": "GST",
+            "compliance_id": "GST.REGISTRATION",
+            "outcome": "REVIEW",
+            "remediation_hint": null
+          }
+        ],
+        "applicability_summary": {}
+      },
+      "module_results": {},
+      "findings": [
+        {
+          "finding_id": "GST-REG-PERIOD-001",
+          "compliance": "GST",
+          "rule_id": "GST.REGISTRATION.PERIOD_REQUIRED",
+          "rule_type": "",
+          "status": "REVIEW",
+          "severity": "REVIEW",
+          "title": "",
+          "message": "A valid, explicit tax period is required; no period has been inferred.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.REGISTRATION",
+          "outcome": "REVIEW",
+          "remediation_hint": null
+        }
+      ]
+    },
+    "gst_period_022024": {
+      "is_valid": true,
+      "profile": {
+        "gstin": "29ABCDE1234F1Z5",
+        "legal_name": "Synthetic Entity",
+        "trade_name": "Synthetic Entity",
+        "registration_status": "UNKNOWN",
+        "taxpayer_type": "REGULAR",
+        "filing_frequency": "MONTHLY",
+        "is_e_invoicing_applicable": false,
+        "state_code": "29",
+        "state_name": null,
+        "registration_date": null,
+        "cancellation_date": null,
+        "principal_place_of_business": null,
+        "jurisdiction": null
+      },
+      "period": {
+        "period_code": "022024",
+        "financial_year": "2023-24",
+        "month": 2,
+        "quarter": null,
+        "year": 2024
+      },
+      "validation_findings": [],
+      "applicability_summary": {
+        "GST.GSTR2B_RECON": {
+          "status": "APPLICABLE",
+          "reason": "Regular/SEZ taxpayer subject to Section 16(2)(aa) auto-drafted ITC reconciliation.",
+          "applicable_branches": [
+            "INWARD_ITC_RECON"
+          ]
+        },
+        "GST.GSTR1_3B_RECON": {
+          "status": "APPLICABLE",
+          "reason": "Regular/SEZ taxpayer subject to Rule 88C outward liability reconciliation.",
+          "applicable_branches": [
+            "MONTHLY_OUTWARD_RECON"
+          ]
+        }
+      }
+    },
+    "gst_empty_audit_022024": {
+      "overall_status": "REVIEW_REQUIRED",
+      "registration_result": {
+        "is_valid": true,
+        "profile": {
+          "gstin": "29ABCDE1234F1Z5",
+          "legal_name": "Synthetic Entity",
+          "trade_name": "Synthetic Entity",
+          "registration_status": "UNKNOWN",
+          "taxpayer_type": "REGULAR",
+          "filing_frequency": "MONTHLY",
+          "is_e_invoicing_applicable": false,
+          "state_code": "29",
+          "state_name": null,
+          "registration_date": null,
+          "cancellation_date": null,
+          "principal_place_of_business": null,
+          "jurisdiction": null
+        },
+        "period": {
+          "period_code": "022024",
+          "financial_year": "2023-24",
+          "month": 2,
+          "quarter": null,
+          "year": 2024
+        },
+        "validation_findings": [],
+        "applicability_summary": {
+          "GST.GSTR2B_RECON": {
+            "status": "APPLICABLE",
+            "reason": "Regular/SEZ taxpayer subject to Section 16(2)(aa) auto-drafted ITC reconciliation.",
+            "applicable_branches": [
+              "INWARD_ITC_RECON"
+            ]
+          },
+          "GST.GSTR1_3B_RECON": {
+            "status": "APPLICABLE",
+            "reason": "Regular/SEZ taxpayer subject to Rule 88C outward liability reconciliation.",
+            "applicable_branches": [
+              "MONTHLY_OUTWARD_RECON"
+            ]
+          }
+        }
+      },
+      "module_results": {
+        "GST.GSTR1_3B_RECON": {
+          "is_success": true,
+          "context": {
+            "profile": {
+              "gstin": "29ABCDE1234F1Z5",
+              "legal_name": "Synthetic Entity",
+              "trade_name": "Synthetic Entity",
+              "registration_status": "UNKNOWN",
+              "taxpayer_type": "REGULAR",
+              "filing_frequency": "MONTHLY",
+              "is_e_invoicing_applicable": false,
+              "state_code": "29",
+              "state_name": null,
+              "registration_date": null,
+              "cancellation_date": null,
+              "principal_place_of_business": null,
+              "jurisdiction": null
+            },
+            "current_period": {
+              "period_code": "022024",
+              "financial_year": "2023-24",
+              "month": 2,
+              "quarter": null,
+              "year": 2024
+            },
+            "facts": {
+              "gstin": "29ABCDE1234F1Z5",
+              "tax_period": {
+                "period_code": "022024",
+                "financial_year": "2023-24",
+                "month": 2,
+                "quarter": null,
+                "year": 2024
+              },
+              "gstr1_arn": null,
+              "gstr3b_arn": null,
+              "gstr1_filing_date": null,
+              "gstr3b_filing_date": null,
+              "gstr1_outward": {
+                "b2b_taxable": {
+                  "taxable_value": "0.00",
+                  "igst": "0.00",
+                  "cgst": "0.00",
+                  "sgst": "0.00",
+                  "cess": "0.00"
+                },
+                "b2c_large": {
+                  "taxable_value": "0.00",
+                  "igst": "0.00",
+                  "cgst": "0.00",
+                  "sgst": "0.00",
+                  "cess": "0.00"
+                },
+                "zero_rated_exports": {
+                  "taxable_value": "0.00",
+                  "igst": "0.00",
+                  "cgst": "0.00",
+                  "sgst": "0.00",
+                  "cess": "0.00"
+                },
+                "b2c_others": {
+                  "taxable_value": "0.00",
+                  "igst": "0.00",
+                  "cgst": "0.00",
+                  "sgst": "0.00",
+                  "cess": "0.00"
+                },
+                "nil_exempt_non_gst_value": "0.00",
+                "credit_notes": {
+                  "taxable_value": "0.00",
+                  "igst": "0.00",
+                  "cgst": "0.00",
+                  "sgst": "0.00",
+                  "cess": "0.00"
+                },
+                "debit_notes": {
+                  "taxable_value": "0.00",
+                  "igst": "0.00",
+                  "cgst": "0.00",
+                  "sgst": "0.00",
+                  "cess": "0.00"
+                },
+                "advances_adjusted": {
+                  "taxable_value": "0.00",
+                  "igst": "0.00",
+                  "cgst": "0.00",
+                  "sgst": "0.00",
+                  "cess": "0.00"
+                }
+              },
+              "gstr3b_outward": {
+                "table_3_1_a": {
+                  "taxable_value": "0.00",
+                  "igst": "0.00",
+                  "cgst": "0.00",
+                  "sgst": "0.00",
+                  "cess": "0.00"
+                },
+                "table_3_1_b": {
+                  "taxable_value": "0.00",
+                  "igst": "0.00",
+                  "cgst": "0.00",
+                  "sgst": "0.00",
+                  "cess": "0.00"
+                },
+                "table_3_1_c_value": "0.00",
+                "table_3_1_e_value": "0.00",
+                "table_3_1_d_rcm": {
+                  "taxable_value": "0.00",
+                  "igst": "0.00",
+                  "cgst": "0.00",
+                  "sgst": "0.00",
+                  "cess": "0.00"
+                }
+              },
+              "summary": {
+                "gstr1_total_tax": "0.00",
+                "gstr3b_total_tax": "0.00",
+                "net_tax_variance": "0.00",
+                "variance_percentage": "0.00",
+                "gstr1_taxable_total": "0.00",
+                "gstr3b_taxable_total": "0.00",
+                "net_taxable_variance": "0.00",
+                "igst_variance": {
+                  "head_name": "IGST",
+                  "gstr1_amount": "0.00",
+                  "gstr3b_amount": "0.00",
+                  "variance": "0.00",
+                  "variance_percentage": "0.00",
+                  "is_excess_liability_in_gstr1": false
+                },
+                "cgst_variance": {
+                  "head_name": "CGST",
+                  "gstr1_amount": "0.00",
+                  "gstr3b_amount": "0.00",
+                  "variance": "0.00",
+                  "variance_percentage": "0.00",
+                  "is_excess_liability_in_gstr1": false
+                },
+                "sgst_variance": {
+                  "head_name": "SGST",
+                  "gstr1_amount": "0.00",
+                  "gstr3b_amount": "0.00",
+                  "variance": "0.00",
+                  "variance_percentage": "0.00",
+                  "is_excess_liability_in_gstr1": false
+                },
+                "cess_variance": {
+                  "head_name": "CESS",
+                  "gstr1_amount": "0.00",
+                  "gstr3b_amount": "0.00",
+                  "variance": "0.00",
+                  "variance_percentage": "0.00",
+                  "is_excess_liability_in_gstr1": false
+                },
+                "drc_01b_triggered": false,
+                "drc_01b_reasons": [],
+                "total_gstr1_taxable": null,
+                "total_gstr3b_taxable": null,
+                "total_gstr1_tax": null,
+                "total_gstr3b_tax": null
+              }
+            },
+            "evidence": {
+              "documents": [],
+              "extracted_fields": {},
+              "primary_gstr1_record": null,
+              "primary_gstr3b_record": null,
+              "raw_tables": [],
+              "raw_text_by_page": {},
+              "metadata": {}
+            },
+            "metadata": {}
+          },
+          "findings": [
+            {
+              "finding_id": "GST-13BRECON-FINDING-001-PASS",
+              "compliance": "GST",
+              "rule_id": "GST.GSTR1_3B_RECON.RULE88C.DRC01B_THRESHOLD",
+              "rule_type": "",
+              "status": "PASS",
+              "severity": "INFO",
+              "title": "",
+              "message": "Outward tax liability reported in GSTR-1 is fully discharged in Form GSTR-3B. No Rule 88C risk.",
+              "evidence": {},
+              "remediation": null,
+              "confidence": 1.0,
+              "source": {},
+              "domain": "GST",
+              "compliance_id": "GST.GSTR1_3B_RECON",
+              "outcome": "PASS",
+              "remediation_hint": null
+            },
+            {
+              "finding_id": "GST-13BRECON-FINDING-002-PASS",
+              "compliance": "GST",
+              "rule_id": "GST.GSTR1_3B_RECON.HEAD_VARIANCE",
+              "rule_type": "",
+              "status": "PASS",
+              "severity": "INFO",
+              "title": "",
+              "message": "All tax heads (IGST, CGST, SGST, Cess) in GSTR-3B equal or exceed GSTR-1 declared amounts.",
+              "evidence": {},
+              "remediation": null,
+              "confidence": 1.0,
+              "source": {},
+              "domain": "GST",
+              "compliance_id": "GST.GSTR1_3B_RECON",
+              "outcome": "PASS",
+              "remediation_hint": null
+            },
+            {
+              "finding_id": "GST-13BRECON-FINDING-003-PASS",
+              "compliance": "GST",
+              "rule_id": "GST.GSTR1_3B_RECON.TURNOVER_VARIANCE",
+              "rule_type": "",
+              "status": "PASS",
+              "severity": "INFO",
+              "title": "",
+              "message": "Taxable outward turnover matches consistently between GSTR-1 and GSTR-3B.",
+              "evidence": {},
+              "remediation": null,
+              "confidence": 1.0,
+              "source": {},
+              "domain": "GST",
+              "compliance_id": "GST.GSTR1_3B_RECON",
+              "outcome": "PASS",
+              "remediation_hint": null
+            },
+            {
+              "finding_id": "GST-13BRECON-FINDING-004-PASS",
+              "compliance": "GST",
+              "rule_id": "GST.GSTR1_3B_RECON.EXCESS_TAX_PAID_3B",
+              "rule_type": "",
+              "status": "PASS",
+              "severity": "INFO",
+              "title": "",
+              "message": "No excess tax payment identified in GSTR-3B over GSTR-1.",
+              "evidence": {},
+              "remediation": null,
+              "confidence": 1.0,
+              "source": {},
+              "domain": "GST",
+              "compliance_id": "GST.GSTR1_3B_RECON",
+              "outcome": "PASS",
+              "remediation_hint": null
+            }
+          ],
+          "coverage_complete": true,
+          "coverage_findings": [],
+          "summary": {
+            "gstr1_total_tax": "0.00",
+            "gstr3b_total_tax": "0.00",
+            "net_tax_variance": "0.00",
+            "variance_percentage": "0.00",
+            "gstr1_taxable_total": "0.00",
+            "gstr3b_taxable_total": "0.00",
+            "net_taxable_variance": "0.00",
+            "igst_variance": {
+              "head_name": "IGST",
+              "gstr1_amount": "0.00",
+              "gstr3b_amount": "0.00",
+              "variance": "0.00",
+              "variance_percentage": "0.00",
+              "is_excess_liability_in_gstr1": false
+            },
+            "cgst_variance": {
+              "head_name": "CGST",
+              "gstr1_amount": "0.00",
+              "gstr3b_amount": "0.00",
+              "variance": "0.00",
+              "variance_percentage": "0.00",
+              "is_excess_liability_in_gstr1": false
+            },
+            "sgst_variance": {
+              "head_name": "SGST",
+              "gstr1_amount": "0.00",
+              "gstr3b_amount": "0.00",
+              "variance": "0.00",
+              "variance_percentage": "0.00",
+              "is_excess_liability_in_gstr1": false
+            },
+            "cess_variance": {
+              "head_name": "CESS",
+              "gstr1_amount": "0.00",
+              "gstr3b_amount": "0.00",
+              "variance": "0.00",
+              "variance_percentage": "0.00",
+              "is_excess_liability_in_gstr1": false
+            },
+            "drc_01b_triggered": false,
+            "drc_01b_reasons": [],
+            "total_gstr1_taxable": null,
+            "total_gstr3b_taxable": null,
+            "total_gstr1_tax": null,
+            "total_gstr3b_tax": null
+          },
+          "drc_01b_mandated": false
+        },
+        "GST.GSTR2B_RECON": {
+          "is_success": true,
+          "context": {
+            "profile": {
+              "gstin": "29ABCDE1234F1Z5",
+              "legal_name": "Synthetic Entity",
+              "trade_name": "Synthetic Entity",
+              "registration_status": "UNKNOWN",
+              "taxpayer_type": "REGULAR",
+              "filing_frequency": "MONTHLY",
+              "is_e_invoicing_applicable": false,
+              "state_code": "29",
+              "state_name": null,
+              "registration_date": null,
+              "cancellation_date": null,
+              "principal_place_of_business": null,
+              "jurisdiction": null
+            },
+            "current_period": {
+              "period_code": "022024",
+              "financial_year": "2023-24",
+              "month": 2,
+              "quarter": null,
+              "year": 2024
+            },
+            "facts": {
+              "gstin": "29ABCDE1234F1Z5",
+              "tax_period": {
+                "period_code": "022024",
+                "financial_year": "2023-24",
+                "month": 2,
+                "quarter": null,
+                "year": 2024
+              },
+              "purchase_register_items": [],
+              "gstr2b_items": [],
+              "reconciled_items": [],
+              "summary": {
+                "total_pr_invoices_count": 0,
+                "total_2b_invoices_count": 0,
+                "exact_match_count": 0,
+                "value_mismatch_count": 0,
+                "in_2b_not_in_pr_count": 0,
+                "in_pr_not_in_2b_count": 0,
+                "ineligible_itc_count": 0,
+                "total_pr_taxable": "0.00",
+                "total_2b_taxable": "0.00",
+                "total_pr_itc_claimed": "0.00",
+                "total_2b_itc_available": "0.00",
+                "reconciled_eligible_itc": "0.00",
+                "at_risk_itc_pr_not_in_2b": "0.00",
+                "unclaimed_itc_in_2b_not_in_pr": "0.00",
+                "total_pr_invoices": 0,
+                "total_gstr2b_invoices": 0,
+                "matched_invoices_count": 0,
+                "missing_in_2b_count": 0,
+                "unclaimed_in_pr_count": 0,
+                "total_pr_tax_claimed": "0.00",
+                "total_gstr2b_tax_available": "0.00",
+                "eligible_matched_itc": "0.00",
+                "itc_at_risk_missing_in_2b": "0.00",
+                "ineligible_itc_in_2b": "0.00",
+                "supplier_unfiled_itc": "0.00",
+                "total_pr_taxable_value": null,
+                "total_2b_taxable_value": null
+              }
+            },
+            "evidence": {
+              "documents": [],
+              "extracted_fields": {},
+              "primary_gstr2b_record": null,
+              "primary_pr_record": null,
+              "raw_tables": [],
+              "raw_text_by_page": {},
+              "metadata": {}
+            },
+            "metadata": {}
+          },
+          "findings": [
+            {
+              "finding_id": "GST-2BRECON-FINDING-001-PASS",
+              "compliance": "GST",
+              "rule_id": "GST.GSTR2B_RECON.SEC16_2_AA.MISSING_IN_2B",
+              "rule_type": "",
+              "status": "PASS",
+              "severity": "INFO",
+              "title": "",
+              "message": "All purchase register invoices are reflected in Form GSTR-2B.",
+              "evidence": {},
+              "remediation": null,
+              "confidence": 1.0,
+              "source": {},
+              "domain": "GST",
+              "compliance_id": "GST.GSTR2B_RECON",
+              "outcome": "PASS",
+              "remediation_hint": null
+            },
+            {
+              "finding_id": "GST-2BRECON-FINDING-002-PASS",
+              "compliance": "GST",
+              "rule_id": "GST.GSTR2B_RECON.VALUE_MISMATCH",
+              "rule_type": "",
+              "status": "PASS",
+              "severity": "INFO",
+              "title": "",
+              "message": "Matched invoices have zero value/tax discrepancies between books and GSTR-2B.",
+              "evidence": {},
+              "remediation": null,
+              "confidence": 1.0,
+              "source": {},
+              "domain": "GST",
+              "compliance_id": "GST.GSTR2B_RECON",
+              "outcome": "PASS",
+              "remediation_hint": null
+            },
+            {
+              "finding_id": "GST-2BRECON-FINDING-003-PASS",
+              "compliance": "GST",
+              "rule_id": "GST.GSTR2B_RECON.INELIGIBLE_ITC",
+              "rule_type": "",
+              "status": "PASS",
+              "severity": "INFO",
+              "title": "",
+              "message": "No matched supplies flagged as ineligible (ITC = 'N') in Form GSTR-2B.",
+              "evidence": {},
+              "remediation": null,
+              "confidence": 1.0,
+              "source": {},
+              "domain": "GST",
+              "compliance_id": "GST.GSTR2B_RECON",
+              "outcome": "PASS",
+              "remediation_hint": null
+            },
+            {
+              "finding_id": "GST-2BRECON-FINDING-004-PASS",
+              "compliance": "GST",
+              "rule_id": "GST.GSTR2B_RECON.SUPPLIER_GSTR1_UNFILED",
+              "rule_type": "",
+              "status": "PASS",
+              "severity": "INFO",
+              "title": "",
+              "message": "All supplier outward returns reflecting in GSTR-2B are confirmed filed.",
+              "evidence": {},
+              "remediation": null,
+              "confidence": 1.0,
+              "source": {},
+              "domain": "GST",
+              "compliance_id": "GST.GSTR2B_RECON",
+              "outcome": "PASS",
+              "remediation_hint": null
+            },
+            {
+              "finding_id": "GST-2BRECON-FINDING-005-PASS",
+              "compliance": "GST",
+              "rule_id": "GST.GSTR2B_RECON.UNCLAIMED_IN_PR",
+              "rule_type": "",
+              "status": "PASS",
+              "severity": "INFO",
+              "title": "",
+              "message": "No significant unbooked GSTR-2B eligible credits detected.",
+              "evidence": {},
+              "remediation": null,
+              "confidence": 1.0,
+              "source": {},
+              "domain": "GST",
+              "compliance_id": "GST.GSTR2B_RECON",
+              "outcome": "PASS",
+              "remediation_hint": null
+            }
+          ],
+          "coverage_complete": true,
+          "coverage_findings": [],
+          "summary": {
+            "total_pr_invoices_count": 0,
+            "total_2b_invoices_count": 0,
+            "exact_match_count": 0,
+            "value_mismatch_count": 0,
+            "in_2b_not_in_pr_count": 0,
+            "in_pr_not_in_2b_count": 0,
+            "ineligible_itc_count": 0,
+            "total_pr_taxable": "0.00",
+            "total_2b_taxable": "0.00",
+            "total_pr_itc_claimed": "0.00",
+            "total_2b_itc_available": "0.00",
+            "reconciled_eligible_itc": "0.00",
+            "at_risk_itc_pr_not_in_2b": "0.00",
+            "unclaimed_itc_in_2b_not_in_pr": "0.00",
+            "total_pr_invoices": 0,
+            "total_gstr2b_invoices": 0,
+            "matched_invoices_count": 0,
+            "missing_in_2b_count": 0,
+            "unclaimed_in_pr_count": 0,
+            "total_pr_tax_claimed": "0.00",
+            "total_gstr2b_tax_available": "0.00",
+            "eligible_matched_itc": "0.00",
+            "itc_at_risk_missing_in_2b": "0.00",
+            "ineligible_itc_in_2b": "0.00",
+            "supplier_unfiled_itc": "0.00",
+            "total_pr_taxable_value": null,
+            "total_2b_taxable_value": null
+          }
+        }
+      },
+      "findings": [
+        {
+          "finding_id": "GST-AUDIT-OUTWARD-EVIDENCE",
+          "compliance": "GST",
+          "rule_id": "GST.AUDIT.OUTWARD_EVIDENCE_REQUIRED",
+          "rule_type": "",
+          "status": "REVIEW",
+          "severity": "REVIEW",
+          "title": "",
+          "message": "Independent outward return evidence is missing; zero defaults are not evidence.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR1_3B_RECON",
+          "outcome": "REVIEW",
+          "remediation_hint": null
+        },
+        {
+          "finding_id": "GST-13BRECON-FINDING-001-PASS",
+          "compliance": "GST",
+          "rule_id": "GST.GSTR1_3B_RECON.RULE88C.DRC01B_THRESHOLD",
+          "rule_type": "",
+          "status": "PASS",
+          "severity": "INFO",
+          "title": "",
+          "message": "Outward tax liability reported in GSTR-1 is fully discharged in Form GSTR-3B. No Rule 88C risk.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR1_3B_RECON",
+          "outcome": "PASS",
+          "remediation_hint": null
+        },
+        {
+          "finding_id": "GST-13BRECON-FINDING-002-PASS",
+          "compliance": "GST",
+          "rule_id": "GST.GSTR1_3B_RECON.HEAD_VARIANCE",
+          "rule_type": "",
+          "status": "PASS",
+          "severity": "INFO",
+          "title": "",
+          "message": "All tax heads (IGST, CGST, SGST, Cess) in GSTR-3B equal or exceed GSTR-1 declared amounts.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR1_3B_RECON",
+          "outcome": "PASS",
+          "remediation_hint": null
+        },
+        {
+          "finding_id": "GST-13BRECON-FINDING-003-PASS",
+          "compliance": "GST",
+          "rule_id": "GST.GSTR1_3B_RECON.TURNOVER_VARIANCE",
+          "rule_type": "",
+          "status": "PASS",
+          "severity": "INFO",
+          "title": "",
+          "message": "Taxable outward turnover matches consistently between GSTR-1 and GSTR-3B.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR1_3B_RECON",
+          "outcome": "PASS",
+          "remediation_hint": null
+        },
+        {
+          "finding_id": "GST-13BRECON-FINDING-004-PASS",
+          "compliance": "GST",
+          "rule_id": "GST.GSTR1_3B_RECON.EXCESS_TAX_PAID_3B",
+          "rule_type": "",
+          "status": "PASS",
+          "severity": "INFO",
+          "title": "",
+          "message": "No excess tax payment identified in GSTR-3B over GSTR-1.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR1_3B_RECON",
+          "outcome": "PASS",
+          "remediation_hint": null
+        },
+        {
+          "finding_id": "GST-AUDIT-INWARD-EVIDENCE",
+          "compliance": "GST",
+          "rule_id": "GST.AUDIT.INWARD_EVIDENCE_REQUIRED",
+          "rule_type": "",
+          "status": "REVIEW",
+          "severity": "REVIEW",
+          "title": "",
+          "message": "Independent inward records are missing; an empty collection does not prove a nil return.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR2B_RECON",
+          "outcome": "REVIEW",
+          "remediation_hint": null
+        },
+        {
+          "finding_id": "GST-2BRECON-FINDING-001-PASS",
+          "compliance": "GST",
+          "rule_id": "GST.GSTR2B_RECON.SEC16_2_AA.MISSING_IN_2B",
+          "rule_type": "",
+          "status": "PASS",
+          "severity": "INFO",
+          "title": "",
+          "message": "All purchase register invoices are reflected in Form GSTR-2B.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR2B_RECON",
+          "outcome": "PASS",
+          "remediation_hint": null
+        },
+        {
+          "finding_id": "GST-2BRECON-FINDING-002-PASS",
+          "compliance": "GST",
+          "rule_id": "GST.GSTR2B_RECON.VALUE_MISMATCH",
+          "rule_type": "",
+          "status": "PASS",
+          "severity": "INFO",
+          "title": "",
+          "message": "Matched invoices have zero value/tax discrepancies between books and GSTR-2B.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR2B_RECON",
+          "outcome": "PASS",
+          "remediation_hint": null
+        },
+        {
+          "finding_id": "GST-2BRECON-FINDING-003-PASS",
+          "compliance": "GST",
+          "rule_id": "GST.GSTR2B_RECON.INELIGIBLE_ITC",
+          "rule_type": "",
+          "status": "PASS",
+          "severity": "INFO",
+          "title": "",
+          "message": "No matched supplies flagged as ineligible (ITC = 'N') in Form GSTR-2B.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR2B_RECON",
+          "outcome": "PASS",
+          "remediation_hint": null
+        },
+        {
+          "finding_id": "GST-2BRECON-FINDING-004-PASS",
+          "compliance": "GST",
+          "rule_id": "GST.GSTR2B_RECON.SUPPLIER_GSTR1_UNFILED",
+          "rule_type": "",
+          "status": "PASS",
+          "severity": "INFO",
+          "title": "",
+          "message": "All supplier outward returns reflecting in GSTR-2B are confirmed filed.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR2B_RECON",
+          "outcome": "PASS",
+          "remediation_hint": null
+        },
+        {
+          "finding_id": "GST-2BRECON-FINDING-005-PASS",
+          "compliance": "GST",
+          "rule_id": "GST.GSTR2B_RECON.UNCLAIMED_IN_PR",
+          "rule_type": "",
+          "status": "PASS",
+          "severity": "INFO",
+          "title": "",
+          "message": "No significant unbooked GSTR-2B eligible credits detected.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR2B_RECON",
+          "outcome": "PASS",
+          "remediation_hint": null
+        }
+      ]
+    },
+    "gst_no_evidence_gstr1": {
+      "is_success": true,
+      "context": {
+        "profile": {
+          "gstin": "29ABCDE1234F1Z5",
+          "legal_name": "Synthetic Entity",
+          "trade_name": null,
+          "registration_status": "UNKNOWN",
+          "taxpayer_type": "REGULAR",
+          "filing_frequency": "MONTHLY",
+          "is_e_invoicing_applicable": false,
+          "state_code": null,
+          "state_name": null,
+          "registration_date": null,
+          "cancellation_date": null,
+          "principal_place_of_business": null,
+          "jurisdiction": null
+        },
+        "period": {
+          "period_code": "082026",
+          "financial_year": "2026-27",
+          "month": null,
+          "quarter": null,
+          "year": null
+        },
+        "documents": [],
+        "outward_details": {
+          "b2b_taxable": {
+            "taxable_value": "0.00",
+            "igst": "0.00",
+            "cgst": "0.00",
+            "sgst": "0.00",
+            "cess": "0.00"
+          },
+          "b2c_large": {
+            "taxable_value": "0.00",
+            "igst": "0.00",
+            "cgst": "0.00",
+            "sgst": "0.00",
+            "cess": "0.00"
+          },
+          "zero_rated_exports": {
+            "taxable_value": "0.00",
+            "igst": "0.00",
+            "cgst": "0.00",
+            "sgst": "0.00",
+            "cess": "0.00"
+          },
+          "b2c_others": {
+            "taxable_value": "0.00",
+            "igst": "0.00",
+            "cgst": "0.00",
+            "sgst": "0.00",
+            "cess": "0.00"
+          },
+          "nil_exempt_non_gst_value": "0.00",
+          "credit_notes": {
+            "taxable_value": "0.00",
+            "igst": "0.00",
+            "cgst": "0.00",
+            "sgst": "0.00",
+            "cess": "0.00"
+          },
+          "debit_notes": {
+            "taxable_value": "0.00",
+            "igst": "0.00",
+            "cgst": "0.00",
+            "sgst": "0.00",
+            "cess": "0.00"
+          },
+          "advances_adjusted": {
+            "taxable_value": "0.00",
+            "igst": "0.00",
+            "cgst": "0.00",
+            "sgst": "0.00",
+            "cess": "0.00"
+          }
+        },
+        "hsn_summary_taxable": "0.00",
+        "hsn_summary_tax": "0.00",
+        "filing_status": null,
+        "arn": null,
+        "metadata": {}
+      },
+      "findings": [
+        {
+          "finding_id": "GST-GSTR1-VAL-001-PASS",
+          "compliance": "GST",
+          "rule_id": "GST.GSTR1.NEGATIVE_OUTWARD_TURNOVER",
+          "rule_type": "",
+          "status": "PASS",
+          "severity": "INFO",
+          "title": "",
+          "message": "Net outward turnover and liability are positive after credit/debit note adjustments.",
+          "evidence": {},
+          "remediation": null,
+          "confidence": 1.0,
+          "source": {},
+          "domain": "GST",
+          "compliance_id": "GST.GSTR1_VALIDATION",
+          "outcome": "PASS",
+          "remediation_hint": null
+        }
+      ],
+      "net_taxable_turnover": "0.00",
+      "total_outward_tax": "0.00"
+    }
+  },
+  "mca_reassessment": {
+    "mismatched": {
+      "http": 200,
+      "readiness": "NOT_READY_FOR_FILING"
+    },
+    "corrected": {
+      "http": 200,
+      "readiness": "READY_FOR_FILING"
+    },
+    "completion": {
+      "approval_http": 200,
+      "report_http": 200,
+      "pdf_http": 200,
+      "docx_http": 200,
+      "pdf_company": true,
+      "docx_company": true,
+      "pdf_approval": true,
+      "docx_approval": true,
+      "audit_events": [
+        "REQUEST_RECEIVED",
+        "MODULES_CONSIDERED",
+        "APPLICABILITY_RESULT",
+        "DOCUMENTS_ROUTED",
+        "MODULE_EXECUTION_STARTED",
+        "MODULE_EXECUTION_COMPLETED",
+        "CONSOLIDATED_RESULT_GENERATED",
+        "CRITIC_STARTED",
+        "CRITIC_COMPLETED",
+        "REMEDIATION_GENERATED",
+        "HUMAN_REVIEW_REQUESTED",
+        "REPORT_GENERATED",
+        "HUMAN_ACTION_RECORDED",
+        "REPORT_GENERATED"
+      ]
+    }
+  }
+}

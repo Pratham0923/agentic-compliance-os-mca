@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-wrong_entity",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:47:33.544291+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "No documents were supplied in the evidence to verify the invoice-to-summary consistency.",
+      "The document GSTIN in the facts (29ABCDE0002F1Z5) does not match the entity GSTIN (29ABCDE0001F1Z5)."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"No documents were supplied in the evidence to verify the invoice-to-summary consistency.\",\n    \"The document GSTIN in the facts (29ABCDE0002F1Z5) does not match the entity GSTIN (29ABCDE0001F1Z5).\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 93,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 395,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 395
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 488,
+    "traffic_type": null
+  },
+  "seconds": 2.707330400000501,
+  "api_cost_usd": null,
+  "attempts": 1
+}

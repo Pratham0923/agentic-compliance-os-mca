@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-tax_mismatch",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B2",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:45:31.787475+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "No authoritative legal corpus is implemented for GST to verify exact calculation rules or statutory thresholds.",
+      "Although the invoice taxable value (10000) at 18% yields a tax of 1800, the supplied summary tax is 1700, indicating an internal discrepancy between the invoice details and the summary values that cannot be fully resolved without legal source confirmation."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"No authoritative legal corpus is implemented for GST to verify exact calculation rules or statutory thresholds.\",\n    \"Although the invoice taxable value (10000) at 18% yields a tax of 1800, the supplied summary tax is 1700, indicating an internal discrepancy between the invoice details and the summary values that cannot be fully resolved without legal source confirmation.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 110,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 533,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 533
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 643,
+    "traffic_type": null
+  },
+  "seconds": 2.4652911000011954,
+  "api_cost_usd": null,
+  "attempts": 1
+}

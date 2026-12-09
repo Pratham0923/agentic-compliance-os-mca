@@ -1,0 +1,47 @@
+{
+  "case_id": "EPFO-overpayment",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B1",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:36:31.216586+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "No source documents were provided in the evidence to verify the establishment code, period, wage, rates, and payment amounts.",
+      "The prompt states that legal_scope_verified is false and matching money alone cannot establish READY.",
+      "There is a discrepancy between the challan/ECR amount (2400) and the paid amount (2500)."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"No source documents were provided in the evidence to verify the establishment code, period, wage, rates, and payment amounts.\",\n    \"The prompt states that legal_scope_verified is false and matching money alone cannot establish READY.\",\n    \"There is a discrepancy between the challan/ECR amount (2400) and the paid amount (2500).\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 108,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 394,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 394
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 502,
+    "traffic_type": null
+  },
+  "seconds": 3.910764800000834,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 2.499999027349986e-06,
+  "prompt_sha256": "38a9a821a5bdd0c0651079039994769b27f76644aba2ea1e5275af37a37af812"
+}

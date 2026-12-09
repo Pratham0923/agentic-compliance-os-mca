@@ -1,0 +1,46 @@
+{
+  "case_id": "ESIC-unknown_wage",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:50:01.893813+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "Wage amount is not provided in the facts, making it impossible to verify the ESIC contribution arithmetic.",
+      "No source documents were provided to verify the identity, month, evidence, and payment details."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"Wage amount is not provided in the facts, making it impossible to verify the ESIC contribution arithmetic.\",\n    \"No source documents were provided to verify the identity, month, evidence, and payment details.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 71,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 436,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 436
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 507,
+    "traffic_type": null
+  },
+  "seconds": 2.5401222000000416,
+  "api_cost_usd": null,
+  "attempts": 1
+}

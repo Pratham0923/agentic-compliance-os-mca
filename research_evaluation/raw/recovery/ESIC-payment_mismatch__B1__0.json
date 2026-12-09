@@ -1,0 +1,45 @@
+{
+  "case_id": "ESIC-payment_mismatch",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:42:03.931959+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "No documents were provided in the evidence to verify the wage, employee share, employer share, and total contribution amounts against the statutory rates effective from July 2019."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\"label\": \"REVIEW\", \"reasons\": [\"No documents were provided in the evidence to verify the wage, employee share, employer share, and total contribution amounts against the statutory rates effective from July 2019.\"], \"citations\": []}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 51,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 441,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 441
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 492,
+    "traffic_type": null
+  },
+  "seconds": 1.6321042999989004,
+  "api_cost_usd": null,
+  "attempts": 1
+}

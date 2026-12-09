@@ -10,13 +10,13 @@ The product combines:
 - PDF Document AI with classification, extraction, reconciliation, and provenance
 - domain-aware orchestration across the six MCA modules
 - critic, remediation, human-review, approval, audit, and structured reporting
-- provider-neutral conversational tool calling, with optional Gemini
+- provider-neutral conversational tool calling, with local Ollama by default and optional Gemini
 - Legal RAG over repository-held official sources and citation metadata
 - FastAPI API and a responsive local dashboard
 - local SQLite persistence for workspaces, assessments, sessions, reviews, and reports
 - final PDF and DOCX report export
 
-Gemini is limited to conversation, tool selection, and explanation of structured
+Ollama and Gemini are limited to conversation, tool selection, and explanation of structured
 results. It cannot create or override compliance decisions. Legal RAG only
 explains retrieved authority; it does not decide compliance or invent citations.
 
@@ -37,15 +37,49 @@ python -m pip install -r requirements.txt
 python -m pip install -r requirements-dev.txt
 ```
 
-Gemini is optional:
+Start Ollama if it is not already running (use the existing installed model;
+no model download is required):
+
+```powershell
+ollama serve
+```
+
+In another terminal, verify the installed model and local API:
+
+```powershell
+ollama list
+Invoke-RestMethod http://127.0.0.1:11434/api/version
+```
+
+The chat defaults are `OLLAMA_MODEL=qwen3:4b`,
+`OLLAMA_BASE_URL=http://127.0.0.1:11434`, and `OLLAMA_TIMEOUT=180` seconds.
+The provider uses native tool calling, thinking with hidden reasoning traces,
+temperature 0.1, and an 8192-token context. Only loopback origins are accepted;
+HTTP proxies and redirects are disabled. There is no automatic cloud fallback.
+Qwen interprets questions and selects the existing tools. Structured compliance
+answers use those tools' authoritative values and wording directly, preventing an
+extra model rewrite from inventing statuses, amounts, provisions or corrective
+actions. Complete findings stay in history and storage; the local model receives
+a compact view without verbose evidence metadata on subsequent conversation turns.
+These settings are read from the process environment; `.env` is not overwritten
+or automatically loaded by this adapter. No additional Python package is needed.
+
+The existing chat dropdown offers **Ollama (Offline)**, **Local Deterministic Demo**,
+and **Gemini (Optional)**. If Ollama is stopped, the deterministic assessment
+screens remain available. Start Ollama and retry, or manually select the demo.
+After sending an Ollama chat message, run `ollama ps` to see `qwen3:4b`, GPU
+placement, and the 8192-token context. `/chat` requests without `provider` use
+Ollama; explicit values are `ollama`, `local`, and `gemini`.
+
+Gemini is optional and used only when manually selected:
 
 ```text
 python -m pip install -r requirements-gemini.txt
 ```
 
 Set `GEMINI_API_KEY` and optionally `GEMINI_MODEL` in the process environment.
-The application never returns or prints the key. Without them, the dashboard and
-API use the local deterministic conversational path.
+The application never returns or prints the key. Ollama, the dashboard, and
+deterministic workflows work without a Gemini key.
 
 Start the product:
 

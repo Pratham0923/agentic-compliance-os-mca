@@ -1,0 +1,19 @@
+{
+  "case_id": "EPFO-unknown_wage",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B2",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:17.083314+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.9719358000002103,
+  "attempts": 1,
+  "preparation_seconds": 3.620000097726006e-05,
+  "prompt_sha256": "7c1740dd6b273ffc41c2eaeb6b8ee655dd445463c444c8f9a2b43725b939cdb9"
+}

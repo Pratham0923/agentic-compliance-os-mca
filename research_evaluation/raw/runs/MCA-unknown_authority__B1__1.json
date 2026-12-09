@@ -1,0 +1,19 @@
+{
+  "case_id": "MCA-unknown_authority",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B1",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:57.532550+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.8183406999996805,
+  "attempts": 1,
+  "preparation_seconds": 1.6700001651770435e-05,
+  "prompt_sha256": "1c2d366b4622be3a6116b84f2035ffa023344678ff22fb8df7b98421bdc0a3b0"
+}

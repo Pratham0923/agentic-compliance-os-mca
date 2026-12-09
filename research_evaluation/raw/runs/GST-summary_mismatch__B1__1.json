@@ -1,0 +1,19 @@
+{
+  "case_id": "GST-summary_mismatch",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:59.272358+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.8637856000004831,
+  "attempts": 1,
+  "preparation_seconds": 1.6999983927235007e-06,
+  "prompt_sha256": "14f17eb6c8c8d35d12a39e90d766199100bf9c9d620e4f5dde9b8b1cba514955"
+}

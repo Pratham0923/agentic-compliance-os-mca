@@ -1,0 +1,62 @@
+{
+  "case_id": "MCA-wrong_entity",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:51:47.600914+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "Material discrepancy exists between the company name in the financial statements ('Other Synthetic Enterprise') and the entity name in the board report, auditor's report, and facts ('Synthetic Research Private Limited').",
+      "Material discrepancy exists between the CIN in the financial statements/facts ('U62000KA2020PTC000001') and the entity details, preventing reliable verification of the corporate filing evidence."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_0.pdf",
+        "page": 1,
+        "quote": "Company Name: Other Synthetic Enterprise\nCIN: U62000KA2020PTC000001"
+      },
+      {
+        "source_document": "BOARD_REPORT_1.pdf",
+        "page": 1,
+        "quote": "Company Name: Synthetic Research Private Limited"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"Material discrepancy exists between the company name in the financial statements ('Other Synthetic Enterprise') and the entity name in the board report, auditor's report, and facts ('Synthetic Research Private Limited').\",\n    \"Material discrepancy exists between the CIN in the financial statements/facts ('U62000KA2020PTC000001') and the entity details, preventing reliable verification of the corporate filing evidence.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_0.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Other Synthetic Enterprise\\nCIN: U62000KA2020PTC000001\"\n    },\n    {\n      \"source_document\": \"BOARD_REPORT_1.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Synthetic Research Private Limited\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 2000
+      }
+    ],
+    "cached_content_token_count": 2000,
+    "candidates_token_count": 235,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4373,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4373
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4608,
+    "traffic_type": null
+  },
+  "seconds": 4.734209100000953,
+  "api_cost_usd": null,
+  "attempts": 1
+}

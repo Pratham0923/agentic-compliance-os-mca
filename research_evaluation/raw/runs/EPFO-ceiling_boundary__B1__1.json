@@ -1,0 +1,19 @@
+{
+  "case_id": "EPFO-ceiling_boundary",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B1",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:56.202050+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.8157088000007207,
+  "attempts": 1,
+  "preparation_seconds": 1.8999999156221747e-06,
+  "prompt_sha256": "218bdac4f1b878b29294dcc6119dfbc7510f9f90618035ffc990bf91aebf0aee"
+}

@@ -97,16 +97,30 @@ class LocalPersistence:
     def _now():
         return datetime.now(timezone.utc).isoformat()
 
-    def save_workspace(self, workspace) -> None:
+    def save_workspace(self, workspace, *, connection=None) -> None:
+        if connection is None:
+            with self._connect() as connection:
+                self.save_workspace(workspace, connection=connection)
+            return
         documents = _jsonable(workspace.documents)
-        with self._connect() as connection:
-            connection.execute("""
+        connection.execute("""
                 INSERT OR REPLACE INTO workspaces
                 (workspace_id, company_json, documents_json, current_assessment_id, session_blob, updated_at)
                 VALUES (?, ?, ?, ?, ?, ?)
             """, (workspace.workspace_id, json.dumps(_jsonable(workspace.company), sort_keys=True),
                   json.dumps(documents, sort_keys=True), workspace.current_assessment_id,
                   sqlite3.Binary(pickle.dumps(workspace.session, protocol=pickle.HIGHEST_PROTOCOL)), self._now()))
+
+    def save_document_removal(self, workspace, workflows) -> None:
+        """Commit the active list and invalidation/audit snapshots together."""
+        with self._connect() as connection:
+            self.save_workspace(workspace, connection=connection)
+            for assessment_id, workflow in workflows.items():
+                connection.execute("""
+                    INSERT OR REPLACE INTO assessments
+                    (workflow_blob, snapshot_json, updated_at, assessment_id) VALUES (?, ?, ?, ?)
+                """, (sqlite3.Binary(pickle.dumps(workflow, protocol=pickle.HIGHEST_PROTOCOL)),
+                      json.dumps(_jsonable(workflow), sort_keys=True), self._now(), assessment_id))
 
     def load_workspaces(self) -> tuple[dict[str, Any], ...]:
         with self._connect() as connection:
@@ -127,6 +141,9 @@ class LocalPersistence:
                   json.dumps(_jsonable(workflow), sort_keys=True), self._now()))
         if workflow.report is not None:
             self.save_report(assessment_id, workflow.report)
+        else:
+            with self._connect() as connection:
+                connection.execute("DELETE FROM reports WHERE assessment_id = ?", (assessment_id,))
 
     def load_workflows(self) -> dict[str, Any]:
         with self._connect() as connection:
@@ -160,5 +177,5 @@ class LocalPersistence:
     def export_path(self, assessment_id: str, report_id: str, extension: str, *, domain: str = "MCA") -> Path:
         directory = self.export_root / assessment_id
         directory.mkdir(parents=True, exist_ok=True)
-        prefix = "epfo" if domain == "EPFO" else "mca"
+        prefix = domain.lower() if domain in {"MCA", "GST", "ESIC", "EPFO"} else "compliance"
         return directory / f"{prefix}-compliance-{report_id[:16]}.{extension}"

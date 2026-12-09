@@ -1,0 +1,44 @@
+# Limitations and independent research integrity review
+
+**Verdict: needs revision for an empirical superiority claim.** The delivered material is a reproducible engineering evaluation pilot and a basis for a carefully scoped system architecture paper. It does not yet support a broad IEEE empirical superiority paper or a novel methodological contribution. This is a separate skeptical review pass by the same investigator, not an independent human peer review or independent legal audit.
+
+## Consequential validity risks
+
+1. **No independent legal ground truth.** All scenario labels are provisional investigator judgments. The labeling script does not import ACOS, avoiding direct output circularity, but the investigator inspected ACOS and authored B3 too. B3's specification-matching result is not independent validation.
+2. **No true final held-out population.** Four synthetic templates generate development/evaluation variants. The split and labels were frozen before execution, but shared templates and prior implementation knowledge limit independence and generalization. Enlarging this with more near-duplicates would not create research-sized evidence.
+3. **A disputed prompt/label assumption.** `GST-unknown_applicability` says taxpayer type UNKNOWN while its inherited task scope stipulates registration applicability. READY under the scoped consistency task can therefore be defensible. The frozen label is not silently repaired; this case needs blind adjudication and a sensitivity exclusion. Never describe its model output as a confirmed unsafe legal decision.
+4. **Task boundaries differ.** MCA LLMs receive transcripts, B4 parses PDFs; B3 receives complete constructed facts; B4 evaluates additional domain requirements. EPFO member wage annotations are not consumed by the contribution schema. All-input legal access is not equal: B1 has no retrieval, B2 has limited local sources, B4 has encoded rules. Aggregate agreement cannot isolate the benefit of architecture.
+5. **Infrastructure failure can mimic safety.** The GST registry signature defect blocks execution and the critic blocks readiness. Safety by refusing all cases can produce zero false-ready while providing no valid decision. Valid agreement and execution-error rates are reported separately; the normal pipeline was not repaired to improve scores.
+6. **Policy labels differ from legal violations.** Missing IP or duplicate employee rows can be BLOCKED by ACOS but REVIEW under the investigator's task policy. These are classification mismatches, not necessarily wrong law. BLOCKED and REVIEW disagreements must be adjudicated independently.
+7. **Parser failures on readable synthetic input.** MCA extracts the `Company Name:` prefix as part of the name and misidentifies a section heading as a signatory on the pilot format. This supports a parser robustness finding, not a quantified population error rate. Wrong-CIN scenarios can be blocked for unrelated parser defects; reason validity is not established by matching final labels.
+8. **Provider recovery and model alias.** Live requests encountered 429/503 errors. Original attempts, recovery and missing slots are separated. The configured mutable alias resolved to a reported version, but backend reproducibility and training contamination are unknown. Temperature zero does not establish determinism. Rate limits change latency and failure burden.
+9. **Limited provenance evidence.** Literal hash/document/page agreement on six simple PDFs does not prove legal entailment, correct row interpretation, document authenticity, OCR accuracy, or superior finding-level traceability. The scan had no configured OCR backend.
+10. **Temporal coverage is partial.** Rejecting pre-July-2019 ESIC inputs is conservative scope handling, not correct historical contribution calculation. There is only one ESIC rate regime. Currentness and full multi-domain version updates are unverified.
+11. **Ablations are restricted.** Critic-only provenance removal leaves other gates intact. Cross-document removal also removes reconciliation checks. REVIEW-to-READY is a policy counterfactual. No-RAG/no-LLM-extraction removal is inapplicable to the selected B4 decision path. A null result cannot establish an unnecessary component.
+12. **Statistics are exploratory.** Three repetitions do not triple independent sample size. Case-level Wilson/bootstrap/McNemar calculations ignore template dependence and label uncertainty; they are conditional sensitivity summaries, not valid population confidence or confirmatory p-values. No equivalence claim follows from a nonsignificant test.
+13. **Operational costs are incomplete.** Host/network latency, token usage and estimated standard token charges are measurable; actual account billing, review minutes, memory peaks, infrastructure amortization and production throughput are not. Local microseconds do not prove end-to-end economic advantage.
+14. **Literature access gaps.** Two IEEE proceedings DOI endpoints could not be verified directly; author copies confirm papers/venues. LegalBench-RAG peer-reviewed publication was not verified. Several external artifacts are available but none was executed. Cross-paper percentages are never controlled comparisons.
+15. **Incomplete retrieval coverage and failed-response capture.** Frozen B2 requests contain three legal chunks for each MCA case and one for each ESIC case, but zero authoritative chunks for every GST and EPFO case (20/40). The comparison evaluates this available corpus, not ideal RAG. B2 completed 119/120 repeated slots; its remaining recovery failed JSON parsing. The handler preserved the error type and timing but lost response text/model-version/token metadata for that failure. It cannot be posthumously audited for the cause or exact cost, and no values are imputed.
+
+## Claims supported within this pilot
+
+- ACOS contains executable deterministic rules, conservative review gates, structured auditing and domain-specific evidence handling, with documented coverage limits.
+- Frozen-input outputs can be tested reproducibly; observed agreement, failures and narrow intervention effects can be reported with their exact denominators.
+- Particular ESIC checks prevent READY on the constructed historical/payment/identity cases; removing those checks can change those outcomes.
+- The shared GST registry integration and MCA parser behavior require engineering attention.
+
+## Claims unsupported
+
+General legal accuracy; fully automated coverage across all four regulatory domains; superiority over the cited published systems; end-to-end superiority over LLMs; zero unsafe-readiness risk; complete provenance correctness; fully functional OCR; EPFO rate/ceiling validation; comprehensive temporal legal reasoning; reduced real human workload; novel neuro-symbolic theory.
+
+## Evidence required before IEEE submission
+
+1. Freeze and archive a released implementation; repair the GST adapter and identified parser issues, then evaluate on newly authored cases not used for repairs. Preserve this pilot as pre-fix evidence.
+2. Commission at least two qualified domain annotators, blinded to predictions, to label outcomes, reasons, evidence spans and legal versions. Record credentials/scope, disagreements, adjudication and agreement measures. Resolve the disputed applicability and REVIEW/BLOCKED policies.
+3. Build document-level development/test splits with unrelated entities/templates, realistic anonymized PDFs/scans and documented consent/provenance. Include each missing coverage area in the methodology table. Use a prospectively powered sample rather than arbitrary replication counts.
+4. Provide identical source documents and authoritative legal snapshots to genuinely end-to-end systems; separate an expert-verified-facts B3 reference. Fix model/version, prompts, token budget, retrieval corpus, retry protocol and primary hypotheses before the final run.
+5. Independently annotate findings and source spans for semantic citation relevance, evaluate multiple historical statutory versions and perform persistent evidence-update/reassessment tests.
+6. Repeat on stable API capacity and benchmark hardware; record all costs and review time. Use paired family-aware statistics and preregister comparisons. Audit leakage and failures before drawing conclusions.
+7. Resolve bibliography discrepancies from publisher metadata, inspect licenses and reproduce an external implementation on a compatible task if claiming direct superiority. Refine novelty to what the experiment actually establishes.
+
+An architecture paper may discuss the design and these candid limitations. An empirical paper needs the additional controlled evidence above. A methodological contribution would additionally require a distinct, generalizable evaluation or reasoning method and validation beyond this one prototype.

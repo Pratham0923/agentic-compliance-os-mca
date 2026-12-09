@@ -50,7 +50,9 @@ def run_gst_compliance_audit(payload: GSTComplianceAuditPayload) -> GSTComplianc
     findings = list(registration_result.validation_findings)
     if not registration_result.is_valid:
         return GSTComplianceAuditReport(
-            overall_status=ComplianceStatus.NON_COMPLIANT,
+            overall_status=(ComplianceStatus.NON_COMPLIANT
+                            if any(f.outcome == "FAIL" for f in findings)
+                            else ComplianceStatus.REVIEW_REQUIRED),
             registration_result=registration_result,
             findings=findings,
         )
@@ -73,6 +75,12 @@ def run_gst_compliance_audit(payload: GSTComplianceAuditPayload) -> GSTComplianc
             document for document in payload.documents
             if normalize_gst_document_type(document.document_type) in outward_document_types
         ]
+        if not outward_documents and (payload.gstr1_outward is None or payload.gstr3b_outward is None):
+            findings.append(Finding(
+                finding_id="GST-AUDIT-OUTWARD-EVIDENCE", domain="GST",
+                compliance_id="GST.GSTR1_3B_RECON", rule_id="GST.AUDIT.OUTWARD_EVIDENCE_REQUIRED",
+                severity="REVIEW", outcome="REVIEW",
+                message="Independent outward return evidence is missing; zero defaults are not evidence."))
         outward = run_gstr1_3b_recon_pipeline(
             GSTR1To3BReconPipelinePayload(
                 profile=profile,
@@ -98,6 +106,12 @@ def run_gst_compliance_audit(payload: GSTComplianceAuditPayload) -> GSTComplianc
             document for document in payload.documents
             if normalize_gst_document_type(document.document_type) in inward_document_types
         ]
+        if not inward_documents and (not payload.purchase_register_items or not payload.gstr2b_items):
+            findings.append(Finding(
+                finding_id="GST-AUDIT-INWARD-EVIDENCE", domain="GST",
+                compliance_id="GST.GSTR2B_RECON", rule_id="GST.AUDIT.INWARD_EVIDENCE_REQUIRED",
+                severity="REVIEW", outcome="REVIEW",
+                message="Independent inward records are missing; an empty collection does not prove a nil return."))
         inward = run_gstr2b_recon_pipeline(
             GSTR2BReconPipelinePayload(
                 profile=profile,

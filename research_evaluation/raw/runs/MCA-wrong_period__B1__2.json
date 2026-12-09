@@ -1,0 +1,19 @@
+{
+  "case_id": "MCA-wrong_period",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B1",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:10.230976+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.023397400000249,
+  "attempts": 1,
+  "preparation_seconds": 2.1800000467919745e-05,
+  "prompt_sha256": "3ded7f2239b9b2d96507503d5bd4ba9aaa52617a48a3b1495bccc37a43468bea"
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "EPFO-wrong_period",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B1",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:17.192792+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.8400299999993877,
+  "attempts": 1,
+  "preparation_seconds": 4.300000000512227e-06,
+  "prompt_sha256": "ab55d97bc4242657aede15b6ceca6a344000f39ce59edf0dba56eab0764c019c"
+}

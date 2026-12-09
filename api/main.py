@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 from pathlib import Path
+from io import BytesIO
+from hashlib import sha256
 from uuid import uuid4
 
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
@@ -16,7 +18,7 @@ from api.models import ApprovalRequest, AssessmentRequest, ChatRequest, CompanyR
 from api.product_service import ProductService, plain
 from core.models import DocumentRecord
 from llm.base import LLMConfigurationError
-from services.conversation_tools import ToolExecutionError
+from services.conversation_tools import ToolExecutionError, OutdatedAssessmentError
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -38,6 +40,8 @@ async def safe_epfo_validation(request, exc):
 
 
 def fail(exc: Exception, status: int = 400):
+    if isinstance(exc, OutdatedAssessmentError):
+        raise HTTPException(409, str(exc)) from exc
     raise HTTPException(status, str(exc)) from exc
 
 
@@ -90,16 +94,25 @@ async def upload_document(workspace_id: str = Form(), document_type: str = Form(
         content = await file.read(MAX_UPLOAD_BYTES + 1)
         if len(content) > MAX_UPLOAD_BYTES:
             raise ValueError("Document exceeds the 20 MB upload limit")
+        from pypdf import PdfReader
+        try:
+            pdf = PdfReader(BytesIO(content))
+            if pdf.is_encrypted or not pdf.pages:
+                raise ValueError("PDF must be unencrypted and contain at least one page")
+        except Exception as exc:
+            raise ValueError("Upload must contain a readable, unencrypted PDF") from exc
         document_id = uuid4().hex
         target = workspace.upload_dir / f"{document_id}-{safe_name}"
-        target.write_bytes(content)
         record = DocumentRecord(document_id=document_id, document_type=document_type,
                                 file_name=safe_name, file_path=str(target),
                                 uploaded=True, metadata={"compliance_id": compliance_id,
-                                                         "size_bytes": len(content)})
-        workspace.documents.append(record)
-        workspace.session.documents = tuple(workspace.documents)
-        product.persist_workspace(workspace)
+                                                         "size_bytes": len(content),
+                                                         "sha256": sha256(content).hexdigest()})
+        with product.lock:
+            target.write_bytes(content)
+            workspace.documents.append(record)
+            workspace.session.documents = tuple(workspace.documents)
+            product.persist_workspace(workspace)
         return {"document": plain(record)}
     except (KeyError, ValueError) as exc:
         fail(exc, 404 if isinstance(exc, KeyError) else 400)
@@ -108,9 +121,23 @@ async def upload_document(workspace_id: str = Form(), document_type: str = Form(
 @app.get("/documents/{workspace_id}")
 def list_documents(workspace_id: str):
     try:
-        return {"documents": plain(product.workspace(workspace_id).documents)}
+        workspace = product.workspace(workspace_id)
+        events = getattr(workspace.session, "document_audit_trail", ())
+        return {"documents": plain(workspace.documents),
+                "requires_reassessment": bool(not workspace.current_assessment_id and
+                    any(event.details.get("outdated_assessment_ids") for event in events))}
     except KeyError as exc:
         fail(exc, 404)
+
+
+@app.delete("/documents/{workspace_id}/{document_id}")
+def remove_document(workspace_id: str, document_id: str):
+    try:
+        return product.remove_document(workspace_id, document_id)
+    except (KeyError, ValueError) as exc:
+        fail(exc, 404 if isinstance(exc, KeyError) else 400)
+    except OSError as exc:
+        fail(ValueError("Document could not be removed from storage. Please retry."), 500)
 
 
 @app.get("/compliances")
@@ -201,9 +228,7 @@ def approval_state(assessment_id: str):
 @app.post("/approval/{assessment_id}")
 def approve(assessment_id: str, payload: ApprovalRequest):
     try:
-        workflow = product.workflow_service.record_human_action(
-            product.workflow(assessment_id), **payload.model_dump())
-        product.persist_workflow(assessment_id, workflow)
+        workflow = product.record_human_action(assessment_id, **payload.model_dump())
         return {"assessment_id": assessment_id, "approval": plain(workflow.approval_state),
                 "machine_readiness_unchanged": workflow.assessment.overall_readiness}
     except (ToolExecutionError, ValueError, TypeError) as exc:

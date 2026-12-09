@@ -241,8 +241,8 @@ class OrchestrationService:
             raise ValueError(f"Compliance domain {domain.value} is known but not yet implemented")
         automatic = request.requested_compliances is None
         requested = tuple(item.compliance_id for item in implemented) if automatic else tuple(request.requested_compliances)
-        if domain is ComplianceDomain.EPFO and not requested:
-            raise ValueError("Select at least one EPFO module")
+        if not requested:
+            raise ValueError(f"Select at least one {domain.value} module")
         if domain is ComplianceDomain.EPFO and request.module_options:
             raise ValueError("EPFO does not support pipeline override options")
         canonical, aliases = [], {}

@@ -1,0 +1,45 @@
+{
+  "case_id": "ESIC-employee_mismatch",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:08.946855+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "No documents were provided in the evidence to verify the wage, employee share, employer share, and payment details against source records."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"No documents were provided in the evidence to verify the wage, employee share, employer share, and payment details against source records.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 55,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 441,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 441
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 496,
+    "traffic_type": null
+  },
+  "seconds": 1.4296677000002092,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 4.100000296602957e-06,
+  "prompt_sha256": "7b0ec98aefcd07e2669ac2e08200cfd759575486b0fea5c9e69aab2188ad30e6"
+}

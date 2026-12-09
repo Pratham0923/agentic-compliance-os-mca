@@ -1,0 +1,57 @@
+{
+  "case_id": "MCA-conflict",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 2,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:57:08.727564+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "Conflict detected in the evidence regarding company name and documentation integrity (FINANCIAL_STATEMENTS_3.pdf presents a conflicting company name for the same CIN).",
+      "Further verification is required to resolve conflicting corporate evidence before evaluating the standalone AOC-4 filing readiness."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_0.pdf",
+        "page": 1,
+        "quote": "Company Name: Synthetic Research Private Limited\nCIN: U62000KA2020PTC000001"
+      },
+      {
+        "source_document": "FINANCIAL_STATEMENTS_3.pdf",
+        "page": 1,
+        "quote": "Company Name: Contradictory Synthetic Company\nCIN: U62000KA2020PTC000001"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"Conflict detected in the evidence regarding company name and documentation integrity (FINANCIAL_STATEMENTS_3.pdf presents a conflicting company name for the same CIN).\",\n    \"Further verification is required to resolve conflicting corporate evidence before evaluating the standalone AOC-4 filing readiness.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_0.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Synthetic Research Private Limited\\nCIN: U62000KA2020PTC000001\"\n    },\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_3.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Contradictory Synthetic Company\\nCIN: U62000KA2020PTC000001\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 227,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4500,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4500
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4727,
+    "traffic_type": null
+  },
+  "seconds": 8.388455800000884,
+  "api_cost_usd": null,
+  "attempts": 1
+}

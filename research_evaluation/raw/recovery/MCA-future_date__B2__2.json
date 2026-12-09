@@ -1,0 +1,57 @@
+{
+  "case_id": "MCA-future_date",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 2,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:53:16.302466+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "The supplied evidence and legal retrieval chunks lack direct authoritative rules text regarding the exact statutory filing timeline for Form AOC-4 under the Companies Act, 2013, preventing a definitive verification of the filing deadline based solely on the retrieved corpus.",
+      "Although financial statements, board reports, and auditor reports are provided for Synthetic Research Private Limited, further explicit verification of statutory timelines under Section 137 of the Companies Act, 2013 is required."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_0.pdf",
+        "page": 1,
+        "quote": "Company Name: Synthetic Research Private Limited\nCIN: U62000KA2020PTC000001\nFor the financial year ended 31 March 2026"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"The supplied evidence and legal retrieval chunks lack direct authoritative rules text regarding the exact statutory filing timeline for Form AOC-4 under the Companies Act, 2013, preventing a definitive verification of the filing deadline based solely on the retrieved corpus.\",\n    \"Although financial statements, board reports, and auditor reports are provided for Synthetic Research Private Limited, further explicit verification of statutory timelines under Section 137 of the Companies Act, 2013 is required.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_0.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Synthetic Research Private Limited\\nCIN: U62000KA2020PTC000001\\nFor the financial year ended 31 March 2026\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 2000
+      }
+    ],
+    "cached_content_token_count": 2000,
+    "candidates_token_count": 213,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4375,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4375
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4588,
+    "traffic_type": null
+  },
+  "seconds": 3.1846518000002106,
+  "api_cost_usd": null,
+  "attempts": 1
+}

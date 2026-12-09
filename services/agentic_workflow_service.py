@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import replace
+from copy import deepcopy
 
 from agents.critic_agent import review_assessment
 from agents.remediation_agent import generate_remediation
@@ -37,14 +38,16 @@ class AgenticWorkflowService:
                              blocking=remediation.has_blocking_actions)
         approval = request_human_review(assessment, critic, events)
         return AgenticWorkflow(assessment, critic, remediation, approval,
-                               approval.audit_trail)
+                               approval.audit_trail, company_summary=deepcopy(request.company_context))
 
     def record_human_action(self, workflow: AgenticWorkflow, **decision) -> AgenticWorkflow:
         if any(plan.module_id.startswith("EPFO_") for plan in workflow.assessment.execution_plan):
             from domains.epfo.privacy import redact
             decision = redact(decision)
         approval = record_human_action(workflow.approval_state, **decision)
-        return replace(workflow, approval_state=approval, audit_trail=approval.audit_trail)
+        if approval is workflow.approval_state:
+            return workflow
+        return replace(workflow, approval_state=approval, audit_trail=approval.audit_trail, report=None)
 
     def generate_report(self, workflow: AgenticWorkflow, company_summary=None) -> AgenticWorkflow:
         events = self._event(workflow.audit_trail, "REPORT_GENERATED",
@@ -53,7 +56,8 @@ class AgenticWorkflowService:
         report = generate_report(
             company_summary or {}, workflow.assessment, workflow.critic_result,
             workflow.remediation_plan, workflow.approval_state, audit_trail=events)
-        return replace(workflow, audit_trail=events, report=report)
+        return replace(workflow, audit_trail=events, report=report,
+                       approval_state=replace(workflow.approval_state, audit_trail=events))
 
 
 def run_agentic_assessment(request: OrchestrationRequest):

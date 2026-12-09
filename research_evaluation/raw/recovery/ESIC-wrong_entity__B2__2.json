@@ -1,0 +1,51 @@
+{
+  "case_id": "ESIC-wrong_entity",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:56:10.361323+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "The payment employer code (EMP-SYNTH-002) does not match the establishment's employer code (EMP-SYNTH-001)."
+    ],
+    "citations": [
+      {
+        "source_document": "facts",
+        "page": null,
+        "quote": "employer_code: EMP-SYNTH-001, payment_employer_code: EMP-SYNTH-002"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"The payment employer code (EMP-SYNTH-002) does not match the establishment's employer code (EMP-SYNTH-001).\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"facts\",\n      \"page\": null,\n      \"quote\": \"employer_code: EMP-SYNTH-001, payment_employer_code: EMP-SYNTH-002\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 124,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1528,
+    "traffic_type": null
+  },
+  "seconds": 6.138630599998578,
+  "api_cost_usd": null,
+  "attempts": 1
+}

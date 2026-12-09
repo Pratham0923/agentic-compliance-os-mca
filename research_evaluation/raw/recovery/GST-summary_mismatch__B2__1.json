@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-summary_mismatch",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B2",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:47:42.448896+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "Tax amount in the invoice (1800) does not match the summary tax amount (1900) for the taxable value of 10000 at the stipulated 18% rate.",
+      "Legal retrieval returned insufficient legal source status."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"Tax amount in the invoice (1800) does not match the summary tax amount (1900) for the taxable value of 10000 at the stipulated 18% rate.\",\n    \"Legal retrieval returned insufficient legal source status.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 86,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 533,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 533
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 619,
+    "traffic_type": null
+  },
+  "seconds": 2.610128199999963,
+  "api_cost_usd": null,
+  "attempts": 1
+}

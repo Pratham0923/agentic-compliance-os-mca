@@ -1,0 +1,2101 @@
+{
+  "case_id": "ESIC-old_period",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "A_review_to_ready_policy",
+  "run": 2,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:35:21.614360+00:00",
+  "status": "ok",
+  "output": {
+    "label": "READY",
+    "workflow": {
+      "assessment": {
+        "overall_readiness": "REVIEW_REQUIRED",
+        "execution_plan": [
+          {
+            "module_id": "CONTRIBUTION",
+            "requested_as": "CONTRIBUTION",
+            "applicability_status": "REQUIRED",
+            "reason": "ESIC contribution assessment is applicable",
+            "evidence_routed": [],
+            "missing_required_context": [],
+            "action": "EXECUTE"
+          }
+        ],
+        "module_results": [
+          {
+            "module_id": "CONTRIBUTION",
+            "plan": {
+              "module_id": "CONTRIBUTION",
+              "requested_as": "CONTRIBUTION",
+              "applicability_status": "REQUIRED",
+              "reason": "ESIC contribution assessment is applicable",
+              "evidence_routed": [],
+              "missing_required_context": [],
+              "action": "EXECUTE"
+            },
+            "readiness": "REVIEW_REQUIRED",
+            "compliance_result": {
+              "compliance": "ESIC.CONTRIBUTION",
+              "readiness": "REVIEW_REQUIRED",
+              "findings": [
+                {
+                  "finding_id": "ESIC-CONT-DOC-001",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-DOC-001",
+                  "rule_type": "DOC",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-DOC-001",
+                  "message": "Required evidence available: ESIC_EMPLOYEE_REGISTER.",
+                  "evidence": {
+                    "evidence_type": "ESIC_EMPLOYEE_REGISTER"
+                  },
+                  "remediation": "Provide readable and complete evidence for the contribution period.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                    ],
+                    "location": "Records to be maintained for ESI purposes",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": "Provide readable and complete evidence for the contribution period."
+                },
+                {
+                  "finding_id": "ESIC-CONT-DOC-002",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-DOC-002",
+                  "rule_type": "DOC",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-DOC-002",
+                  "message": "Required evidence available: ESIC_MONTHLY_CONTRIBUTION.",
+                  "evidence": {
+                    "evidence_type": "ESIC_MONTHLY_CONTRIBUTION"
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                    ],
+                    "location": "Monthly contribution records",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-DOC-003",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-DOC-003",
+                  "rule_type": "DOC",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-DOC-003",
+                  "message": "Required evidence available: ESIC_CHALLAN.",
+                  "evidence": {
+                    "evidence_type": "ESIC_CHALLAN"
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                    ],
+                    "location": "Online contribution challan",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-DOC-004",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-DOC-004",
+                  "rule_type": "DOC",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-DOC-004",
+                  "message": "Required evidence available: ESIC_PAYMENT_PROOF.",
+                  "evidence": {
+                    "evidence_type": "ESIC_PAYMENT_PROOF"
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                    ],
+                    "location": "Payment evidence",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-CALC-001",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-CALC-001",
+                  "rule_type": "CALC",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "ESIC-CONT-CALC-001",
+                  "message": "Contribution calculation could not be applied: No verified ESIC contribution rule set for 2019-06.",
+                  "evidence": {},
+                  "remediation": "Verify the applicable rate and employee-share rule for this period.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-CONTRIBUTION-RATES"
+                    ],
+                    "location": "Act sections 39 and 40; official ESIC contribution page, contribution rates",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Verify the applicable rate and employee-share rule for this period."
+                },
+                {
+                  "finding_id": "ESIC-CONT-TOTAL-002",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-TOTAL-002",
+                  "rule_type": "TOTAL",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "ESIC-CONT-TOTAL-002",
+                  "message": "Monthly employee contribution total cannot be checked because no effective calculation rule is available.",
+                  "evidence": {},
+                  "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-CONTRIBUTION-RATES"
+                    ],
+                    "location": "Official ESIC contribution page, contribution rates and employee-share exemption",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+                },
+                {
+                  "finding_id": "ESIC-CONT-TOTAL-003",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-TOTAL-003",
+                  "rule_type": "TOTAL",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "ESIC-CONT-TOTAL-003",
+                  "message": "Monthly employer contribution total cannot be checked because no effective calculation rule is available.",
+                  "evidence": {},
+                  "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-CONTRIBUTION-RATES"
+                    ],
+                    "location": "Official ESIC contribution page, contribution rates",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+                },
+                {
+                  "finding_id": "ESIC-CONT-TOTAL-004",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-TOTAL-004",
+                  "rule_type": "TOTAL",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "ESIC-CONT-TOTAL-004",
+                  "message": "Monthly total contribution cannot be checked because no effective calculation rule is available.",
+                  "evidence": {},
+                  "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-CONTRIBUTION-RATES"
+                    ],
+                    "location": "Official ESIC contribution page, contribution rates",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+                },
+                {
+                  "finding_id": "ESIC-CONT-TOTAL-005",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-TOTAL-005",
+                  "rule_type": "TOTAL",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-TOTAL-005",
+                  "message": "Declared monthly employee contribution total matches: \u20b975.00.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-CONTRIBUTION-RATES"
+                    ],
+                    "location": "Employer guide, employee contribution records",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-TOTAL-006",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-TOTAL-006",
+                  "rule_type": "TOTAL",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-TOTAL-006",
+                  "message": "Declared monthly employer contribution total matches: \u20b9325.00.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-CONTRIBUTION-RATES"
+                    ],
+                    "location": "Employer guide, employer contribution records",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-TOTAL-007",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-TOTAL-007",
+                  "rule_type": "TOTAL",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-TOTAL-007",
+                  "message": "Declared monthly grand total matches: \u20b9400.00.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-CONTRIBUTION-RATES"
+                    ],
+                    "location": "Employer guide, total contribution",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-XDOC-001",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-XDOC-001",
+                  "rule_type": "XDOC",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-XDOC-001",
+                  "message": "Employee register and contribution rows contain matching IP records.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-ACT-1948",
+                      "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                    ],
+                    "location": "Act section 44; employer guide, records to be maintained",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-XDOC-003",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-XDOC-003",
+                  "rule_type": "XDOC",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-XDOC-003",
+                  "message": "Available wage and attendance details are consistent across employee records.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                    ],
+                    "location": "Employer guide, wage and contribution records",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-XDOC-005",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-XDOC-005",
+                  "rule_type": "XDOC",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-XDOC-005",
+                  "message": "Employer code matches for employee register.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-ACT-1948"
+                    ],
+                    "location": "Act section 44, contribution records",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-XDOC-005",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-XDOC-005",
+                  "rule_type": "XDOC",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-XDOC-005",
+                  "message": "Employer code matches for challan.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-ACT-1948"
+                    ],
+                    "location": "Act section 44, contribution records",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-XDOC-005",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-XDOC-005",
+                  "rule_type": "XDOC",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-XDOC-005",
+                  "message": "Employer code matches for payment evidence.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-ACT-1948"
+                    ],
+                    "location": "Act section 44, contribution records",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-XDOC-006",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-XDOC-006",
+                  "rule_type": "XDOC",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-XDOC-006",
+                  "message": "Contribution month matches for challan.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                    ],
+                    "location": "Employer guide, monthly contribution records",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-XDOC-006",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-XDOC-006",
+                  "rule_type": "XDOC",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-XDOC-006",
+                  "message": "Contribution month matches for payment evidence.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                    ],
+                    "location": "Employer guide, monthly contribution records",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-CHALLAN-003",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-CHALLAN-003",
+                  "rule_type": "CHALLAN",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "ESIC-CONT-CHALLAN-003",
+                  "message": "The challan cannot be reconciled because expected contribution could not be calculated.",
+                  "evidence": {},
+                  "remediation": "Resolve employee-row issues and verify the applicable contribution rule.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-CONTRIBUTION-RATES"
+                    ],
+                    "location": "Official ESIC contribution page, contribution rates",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "REVIEW",
+                  "remediation_hint": "Resolve employee-row issues and verify the applicable contribution rule."
+                },
+                {
+                  "finding_id": "ESIC-CONT-PAYMENT-003",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-PAYMENT-003",
+                  "rule_type": "PAYMENT",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-PAYMENT-003",
+                  "message": "Payment evidence references the assessment challan.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                    ],
+                    "location": "Employer guide, payment against challan",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-PAYMENT-005",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-PAYMENT-005",
+                  "rule_type": "PAYMENT",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-PAYMENT-005",
+                  "message": "Payment amount matches challan amount.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                    ],
+                    "location": "Employer guide, payment against challan",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "ESIC-CONT-TIMING-001",
+                  "compliance": "ESIC.CONTRIBUTION",
+                  "rule_id": "ESIC-CONT-TIMING-001",
+                  "rule_type": "TIMING",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "ESIC-CONT-TIMING-001",
+                  "message": "Payment was made within the contribution deadline. Due date: 2019-07-15, Payment date: 2019-07-10.",
+                  "evidence": {},
+                  "remediation": "Verify the contribution month, payment date, and successful payment evidence.",
+                  "confidence": 1.0,
+                  "source": {
+                    "source_ids": [
+                      "ESIC-CONTRIBUTION-RATES"
+                    ],
+                    "location": "Official ESIC contribution page, Collection of Contribution; Regulations 29 and 31",
+                    "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                  },
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": "Verify the contribution month, payment date, and successful payment evidence."
+                }
+              ],
+              "rules_evaluated": 22,
+              "rules_passed": 17,
+              "rules_failed": 0,
+              "rules_review": 5,
+              "rules_not_applicable": 0,
+              "metadata": {
+                "pipeline_phases": [
+                  "CONTEXT_VALIDATION",
+                  "APPLICABILITY",
+                  "MANDATORY_EVIDENCE",
+                  "EVIDENCE_QUALITY",
+                  "EMPLOYEE_VALIDATION",
+                  "MONTHLY_TOTAL_VALIDATION",
+                  "CROSS_DOCUMENT_VALIDATION",
+                  "PAYMENT_TIMING",
+                  "READINESS_AGGREGATION"
+                ],
+                "applicability": {
+                  "decision": "SUPPORTED",
+                  "reason": "ESIC contribution assessment is applicable"
+                },
+                "mandatory_rules_complete": false,
+                "deterministic_ready": false,
+                "legal_source_status": "OFFICIAL_REFERENCES_WITH_CURRENTNESS_LIMITATIONS",
+                "production_legal_certification": false
+              }
+            },
+            "execution_error": null,
+            "warnings": []
+          }
+        ],
+        "blocking_findings": [],
+        "review_findings": [
+          {
+            "finding_id": "ESIC-CONT-CALC-001",
+            "compliance": "ESIC.CONTRIBUTION",
+            "rule_id": "ESIC-CONT-CALC-001",
+            "rule_type": "CALC",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "ESIC-CONT-CALC-001",
+            "message": "Contribution calculation could not be applied: No verified ESIC contribution rule set for 2019-06.",
+            "evidence": {},
+            "remediation": "Verify the applicable rate and employee-share rule for this period.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [
+                "ESIC-CONTRIBUTION-RATES"
+              ],
+              "location": "Act sections 39 and 40; official ESIC contribution page, contribution rates",
+              "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+            },
+            "domain": "",
+            "compliance_id": "",
+            "outcome": "REVIEW",
+            "remediation_hint": "Verify the applicable rate and employee-share rule for this period."
+          },
+          {
+            "finding_id": "ESIC-CONT-TOTAL-002",
+            "compliance": "ESIC.CONTRIBUTION",
+            "rule_id": "ESIC-CONT-TOTAL-002",
+            "rule_type": "TOTAL",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "ESIC-CONT-TOTAL-002",
+            "message": "Monthly employee contribution total cannot be checked because no effective calculation rule is available.",
+            "evidence": {},
+            "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [
+                "ESIC-CONTRIBUTION-RATES"
+              ],
+              "location": "Official ESIC contribution page, contribution rates and employee-share exemption",
+              "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+            },
+            "domain": "",
+            "compliance_id": "",
+            "outcome": "REVIEW",
+            "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+          },
+          {
+            "finding_id": "ESIC-CONT-TOTAL-003",
+            "compliance": "ESIC.CONTRIBUTION",
+            "rule_id": "ESIC-CONT-TOTAL-003",
+            "rule_type": "TOTAL",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "ESIC-CONT-TOTAL-003",
+            "message": "Monthly employer contribution total cannot be checked because no effective calculation rule is available.",
+            "evidence": {},
+            "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [
+                "ESIC-CONTRIBUTION-RATES"
+              ],
+              "location": "Official ESIC contribution page, contribution rates",
+              "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+            },
+            "domain": "",
+            "compliance_id": "",
+            "outcome": "REVIEW",
+            "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+          },
+          {
+            "finding_id": "ESIC-CONT-TOTAL-004",
+            "compliance": "ESIC.CONTRIBUTION",
+            "rule_id": "ESIC-CONT-TOTAL-004",
+            "rule_type": "TOTAL",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "ESIC-CONT-TOTAL-004",
+            "message": "Monthly total contribution cannot be checked because no effective calculation rule is available.",
+            "evidence": {},
+            "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [
+                "ESIC-CONTRIBUTION-RATES"
+              ],
+              "location": "Official ESIC contribution page, contribution rates",
+              "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+            },
+            "domain": "",
+            "compliance_id": "",
+            "outcome": "REVIEW",
+            "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+          },
+          {
+            "finding_id": "ESIC-CONT-CHALLAN-003",
+            "compliance": "ESIC.CONTRIBUTION",
+            "rule_id": "ESIC-CONT-CHALLAN-003",
+            "rule_type": "CHALLAN",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "ESIC-CONT-CHALLAN-003",
+            "message": "The challan cannot be reconciled because expected contribution could not be calculated.",
+            "evidence": {},
+            "remediation": "Resolve employee-row issues and verify the applicable contribution rule.",
+            "confidence": 1.0,
+            "source": {
+              "source_ids": [
+                "ESIC-CONTRIBUTION-RATES"
+              ],
+              "location": "Official ESIC contribution page, contribution rates",
+              "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+            },
+            "domain": "",
+            "compliance_id": "",
+            "outcome": "REVIEW",
+            "remediation_hint": "Resolve employee-row issues and verify the applicable contribution rule."
+          }
+        ],
+        "cross_module_findings": [],
+        "warnings": [],
+        "evidence_references": [],
+        "audit_trail": [
+          {
+            "sequence": 1,
+            "event_type": "REQUEST_RECEIVED",
+            "module_id": null,
+            "details": {
+              "requested_scope": [
+                "CONTRIBUTION"
+              ],
+              "automatic_scope": false,
+              "input_fingerprint": "bbd6149105605464b5e336cedc28ed35d4f077e4c665507d88341b6106366ca1",
+              "domain": "ESIC"
+            }
+          },
+          {
+            "sequence": 2,
+            "event_type": "MODULES_CONSIDERED",
+            "module_id": null,
+            "details": {
+              "modules": [
+                "CONTRIBUTION"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event_type": "APPLICABILITY_RESULT",
+            "module_id": "CONTRIBUTION",
+            "details": {
+              "status": "REQUIRED",
+              "reason": "ESIC contribution assessment is applicable"
+            }
+          },
+          {
+            "sequence": 4,
+            "event_type": "DOCUMENTS_ROUTED",
+            "module_id": "CONTRIBUTION",
+            "details": {
+              "document_ids": [],
+              "document_types": []
+            }
+          },
+          {
+            "sequence": 5,
+            "event_type": "MODULE_EXECUTION_STARTED",
+            "module_id": "CONTRIBUTION",
+            "details": {}
+          },
+          {
+            "sequence": 6,
+            "event_type": "MODULE_EXECUTION_COMPLETED",
+            "module_id": "CONTRIBUTION",
+            "details": {
+              "readiness": "REVIEW_REQUIRED"
+            }
+          },
+          {
+            "sequence": 7,
+            "event_type": "CONSOLIDATED_RESULT_GENERATED",
+            "module_id": null,
+            "details": {
+              "overall_readiness": "REVIEW_REQUIRED",
+              "blocking_findings": 0,
+              "review_findings": 5,
+              "cross_module_findings": 0
+            }
+          }
+        ],
+        "input_fingerprint": "bbd6149105605464b5e336cedc28ed35d4f077e4c665507d88341b6106366ca1"
+      },
+      "critic_result": {
+        "verdict": "REVIEW_REQUIRED",
+        "original_readiness": "REVIEW_REQUIRED",
+        "effective_readiness": "REVIEW_REQUIRED",
+        "issues": [
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:CONTRIBUTION:ESIC-CONT-CALC-001",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "Contribution calculation could not be applied: No verified ESIC contribution rule set for 2019-06.",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "ESIC-CONT-CALC-001"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:CONTRIBUTION:ESIC-CONT-CHALLAN-003",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "The challan cannot be reconciled because expected contribution could not be calculated.",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "ESIC-CONT-CHALLAN-003"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:CONTRIBUTION:ESIC-CONT-TOTAL-002",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "Monthly employee contribution total cannot be checked because no effective calculation rule is available.",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "ESIC-CONT-TOTAL-002"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:CONTRIBUTION:ESIC-CONT-TOTAL-003",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "Monthly employer contribution total cannot be checked because no effective calculation rule is available.",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "ESIC-CONT-TOTAL-003"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:CONTRIBUTION:ESIC-CONT-TOTAL-004",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "Monthly total contribution cannot be checked because no effective calculation rule is available.",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "CONTRIBUTION"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "ESIC-CONT-TOTAL-004"
+            ]
+          }
+        ],
+        "severity": "HIGH",
+        "recommended_action": "Complete the stated review without changing the source finding.",
+        "affected_modules": [
+          "CONTRIBUTION"
+        ],
+        "evidence_refs": [],
+        "assessment_fingerprint": "bbd6149105605464b5e336cedc28ed35d4f077e4c665507d88341b6106366ca1"
+      },
+      "remediation_plan": {
+        "actions": [
+          {
+            "action_id": "REMEDIATE:CONTRIBUTION:ESIC-CONT-CALC-001",
+            "module": "CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "Contribution calculation could not be applied: No verified ESIC contribution rule set for 2019-06.",
+            "required_action": "Resolve the preserved deterministic finding and rerun the affected module.",
+            "evidence_needed": [],
+            "human_role": "Compliance reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "ESIC-CONT-CALC-001"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:CONTRIBUTION:ESIC-CONT-CHALLAN-003",
+            "module": "CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "The challan cannot be reconciled because expected contribution could not be calculated.",
+            "required_action": "Verify the controlling date evidence and rerun the module deadline calculation.",
+            "evidence_needed": [
+              "Dated event and filing records"
+            ],
+            "human_role": "Company Secretary",
+            "blocking": false,
+            "source_rule_ids": [
+              "ESIC-CONT-CHALLAN-003"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:CONTRIBUTION:ESIC-CONT-TOTAL-002",
+            "module": "CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "Monthly employee contribution total cannot be checked because no effective calculation rule is available.",
+            "required_action": "Resolve the preserved deterministic finding and rerun the affected module.",
+            "evidence_needed": [],
+            "human_role": "Compliance reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "ESIC-CONT-TOTAL-002"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:CONTRIBUTION:ESIC-CONT-TOTAL-003",
+            "module": "CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "Monthly employer contribution total cannot be checked because no effective calculation rule is available.",
+            "required_action": "Resolve the preserved deterministic finding and rerun the affected module.",
+            "evidence_needed": [],
+            "human_role": "Compliance reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "ESIC-CONT-TOTAL-003"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:CONTRIBUTION:ESIC-CONT-TOTAL-004",
+            "module": "CONTRIBUTION",
+            "priority": "HIGH",
+            "issue": "Monthly total contribution cannot be checked because no effective calculation rule is available.",
+            "required_action": "Resolve the preserved deterministic finding and rerun the affected module.",
+            "evidence_needed": [],
+            "human_role": "Compliance reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "ESIC-CONT-TOTAL-004"
+            ],
+            "evidence_refs": []
+          }
+        ],
+        "has_blocking_actions": false,
+        "assessment_fingerprint": "bbd6149105605464b5e336cedc28ed35d4f077e4c665507d88341b6106366ca1"
+      },
+      "approval_state": {
+        "machine_assessment": {
+          "overall_readiness": "REVIEW_REQUIRED",
+          "execution_plan": [
+            {
+              "module_id": "CONTRIBUTION",
+              "requested_as": "CONTRIBUTION",
+              "applicability_status": "REQUIRED",
+              "reason": "ESIC contribution assessment is applicable",
+              "evidence_routed": [],
+              "missing_required_context": [],
+              "action": "EXECUTE"
+            }
+          ],
+          "module_results": [
+            {
+              "module_id": "CONTRIBUTION",
+              "plan": {
+                "module_id": "CONTRIBUTION",
+                "requested_as": "CONTRIBUTION",
+                "applicability_status": "REQUIRED",
+                "reason": "ESIC contribution assessment is applicable",
+                "evidence_routed": [],
+                "missing_required_context": [],
+                "action": "EXECUTE"
+              },
+              "readiness": "REVIEW_REQUIRED",
+              "compliance_result": {
+                "compliance": "ESIC.CONTRIBUTION",
+                "readiness": "REVIEW_REQUIRED",
+                "findings": [
+                  {
+                    "finding_id": "ESIC-CONT-DOC-001",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-DOC-001",
+                    "rule_type": "DOC",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-DOC-001",
+                    "message": "Required evidence available: ESIC_EMPLOYEE_REGISTER.",
+                    "evidence": {
+                      "evidence_type": "ESIC_EMPLOYEE_REGISTER"
+                    },
+                    "remediation": "Provide readable and complete evidence for the contribution period.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                      ],
+                      "location": "Records to be maintained for ESI purposes",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": "Provide readable and complete evidence for the contribution period."
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-DOC-002",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-DOC-002",
+                    "rule_type": "DOC",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-DOC-002",
+                    "message": "Required evidence available: ESIC_MONTHLY_CONTRIBUTION.",
+                    "evidence": {
+                      "evidence_type": "ESIC_MONTHLY_CONTRIBUTION"
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                      ],
+                      "location": "Monthly contribution records",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-DOC-003",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-DOC-003",
+                    "rule_type": "DOC",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-DOC-003",
+                    "message": "Required evidence available: ESIC_CHALLAN.",
+                    "evidence": {
+                      "evidence_type": "ESIC_CHALLAN"
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                      ],
+                      "location": "Online contribution challan",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-DOC-004",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-DOC-004",
+                    "rule_type": "DOC",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-DOC-004",
+                    "message": "Required evidence available: ESIC_PAYMENT_PROOF.",
+                    "evidence": {
+                      "evidence_type": "ESIC_PAYMENT_PROOF"
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                      ],
+                      "location": "Payment evidence",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-CALC-001",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-CALC-001",
+                    "rule_type": "CALC",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "ESIC-CONT-CALC-001",
+                    "message": "Contribution calculation could not be applied: No verified ESIC contribution rule set for 2019-06.",
+                    "evidence": {},
+                    "remediation": "Verify the applicable rate and employee-share rule for this period.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-CONTRIBUTION-RATES"
+                      ],
+                      "location": "Act sections 39 and 40; official ESIC contribution page, contribution rates",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Verify the applicable rate and employee-share rule for this period."
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-TOTAL-002",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-TOTAL-002",
+                    "rule_type": "TOTAL",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "ESIC-CONT-TOTAL-002",
+                    "message": "Monthly employee contribution total cannot be checked because no effective calculation rule is available.",
+                    "evidence": {},
+                    "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-CONTRIBUTION-RATES"
+                      ],
+                      "location": "Official ESIC contribution page, contribution rates and employee-share exemption",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-TOTAL-003",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-TOTAL-003",
+                    "rule_type": "TOTAL",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "ESIC-CONT-TOTAL-003",
+                    "message": "Monthly employer contribution total cannot be checked because no effective calculation rule is available.",
+                    "evidence": {},
+                    "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-CONTRIBUTION-RATES"
+                      ],
+                      "location": "Official ESIC contribution page, contribution rates",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-TOTAL-004",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-TOTAL-004",
+                    "rule_type": "TOTAL",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "ESIC-CONT-TOTAL-004",
+                    "message": "Monthly total contribution cannot be checked because no effective calculation rule is available.",
+                    "evidence": {},
+                    "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-CONTRIBUTION-RATES"
+                      ],
+                      "location": "Official ESIC contribution page, contribution rates",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-TOTAL-005",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-TOTAL-005",
+                    "rule_type": "TOTAL",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-TOTAL-005",
+                    "message": "Declared monthly employee contribution total matches: \u20b975.00.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-CONTRIBUTION-RATES"
+                      ],
+                      "location": "Employer guide, employee contribution records",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-TOTAL-006",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-TOTAL-006",
+                    "rule_type": "TOTAL",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-TOTAL-006",
+                    "message": "Declared monthly employer contribution total matches: \u20b9325.00.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-CONTRIBUTION-RATES"
+                      ],
+                      "location": "Employer guide, employer contribution records",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-TOTAL-007",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-TOTAL-007",
+                    "rule_type": "TOTAL",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-TOTAL-007",
+                    "message": "Declared monthly grand total matches: \u20b9400.00.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-CONTRIBUTION-RATES"
+                      ],
+                      "location": "Employer guide, total contribution",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-XDOC-001",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-XDOC-001",
+                    "rule_type": "XDOC",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-XDOC-001",
+                    "message": "Employee register and contribution rows contain matching IP records.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-ACT-1948",
+                        "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                      ],
+                      "location": "Act section 44; employer guide, records to be maintained",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-XDOC-003",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-XDOC-003",
+                    "rule_type": "XDOC",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-XDOC-003",
+                    "message": "Available wage and attendance details are consistent across employee records.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                      ],
+                      "location": "Employer guide, wage and contribution records",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-XDOC-005",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-XDOC-005",
+                    "rule_type": "XDOC",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-XDOC-005",
+                    "message": "Employer code matches for employee register.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-ACT-1948"
+                      ],
+                      "location": "Act section 44, contribution records",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-XDOC-005",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-XDOC-005",
+                    "rule_type": "XDOC",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-XDOC-005",
+                    "message": "Employer code matches for challan.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-ACT-1948"
+                      ],
+                      "location": "Act section 44, contribution records",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-XDOC-005",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-XDOC-005",
+                    "rule_type": "XDOC",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-XDOC-005",
+                    "message": "Employer code matches for payment evidence.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-ACT-1948"
+                      ],
+                      "location": "Act section 44, contribution records",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-XDOC-006",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-XDOC-006",
+                    "rule_type": "XDOC",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-XDOC-006",
+                    "message": "Contribution month matches for challan.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                      ],
+                      "location": "Employer guide, monthly contribution records",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-XDOC-006",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-XDOC-006",
+                    "rule_type": "XDOC",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-XDOC-006",
+                    "message": "Contribution month matches for payment evidence.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                      ],
+                      "location": "Employer guide, monthly contribution records",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-CHALLAN-003",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-CHALLAN-003",
+                    "rule_type": "CHALLAN",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "ESIC-CONT-CHALLAN-003",
+                    "message": "The challan cannot be reconciled because expected contribution could not be calculated.",
+                    "evidence": {},
+                    "remediation": "Resolve employee-row issues and verify the applicable contribution rule.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-CONTRIBUTION-RATES"
+                      ],
+                      "location": "Official ESIC contribution page, contribution rates",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "REVIEW",
+                    "remediation_hint": "Resolve employee-row issues and verify the applicable contribution rule."
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-PAYMENT-003",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-PAYMENT-003",
+                    "rule_type": "PAYMENT",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-PAYMENT-003",
+                    "message": "Payment evidence references the assessment challan.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                      ],
+                      "location": "Employer guide, payment against challan",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-PAYMENT-005",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-PAYMENT-005",
+                    "rule_type": "PAYMENT",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-PAYMENT-005",
+                    "message": "Payment amount matches challan amount.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-OFFICIAL-EMPLOYER-GUIDE"
+                      ],
+                      "location": "Employer guide, payment against challan",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "ESIC-CONT-TIMING-001",
+                    "compliance": "ESIC.CONTRIBUTION",
+                    "rule_id": "ESIC-CONT-TIMING-001",
+                    "rule_type": "TIMING",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "ESIC-CONT-TIMING-001",
+                    "message": "Payment was made within the contribution deadline. Due date: 2019-07-15, Payment date: 2019-07-10.",
+                    "evidence": {},
+                    "remediation": "Verify the contribution month, payment date, and successful payment evidence.",
+                    "confidence": 1.0,
+                    "source": {
+                      "source_ids": [
+                        "ESIC-CONTRIBUTION-RATES"
+                      ],
+                      "location": "Official ESIC contribution page, Collection of Contribution; Regulations 29 and 31",
+                      "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+                    },
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": "Verify the contribution month, payment date, and successful payment evidence."
+                  }
+                ],
+                "rules_evaluated": 22,
+                "rules_passed": 17,
+                "rules_failed": 0,
+                "rules_review": 5,
+                "rules_not_applicable": 0,
+                "metadata": {
+                  "pipeline_phases": [
+                    "CONTEXT_VALIDATION",
+                    "APPLICABILITY",
+                    "MANDATORY_EVIDENCE",
+                    "EVIDENCE_QUALITY",
+                    "EMPLOYEE_VALIDATION",
+                    "MONTHLY_TOTAL_VALIDATION",
+                    "CROSS_DOCUMENT_VALIDATION",
+                    "PAYMENT_TIMING",
+                    "READINESS_AGGREGATION"
+                  ],
+                  "applicability": {
+                    "decision": "SUPPORTED",
+                    "reason": "ESIC contribution assessment is applicable"
+                  },
+                  "mandatory_rules_complete": false,
+                  "deterministic_ready": false,
+                  "legal_source_status": "OFFICIAL_REFERENCES_WITH_CURRENTNESS_LIMITATIONS",
+                  "production_legal_certification": false
+                }
+              },
+              "execution_error": null,
+              "warnings": []
+            }
+          ],
+          "blocking_findings": [],
+          "review_findings": [
+            {
+              "finding_id": "ESIC-CONT-CALC-001",
+              "compliance": "ESIC.CONTRIBUTION",
+              "rule_id": "ESIC-CONT-CALC-001",
+              "rule_type": "CALC",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "ESIC-CONT-CALC-001",
+              "message": "Contribution calculation could not be applied: No verified ESIC contribution rule set for 2019-06.",
+              "evidence": {},
+              "remediation": "Verify the applicable rate and employee-share rule for this period.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [
+                  "ESIC-CONTRIBUTION-RATES"
+                ],
+                "location": "Act sections 39 and 40; official ESIC contribution page, contribution rates",
+                "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+              },
+              "domain": "",
+              "compliance_id": "",
+              "outcome": "REVIEW",
+              "remediation_hint": "Verify the applicable rate and employee-share rule for this period."
+            },
+            {
+              "finding_id": "ESIC-CONT-TOTAL-002",
+              "compliance": "ESIC.CONTRIBUTION",
+              "rule_id": "ESIC-CONT-TOTAL-002",
+              "rule_type": "TOTAL",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "ESIC-CONT-TOTAL-002",
+              "message": "Monthly employee contribution total cannot be checked because no effective calculation rule is available.",
+              "evidence": {},
+              "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [
+                  "ESIC-CONTRIBUTION-RATES"
+                ],
+                "location": "Official ESIC contribution page, contribution rates and employee-share exemption",
+                "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+              },
+              "domain": "",
+              "compliance_id": "",
+              "outcome": "REVIEW",
+              "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+            },
+            {
+              "finding_id": "ESIC-CONT-TOTAL-003",
+              "compliance": "ESIC.CONTRIBUTION",
+              "rule_id": "ESIC-CONT-TOTAL-003",
+              "rule_type": "TOTAL",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "ESIC-CONT-TOTAL-003",
+              "message": "Monthly employer contribution total cannot be checked because no effective calculation rule is available.",
+              "evidence": {},
+              "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [
+                  "ESIC-CONTRIBUTION-RATES"
+                ],
+                "location": "Official ESIC contribution page, contribution rates",
+                "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+              },
+              "domain": "",
+              "compliance_id": "",
+              "outcome": "REVIEW",
+              "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+            },
+            {
+              "finding_id": "ESIC-CONT-TOTAL-004",
+              "compliance": "ESIC.CONTRIBUTION",
+              "rule_id": "ESIC-CONT-TOTAL-004",
+              "rule_type": "TOTAL",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "ESIC-CONT-TOTAL-004",
+              "message": "Monthly total contribution cannot be checked because no effective calculation rule is available.",
+              "evidence": {},
+              "remediation": "Obtain legal review of the applicable contribution rule for this period.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [
+                  "ESIC-CONTRIBUTION-RATES"
+                ],
+                "location": "Official ESIC contribution page, contribution rates",
+                "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+              },
+              "domain": "",
+              "compliance_id": "",
+              "outcome": "REVIEW",
+              "remediation_hint": "Obtain legal review of the applicable contribution rule for this period."
+            },
+            {
+              "finding_id": "ESIC-CONT-CHALLAN-003",
+              "compliance": "ESIC.CONTRIBUTION",
+              "rule_id": "ESIC-CONT-CHALLAN-003",
+              "rule_type": "CHALLAN",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "ESIC-CONT-CHALLAN-003",
+              "message": "The challan cannot be reconciled because expected contribution could not be calculated.",
+              "evidence": {},
+              "remediation": "Resolve employee-row issues and verify the applicable contribution rule.",
+              "confidence": 1.0,
+              "source": {
+                "source_ids": [
+                  "ESIC-CONTRIBUTION-RATES"
+                ],
+                "location": "Official ESIC contribution page, contribution rates",
+                "source_status": "OFFICIAL_REFERENCE_CURRENTNESS_NOT_EXHAUSTIVELY_REVIEWED"
+              },
+              "domain": "",
+              "compliance_id": "",
+              "outcome": "REVIEW",
+              "remediation_hint": "Resolve employee-row issues and verify the applicable contribution rule."
+            }
+          ],
+          "cross_module_findings": [],
+          "warnings": [],
+          "evidence_references": [],
+          "audit_trail": [
+            {
+              "sequence": 1,
+              "event_type": "REQUEST_RECEIVED",
+              "module_id": null,
+              "details": {
+                "requested_scope": [
+                  "CONTRIBUTION"
+                ],
+                "automatic_scope": false,
+                "input_fingerprint": "bbd6149105605464b5e336cedc28ed35d4f077e4c665507d88341b6106366ca1",
+                "domain": "ESIC"
+              }
+            },
+            {
+              "sequence": 2,
+              "event_type": "MODULES_CONSIDERED",
+              "module_id": null,
+              "details": {
+                "modules": [
+                  "CONTRIBUTION"
+                ]
+              }
+            },
+            {
+              "sequence": 3,
+              "event_type": "APPLICABILITY_RESULT",
+              "module_id": "CONTRIBUTION",
+              "details": {
+                "status": "REQUIRED",
+                "reason": "ESIC contribution assessment is applicable"
+              }
+            },
+            {
+              "sequence": 4,
+              "event_type": "DOCUMENTS_ROUTED",
+              "module_id": "CONTRIBUTION",
+              "details": {
+                "document_ids": [],
+                "document_types": []
+              }
+            },
+            {
+              "sequence": 5,
+              "event_type": "MODULE_EXECUTION_STARTED",
+              "module_id": "CONTRIBUTION",
+              "details": {}
+            },
+            {
+              "sequence": 6,
+              "event_type": "MODULE_EXECUTION_COMPLETED",
+              "module_id": "CONTRIBUTION",
+              "details": {
+                "readiness": "REVIEW_REQUIRED"
+              }
+            },
+            {
+              "sequence": 7,
+              "event_type": "CONSOLIDATED_RESULT_GENERATED",
+              "module_id": null,
+              "details": {
+                "overall_readiness": "REVIEW_REQUIRED",
+                "blocking_findings": 0,
+                "review_findings": 5,
+                "cross_module_findings": 0
+              }
+            }
+          ],
+          "input_fingerprint": "bbd6149105605464b5e336cedc28ed35d4f077e4c665507d88341b6106366ca1"
+        },
+        "critic_result": {
+          "verdict": "REVIEW_REQUIRED",
+          "original_readiness": "REVIEW_REQUIRED",
+          "effective_readiness": "REVIEW_REQUIRED",
+          "issues": [
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:CONTRIBUTION:ESIC-CONT-CALC-001",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "Contribution calculation could not be applied: No verified ESIC contribution rule set for 2019-06.",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "ESIC-CONT-CALC-001"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:CONTRIBUTION:ESIC-CONT-CHALLAN-003",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "The challan cannot be reconciled because expected contribution could not be calculated.",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "ESIC-CONT-CHALLAN-003"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:CONTRIBUTION:ESIC-CONT-TOTAL-002",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "Monthly employee contribution total cannot be checked because no effective calculation rule is available.",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "ESIC-CONT-TOTAL-002"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:CONTRIBUTION:ESIC-CONT-TOTAL-003",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "Monthly employer contribution total cannot be checked because no effective calculation rule is available.",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "ESIC-CONT-TOTAL-003"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:CONTRIBUTION:ESIC-CONT-TOTAL-004",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "Monthly total contribution cannot be checked because no effective calculation rule is available.",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "CONTRIBUTION"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "ESIC-CONT-TOTAL-004"
+              ]
+            }
+          ],
+          "severity": "HIGH",
+          "recommended_action": "Complete the stated review without changing the source finding.",
+          "affected_modules": [
+            "CONTRIBUTION"
+          ],
+          "evidence_refs": [],
+          "assessment_fingerprint": "bbd6149105605464b5e336cedc28ed35d4f077e4c665507d88341b6106366ca1"
+        },
+        "workflow_status": "AWAITING_HUMAN_REVIEW",
+        "decisions": [],
+        "audit_trail": [
+          {
+            "sequence": 1,
+            "event_type": "REQUEST_RECEIVED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "requested_scope": [
+                "CONTRIBUTION"
+              ],
+              "automatic_scope": false,
+              "input_fingerprint": "bbd6149105605464b5e336cedc28ed35d4f077e4c665507d88341b6106366ca1",
+              "domain": "ESIC"
+            }
+          },
+          {
+            "sequence": 2,
+            "event_type": "MODULES_CONSIDERED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "modules": [
+                "CONTRIBUTION"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event_type": "APPLICABILITY_RESULT",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "status": "REQUIRED",
+              "reason": "ESIC contribution assessment is applicable"
+            }
+          },
+          {
+            "sequence": 4,
+            "event_type": "DOCUMENTS_ROUTED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "document_ids": [],
+              "document_types": []
+            }
+          },
+          {
+            "sequence": 5,
+            "event_type": "MODULE_EXECUTION_STARTED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {}
+          },
+          {
+            "sequence": 6,
+            "event_type": "MODULE_EXECUTION_COMPLETED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "readiness": "REVIEW_REQUIRED"
+            }
+          },
+          {
+            "sequence": 7,
+            "event_type": "CONSOLIDATED_RESULT_GENERATED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "overall_readiness": "REVIEW_REQUIRED",
+              "blocking_findings": 0,
+              "review_findings": 5,
+              "cross_module_findings": 0
+            }
+          },
+          {
+            "sequence": 8,
+            "event_type": "CRITIC_STARTED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "machine_readiness": "REVIEW_REQUIRED"
+            }
+          },
+          {
+            "sequence": 9,
+            "event_type": "CRITIC_COMPLETED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "verdict": "REVIEW_REQUIRED",
+              "effective_readiness": "REVIEW_REQUIRED",
+              "issue_count": 5
+            }
+          },
+          {
+            "sequence": 10,
+            "event_type": "REMEDIATION_GENERATED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "action_count": 5,
+              "blocking": false
+            }
+          },
+          {
+            "sequence": 11,
+            "event_type": "HUMAN_REVIEW_REQUESTED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "machine_readiness": "REVIEW_REQUIRED",
+              "critic_verdict": "REVIEW_REQUIRED"
+            }
+          }
+        ]
+      },
+      "audit_trail": [
+        {
+          "sequence": 1,
+          "event_type": "REQUEST_RECEIVED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "requested_scope": [
+              "CONTRIBUTION"
+            ],
+            "automatic_scope": false,
+            "input_fingerprint": "bbd6149105605464b5e336cedc28ed35d4f077e4c665507d88341b6106366ca1",
+            "domain": "ESIC"
+          }
+        },
+        {
+          "sequence": 2,
+          "event_type": "MODULES_CONSIDERED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "modules": [
+              "CONTRIBUTION"
+            ]
+          }
+        },
+        {
+          "sequence": 3,
+          "event_type": "APPLICABILITY_RESULT",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "status": "REQUIRED",
+            "reason": "ESIC contribution assessment is applicable"
+          }
+        },
+        {
+          "sequence": 4,
+          "event_type": "DOCUMENTS_ROUTED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "document_ids": [],
+            "document_types": []
+          }
+        },
+        {
+          "sequence": 5,
+          "event_type": "MODULE_EXECUTION_STARTED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {}
+        },
+        {
+          "sequence": 6,
+          "event_type": "MODULE_EXECUTION_COMPLETED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "readiness": "REVIEW_REQUIRED"
+          }
+        },
+        {
+          "sequence": 7,
+          "event_type": "CONSOLIDATED_RESULT_GENERATED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "overall_readiness": "REVIEW_REQUIRED",
+            "blocking_findings": 0,
+            "review_findings": 5,
+            "cross_module_findings": 0
+          }
+        },
+        {
+          "sequence": 8,
+          "event_type": "CRITIC_STARTED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "machine_readiness": "REVIEW_REQUIRED"
+          }
+        },
+        {
+          "sequence": 9,
+          "event_type": "CRITIC_COMPLETED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "verdict": "REVIEW_REQUIRED",
+            "effective_readiness": "REVIEW_REQUIRED",
+            "issue_count": 5
+          }
+        },
+        {
+          "sequence": 10,
+          "event_type": "REMEDIATION_GENERATED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "action_count": 5,
+            "blocking": false
+          }
+        },
+        {
+          "sequence": 11,
+          "event_type": "HUMAN_REVIEW_REQUESTED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "machine_readiness": "REVIEW_REQUIRED",
+            "critic_verdict": "REVIEW_REQUIRED"
+          }
+        }
+      ],
+      "report": null,
+      "company_summary": null
+    },
+    "citations": [],
+    "scope": "NORMAL_SELECTED_MODULE_WORKFLOW",
+    "execution_errors": 0,
+    "findings_count": 22
+  },
+  "seconds": 0.0016307999994751299,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

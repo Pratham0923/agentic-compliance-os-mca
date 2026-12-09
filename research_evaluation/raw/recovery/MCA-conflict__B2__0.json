@@ -1,0 +1,57 @@
+{
+  "case_id": "MCA-conflict",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 0,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:44:07.162519+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "Conflict detected in the evidence regarding company identity and financial statement documents (FINANCIAL_STATEMENTS_3.pdf presents a contradictory company name for the same CIN).",
+      "Evidence contains conflicting records that require resolution before confirming readiness for AOC-4 filing evaluation."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_0.pdf",
+        "page": 1,
+        "quote": "Company Name: Synthetic Research Private Limited\nCIN: U62000KA2020PTC000001"
+      },
+      {
+        "source_document": "FINANCIAL_STATEMENTS_3.pdf",
+        "page": 1,
+        "quote": "Company Name: Contradictory Synthetic Company\nCIN: U62000KA2020PTC000001"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"Conflict detected in the evidence regarding company identity and financial statement documents (FINANCIAL_STATEMENTS_3.pdf presents a contradictory company name for the same CIN).\",\n    \"Evidence contains conflicting records that require resolution before confirming readiness for AOC-4 filing evaluation.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_0.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Synthetic Research Private Limited\\nCIN: U62000KA2020PTC000001\"\n    },\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_3.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Contradictory Synthetic Company\\nCIN: U62000KA2020PTC000001\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 226,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4500,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4500
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4726,
+    "traffic_type": null
+  },
+  "seconds": 3.350182299998778,
+  "api_cost_usd": null,
+  "attempts": 1
+}

@@ -1,0 +1,51 @@
+{
+  "case_id": "ESIC-duplicate",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 0,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:45:00.667736+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "The payment record indicates duplicate = true, which represents a material error or duplicate entry in the compliance evidence."
+    ],
+    "citations": [
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "An employer is liable to pay his contribution in respect of every employee and deduct employees contribution from wages bill and shall pay these contributions at the above specified rates to the Corporation within 15 days of the last day of the Calendar month in which the contributions fall due."
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"The payment record indicates duplicate = true, which represents a material error or duplicate entry in the compliance evidence.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"An employer is liable to pay his contribution in respect of every employee and deduct employees contribution from wages bill and shall pay these contributions at the above specified rates to the Corporation within 15 days of the last day of the Calendar month in which the contributions fall due.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 144,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1548,
+    "traffic_type": null
+  },
+  "seconds": 2.8481353999995918,
+  "api_cost_usd": null,
+  "attempts": 1
+}

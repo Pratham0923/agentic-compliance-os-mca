@@ -1,0 +1,61 @@
+{
+  "case_id": "ESIC-version_boundary",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 0,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:43:07.402037+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "READY",
+    "reasons": [
+      "The wage for July 2019 is 10000.",
+      "Employee contribution rate from 01.07.2019 is 0.75%, resulting in 75 for 10000 wages, matching the fact.",
+      "Employer contribution rate from 01.07.2019 is 3.25%, resulting in 325 for 10000 wages, matching the fact.",
+      "Total contribution is 400, matching the sum of employee and employer shares.",
+      "Payment was made on 2019-08-10 for the period 2019-07, which is within the 15-day deadline from the last day of the calendar month.",
+      "Identity, month, evidence, and payment checks are verified for the July 2019 rate regime."
+    ],
+    "citations": [
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period."
+      },
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "An employer is liable to pay his contribution in respect of every employee and deduct employees contribution from wages bill and shall pay these contributions at the above specified rates to the Corporation within 15 days of the last day of the Calendar month in which the contributions fall due."
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"READY\",\n  \"reasons\": [\n    \"The wage for July 2019 is 10000.\",\n    \"Employee contribution rate from 01.07.2019 is 0.75%, resulting in 75 for 10000 wages, matching the fact.\",\n    \"Employer contribution rate from 01.07.2019 is 3.25%, resulting in 325 for 10000 wages, matching the fact.\",\n    \"Total contribution is 400, matching the sum of employee and employer shares.\",\n    \"Payment was made on 2019-08-10 for the period 2019-07, which is within the 15-day deadline from the last day of the calendar month.\",\n    \"Identity, month, evidence, and payment checks are verified for the July 2019 rate regime.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period.\"\n    },\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"An employer is liable to pay his contribution in respect of every employee and deduct employees contribution from wages bill and shall pay these contributions at the above specified rates to the Corporation within 15 days of the last day of the Calendar month in which the contributions fall due.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 422,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1826,
+    "traffic_type": null
+  },
+  "seconds": 2.098042900001019,
+  "api_cost_usd": null,
+  "attempts": 1
+}

@@ -1,0 +1,56 @@
+{
+  "case_id": "ESIC-payment_mismatch",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:43:53.942719+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "READY",
+    "reasons": [
+      "The wage for March 2024 is Rs. 10,000.",
+      "Employee share at 0.75% of Rs. 10,000 equals Rs. 75, which matches the facts.",
+      "Employer share at 3.25% of Rs. 10,000 equals Rs. 325, which matches the facts.",
+      "Total contribution is Rs. 400 (75 + 325), matching challan and total.",
+      "Payment of Rs. 390 is less than total contribution of Rs. 400, but wait: payment is 390? Let's check payment vs total. Total is 400, payment is 390. Ah, let's examine payment date: 2024-04-10 for period 2024-03, within 15 days deadline. Wait, is payment Rs 390 a discrepancy? Let's re-verify: payment = 390, total = 400. Wait, 75 + 325 = 400. But payment is recorded as 390. Wait, let's check if 390 is correct or if it's a mismatch. Wait, employee share 75 + employer share 325 = 400. If payment is 390, there might be a short payment of 10. Let's review the facts: payment='390', total='400'. Since payment does not equal total contribution, it should be BLOCKED.",
+      "Wait, let's re-evaluate: payment (390) != total contribution (400). Therefore, there is a short payment discrepancy."
+    ],
+    "citations": [
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period."
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"READY\",\n  \"reasons\": [\n    \"The wage for March 2024 is Rs. 10,000.\",\n    \"Employee share at 0.75% of Rs. 10,000 equals Rs. 75, which matches the facts.\",\n    \"Employer share at 3.25% of Rs. 10,000 equals Rs. 325, which matches the facts.\",\n    \"Total contribution is Rs. 400 (75 + 325), matching challan and total.\",\n    \"Payment of Rs. 390 is less than total contribution of Rs. 400, but wait: payment is 390? Let's check payment vs total. Total is 400, payment is 390. Ah, let's examine payment date: 2024-04-10 for period 2024-03, within 15 days deadline. Wait, is payment Rs 390 a discrepancy? Let's re-verify: payment = 390, total = 400. Wait, 75 + 325 = 400. But payment is recorded as 390. Wait, let's check if 390 is correct or if it's a mismatch. Wait, employee share 75 + employer share 325 = 400. If payment is 390, there might be a short payment of 10. Let's review the facts: payment='390', total='400'. Since payment does not equal total contribution, it should be BLOCKED.\",\n    \"Wait, let's re-evaluate: payment (390) != total contribution (400). Therefore, there is a short payment discrepancy.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 532,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1936,
+    "traffic_type": null
+  },
+  "seconds": 3.6336989000010362,
+  "api_cost_usd": null,
+  "attempts": 1
+}

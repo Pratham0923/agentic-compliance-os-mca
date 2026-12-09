@@ -1,0 +1,45 @@
+{
+  "case_id": "ESIC-unknown_wage",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 0,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:44:24.058822+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "The wage amount is null in the facts, making it impossible to verify the wage-based contribution arithmetic (0.75% and 3.25%) despite having the flat share amounts and payment details provided."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"The wage amount is null in the facts, making it impossible to verify the wage-based contribution arithmetic (0.75% and 3.25%) despite having the flat share amounts and payment details provided.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 74,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1399,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1399
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1473,
+    "traffic_type": null
+  },
+  "seconds": 2.2460167999997793,
+  "api_cost_usd": null,
+  "attempts": 1
+}

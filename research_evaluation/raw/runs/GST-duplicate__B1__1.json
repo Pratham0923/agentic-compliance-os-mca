@@ -1,0 +1,19 @@
+{
+  "case_id": "GST-duplicate",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:56.712828+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.0226371999997355,
+  "attempts": 1,
+  "preparation_seconds": 2.200000380980782e-06,
+  "prompt_sha256": "a1abdf7f93e233a9eb59697a6499141850836408703295f5095fc09143f5d770"
+}

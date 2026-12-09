@@ -1,0 +1,4 @@
+comparison,paired_n,b_B4_only_correct,c_other_only_correct,accuracy_difference,paired_case_bootstrap_low95,paired_case_bootstrap_high95,mcnemar_exact_p,matched_odds_ratio,scope,holm_p
+B4-B1,40,11,9,0.05,-0.175,0.275,0.8238029479980469,1.2222222222222223,Exploratory valid-label agreement; iid case assumption violated by template families.,1
+B4-B2,40,10,7,0.075,-0.125,0.275,0.629058837890625,1.4285714285714286,Exploratory valid-label agreement; iid case assumption violated by template families.,1
+B4-B3,40,0,17,-0.425,-0.575,-0.275,1.52587890625e-05,0.0,Exploratory valid-label agreement; iid case assumption violated by template families.,4.57763671875e-05

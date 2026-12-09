@@ -1,0 +1,28 @@
+{
+  "case_id": "GST-missing_summary",
+  "domain": "GST",
+  "split": "development",
+  "family": "GST",
+  "system": "B3",
+  "run": 0,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:34:47.946655+00:00",
+  "status": "ok",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "missing summary"
+    ],
+    "citations": [],
+    "scope": "BOUNDED_STRUCTURED_REFERENCE"
+  },
+  "seconds": 2.4500001018168405e-05,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

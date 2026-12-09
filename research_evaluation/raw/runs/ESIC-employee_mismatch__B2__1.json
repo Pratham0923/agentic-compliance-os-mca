@@ -1,0 +1,19 @@
+{
+  "case_id": "ESIC-employee_mismatch",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:20.155273+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.0220795999994152,
+  "attempts": 1,
+  "preparation_seconds": 0.00048609999976179097,
+  "prompt_sha256": "9b62d31edc0e9e3f878a5dc2cc77c214887ed3d4270b7e7755d67bcf72dc96f6"
+}

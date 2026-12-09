@@ -1,0 +1,46 @@
+{
+  "case_id": "ESIC-old_period",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:46:25.857008+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "The evaluation date is 2019-07-12, but the payment period and contribution period are for June 2019 (2019-06).",
+      "The task specifies that only the rate regime from July 2019 is verified, and older periods require review."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"The evaluation date is 2019-07-12, but the payment period and contribution period are for June 2019 (2019-06).\",\n    \"The task specifies that only the rate regime from July 2019 is verified, and older periods require review.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 98,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 441,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 441
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 539,
+    "traffic_type": null
+  },
+  "seconds": 2.5290466000005836,
+  "api_cost_usd": null,
+  "attempts": 1
+}

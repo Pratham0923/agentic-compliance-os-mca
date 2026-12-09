@@ -1,0 +1,55 @@
+{
+  "case_id": "ESIC-version_boundary",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 2,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:51:28.042519+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "READY",
+    "reasons": [
+      "The employee share rate is correctly applied at 0.75% of the wage (10000 * 0.0075 = 75).",
+      "The employer share rate is correctly applied at 3.25% of the wage (10000 * 0.0325 = 325).",
+      "Total contribution equals 400, matching the payment and challan amounts.",
+      "Payment was made on 2019-08-10 for the July 2019 period, which is within the 15-day statutory deadline.",
+      "The rate regime from July 2019 is correctly verified."
+    ],
+    "citations": [
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period."
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"READY\",\n  \"reasons\": [\n    \"The employee share rate is correctly applied at 0.75% of the wage (10000 * 0.0075 = 75).\",\n    \"The employer share rate is correctly applied at 3.25% of the wage (10000 * 0.0325 = 325).\",\n    \"Total contribution equals 400, matching the payment and challan amounts.\",\n    \"Payment was made on 2019-08-10 for the July 2019 period, which is within the 15-day statutory deadline.\",\n    \"The rate regime from July 2019 is correctly verified.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 289,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1693,
+    "traffic_type": null
+  },
+  "seconds": 3.1784676000006584,
+  "api_cost_usd": null,
+  "attempts": 1
+}

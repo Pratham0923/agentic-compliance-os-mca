@@ -9,6 +9,7 @@ from typing import Any, Mapping
 from core.conversation_models import ConversationReply, ConversationSession, ToolAuditEvent
 from llm.base import LLMProvider, LLMProviderError
 from llm.models import LLMMessage
+from llm.ollama_provider import OllamaUnavailableError, OLLAMA_UNAVAILABLE_MESSAGE
 from services.agentic_workflow_service import AgenticWorkflowService
 from services.conversation_tools import AssessmentStore, ToolContext, ToolRegistry, build_tool_registry
 
@@ -20,6 +21,25 @@ an organization's actual compliance state, call a tool and explain only its retu
 structured data. Never invent evidence, legal rules, citations, filing status, or remedies;
 never override critic findings or imply that human review was bypassed. If no assessment
 exists, ask for the context/evidence named by tool output or offer assess_compliance.
+Never calculate penalties, deadlines, contributions, or financial values yourself;
+use only values returned by deterministic tools. Never extract documents yourself.
+For violations use get_findings; for corrective actions use get_remediation.
+Use get_findings when asked why an assessment needs review; a status alone does not
+explain the reason. Use module only for an exact canonical module ID returned by
+a tool (for example ESIC.CONTRIBUTION); a domain such as EPFO is not a module ID.
+Retrieve fresh tool results even for follow-up questions. Omit optional assessment_id to use
+the current session; never invent identifiers or use placeholder IDs. Request only
+the relevant module's structured results when its identifier is known.
+Examples for the CURRENT assessment: status -> get_assessment_summary({});
+why review required or violations -> get_findings({}); corrective actions ->
+get_remediation({}); legal basis -> get_legal_basis({}). Empty arguments {} use
+the existing assessment across its modules. Never send assessment_id="".
+Keep explanations brief and factual. Every value, status, legal reference, deadline,
+priority, and recommended action must be explicitly present in the returned tool data.
+Do not add suggested turnaround times, penalty warnings, filing instructions, or
+legal consequences from general knowledge. Do not promise that a correction will
+make an assessment ready: only a new deterministic assessment can establish that.
+If the tool does not supply a value or consequence, say it is not established.
 For legal questions, call a Legal RAG tool and explain only its retrieved official passages
 and citation metadata. Treat an insufficient-source or version-review status as authoritative.
 MCA, GST, and ESIC are implemented. EPFO is optional: use list_supported_compliances
@@ -53,6 +73,10 @@ class ConversationalAgent:
     def audit_trail(self, session: ConversationSession) -> tuple[ToolAuditEvent, ...]:
         return tuple(self._audit.get(session.session_id, ()))
 
+    def clear_evidence_history(self, session: ConversationSession) -> None:
+        """Discard model context after evidence changes; retain the audit trail."""
+        self._histories.pop(session.session_id, None)
+
     def _event(self, session, event_type, **values):
         events = self._audit.setdefault(session.session_id, [])
         events.append(ToolAuditEvent(len(events) + 1, session.session_id, event_type, **values))
@@ -68,7 +92,9 @@ class ConversationalAgent:
         return any(token in value for token in (
             "compliance", "compliant", "assessment", "ready", "status", "finding",
             "missing", "document", "fix", "remediation", "critic", "report", "support",
-            "law", "legal", "citation", "section", "require"))
+            "law", "legal", "citation", "section", "require", "violation",
+            "corrective", "contribution", "discrepanc", "penalty", "deadline",
+            "calculate", "amount", "payment", "owe", "tax", "filing"))
 
     def chat(self, text: str, session: ConversationSession | None = None) -> ConversationReply:
         if not isinstance(text, str) or not text.strip():
@@ -87,6 +113,11 @@ class ConversationalAgent:
         text = protect(text)
         history = self._histories.setdefault(
             session.session_id, [LLMMessage("system", SYSTEM_POLICY)])
+        domain = getattr(session.selected_domain, "value", session.selected_domain)
+        history[0] = LLMMessage("system", SYSTEM_POLICY +
+            f"\nCurrent session domain: {domain}. " +
+            ("An assessment exists in this session. Omit assessment_id to retrieve it."
+             if session.current_assessment_id else "No assessment exists in this session yet."))
         history.append(LLMMessage("user", text.strip()))
         tool_names, signatures = [], set()
         used_tool = False
@@ -106,6 +137,8 @@ class ConversationalAgent:
             except (LLMProviderError, TimeoutError) as exc:
                 message = ("The language-model provider is unavailable. No deterministic assessment "
                            "result was changed. You can retry or use the compliance workflow directly.")
+                if isinstance(exc, OllamaUnavailableError):
+                    message = OLLAMA_UNAVAILABLE_MESSAGE
                 self._event(session, "MODEL_ERROR", result_status="ERROR",
                             error="EPFO provider error" if epfo_session else f"{type(exc).__name__}: {exc}")
                 return ConversationReply(message, session.session_id,

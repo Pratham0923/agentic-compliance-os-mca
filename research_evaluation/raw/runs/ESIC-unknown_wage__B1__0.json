@@ -1,0 +1,46 @@
+{
+  "case_id": "ESIC-unknown_wage",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 0,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:41.559292+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "Wage is missing from the facts, preventing the verification of contribution arithmetic under the July 2019 rate regime.",
+      "No source documents were provided to verify the identity, month, evidence, and payment details."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"Wage is missing from the facts, preventing the verification of contribution arithmetic under the July 2019 rate regime.\",\n    \"No source documents were provided to verify the identity, month, evidence, and payment details.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 75,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 436,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 436
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 511,
+    "traffic_type": null
+  },
+  "seconds": 1.4322448000002623,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 1.4999986888142303e-06,
+  "prompt_sha256": "535be0005726f8c2bfdffba18c5cc920c88a942316a5b766ddc377d7d210313a"
+}

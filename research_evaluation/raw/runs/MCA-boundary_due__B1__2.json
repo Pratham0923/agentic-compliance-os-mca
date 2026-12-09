@@ -1,0 +1,19 @@
+{
+  "case_id": "MCA-boundary_due",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B1",
+  "run": 2,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:15.036578+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.0173576999986835,
+  "attempts": 1,
+  "preparation_seconds": 2.3599999622092582e-05,
+  "prompt_sha256": "ccd5d2301de35c9601f2ad53778b13380d6bdc213e553041baf48310bd70044f"
+}

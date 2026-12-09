@@ -1,0 +1,45 @@
+{
+  "case_id": "ESIC-exemption_boundary",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 0,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:01.010673+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "No source documents were provided in the evidence to verify the wage, employee identity, challan details, and payment records."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"No source documents were provided in the evidence to verify the wage, employee identity, challan details, and payment records.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 54,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 439,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 439
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 493,
+    "traffic_type": null
+  },
+  "seconds": 3.068274000001111,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 2.2999993234407157e-06,
+  "prompt_sha256": "fecf946d97f5fc55b2349ed282ab1863a3884c166e0e79c5151413a1d050e24b"
+}

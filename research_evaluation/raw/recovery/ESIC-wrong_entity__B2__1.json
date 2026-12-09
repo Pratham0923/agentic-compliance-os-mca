@@ -1,0 +1,54 @@
+{
+  "case_id": "ESIC-wrong_entity",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:48:59.811294+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "The payment employer code (EMP-SYNTH-002) does not match the establishment's employer code (EMP-SYNTH-001).",
+      "The employee share calculation (75) is incorrect for a wage of 10,000 under the 0.75% rate regime (expected 75? Wait, 0.75% of 10000 is 75, so employee share is mathematically correct).",
+      "The employer share calculation (325) is correct for a wage of 10,000 under the 3.25% rate regime (3.25% of 10000 is 325).",
+      "However, payment was made by a different employer code (EMP-SYNTH-002) than the registered establishment code (EMP-SYNTH-001), indicating a mismatch in payment identity."
+    ],
+    "citations": [
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period."
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"The payment employer code (EMP-SYNTH-002) does not match the establishment's employer code (EMP-SYNTH-001).\",\n    \"The employee share calculation (75) is incorrect for a wage of 10,000 under the 0.75% rate regime (expected 75? Wait, 0.75% of 10000 is 75, so employee share is mathematically correct).\",\n    \"The employer share calculation (325) is correct for a wage of 10,000 under the 3.25% rate regime (3.25% of 10000 is 325).\",\n    \"However, payment was made by a different employer code (EMP-SYNTH-002) than the registered establishment code (EMP-SYNTH-001), indicating a mismatch in payment identity.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 338,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1742,
+    "traffic_type": null
+  },
+  "seconds": 3.463789100000213,
+  "api_cost_usd": null,
+  "attempts": 1
+}

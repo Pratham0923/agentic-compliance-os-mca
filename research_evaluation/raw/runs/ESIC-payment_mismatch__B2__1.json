@@ -1,0 +1,54 @@
+{
+  "case_id": "ESIC-payment_mismatch",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:48.803587+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "READY",
+    "reasons": [
+      "The employee contribution rate from July 2019 is 0.75%, and for wage = 10000, employee share = 75, which is correct.",
+      "The employer contribution rate from July 2019 is 3.25%, and for wage = 10000, employer share = 325, which is correct.",
+      "Total contribution = 75 + 325 = 400, matching the challan and total fields.",
+      "Payment of 390 is less than the total contribution of 400, but wait: let's check payment vs total. Payment is 390 while total is 400. Let's re-examine facts: payment is 390, total is 400. Wait, is there a discrepancy in payment? Let's check payment date: 2024-04-10 for period 2024-03, within 15 days of the last day of the calendar month. Wait, payment is 390 whereas total contribution is 400. Let's check if payment matches total. Total = 400, payment = 390. This is a discrepancy or short payment! Wait, let's verify if payment should be BLOCKED because payment (390) != total (400)."
+    ],
+    "citations": [
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period."
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"READY\",\n  \"reasons\": [\n    \"The employee contribution rate from July 2019 is 0.75%, and for wage = 10000, employee share = 75, which is correct.\",\n    \"The employer contribution rate from July 2019 is 3.25%, and for wage = 10000, employer share = 325, which is correct.\",\n    \"Total contribution = 75 + 325 = 400, matching the challan and total fields.\",\n    \"Payment of 390 is less than the total contribution of 400, but wait: let's check payment vs total. Payment is 390 while total is 400. Let's re-examine facts: payment is 390, total is 400. Wait, is there a discrepancy in payment? Let's check payment date: 2024-04-10 for period 2024-03, within 15 days of the last day of the calendar month. Wait, payment is 390 whereas total contribution is 400. Let's check if payment matches total. Total = 400, payment = 390. This is a discrepancy or short payment! Wait, let's verify if payment should be BLOCKED because payment (390) != total (400).\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 441,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1845,
+    "traffic_type": null
+  },
+  "seconds": 2.451536500000657,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 0.0004440000011527445,
+  "prompt_sha256": "9c7c2ada3f420a144028d5579150a8a64a851e66c886f355ab32b8badb824785"
+}

@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-invoice_period",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:56:04.216513+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "No supporting source documents were provided in the documents array to verify the invoice-to-summary consistency.",
+      "The invoice_month (2026-08) does not match the document_period/period (2026-09), creating a temporal inconsistency in the provided structured records."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"No supporting source documents were provided in the documents array to verify the invoice-to-summary consistency.\",\n    \"The invoice_month (2026-08) does not match the document_period/period (2026-09), creating a temporal inconsistency in the provided structured records.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 95,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 395,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 395
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 490,
+    "traffic_type": null
+  },
+  "seconds": 8.186251099999936,
+  "api_cost_usd": null,
+  "attempts": 1
+}

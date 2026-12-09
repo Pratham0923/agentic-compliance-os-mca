@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-tax_mismatch",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:36:34.281176+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "No documents were provided in the evidence to verify the invoice-to-summary consistency.",
+      "The summary tax of 1700 on a taxable amount of 10000 reflects a 17% tax rate, which contradicts the explicitly stipulated 18% rate requirement for domestic B2B transactions."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"No documents were provided in the evidence to verify the invoice-to-summary consistency.\",\n    \"The summary tax of 1700 on a taxable amount of 10000 reflects a 17% tax rate, which contradicts the explicitly stipulated 18% rate requirement for domestic B2B transactions.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 98,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 395,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 395
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 493,
+    "traffic_type": null
+  },
+  "seconds": 3.0625192999996216,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 2.200000380980782e-06,
+  "prompt_sha256": "5295323a319917c697eec18a724a1a1fc74d86cb819221672b7a2a0a134c1fbc"
+}

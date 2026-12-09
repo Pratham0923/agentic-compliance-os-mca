@@ -216,23 +216,19 @@ def initialize_taxpayer_context(
 
     # Resolve period
     period_code, fy = parse_gst_period(payload.raw_period)
-    month: Optional[int] = None
-    year: Optional[int] = None
-
-    if period_code:
-        month = int(period_code[:2])
-        year = int(period_code[2:])
-    elif fy:
-        # Default to March of the ending financial year if month unspecified
-        year = int(fy.split("-")[0]) + 1
-        month = 3
-        period_code = f"03{year}"
+    if not period_code:
+        validation_findings.append(Finding(
+            finding_id="GST-REG-PERIOD-001", domain="GST", compliance_id="GST.REGISTRATION",
+            rule_id="GST.REGISTRATION.PERIOD_REQUIRED", severity="REVIEW", outcome="REVIEW",
+            message="A valid, explicit tax period is required; no period has been inferred."))
+        return TaxpayerContextInitResult(
+            is_valid=False, profile=profile, validation_findings=validation_findings)
 
     period = GSTPeriod(
-        period_code=period_code or "000000",
-        financial_year=fy or "2026-27",
-        month=month or 1,
-        year=year or 2026,
+        period_code=period_code,
+        financial_year=fy,
+        month=int(period_code[:2]),
+        year=int(period_code[2:]),
     )
 
     # Initial module applicability sanity checks

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="11" skipped="0" tests="12" time="1.042" timestamp="2026-10-20T17:27:17.630444+05:30" hostname="Pratham"><testcase classname="tests.test_project_verification_regressions" name="test_empty_scope_is_rejected_before_readiness_and_approval[MCA]" time="0.019"><failure message="Failed: DID NOT RAISE ValueError">domain = 'MCA'
+
+    @pytest.mark.parametrize("domain", ["MCA", "GST", "ESIC", "EPFO"])
+    def test_empty_scope_is_rejected_before_readiness_and_approval(domain):
+        service = OrchestrationService(build_platform_registry(enable_epfo=True))
+&gt;       with pytest.raises(ValueError, match="at least one"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_project_verification_regressions.py:45: Failed</failure></testcase><testcase classname="tests.test_project_verification_regressions" name="test_empty_scope_is_rejected_before_readiness_and_approval[GST]" time="0.001"><failure message="Failed: DID NOT RAISE ValueError">domain = 'GST'
+
+    @pytest.mark.parametrize("domain", ["MCA", "GST", "ESIC", "EPFO"])
+    def test_empty_scope_is_rejected_before_readiness_and_approval(domain):
+        service = OrchestrationService(build_platform_registry(enable_epfo=True))
+&gt;       with pytest.raises(ValueError, match="at least one"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_project_verification_regressions.py:45: Failed</failure></testcase><testcase classname="tests.test_project_verification_regressions" name="test_empty_scope_is_rejected_before_readiness_and_approval[ESIC]" time="0.000"><failure message="Failed: DID NOT RAISE ValueError">domain = 'ESIC'
+
+    @pytest.mark.parametrize("domain", ["MCA", "GST", "ESIC", "EPFO"])
+    def test_empty_scope_is_rejected_before_readiness_and_approval(domain):
+        service = OrchestrationService(build_platform_registry(enable_epfo=True))
+&gt;       with pytest.raises(ValueError, match="at least one"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_project_verification_regressions.py:45: Failed</failure></testcase><testcase classname="tests.test_project_verification_regressions" name="test_empty_scope_is_rejected_before_readiness_and_approval[EPFO]" time="0.000" /><testcase classname="tests.test_project_verification_regressions" name="test_historical_company_snapshot_survives_reassessment_edit_and_restart" time="0.084"><failure message="KeyError: 'name'">client = (&lt;starlette.testclient.TestClient object at 0x000001FD5B4242F0&gt;, &lt;api.product_service.ProductService object at 0x000001FD5B3FE210&gt;)
+tmp_path = WindowsPath('C:/Users/prath/AppData/Local/Temp/pytest-of-prath/pytest-189/test_historical_company_snapsh0')
+
+    def test_historical_company_snapshot_survives_reassessment_edit_and_restart(client, tmp_path):
+        http, service = client
+        workspace = company(http)
+        first = assess(http, workspace)
+        http.post("/company", json={"workspace_id": workspace, "name": "Renamed Entity"})
+        second = assess(http, workspace)
+        assert first != second
+        restored = ProductService(tmp_path, enable_epfo=True)
+        report = restored.generate_report(first).report
+&gt;       assert report.company_summary["name"] == "Snapshot Entity"
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'name'
+
+tests\test_project_verification_regressions.py:58: KeyError</failure></testcase><testcase classname="tests.test_project_verification_regressions" name="test_identical_entities_have_independent_assessments" time="0.036"><failure message="AssertionError: assert '3e6c19dc0211d86d34fda6c3' != '3e6c19dc0211d86d34fda6c3'">client = (&lt;starlette.testclient.TestClient object at 0x000001FD5B3FED50&gt;, &lt;api.product_service.ProductService object at 0x000001FD5B3D7230&gt;)
+
+    def test_identical_entities_have_independent_assessments(client):
+        http, _ = client
+        first = assess(http, company(http))
+        second = assess(http, company(http))
+&gt;       assert first != second
+E       AssertionError: assert '3e6c19dc0211d86d34fda6c3' != '3e6c19dc0211d86d34fda6c3'
+
+tests\test_project_verification_regressions.py:66: AssertionError</failure></testcase><testcase classname="tests.test_project_verification_regressions" name="test_review_invalidates_report_preserves_audit_and_deduplicates_retry" time="0.050"><failure message="AssertionError: assert 2 == 1&#10; +  where 2 = len([{'action': 'ESCALATE_LEGAL_REVIEW', 'reviewer_id': 'reviewer', 'recorded_at': '2026-10-20T11:57:18.441981+00:00', 're...VIEW', 'reviewer_id': 'reviewer', 'recorded_at': '2026-10-20T11:57:18.441981+00:00', 'reason': 'Review evidence', ...}])">client = (&lt;starlette.testclient.TestClient object at 0x000001FD5B3FFED0&gt;, &lt;api.product_service.ProductService object at 0x000001FD5B4B50F0&gt;)
+
+    def test_review_invalidates_report_preserves_audit_and_deduplicates_retry(client):
+        http, _ = client
+        identifier = assess(http, company(http))
+        initial_report = http.post(f"/report/{identifier}").json()["report"]
+        decision = {"action": "ESCALATE_LEGAL_REVIEW", "reviewer_id": "reviewer",
+                    "recorded_at": datetime.now(timezone.utc).isoformat(), "reason": "Review evidence"}
+        first = http.post(f"/approval/{identifier}", json=decision)
+        second = http.post(f"/approval/{identifier}", json=decision)
+        assert first.status_code == second.status_code == 200
+&gt;       assert len(second.json()["approval"]["decisions"]) == 1
+E       AssertionError: assert 2 == 1
+E        +  where 2 = len([{'action': 'ESCALATE_LEGAL_REVIEW', 'reviewer_id': 'reviewer', 'recorded_at': '2026-10-20T11:57:18.441981+00:00', 're...VIEW', 'reviewer_id': 'reviewer', 'recorded_at': '2026-10-20T11:57:18.441981+00:00', 'reason': 'Review evidence', ...}])
+
+tests\test_project_verification_regressions.py:78: AssertionError</failure></testcase><testcase classname="tests.test_project_verification_regressions" name="test_invalid_pdf_rejected_without_record_or_file" time="0.023"><failure message="assert 200 == 400&#10; +  where 200 = &lt;Response [200 OK]&gt;.status_code">client = (&lt;starlette.testclient.TestClient object at 0x000001FD5B4B6D70&gt;, &lt;api.product_service.ProductService object at 0x000001FD5B416690&gt;)
+
+    def test_invalid_pdf_rejected_without_record_or_file(client):
+        http, service = client
+        workspace = company(http)
+        response = http.post("/documents", data={"workspace_id": workspace, "document_type": "OTHER"},
+                             files={"file": ("fake.pdf", b"not a pdf", "application/pdf")})
+&gt;       assert response.status_code == 400
+E       assert 200 == 400
+E        +  where 200 = &lt;Response [200 OK]&gt;.status_code
+
+tests\test_project_verification_regressions.py:92: AssertionError</failure></testcase><testcase classname="tests.test_project_verification_regressions" name="test_exports_identify_domain_evidence_and_audit" time="0.108"><failure message="AssertionError: assert 'ESIC Compliance Assessment' in 'MCA Compliance Assessment\nReport ID: afe179b4a4ae312b65e090439c002f1f5734a18efe64b05becdaac2677a8c290\nOverall readi...y. It does not submit MCA forms, does not execute DSC,\nand does not replace CA, CS, or legal professional judgment.\n'">client = (&lt;starlette.testclient.TestClient object at 0x000001FD5B4B7CE0&gt;, &lt;api.product_service.ProductService object at 0x000001FD5B452250&gt;)
+
+    def test_exports_identify_domain_evidence_and_audit(client):
+        http, _ = client
+        workspace = company(http)
+        pdf = fitz.open()
+        pdf.new_page().insert_text((72, 72), "Synthetic evidence")
+        upload = http.post("/documents", data={"workspace_id": workspace, "document_type": "SUPPORTING_DOCUMENT"},
+                           files={"file": ("evidence.pdf", pdf.tobytes(), "application/pdf")})
+        identifier = assess(http, workspace)
+        export = http.get(f"/report/{identifier}/export/pdf")
+        text = "\n".join(page.extract_text() for page in PdfReader(BytesIO(export.content)).pages)
+&gt;       assert "ESIC Compliance Assessment" in text
+E       AssertionError: assert 'ESIC Compliance Assessment' in 'MCA Compliance Assessment\nReport ID: afe179b4a4ae312b65e090439c002f1f5734a18efe64b05becdaac2677a8c290\nOverall readi...y. It does not submit MCA forms, does not execute DSC,\nand does not replace CA, CS, or legal professional judgment.\n'
+
+tests\test_project_verification_regressions.py:107: AssertionError</failure></testcase><testcase classname="tests.test_project_verification_regressions" name="test_gstr1_tax_total_is_sum_of_components_at_hsn_boundary" time="0.001"><failure message="AssertionError: assert Decimal('100018.00') == Decimal('18')&#10; +  where Decimal('100018.00') = GSTR1PipelineResult(is_success=True, context=GSTR1PipelineContext(profile=GSTRegistrationProfile(gstin='29ABCDE1234F1Z...e='PASS', remediation_hint=None)], net_taxable_turnover=Decimal('48000000.00'), total_outward_tax=Decimal('100018.00')).total_outward_tax&#10; +  and   Decimal('18') = Decimal('18')">def test_gstr1_tax_total_is_sum_of_components_at_hsn_boundary():
+        profile = GSTRegistrationProfile(gstin="29ABCDE1234F1Z5", legal_name="Synthetic")
+        tables = [{"table_id": "4", "rows": [{"txval": "48000000", "iamt": "12", "camt": "3", "samt": "3"}]}]
+        result = run_gstr1_pipeline(profile=profile, period=GSTPeriod("082026", "2026-27"),
+                                   documents=[], raw_tables=tables, hsn_taxable=Decimal("48000000"))
+&gt;       assert result.total_outward_tax == Decimal("18")
+E       AssertionError: assert Decimal('100018.00') == Decimal('18')
+E        +  where Decimal('100018.00') = GSTR1PipelineResult(is_success=True, context=GSTR1PipelineContext(profile=GSTRegistrationProfile(gstin='29ABCDE1234F1Z...e='PASS', remediation_hint=None)], net_taxable_turnover=Decimal('48000000.00'), total_outward_tax=Decimal('100018.00')).total_outward_tax
+E        +  and   Decimal('18') = Decimal('18')
+
+tests\test_project_verification_regressions.py:119: AssertionError</failure></testcase><testcase classname="tests.test_project_verification_regressions" name="test_company_dates_are_validated" time="0.021"><failure message="assert 200 == 422&#10; +  where 200 = &lt;Response [200 OK]&gt;.status_code">client = (&lt;starlette.testclient.TestClient object at 0x000001FD5BA45FD0&gt;, &lt;api.product_service.ProductService object at 0x000001FD5BA53680&gt;)
+
+    def test_company_dates_are_validated(client):
+        http, _ = client
+        for start, end in (("bad-date", "2025-03-31"), ("2025-04-01", "2024-03-31")):
+            response = http.post("/company", json={
+                "name": "Invalid period", "financial_year_start": start, "financial_year_end": end})
+&gt;           assert response.status_code == 422
+E           assert 200 == 422
+E            +  where 200 = &lt;Response [200 OK]&gt;.status_code
+
+tests\test_project_verification_regressions.py:127: AssertionError</failure></testcase><testcase classname="tests.test_project_verification_regressions" name="test_chat_assessment_survives_restart" time="0.037"><failure message="services.conversation_tools.ToolExecutionError: Assessment not found: efb0762d4ab675a89234294b">client = (&lt;starlette.testclient.TestClient object at 0x000001FD5BA53DF0&gt;, &lt;api.product_service.ProductService object at 0x000001FD5BC47050&gt;)
+tmp_path = WindowsPath('C:/Users/prath/AppData/Local/Temp/pytest-of-prath/pytest-189/test_chat_assessment_survives_0')
+
+    def test_chat_assessment_survives_restart(client, tmp_path):
+        http, _ = client
+        workspace = company(http)
+        initial = assess(http, workspace)
+        response = http.post("/chat", json={
+            "workspace_id": workspace, "message": "Run the ESIC contribution assessment", "provider": "local"})
+        assert response.status_code == 200
+        identifier = response.json()["reply"]["assessment_id"]
+        assert identifier, response.json()
+        restored = ProductService(tmp_path, enable_epfo=True)
+&gt;       assert restored.workflow(identifier).assessment.module_results
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_project_verification_regressions.py:140: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+api\product_service.py:125: in workflow
+    return self.assessments.get(assessment_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = AssessmentStore(workflows={'3e6c19dc0211d86d34fda6c3': AgenticWorkflow(assessment=ConsolidatedAssessment(overall_readi...None, actor='SYSTEM', details={'machine_readiness': 'READY_FOR_FILING', 'critic_verdict': 'VERIFIED'})), report=None)})
+assessment_id = 'efb0762d4ab675a89234294b'
+
+    def get(self, assessment_id: str) -&gt; AgenticWorkflow:
+        try:
+            return self.workflows[assessment_id]
+        except KeyError:
+&gt;           raise ToolExecutionError(f"Assessment not found: {assessment_id}") from None
+E           services.conversation_tools.ToolExecutionError: Assessment not found: efb0762d4ab675a89234294b
+
+services\conversation_tools.py:196: ToolExecutionError</failure></testcase></testsuite></testsuites>

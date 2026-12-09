@@ -1,0 +1,52 @@
+{
+  "case_id": "ESIC-wrong_period",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:46.350328+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "The payment period (2024-02) does not match the contribution period (2024-03).",
+      "Employee share calculation (75) vs wage (10000) at 0.75% is correct, but payment period mismatch against the declared contribution period creates a discrepancy in month alignment."
+    ],
+    "citations": [
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period."
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"The payment period (2024-02) does not match the contribution period (2024-03).\",\n    \"Employee share calculation (75) vs wage (10000) at 0.75% is correct, but payment period mismatch against the declared contribution period creates a discrepancy in month alignment.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 209,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1613,
+    "traffic_type": null
+  },
+  "seconds": 1.5126216000007844,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 0.0004559999997582054,
+  "prompt_sha256": "a73b700ddff36394ce2f74100b64e2f6ce9510ce5bdd82b290d1af64bd726990"
+}

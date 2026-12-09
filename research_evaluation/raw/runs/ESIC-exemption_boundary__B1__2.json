@@ -1,0 +1,19 @@
+{
+  "case_id": "ESIC-exemption_boundary",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 2,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:21.601294+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.0621663000001718,
+  "attempts": 1,
+  "preparation_seconds": 2.2999993234407157e-06,
+  "prompt_sha256": "fecf946d97f5fc55b2349ed282ab1863a3884c166e0e79c5151413a1d050e24b"
+}

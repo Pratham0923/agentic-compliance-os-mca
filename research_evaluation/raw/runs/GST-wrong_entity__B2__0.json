@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-wrong_entity",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B2",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:36:53.227975+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "No authoritative legal corpus is available to verify GST compliance rules.",
+      "Legal retrieval status indicates insufficient legal sources."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\"label\": \"REVIEW\", \"reasons\": [\"No authoritative legal corpus is available to verify GST compliance rules.\", \"Legal retrieval status indicates insufficient legal sources.\"], \"citations\": []}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 37,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 533,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 533
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 570,
+    "traffic_type": null
+  },
+  "seconds": 2.5564746000000014,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 4.73000000056345e-05,
+  "prompt_sha256": "07d7a0e1a0218d55b6f771ac63c20f06f01faa9e4e1ff169c5b60c78c60524f0"
+}

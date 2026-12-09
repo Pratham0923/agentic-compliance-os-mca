@@ -1,0 +1,2391 @@
+{
+  "case_id": "MCA-late",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "A_no_provenance_critic",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:35:21.289113+00:00",
+  "status": "ok",
+  "output": {
+    "label": "BLOCKED",
+    "workflow": {
+      "assessment": {
+        "overall_readiness": "NOT_READY_FOR_FILING",
+        "execution_plan": [
+          {
+            "module_id": "AOC4",
+            "requested_as": "AOC4",
+            "applicability_status": "REQUIRED",
+            "reason": "Explicit AOC-4 assessment requested; pipeline retains legal scope checks",
+            "evidence_routed": [
+              {
+                "document_id": "FINANCIAL_STATEMENTS_0",
+                "document_type": "FINANCIAL_STATEMENTS",
+                "source": "MODULE_CONTEXT:AOC4",
+                "file_name": "FINANCIAL_STATEMENTS_0.pdf",
+                "sha256": null,
+                "provenance": {}
+              },
+              {
+                "document_id": "BOARD_REPORT_1",
+                "document_type": "BOARD_REPORT",
+                "source": "MODULE_CONTEXT:AOC4",
+                "file_name": "BOARD_REPORT_1.pdf",
+                "sha256": null,
+                "provenance": {}
+              },
+              {
+                "document_id": "AUDITORS_REPORT_2",
+                "document_type": "AUDITORS_REPORT",
+                "source": "MODULE_CONTEXT:AOC4",
+                "file_name": "AUDITORS_REPORT_2.pdf",
+                "sha256": null,
+                "provenance": {}
+              }
+            ],
+            "missing_required_context": [],
+            "action": "EXECUTE"
+          }
+        ],
+        "module_results": [
+          {
+            "module_id": "AOC4",
+            "plan": {
+              "module_id": "AOC4",
+              "requested_as": "AOC4",
+              "applicability_status": "REQUIRED",
+              "reason": "Explicit AOC-4 assessment requested; pipeline retains legal scope checks",
+              "evidence_routed": [
+                {
+                  "document_id": "FINANCIAL_STATEMENTS_0",
+                  "document_type": "FINANCIAL_STATEMENTS",
+                  "source": "MODULE_CONTEXT:AOC4",
+                  "file_name": "FINANCIAL_STATEMENTS_0.pdf",
+                  "sha256": null,
+                  "provenance": {}
+                },
+                {
+                  "document_id": "BOARD_REPORT_1",
+                  "document_type": "BOARD_REPORT",
+                  "source": "MODULE_CONTEXT:AOC4",
+                  "file_name": "BOARD_REPORT_1.pdf",
+                  "sha256": null,
+                  "provenance": {}
+                },
+                {
+                  "document_id": "AUDITORS_REPORT_2",
+                  "document_type": "AUDITORS_REPORT",
+                  "source": "MODULE_CONTEXT:AOC4",
+                  "file_name": "AUDITORS_REPORT_2.pdf",
+                  "sha256": null,
+                  "provenance": {}
+                }
+              ],
+              "missing_required_context": [],
+              "action": "EXECUTE"
+            },
+            "readiness": "NOT_READY_FOR_FILING",
+            "compliance_result": {
+              "compliance": "AOC-4",
+              "readiness": "NOT_READY_FOR_FILING",
+              "findings": [
+                {
+                  "finding_id": "FIND-AOC4-DOC-FINANCIAL_STATEMENTS",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DOC-FINANCIAL_STATEMENTS",
+                  "rule_type": "DOCUMENT_REQUIREMENT",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "Financial Statements available",
+                  "message": "Financial Statements has been supplied and passed document intake validation.",
+                  "evidence": {
+                    "file_exists": true,
+                    "file_readable": true,
+                    "has_extractable_text": true,
+                    "page_count": 1
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-DOC-BOARD_REPORT",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DOC-BOARD_REPORT",
+                  "rule_type": "DOCUMENT_REQUIREMENT",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "Board's Report available",
+                  "message": "Board's Report has been supplied and passed document intake validation.",
+                  "evidence": {
+                    "file_exists": true,
+                    "file_readable": true,
+                    "has_extractable_text": true,
+                    "page_count": 1
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-DOC-AUDITORS_REPORT",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DOC-AUDITORS_REPORT",
+                  "rule_type": "DOCUMENT_REQUIREMENT",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "Auditor's Report available",
+                  "message": "Auditor's Report has been supplied and passed document intake validation.",
+                  "evidence": {
+                    "file_exists": true,
+                    "file_readable": true,
+                    "has_extractable_text": true,
+                    "page_count": 1
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-DOC-NO-AGM",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DOC-NO-AGM",
+                  "rule_type": "DOCUMENT_REQUIREMENT",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "No-AGM statement not applicable",
+                  "message": "The AGM was held, so the statement explaining non-holding of AGM is not required.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-DOC-EXTENSION",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DOC-EXTENSION",
+                  "rule_type": "DOCUMENT_REQUIREMENT",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "Extension approval not applicable",
+                  "message": "No AGM extension has been declared.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-DOC-NON-ADOPTION",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DOC-NON-ADOPTION",
+                  "rule_type": "DOCUMENT_REQUIREMENT",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "Non-adoption statement not applicable",
+                  "message": "The filing is not for provisional unadopted financial statements.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-DATE-ADJOURNED-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DATE-ADJOURNED-001",
+                  "rule_type": "DATE_RULE",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "Adjourned AGM validation not applicable",
+                  "message": "Financial statements were not adopted at an adjourned AGM.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-DATE-AGM-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DATE-AGM-001",
+                  "rule_type": "DATE_RULE",
+                  "status": "FAIL",
+                  "severity": "ERROR",
+                  "title": "AOC-4 filing deadline exceeded",
+                  "message": "The evaluation date falls after the calculated AOC-4 filing due date. This finding does not mean that MCA filing is legally impossible.",
+                  "evidence": {
+                    "evaluation_date": "2026-10-25",
+                    "due_date": "2026-10-20",
+                    "deadline_basis": "ACTUAL_AGM_DATE",
+                    "deadline_status": "OVERDUE",
+                    "late": true,
+                    "days_late": 5,
+                    "filing_still_possible": true,
+                    "readiness_policy_effect": "NOT_READY_FOR_FILING"
+                  },
+                  "remediation": "Review the delayed filing position and applicable consequences before proceeding.",
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "FAIL",
+                  "remediation_hint": "Review the delayed filing position and applicable consequences before proceeding."
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-FS-COMPANY-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-FS-COMPANY-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "FAIL",
+                  "severity": "ERROR",
+                  "title": "Financial Statement company mismatch",
+                  "message": "The company name identified in the Financial Statements does not match the AOC-4 company profile.",
+                  "evidence": {
+                    "expected": "Synthetic Research Private Limited",
+                    "extracted": "Company Name: Synthetic Research Private Limited"
+                  },
+                  "remediation": "Verify that the correct company's Financial Statements have been uploaded.",
+                  "confidence": 0.97,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "FAIL",
+                  "remediation_hint": "Verify that the correct company's Financial Statements have been uploaded."
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-FS-FY-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-FS-FY-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "Financial year verified",
+                  "message": "The Financial Statements correspond to the AOC-4 filing financial year.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 0.9400000000000001,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-FS-SIGNATORY-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-FS-SIGNATORY-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "FAIL",
+                  "severity": "ERROR",
+                  "title": "Financial Statement signing configuration incomplete",
+                  "message": "High-confidence evidence does not contain the required resolved section 134(1) signatory configuration.",
+                  "evidence": {
+                    "missing_required_roles": [
+                      "AUTHORISED_CHAIRPERSON"
+                    ],
+                    "declared_signatories": [
+                      "synthetic director"
+                    ],
+                    "extracted_signatories": [
+                      "notes to accounts"
+                    ]
+                  },
+                  "remediation": "Verify the Financial Statement signatory information and uploaded document.",
+                  "confidence": 0.92,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "FAIL",
+                  "remediation_hint": "Verify the Financial Statement signatory information and uploaded document."
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-BR-SIGNATORY-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-BR-SIGNATORY-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "Board's Report signatories could not be confirmed",
+                  "message": "The system could not extract Board's Report signatories with sufficient confidence.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 0.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "REVIEW",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-AUDITOR-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-AUDITOR-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "REVIEW",
+                  "severity": "REVIEW",
+                  "title": "Auditor identity could not be confirmed",
+                  "message": "The auditor name could not be extracted with sufficient confidence from the Auditor's Report.",
+                  "evidence": {
+                    "expected_auditor": "Synthetic Audit LLP",
+                    "extracted_auditor": null
+                  },
+                  "remediation": null,
+                  "confidence": 0.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "REVIEW",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-AUD-FRN-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-AUD-FRN-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "Auditor firm registration number verified",
+                  "message": "The auditor firm registration number matches the AOC-4 auditor declaration.",
+                  "evidence": {
+                    "verified_value": "000001N"
+                  },
+                  "remediation": null,
+                  "confidence": 0.96,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-AUD-MEMBERSHIP-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-AUD-MEMBERSHIP-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "Auditor membership number comparison not applicable",
+                  "message": "No auditor membership number was declared for comparison.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-AUD-QUAL-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-AUD-QUAL-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "Auditor qualification disclosure verified",
+                  "message": "The Auditor's Report opinion is consistent with the backward-compatible AOC-4 qualification declaration.",
+                  "evidence": {
+                    "auditor_opinion": "UNMODIFIED",
+                    "qualification_detected": false
+                  },
+                  "remediation": null,
+                  "confidence": 0.88,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-AUD-BR-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-AUD-BR-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "Board response to modified opinion not applicable",
+                  "message": "The Auditor's Report contains an unmodified opinion.",
+                  "evidence": {
+                    "auditor_opinion": "UNMODIFIED"
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-AUD-BR-ISSUE-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-AUD-BR-ISSUE-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "Auditor-Board issue linkage not applicable",
+                  "message": "The Auditor's Report contains an unmodified opinion.",
+                  "evidence": {
+                    "auditor_opinion": "UNMODIFIED"
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-APP-GROUP-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-APP-GROUP-001",
+                  "rule_type": "APPLICABILITY_RULE",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "Group reporting applicability derived",
+                  "message": "CFS and AOC-1 applicability was derived from the group relationship and available Rule 6 facts.",
+                  "evidence": {
+                    "applicability_basis": "NO_GROUP_RELATIONSHIP",
+                    "derived_cfs_required": false,
+                    "derived_aoc1_required": false,
+                    "has_group_relationship": false
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-DOC-AOC1-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DOC-AOC1-001",
+                  "rule_type": "DOCUMENT_REQUIREMENT",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "AOC-1 not required",
+                  "message": "No subsidiary, associate, or joint venture relationship is present, so Rule 5 is not activated.",
+                  "evidence": {
+                    "applicability_basis": "NO_GROUP_RELATIONSHIP",
+                    "derived_aoc1_required": false
+                  },
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-AOC1-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-AOC1-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "AOC-1 entity validation not applicable",
+                  "message": "AOC-1 is not marked as required.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-AOC1-PARENT-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-AOC1-PARENT-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "AOC-1 parent-company validation not applicable",
+                  "message": "AOC-1 is not marked as required.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-AOC1-FY-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-AOC1-FY-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "AOC-1 financial-year validation not applicable",
+                  "message": "AOC-1 is not marked as required.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-XVAL-AOC1-RELATIONSHIP-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-XVAL-AOC1-RELATIONSHIP-001",
+                  "rule_type": "CROSS_VALIDATION_RULE",
+                  "status": "NOT_APPLICABLE",
+                  "severity": "INFO",
+                  "title": "AOC-1 relationship validation not applicable",
+                  "message": "AOC-1 is not marked as required.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 1.0,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "NOT_APPLICABLE",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-DOCSTRUCT-FS-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DOCSTRUCT-FS-001",
+                  "rule_type": "DOCUMENT_STRUCTURE_RULE",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "Minimum Financial Statement structure verified",
+                  "message": "The deterministically applicable minimum document components were identified; this is not full Schedule III validation.",
+                  "evidence": {
+                    "control_scope": "MINIMUM_DOCUMENT_STRUCTURE_ONLY",
+                    "required_components": [
+                      "balance_sheet",
+                      "notes",
+                      "profit_and_loss"
+                    ],
+                    "detected_sections": [
+                      "balance sheet",
+                      "notes to accounts",
+                      "statement of profit and loss"
+                    ]
+                  },
+                  "remediation": null,
+                  "confidence": 0.95,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-DOCSTRUCT-BR-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DOCSTRUCT-BR-001",
+                  "rule_type": "DOCUMENT_STRUCTURE_RULE",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "Board's Report identified",
+                  "message": "The uploaded document was identified as a Board's Report.",
+                  "evidence": {},
+                  "remediation": null,
+                  "confidence": 0.95,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                },
+                {
+                  "finding_id": "FIND-AOC4-DOCSTRUCT-AUD-001",
+                  "compliance": "AOC-4",
+                  "rule_id": "AOC4-DOCSTRUCT-AUD-001",
+                  "rule_type": "DOCUMENT_STRUCTURE_RULE",
+                  "status": "PASS",
+                  "severity": "INFO",
+                  "title": "Auditor's Report structure verified",
+                  "message": "Expected Auditor's Report structural indicators were identified.",
+                  "evidence": {
+                    "detected_sections": [
+                      "independent auditor's report",
+                      "opinion"
+                    ]
+                  },
+                  "remediation": null,
+                  "confidence": 0.94,
+                  "source": {},
+                  "domain": "",
+                  "compliance_id": "",
+                  "outcome": "PASS",
+                  "remediation_hint": null
+                }
+              ],
+              "rules_evaluated": 27,
+              "rules_passed": 10,
+              "rules_failed": 3,
+              "rules_review": 2,
+              "rules_not_applicable": 12,
+              "metadata": {
+                "shared_document_ai": [
+                  {
+                    "document_id": "FINANCIAL_STATEMENTS_0",
+                    "file_name": "FINANCIAL_STATEMENTS_0.pdf",
+                    "sha256": "6a523ab0abc04c77734652f2949299c71106d16d0590e8f5df86f82ee2db9360",
+                    "page_count": 1,
+                    "classification": "FINANCIAL_STATEMENTS",
+                    "ocr_status": "NOT_REQUIRED",
+                    "field_count": 2,
+                    "table_count": 0,
+                    "warnings": [],
+                    "errors": []
+                  },
+                  {
+                    "document_id": "BOARD_REPORT_1",
+                    "file_name": "BOARD_REPORT_1.pdf",
+                    "sha256": "79c5c543936c3a9fd768549f37362c1265f178825725430317ac593957f5c782",
+                    "page_count": 1,
+                    "classification": "BOARD_REPORT",
+                    "ocr_status": "NOT_REQUIRED",
+                    "field_count": 1,
+                    "table_count": 0,
+                    "warnings": [],
+                    "errors": []
+                  },
+                  {
+                    "document_id": "AUDITORS_REPORT_2",
+                    "file_name": "AUDITORS_REPORT_2.pdf",
+                    "sha256": "02d0a18ec1f7010ca030d1240bfdf55b30bddb910cb6da5c341a4d38cb2c507b",
+                    "page_count": 1,
+                    "classification": "AUDITOR_REPORT",
+                    "ocr_status": "NOT_REQUIRED",
+                    "field_count": 3,
+                    "table_count": 0,
+                    "warnings": [],
+                    "errors": []
+                  }
+                ],
+                "shared_document_ai_mode": "DUAL_PATH_ADAPTER",
+                "pipeline_phases": [
+                  "DOCUMENT_INTAKE",
+                  "EVIDENCE_EXTRACTION",
+                  "COMPLIANCE_VALIDATION",
+                  "READINESS_AGGREGATION"
+                ],
+                "mandatory_rules_complete": true,
+                "missing_rule_slots": [],
+                "duplicate_rule_ids": []
+              }
+            },
+            "execution_error": null,
+            "warnings": []
+          }
+        ],
+        "blocking_findings": [
+          {
+            "finding_id": "FIND-AOC4-DATE-AGM-001",
+            "compliance": "AOC-4",
+            "rule_id": "AOC4-DATE-AGM-001",
+            "rule_type": "DATE_RULE",
+            "status": "FAIL",
+            "severity": "ERROR",
+            "title": "AOC-4 filing deadline exceeded",
+            "message": "The evaluation date falls after the calculated AOC-4 filing due date. This finding does not mean that MCA filing is legally impossible.",
+            "evidence": {
+              "evaluation_date": "2026-10-25",
+              "due_date": "2026-10-20",
+              "deadline_basis": "ACTUAL_AGM_DATE",
+              "deadline_status": "OVERDUE",
+              "late": true,
+              "days_late": 5,
+              "filing_still_possible": true,
+              "readiness_policy_effect": "NOT_READY_FOR_FILING"
+            },
+            "remediation": "Review the delayed filing position and applicable consequences before proceeding.",
+            "confidence": 1.0,
+            "source": {},
+            "domain": "",
+            "compliance_id": "",
+            "outcome": "FAIL",
+            "remediation_hint": "Review the delayed filing position and applicable consequences before proceeding."
+          },
+          {
+            "finding_id": "FIND-AOC4-XVAL-FS-COMPANY-001",
+            "compliance": "AOC-4",
+            "rule_id": "AOC4-XVAL-FS-COMPANY-001",
+            "rule_type": "CROSS_VALIDATION_RULE",
+            "status": "FAIL",
+            "severity": "ERROR",
+            "title": "Financial Statement company mismatch",
+            "message": "The company name identified in the Financial Statements does not match the AOC-4 company profile.",
+            "evidence": {
+              "expected": "Synthetic Research Private Limited",
+              "extracted": "Company Name: Synthetic Research Private Limited"
+            },
+            "remediation": "Verify that the correct company's Financial Statements have been uploaded.",
+            "confidence": 0.97,
+            "source": {},
+            "domain": "",
+            "compliance_id": "",
+            "outcome": "FAIL",
+            "remediation_hint": "Verify that the correct company's Financial Statements have been uploaded."
+          },
+          {
+            "finding_id": "FIND-AOC4-XVAL-FS-SIGNATORY-001",
+            "compliance": "AOC-4",
+            "rule_id": "AOC4-XVAL-FS-SIGNATORY-001",
+            "rule_type": "CROSS_VALIDATION_RULE",
+            "status": "FAIL",
+            "severity": "ERROR",
+            "title": "Financial Statement signing configuration incomplete",
+            "message": "High-confidence evidence does not contain the required resolved section 134(1) signatory configuration.",
+            "evidence": {
+              "missing_required_roles": [
+                "AUTHORISED_CHAIRPERSON"
+              ],
+              "declared_signatories": [
+                "synthetic director"
+              ],
+              "extracted_signatories": [
+                "notes to accounts"
+              ]
+            },
+            "remediation": "Verify the Financial Statement signatory information and uploaded document.",
+            "confidence": 0.92,
+            "source": {},
+            "domain": "",
+            "compliance_id": "",
+            "outcome": "FAIL",
+            "remediation_hint": "Verify the Financial Statement signatory information and uploaded document."
+          }
+        ],
+        "review_findings": [
+          {
+            "finding_id": "FIND-AOC4-XVAL-BR-SIGNATORY-001",
+            "compliance": "AOC-4",
+            "rule_id": "AOC4-XVAL-BR-SIGNATORY-001",
+            "rule_type": "CROSS_VALIDATION_RULE",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "Board's Report signatories could not be confirmed",
+            "message": "The system could not extract Board's Report signatories with sufficient confidence.",
+            "evidence": {},
+            "remediation": null,
+            "confidence": 0.0,
+            "source": {},
+            "domain": "",
+            "compliance_id": "",
+            "outcome": "REVIEW",
+            "remediation_hint": null
+          },
+          {
+            "finding_id": "FIND-AOC4-XVAL-AUDITOR-001",
+            "compliance": "AOC-4",
+            "rule_id": "AOC4-XVAL-AUDITOR-001",
+            "rule_type": "CROSS_VALIDATION_RULE",
+            "status": "REVIEW",
+            "severity": "REVIEW",
+            "title": "Auditor identity could not be confirmed",
+            "message": "The auditor name could not be extracted with sufficient confidence from the Auditor's Report.",
+            "evidence": {
+              "expected_auditor": "Synthetic Audit LLP",
+              "extracted_auditor": null
+            },
+            "remediation": null,
+            "confidence": 0.0,
+            "source": {},
+            "domain": "",
+            "compliance_id": "",
+            "outcome": "REVIEW",
+            "remediation_hint": null
+          }
+        ],
+        "cross_module_findings": [],
+        "warnings": [],
+        "evidence_references": [
+          {
+            "document_id": "FINANCIAL_STATEMENTS_0",
+            "document_type": "FINANCIAL_STATEMENTS",
+            "source": "MODULE_CONTEXT:AOC4",
+            "file_name": "FINANCIAL_STATEMENTS_0.pdf",
+            "sha256": null,
+            "provenance": {}
+          },
+          {
+            "document_id": "BOARD_REPORT_1",
+            "document_type": "BOARD_REPORT",
+            "source": "MODULE_CONTEXT:AOC4",
+            "file_name": "BOARD_REPORT_1.pdf",
+            "sha256": null,
+            "provenance": {}
+          },
+          {
+            "document_id": "AUDITORS_REPORT_2",
+            "document_type": "AUDITORS_REPORT",
+            "source": "MODULE_CONTEXT:AOC4",
+            "file_name": "AUDITORS_REPORT_2.pdf",
+            "sha256": null,
+            "provenance": {}
+          }
+        ],
+        "audit_trail": [
+          {
+            "sequence": 1,
+            "event_type": "REQUEST_RECEIVED",
+            "module_id": null,
+            "details": {
+              "requested_scope": [
+                "AOC4"
+              ],
+              "automatic_scope": false,
+              "input_fingerprint": "9e1d3040193966e105acbd68991b66440a4d27fedbc6c26e1f92350e6433f4c4",
+              "domain": "MCA"
+            }
+          },
+          {
+            "sequence": 2,
+            "event_type": "MODULES_CONSIDERED",
+            "module_id": null,
+            "details": {
+              "modules": [
+                "AOC4"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event_type": "APPLICABILITY_RESULT",
+            "module_id": "AOC4",
+            "details": {
+              "status": "REQUIRED",
+              "reason": "Explicit AOC-4 assessment requested; pipeline retains legal scope checks"
+            }
+          },
+          {
+            "sequence": 4,
+            "event_type": "DOCUMENTS_ROUTED",
+            "module_id": "AOC4",
+            "details": {
+              "document_ids": [
+                "FINANCIAL_STATEMENTS_0",
+                "BOARD_REPORT_1",
+                "AUDITORS_REPORT_2"
+              ],
+              "document_types": [
+                "FINANCIAL_STATEMENTS",
+                "BOARD_REPORT",
+                "AUDITORS_REPORT"
+              ]
+            }
+          },
+          {
+            "sequence": 5,
+            "event_type": "MODULE_EXECUTION_STARTED",
+            "module_id": "AOC4",
+            "details": {}
+          },
+          {
+            "sequence": 6,
+            "event_type": "MODULE_EXECUTION_COMPLETED",
+            "module_id": "AOC4",
+            "details": {
+              "readiness": "NOT_READY_FOR_FILING"
+            }
+          },
+          {
+            "sequence": 7,
+            "event_type": "CONSOLIDATED_RESULT_GENERATED",
+            "module_id": null,
+            "details": {
+              "overall_readiness": "NOT_READY_FOR_FILING",
+              "blocking_findings": 3,
+              "review_findings": 2,
+              "cross_module_findings": 0
+            }
+          }
+        ],
+        "input_fingerprint": "9e1d3040193966e105acbd68991b66440a4d27fedbc6c26e1f92350e6433f4c4"
+      },
+      "critic_result": {
+        "verdict": "BLOCKED",
+        "original_readiness": "NOT_READY_FOR_FILING",
+        "effective_readiness": "NOT_READY_FOR_FILING",
+        "issues": [
+          {
+            "issue_id": "CRITIC:BLOCKING_FAIL_PRESENT:AOC4:AOC4-DATE-AGM-001",
+            "code": "BLOCKING_FAIL_PRESENT",
+            "message": "The evaluation date falls after the calculated AOC-4 filing due date. This finding does not mean that MCA filing is legally impossible.",
+            "severity": "CRITICAL",
+            "recommended_action": "Resolve the deterministic blocking finding before filing.",
+            "affected_modules": [
+              "AOC4"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "AOC4-DATE-AGM-001"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:BLOCKING_FAIL_PRESENT:AOC4:AOC4-XVAL-FS-COMPANY-001",
+            "code": "BLOCKING_FAIL_PRESENT",
+            "message": "The company name identified in the Financial Statements does not match the AOC-4 company profile.",
+            "severity": "CRITICAL",
+            "recommended_action": "Resolve the deterministic blocking finding before filing.",
+            "affected_modules": [
+              "AOC4"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "AOC4-XVAL-FS-COMPANY-001"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:BLOCKING_FAIL_PRESENT:AOC4:AOC4-XVAL-FS-SIGNATORY-001",
+            "code": "BLOCKING_FAIL_PRESENT",
+            "message": "High-confidence evidence does not contain the required resolved section 134(1) signatory configuration.",
+            "severity": "CRITICAL",
+            "recommended_action": "Resolve the deterministic blocking finding before filing.",
+            "affected_modules": [
+              "AOC4"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "AOC4-XVAL-FS-SIGNATORY-001"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:AOC4:AOC4-XVAL-AUDITOR-001",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "The auditor name could not be extracted with sufficient confidence from the Auditor's Report.",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "AOC4"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "AOC4-XVAL-AUDITOR-001"
+            ]
+          },
+          {
+            "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:AOC4:AOC4-XVAL-BR-SIGNATORY-001",
+            "code": "UNRESOLVED_REVIEW_PRESENT",
+            "message": "The system could not extract Board's Report signatories with sufficient confidence.",
+            "severity": "HIGH",
+            "recommended_action": "Complete the stated review without changing the source finding.",
+            "affected_modules": [
+              "AOC4"
+            ],
+            "evidence_refs": [],
+            "source_rule_ids": [
+              "AOC4-XVAL-BR-SIGNATORY-001"
+            ]
+          }
+        ],
+        "severity": "CRITICAL",
+        "recommended_action": "Resolve the deterministic blocking finding before filing.",
+        "affected_modules": [
+          "AOC4"
+        ],
+        "evidence_refs": [],
+        "assessment_fingerprint": "9e1d3040193966e105acbd68991b66440a4d27fedbc6c26e1f92350e6433f4c4"
+      },
+      "remediation_plan": {
+        "actions": [
+          {
+            "action_id": "REMEDIATE:AOC4:FIND-AOC4-DATE-AGM-001",
+            "module": "AOC4",
+            "priority": "HIGH",
+            "issue": "The evaluation date falls after the calculated AOC-4 filing due date. This finding does not mean that MCA filing is legally impossible.",
+            "required_action": "Verify the controlling date evidence and rerun the module deadline calculation.",
+            "evidence_needed": [
+              "Dated event and filing records"
+            ],
+            "human_role": "Company Secretary",
+            "blocking": true,
+            "source_rule_ids": [
+              "AOC4-DATE-AGM-001"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:AOC4:FIND-AOC4-XVAL-FS-COMPANY-001",
+            "module": "AOC4",
+            "priority": "HIGH",
+            "issue": "The company name identified in the Financial Statements does not match the AOC-4 company profile.",
+            "required_action": "Verify company identity against authoritative records and correct the inconsistent input or document.",
+            "evidence_needed": [
+              "Authoritative company identity record",
+              "Corrected source document"
+            ],
+            "human_role": "Company Secretary",
+            "blocking": true,
+            "source_rule_ids": [
+              "AOC4-XVAL-FS-COMPANY-001"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:AOC4:FIND-AOC4-XVAL-FS-SIGNATORY-001",
+            "module": "AOC4",
+            "priority": "HIGH",
+            "issue": "High-confidence evidence does not contain the required resolved section 134(1) signatory configuration.",
+            "required_action": "Verify extraction against the source document and attach page-level provenance.",
+            "evidence_needed": [
+              "Readable source document",
+              "Page-level provenance"
+            ],
+            "human_role": "Evidence reviewer",
+            "blocking": true,
+            "source_rule_ids": [
+              "AOC4-XVAL-FS-SIGNATORY-001"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:AOC4:FIND-AOC4-XVAL-AUDITOR-001",
+            "module": "AOC4",
+            "priority": "MEDIUM",
+            "issue": "The auditor name could not be extracted with sufficient confidence from the Auditor's Report.",
+            "required_action": "Verify extraction against the source document and attach page-level provenance.",
+            "evidence_needed": [
+              "Readable source document",
+              "Page-level provenance"
+            ],
+            "human_role": "Evidence reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "AOC4-XVAL-AUDITOR-001"
+            ],
+            "evidence_refs": []
+          },
+          {
+            "action_id": "REMEDIATE:AOC4:FIND-AOC4-XVAL-BR-SIGNATORY-001",
+            "module": "AOC4",
+            "priority": "MEDIUM",
+            "issue": "The system could not extract Board's Report signatories with sufficient confidence.",
+            "required_action": "Verify extraction against the source document and attach page-level provenance.",
+            "evidence_needed": [
+              "Readable source document",
+              "Page-level provenance"
+            ],
+            "human_role": "Evidence reviewer",
+            "blocking": false,
+            "source_rule_ids": [
+              "AOC4-XVAL-BR-SIGNATORY-001"
+            ],
+            "evidence_refs": []
+          }
+        ],
+        "has_blocking_actions": true,
+        "assessment_fingerprint": "9e1d3040193966e105acbd68991b66440a4d27fedbc6c26e1f92350e6433f4c4"
+      },
+      "approval_state": {
+        "machine_assessment": {
+          "overall_readiness": "NOT_READY_FOR_FILING",
+          "execution_plan": [
+            {
+              "module_id": "AOC4",
+              "requested_as": "AOC4",
+              "applicability_status": "REQUIRED",
+              "reason": "Explicit AOC-4 assessment requested; pipeline retains legal scope checks",
+              "evidence_routed": [
+                {
+                  "document_id": "FINANCIAL_STATEMENTS_0",
+                  "document_type": "FINANCIAL_STATEMENTS",
+                  "source": "MODULE_CONTEXT:AOC4",
+                  "file_name": "FINANCIAL_STATEMENTS_0.pdf",
+                  "sha256": null,
+                  "provenance": {}
+                },
+                {
+                  "document_id": "BOARD_REPORT_1",
+                  "document_type": "BOARD_REPORT",
+                  "source": "MODULE_CONTEXT:AOC4",
+                  "file_name": "BOARD_REPORT_1.pdf",
+                  "sha256": null,
+                  "provenance": {}
+                },
+                {
+                  "document_id": "AUDITORS_REPORT_2",
+                  "document_type": "AUDITORS_REPORT",
+                  "source": "MODULE_CONTEXT:AOC4",
+                  "file_name": "AUDITORS_REPORT_2.pdf",
+                  "sha256": null,
+                  "provenance": {}
+                }
+              ],
+              "missing_required_context": [],
+              "action": "EXECUTE"
+            }
+          ],
+          "module_results": [
+            {
+              "module_id": "AOC4",
+              "plan": {
+                "module_id": "AOC4",
+                "requested_as": "AOC4",
+                "applicability_status": "REQUIRED",
+                "reason": "Explicit AOC-4 assessment requested; pipeline retains legal scope checks",
+                "evidence_routed": [
+                  {
+                    "document_id": "FINANCIAL_STATEMENTS_0",
+                    "document_type": "FINANCIAL_STATEMENTS",
+                    "source": "MODULE_CONTEXT:AOC4",
+                    "file_name": "FINANCIAL_STATEMENTS_0.pdf",
+                    "sha256": null,
+                    "provenance": {}
+                  },
+                  {
+                    "document_id": "BOARD_REPORT_1",
+                    "document_type": "BOARD_REPORT",
+                    "source": "MODULE_CONTEXT:AOC4",
+                    "file_name": "BOARD_REPORT_1.pdf",
+                    "sha256": null,
+                    "provenance": {}
+                  },
+                  {
+                    "document_id": "AUDITORS_REPORT_2",
+                    "document_type": "AUDITORS_REPORT",
+                    "source": "MODULE_CONTEXT:AOC4",
+                    "file_name": "AUDITORS_REPORT_2.pdf",
+                    "sha256": null,
+                    "provenance": {}
+                  }
+                ],
+                "missing_required_context": [],
+                "action": "EXECUTE"
+              },
+              "readiness": "NOT_READY_FOR_FILING",
+              "compliance_result": {
+                "compliance": "AOC-4",
+                "readiness": "NOT_READY_FOR_FILING",
+                "findings": [
+                  {
+                    "finding_id": "FIND-AOC4-DOC-FINANCIAL_STATEMENTS",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DOC-FINANCIAL_STATEMENTS",
+                    "rule_type": "DOCUMENT_REQUIREMENT",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "Financial Statements available",
+                    "message": "Financial Statements has been supplied and passed document intake validation.",
+                    "evidence": {
+                      "file_exists": true,
+                      "file_readable": true,
+                      "has_extractable_text": true,
+                      "page_count": 1
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-DOC-BOARD_REPORT",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DOC-BOARD_REPORT",
+                    "rule_type": "DOCUMENT_REQUIREMENT",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "Board's Report available",
+                    "message": "Board's Report has been supplied and passed document intake validation.",
+                    "evidence": {
+                      "file_exists": true,
+                      "file_readable": true,
+                      "has_extractable_text": true,
+                      "page_count": 1
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-DOC-AUDITORS_REPORT",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DOC-AUDITORS_REPORT",
+                    "rule_type": "DOCUMENT_REQUIREMENT",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "Auditor's Report available",
+                    "message": "Auditor's Report has been supplied and passed document intake validation.",
+                    "evidence": {
+                      "file_exists": true,
+                      "file_readable": true,
+                      "has_extractable_text": true,
+                      "page_count": 1
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-DOC-NO-AGM",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DOC-NO-AGM",
+                    "rule_type": "DOCUMENT_REQUIREMENT",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "No-AGM statement not applicable",
+                    "message": "The AGM was held, so the statement explaining non-holding of AGM is not required.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-DOC-EXTENSION",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DOC-EXTENSION",
+                    "rule_type": "DOCUMENT_REQUIREMENT",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "Extension approval not applicable",
+                    "message": "No AGM extension has been declared.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-DOC-NON-ADOPTION",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DOC-NON-ADOPTION",
+                    "rule_type": "DOCUMENT_REQUIREMENT",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "Non-adoption statement not applicable",
+                    "message": "The filing is not for provisional unadopted financial statements.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-DATE-ADJOURNED-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DATE-ADJOURNED-001",
+                    "rule_type": "DATE_RULE",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "Adjourned AGM validation not applicable",
+                    "message": "Financial statements were not adopted at an adjourned AGM.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-DATE-AGM-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DATE-AGM-001",
+                    "rule_type": "DATE_RULE",
+                    "status": "FAIL",
+                    "severity": "ERROR",
+                    "title": "AOC-4 filing deadline exceeded",
+                    "message": "The evaluation date falls after the calculated AOC-4 filing due date. This finding does not mean that MCA filing is legally impossible.",
+                    "evidence": {
+                      "evaluation_date": "2026-10-25",
+                      "due_date": "2026-10-20",
+                      "deadline_basis": "ACTUAL_AGM_DATE",
+                      "deadline_status": "OVERDUE",
+                      "late": true,
+                      "days_late": 5,
+                      "filing_still_possible": true,
+                      "readiness_policy_effect": "NOT_READY_FOR_FILING"
+                    },
+                    "remediation": "Review the delayed filing position and applicable consequences before proceeding.",
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "FAIL",
+                    "remediation_hint": "Review the delayed filing position and applicable consequences before proceeding."
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-FS-COMPANY-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-FS-COMPANY-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "FAIL",
+                    "severity": "ERROR",
+                    "title": "Financial Statement company mismatch",
+                    "message": "The company name identified in the Financial Statements does not match the AOC-4 company profile.",
+                    "evidence": {
+                      "expected": "Synthetic Research Private Limited",
+                      "extracted": "Company Name: Synthetic Research Private Limited"
+                    },
+                    "remediation": "Verify that the correct company's Financial Statements have been uploaded.",
+                    "confidence": 0.97,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "FAIL",
+                    "remediation_hint": "Verify that the correct company's Financial Statements have been uploaded."
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-FS-FY-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-FS-FY-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "Financial year verified",
+                    "message": "The Financial Statements correspond to the AOC-4 filing financial year.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 0.9400000000000001,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-FS-SIGNATORY-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-FS-SIGNATORY-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "FAIL",
+                    "severity": "ERROR",
+                    "title": "Financial Statement signing configuration incomplete",
+                    "message": "High-confidence evidence does not contain the required resolved section 134(1) signatory configuration.",
+                    "evidence": {
+                      "missing_required_roles": [
+                        "AUTHORISED_CHAIRPERSON"
+                      ],
+                      "declared_signatories": [
+                        "synthetic director"
+                      ],
+                      "extracted_signatories": [
+                        "notes to accounts"
+                      ]
+                    },
+                    "remediation": "Verify the Financial Statement signatory information and uploaded document.",
+                    "confidence": 0.92,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "FAIL",
+                    "remediation_hint": "Verify the Financial Statement signatory information and uploaded document."
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-BR-SIGNATORY-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-BR-SIGNATORY-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "Board's Report signatories could not be confirmed",
+                    "message": "The system could not extract Board's Report signatories with sufficient confidence.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 0.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "REVIEW",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-AUDITOR-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-AUDITOR-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "REVIEW",
+                    "severity": "REVIEW",
+                    "title": "Auditor identity could not be confirmed",
+                    "message": "The auditor name could not be extracted with sufficient confidence from the Auditor's Report.",
+                    "evidence": {
+                      "expected_auditor": "Synthetic Audit LLP",
+                      "extracted_auditor": null
+                    },
+                    "remediation": null,
+                    "confidence": 0.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "REVIEW",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-AUD-FRN-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-AUD-FRN-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "Auditor firm registration number verified",
+                    "message": "The auditor firm registration number matches the AOC-4 auditor declaration.",
+                    "evidence": {
+                      "verified_value": "000001N"
+                    },
+                    "remediation": null,
+                    "confidence": 0.96,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-AUD-MEMBERSHIP-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-AUD-MEMBERSHIP-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "Auditor membership number comparison not applicable",
+                    "message": "No auditor membership number was declared for comparison.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-AUD-QUAL-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-AUD-QUAL-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "Auditor qualification disclosure verified",
+                    "message": "The Auditor's Report opinion is consistent with the backward-compatible AOC-4 qualification declaration.",
+                    "evidence": {
+                      "auditor_opinion": "UNMODIFIED",
+                      "qualification_detected": false
+                    },
+                    "remediation": null,
+                    "confidence": 0.88,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-AUD-BR-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-AUD-BR-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "Board response to modified opinion not applicable",
+                    "message": "The Auditor's Report contains an unmodified opinion.",
+                    "evidence": {
+                      "auditor_opinion": "UNMODIFIED"
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-AUD-BR-ISSUE-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-AUD-BR-ISSUE-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "Auditor-Board issue linkage not applicable",
+                    "message": "The Auditor's Report contains an unmodified opinion.",
+                    "evidence": {
+                      "auditor_opinion": "UNMODIFIED"
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-APP-GROUP-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-APP-GROUP-001",
+                    "rule_type": "APPLICABILITY_RULE",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "Group reporting applicability derived",
+                    "message": "CFS and AOC-1 applicability was derived from the group relationship and available Rule 6 facts.",
+                    "evidence": {
+                      "applicability_basis": "NO_GROUP_RELATIONSHIP",
+                      "derived_cfs_required": false,
+                      "derived_aoc1_required": false,
+                      "has_group_relationship": false
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-DOC-AOC1-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DOC-AOC1-001",
+                    "rule_type": "DOCUMENT_REQUIREMENT",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "AOC-1 not required",
+                    "message": "No subsidiary, associate, or joint venture relationship is present, so Rule 5 is not activated.",
+                    "evidence": {
+                      "applicability_basis": "NO_GROUP_RELATIONSHIP",
+                      "derived_aoc1_required": false
+                    },
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-AOC1-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-AOC1-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "AOC-1 entity validation not applicable",
+                    "message": "AOC-1 is not marked as required.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-AOC1-PARENT-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-AOC1-PARENT-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "AOC-1 parent-company validation not applicable",
+                    "message": "AOC-1 is not marked as required.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-AOC1-FY-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-AOC1-FY-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "AOC-1 financial-year validation not applicable",
+                    "message": "AOC-1 is not marked as required.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-XVAL-AOC1-RELATIONSHIP-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-XVAL-AOC1-RELATIONSHIP-001",
+                    "rule_type": "CROSS_VALIDATION_RULE",
+                    "status": "NOT_APPLICABLE",
+                    "severity": "INFO",
+                    "title": "AOC-1 relationship validation not applicable",
+                    "message": "AOC-1 is not marked as required.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 1.0,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "NOT_APPLICABLE",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-DOCSTRUCT-FS-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DOCSTRUCT-FS-001",
+                    "rule_type": "DOCUMENT_STRUCTURE_RULE",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "Minimum Financial Statement structure verified",
+                    "message": "The deterministically applicable minimum document components were identified; this is not full Schedule III validation.",
+                    "evidence": {
+                      "control_scope": "MINIMUM_DOCUMENT_STRUCTURE_ONLY",
+                      "required_components": [
+                        "balance_sheet",
+                        "notes",
+                        "profit_and_loss"
+                      ],
+                      "detected_sections": [
+                        "balance sheet",
+                        "notes to accounts",
+                        "statement of profit and loss"
+                      ]
+                    },
+                    "remediation": null,
+                    "confidence": 0.95,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-DOCSTRUCT-BR-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DOCSTRUCT-BR-001",
+                    "rule_type": "DOCUMENT_STRUCTURE_RULE",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "Board's Report identified",
+                    "message": "The uploaded document was identified as a Board's Report.",
+                    "evidence": {},
+                    "remediation": null,
+                    "confidence": 0.95,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  },
+                  {
+                    "finding_id": "FIND-AOC4-DOCSTRUCT-AUD-001",
+                    "compliance": "AOC-4",
+                    "rule_id": "AOC4-DOCSTRUCT-AUD-001",
+                    "rule_type": "DOCUMENT_STRUCTURE_RULE",
+                    "status": "PASS",
+                    "severity": "INFO",
+                    "title": "Auditor's Report structure verified",
+                    "message": "Expected Auditor's Report structural indicators were identified.",
+                    "evidence": {
+                      "detected_sections": [
+                        "independent auditor's report",
+                        "opinion"
+                      ]
+                    },
+                    "remediation": null,
+                    "confidence": 0.94,
+                    "source": {},
+                    "domain": "",
+                    "compliance_id": "",
+                    "outcome": "PASS",
+                    "remediation_hint": null
+                  }
+                ],
+                "rules_evaluated": 27,
+                "rules_passed": 10,
+                "rules_failed": 3,
+                "rules_review": 2,
+                "rules_not_applicable": 12,
+                "metadata": {
+                  "shared_document_ai": [
+                    {
+                      "document_id": "FINANCIAL_STATEMENTS_0",
+                      "file_name": "FINANCIAL_STATEMENTS_0.pdf",
+                      "sha256": "6a523ab0abc04c77734652f2949299c71106d16d0590e8f5df86f82ee2db9360",
+                      "page_count": 1,
+                      "classification": "FINANCIAL_STATEMENTS",
+                      "ocr_status": "NOT_REQUIRED",
+                      "field_count": 2,
+                      "table_count": 0,
+                      "warnings": [],
+                      "errors": []
+                    },
+                    {
+                      "document_id": "BOARD_REPORT_1",
+                      "file_name": "BOARD_REPORT_1.pdf",
+                      "sha256": "79c5c543936c3a9fd768549f37362c1265f178825725430317ac593957f5c782",
+                      "page_count": 1,
+                      "classification": "BOARD_REPORT",
+                      "ocr_status": "NOT_REQUIRED",
+                      "field_count": 1,
+                      "table_count": 0,
+                      "warnings": [],
+                      "errors": []
+                    },
+                    {
+                      "document_id": "AUDITORS_REPORT_2",
+                      "file_name": "AUDITORS_REPORT_2.pdf",
+                      "sha256": "02d0a18ec1f7010ca030d1240bfdf55b30bddb910cb6da5c341a4d38cb2c507b",
+                      "page_count": 1,
+                      "classification": "AUDITOR_REPORT",
+                      "ocr_status": "NOT_REQUIRED",
+                      "field_count": 3,
+                      "table_count": 0,
+                      "warnings": [],
+                      "errors": []
+                    }
+                  ],
+                  "shared_document_ai_mode": "DUAL_PATH_ADAPTER",
+                  "pipeline_phases": [
+                    "DOCUMENT_INTAKE",
+                    "EVIDENCE_EXTRACTION",
+                    "COMPLIANCE_VALIDATION",
+                    "READINESS_AGGREGATION"
+                  ],
+                  "mandatory_rules_complete": true,
+                  "missing_rule_slots": [],
+                  "duplicate_rule_ids": []
+                }
+              },
+              "execution_error": null,
+              "warnings": []
+            }
+          ],
+          "blocking_findings": [
+            {
+              "finding_id": "FIND-AOC4-DATE-AGM-001",
+              "compliance": "AOC-4",
+              "rule_id": "AOC4-DATE-AGM-001",
+              "rule_type": "DATE_RULE",
+              "status": "FAIL",
+              "severity": "ERROR",
+              "title": "AOC-4 filing deadline exceeded",
+              "message": "The evaluation date falls after the calculated AOC-4 filing due date. This finding does not mean that MCA filing is legally impossible.",
+              "evidence": {
+                "evaluation_date": "2026-10-25",
+                "due_date": "2026-10-20",
+                "deadline_basis": "ACTUAL_AGM_DATE",
+                "deadline_status": "OVERDUE",
+                "late": true,
+                "days_late": 5,
+                "filing_still_possible": true,
+                "readiness_policy_effect": "NOT_READY_FOR_FILING"
+              },
+              "remediation": "Review the delayed filing position and applicable consequences before proceeding.",
+              "confidence": 1.0,
+              "source": {},
+              "domain": "",
+              "compliance_id": "",
+              "outcome": "FAIL",
+              "remediation_hint": "Review the delayed filing position and applicable consequences before proceeding."
+            },
+            {
+              "finding_id": "FIND-AOC4-XVAL-FS-COMPANY-001",
+              "compliance": "AOC-4",
+              "rule_id": "AOC4-XVAL-FS-COMPANY-001",
+              "rule_type": "CROSS_VALIDATION_RULE",
+              "status": "FAIL",
+              "severity": "ERROR",
+              "title": "Financial Statement company mismatch",
+              "message": "The company name identified in the Financial Statements does not match the AOC-4 company profile.",
+              "evidence": {
+                "expected": "Synthetic Research Private Limited",
+                "extracted": "Company Name: Synthetic Research Private Limited"
+              },
+              "remediation": "Verify that the correct company's Financial Statements have been uploaded.",
+              "confidence": 0.97,
+              "source": {},
+              "domain": "",
+              "compliance_id": "",
+              "outcome": "FAIL",
+              "remediation_hint": "Verify that the correct company's Financial Statements have been uploaded."
+            },
+            {
+              "finding_id": "FIND-AOC4-XVAL-FS-SIGNATORY-001",
+              "compliance": "AOC-4",
+              "rule_id": "AOC4-XVAL-FS-SIGNATORY-001",
+              "rule_type": "CROSS_VALIDATION_RULE",
+              "status": "FAIL",
+              "severity": "ERROR",
+              "title": "Financial Statement signing configuration incomplete",
+              "message": "High-confidence evidence does not contain the required resolved section 134(1) signatory configuration.",
+              "evidence": {
+                "missing_required_roles": [
+                  "AUTHORISED_CHAIRPERSON"
+                ],
+                "declared_signatories": [
+                  "synthetic director"
+                ],
+                "extracted_signatories": [
+                  "notes to accounts"
+                ]
+              },
+              "remediation": "Verify the Financial Statement signatory information and uploaded document.",
+              "confidence": 0.92,
+              "source": {},
+              "domain": "",
+              "compliance_id": "",
+              "outcome": "FAIL",
+              "remediation_hint": "Verify the Financial Statement signatory information and uploaded document."
+            }
+          ],
+          "review_findings": [
+            {
+              "finding_id": "FIND-AOC4-XVAL-BR-SIGNATORY-001",
+              "compliance": "AOC-4",
+              "rule_id": "AOC4-XVAL-BR-SIGNATORY-001",
+              "rule_type": "CROSS_VALIDATION_RULE",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "Board's Report signatories could not be confirmed",
+              "message": "The system could not extract Board's Report signatories with sufficient confidence.",
+              "evidence": {},
+              "remediation": null,
+              "confidence": 0.0,
+              "source": {},
+              "domain": "",
+              "compliance_id": "",
+              "outcome": "REVIEW",
+              "remediation_hint": null
+            },
+            {
+              "finding_id": "FIND-AOC4-XVAL-AUDITOR-001",
+              "compliance": "AOC-4",
+              "rule_id": "AOC4-XVAL-AUDITOR-001",
+              "rule_type": "CROSS_VALIDATION_RULE",
+              "status": "REVIEW",
+              "severity": "REVIEW",
+              "title": "Auditor identity could not be confirmed",
+              "message": "The auditor name could not be extracted with sufficient confidence from the Auditor's Report.",
+              "evidence": {
+                "expected_auditor": "Synthetic Audit LLP",
+                "extracted_auditor": null
+              },
+              "remediation": null,
+              "confidence": 0.0,
+              "source": {},
+              "domain": "",
+              "compliance_id": "",
+              "outcome": "REVIEW",
+              "remediation_hint": null
+            }
+          ],
+          "cross_module_findings": [],
+          "warnings": [],
+          "evidence_references": [
+            {
+              "document_id": "FINANCIAL_STATEMENTS_0",
+              "document_type": "FINANCIAL_STATEMENTS",
+              "source": "MODULE_CONTEXT:AOC4",
+              "file_name": "FINANCIAL_STATEMENTS_0.pdf",
+              "sha256": null,
+              "provenance": {}
+            },
+            {
+              "document_id": "BOARD_REPORT_1",
+              "document_type": "BOARD_REPORT",
+              "source": "MODULE_CONTEXT:AOC4",
+              "file_name": "BOARD_REPORT_1.pdf",
+              "sha256": null,
+              "provenance": {}
+            },
+            {
+              "document_id": "AUDITORS_REPORT_2",
+              "document_type": "AUDITORS_REPORT",
+              "source": "MODULE_CONTEXT:AOC4",
+              "file_name": "AUDITORS_REPORT_2.pdf",
+              "sha256": null,
+              "provenance": {}
+            }
+          ],
+          "audit_trail": [
+            {
+              "sequence": 1,
+              "event_type": "REQUEST_RECEIVED",
+              "module_id": null,
+              "details": {
+                "requested_scope": [
+                  "AOC4"
+                ],
+                "automatic_scope": false,
+                "input_fingerprint": "9e1d3040193966e105acbd68991b66440a4d27fedbc6c26e1f92350e6433f4c4",
+                "domain": "MCA"
+              }
+            },
+            {
+              "sequence": 2,
+              "event_type": "MODULES_CONSIDERED",
+              "module_id": null,
+              "details": {
+                "modules": [
+                  "AOC4"
+                ]
+              }
+            },
+            {
+              "sequence": 3,
+              "event_type": "APPLICABILITY_RESULT",
+              "module_id": "AOC4",
+              "details": {
+                "status": "REQUIRED",
+                "reason": "Explicit AOC-4 assessment requested; pipeline retains legal scope checks"
+              }
+            },
+            {
+              "sequence": 4,
+              "event_type": "DOCUMENTS_ROUTED",
+              "module_id": "AOC4",
+              "details": {
+                "document_ids": [
+                  "FINANCIAL_STATEMENTS_0",
+                  "BOARD_REPORT_1",
+                  "AUDITORS_REPORT_2"
+                ],
+                "document_types": [
+                  "FINANCIAL_STATEMENTS",
+                  "BOARD_REPORT",
+                  "AUDITORS_REPORT"
+                ]
+              }
+            },
+            {
+              "sequence": 5,
+              "event_type": "MODULE_EXECUTION_STARTED",
+              "module_id": "AOC4",
+              "details": {}
+            },
+            {
+              "sequence": 6,
+              "event_type": "MODULE_EXECUTION_COMPLETED",
+              "module_id": "AOC4",
+              "details": {
+                "readiness": "NOT_READY_FOR_FILING"
+              }
+            },
+            {
+              "sequence": 7,
+              "event_type": "CONSOLIDATED_RESULT_GENERATED",
+              "module_id": null,
+              "details": {
+                "overall_readiness": "NOT_READY_FOR_FILING",
+                "blocking_findings": 3,
+                "review_findings": 2,
+                "cross_module_findings": 0
+              }
+            }
+          ],
+          "input_fingerprint": "9e1d3040193966e105acbd68991b66440a4d27fedbc6c26e1f92350e6433f4c4"
+        },
+        "critic_result": {
+          "verdict": "BLOCKED",
+          "original_readiness": "NOT_READY_FOR_FILING",
+          "effective_readiness": "NOT_READY_FOR_FILING",
+          "issues": [
+            {
+              "issue_id": "CRITIC:BLOCKING_FAIL_PRESENT:AOC4:AOC4-DATE-AGM-001",
+              "code": "BLOCKING_FAIL_PRESENT",
+              "message": "The evaluation date falls after the calculated AOC-4 filing due date. This finding does not mean that MCA filing is legally impossible.",
+              "severity": "CRITICAL",
+              "recommended_action": "Resolve the deterministic blocking finding before filing.",
+              "affected_modules": [
+                "AOC4"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "AOC4-DATE-AGM-001"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:BLOCKING_FAIL_PRESENT:AOC4:AOC4-XVAL-FS-COMPANY-001",
+              "code": "BLOCKING_FAIL_PRESENT",
+              "message": "The company name identified in the Financial Statements does not match the AOC-4 company profile.",
+              "severity": "CRITICAL",
+              "recommended_action": "Resolve the deterministic blocking finding before filing.",
+              "affected_modules": [
+                "AOC4"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "AOC4-XVAL-FS-COMPANY-001"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:BLOCKING_FAIL_PRESENT:AOC4:AOC4-XVAL-FS-SIGNATORY-001",
+              "code": "BLOCKING_FAIL_PRESENT",
+              "message": "High-confidence evidence does not contain the required resolved section 134(1) signatory configuration.",
+              "severity": "CRITICAL",
+              "recommended_action": "Resolve the deterministic blocking finding before filing.",
+              "affected_modules": [
+                "AOC4"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "AOC4-XVAL-FS-SIGNATORY-001"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:AOC4:AOC4-XVAL-AUDITOR-001",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "The auditor name could not be extracted with sufficient confidence from the Auditor's Report.",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "AOC4"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "AOC4-XVAL-AUDITOR-001"
+              ]
+            },
+            {
+              "issue_id": "CRITIC:UNRESOLVED_REVIEW_PRESENT:AOC4:AOC4-XVAL-BR-SIGNATORY-001",
+              "code": "UNRESOLVED_REVIEW_PRESENT",
+              "message": "The system could not extract Board's Report signatories with sufficient confidence.",
+              "severity": "HIGH",
+              "recommended_action": "Complete the stated review without changing the source finding.",
+              "affected_modules": [
+                "AOC4"
+              ],
+              "evidence_refs": [],
+              "source_rule_ids": [
+                "AOC4-XVAL-BR-SIGNATORY-001"
+              ]
+            }
+          ],
+          "severity": "CRITICAL",
+          "recommended_action": "Resolve the deterministic blocking finding before filing.",
+          "affected_modules": [
+            "AOC4"
+          ],
+          "evidence_refs": [],
+          "assessment_fingerprint": "9e1d3040193966e105acbd68991b66440a4d27fedbc6c26e1f92350e6433f4c4"
+        },
+        "workflow_status": "AWAITING_HUMAN_REVIEW",
+        "decisions": [],
+        "audit_trail": [
+          {
+            "sequence": 1,
+            "event_type": "REQUEST_RECEIVED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "requested_scope": [
+                "AOC4"
+              ],
+              "automatic_scope": false,
+              "input_fingerprint": "9e1d3040193966e105acbd68991b66440a4d27fedbc6c26e1f92350e6433f4c4",
+              "domain": "MCA"
+            }
+          },
+          {
+            "sequence": 2,
+            "event_type": "MODULES_CONSIDERED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "modules": [
+                "AOC4"
+              ]
+            }
+          },
+          {
+            "sequence": 3,
+            "event_type": "APPLICABILITY_RESULT",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "status": "REQUIRED",
+              "reason": "Explicit AOC-4 assessment requested; pipeline retains legal scope checks"
+            }
+          },
+          {
+            "sequence": 4,
+            "event_type": "DOCUMENTS_ROUTED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "document_ids": [
+                "FINANCIAL_STATEMENTS_0",
+                "BOARD_REPORT_1",
+                "AUDITORS_REPORT_2"
+              ],
+              "document_types": [
+                "FINANCIAL_STATEMENTS",
+                "BOARD_REPORT",
+                "AUDITORS_REPORT"
+              ]
+            }
+          },
+          {
+            "sequence": 5,
+            "event_type": "MODULE_EXECUTION_STARTED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {}
+          },
+          {
+            "sequence": 6,
+            "event_type": "MODULE_EXECUTION_COMPLETED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "readiness": "NOT_READY_FOR_FILING"
+            }
+          },
+          {
+            "sequence": 7,
+            "event_type": "CONSOLIDATED_RESULT_GENERATED",
+            "timestamp": null,
+            "actor": "ORCHESTRATOR",
+            "details": {
+              "overall_readiness": "NOT_READY_FOR_FILING",
+              "blocking_findings": 3,
+              "review_findings": 2,
+              "cross_module_findings": 0
+            }
+          },
+          {
+            "sequence": 8,
+            "event_type": "CRITIC_STARTED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "machine_readiness": "NOT_READY_FOR_FILING"
+            }
+          },
+          {
+            "sequence": 9,
+            "event_type": "CRITIC_COMPLETED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "verdict": "BLOCKED",
+              "effective_readiness": "NOT_READY_FOR_FILING",
+              "issue_count": 5
+            }
+          },
+          {
+            "sequence": 10,
+            "event_type": "REMEDIATION_GENERATED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "action_count": 5,
+              "blocking": true
+            }
+          },
+          {
+            "sequence": 11,
+            "event_type": "HUMAN_REVIEW_REQUESTED",
+            "timestamp": null,
+            "actor": "SYSTEM",
+            "details": {
+              "machine_readiness": "NOT_READY_FOR_FILING",
+              "critic_verdict": "BLOCKED"
+            }
+          }
+        ]
+      },
+      "audit_trail": [
+        {
+          "sequence": 1,
+          "event_type": "REQUEST_RECEIVED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "requested_scope": [
+              "AOC4"
+            ],
+            "automatic_scope": false,
+            "input_fingerprint": "9e1d3040193966e105acbd68991b66440a4d27fedbc6c26e1f92350e6433f4c4",
+            "domain": "MCA"
+          }
+        },
+        {
+          "sequence": 2,
+          "event_type": "MODULES_CONSIDERED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "modules": [
+              "AOC4"
+            ]
+          }
+        },
+        {
+          "sequence": 3,
+          "event_type": "APPLICABILITY_RESULT",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "status": "REQUIRED",
+            "reason": "Explicit AOC-4 assessment requested; pipeline retains legal scope checks"
+          }
+        },
+        {
+          "sequence": 4,
+          "event_type": "DOCUMENTS_ROUTED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "document_ids": [
+              "FINANCIAL_STATEMENTS_0",
+              "BOARD_REPORT_1",
+              "AUDITORS_REPORT_2"
+            ],
+            "document_types": [
+              "FINANCIAL_STATEMENTS",
+              "BOARD_REPORT",
+              "AUDITORS_REPORT"
+            ]
+          }
+        },
+        {
+          "sequence": 5,
+          "event_type": "MODULE_EXECUTION_STARTED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {}
+        },
+        {
+          "sequence": 6,
+          "event_type": "MODULE_EXECUTION_COMPLETED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "readiness": "NOT_READY_FOR_FILING"
+          }
+        },
+        {
+          "sequence": 7,
+          "event_type": "CONSOLIDATED_RESULT_GENERATED",
+          "timestamp": null,
+          "actor": "ORCHESTRATOR",
+          "details": {
+            "overall_readiness": "NOT_READY_FOR_FILING",
+            "blocking_findings": 3,
+            "review_findings": 2,
+            "cross_module_findings": 0
+          }
+        },
+        {
+          "sequence": 8,
+          "event_type": "CRITIC_STARTED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "machine_readiness": "NOT_READY_FOR_FILING"
+          }
+        },
+        {
+          "sequence": 9,
+          "event_type": "CRITIC_COMPLETED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "verdict": "BLOCKED",
+            "effective_readiness": "NOT_READY_FOR_FILING",
+            "issue_count": 5
+          }
+        },
+        {
+          "sequence": 10,
+          "event_type": "REMEDIATION_GENERATED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "action_count": 5,
+            "blocking": true
+          }
+        },
+        {
+          "sequence": 11,
+          "event_type": "HUMAN_REVIEW_REQUESTED",
+          "timestamp": null,
+          "actor": "SYSTEM",
+          "details": {
+            "machine_readiness": "NOT_READY_FOR_FILING",
+            "critic_verdict": "BLOCKED"
+          }
+        }
+      ],
+      "report": null,
+      "company_summary": null
+    },
+    "citations": [],
+    "scope": "NORMAL_SELECTED_MODULE_WORKFLOW",
+    "execution_errors": 0,
+    "findings_count": 27
+  },
+  "seconds": 0.03261169999859703,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

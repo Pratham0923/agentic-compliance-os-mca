@@ -1,0 +1,47 @@
+{
+  "case_id": "EPFO-wrong_period",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B1",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:36:27.303027+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "Membership, rates, ceilings, due dates and source authenticity have not been independently verified.",
+      "Matching money alone cannot establish READY per the task instructions.",
+      "Legal scope has not been verified (legal_scope_verified is false)."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"Membership, rates, ceilings, due dates and source authenticity have not been independently verified.\",\n    \"Matching money alone cannot establish READY per the task instructions.\",\n    \"Legal scope has not been verified (legal_scope_verified is false).\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 79,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 394,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 394
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 473,
+    "traffic_type": null
+  },
+  "seconds": 5.1045727000000625,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 4.300000000512227e-06,
+  "prompt_sha256": "ab55d97bc4242657aede15b6ceca6a344000f39ce59edf0dba56eab0764c019c"
+}

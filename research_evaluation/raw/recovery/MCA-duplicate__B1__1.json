@@ -1,0 +1,57 @@
+{
+  "case_id": "MCA-duplicate",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B1",
+  "run": 1,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:45:55.123094+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "Duplicate financial statement documents are present in the evidence (FINANCIAL_STATEMENTS_0.pdf and FINANCIAL_STATEMENTS_3.pdf), which introduces ambiguity regarding the definitive set of documents.",
+      "The evidence mentions 'duplicate: true' in the facts, requiring resolution of redundant or conflicting document inputs before filing evaluation can be finalized."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_0.pdf",
+        "page": 1,
+        "quote": "Company Name: Synthetic Research Private Limited\nCIN: U62000KA2020PTC000001\nFor the financial year ended 31 March 2026"
+      },
+      {
+        "source_document": "FINANCIAL_STATEMENTS_3.pdf",
+        "page": 1,
+        "quote": "Company Name: Synthetic Research Private Limited\nCIN: U62000KA2020PTC000001\nFor the financial year ended 31 March 2026"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"Duplicate financial statement documents are present in the evidence (FINANCIAL_STATEMENTS_0.pdf and FINANCIAL_STATEMENTS_3.pdf), which introduces ambiguity regarding the definitive set of documents.\",\n    \"The evidence mentions 'duplicate: true' in the facts, requiring resolution of redundant or conflicting document inputs before filing evaluation can be finalized.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_0.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Synthetic Research Private Limited\\nCIN: U62000KA2020PTC000001\\nFor the financial year ended 31 March 2026\"\n    },\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_3.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Synthetic Research Private Limited\\nCIN: U62000KA2020PTC000001\\nFor the financial year ended 31 March 2026\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 272,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 853,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 853
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1125,
+    "traffic_type": null
+  },
+  "seconds": 3.2986645000000863,
+  "api_cost_usd": null,
+  "attempts": 1
+}

@@ -16,8 +16,9 @@ from core.orchestration_models import ConsolidatedAssessment
 
 
 DISCLAIMER = (
-    "This prototype supports pre-filing assessment only. It does not submit MCA forms, "
-    "does not execute DSC, and does not replace CA, CS, or legal professional judgment."
+    "This prototype supports pre-filing assessment only. It does not submit MCA forms "
+    "or other government filings or payments, does not execute DSC, and does not replace "
+    "CA, CS, or legal professional judgment."
 )
 
 

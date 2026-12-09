@@ -1,0 +1,19 @@
+{
+  "case_id": "EPFO-missing_trrn",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B2",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:24.882435+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.036274300000514,
+  "attempts": 1,
+  "preparation_seconds": 4.669999907491729e-05,
+  "prompt_sha256": "c7193d9129318b0179be27e0b707ecfbf664f7d0ddede3eb7365fff837b45f59"
+}

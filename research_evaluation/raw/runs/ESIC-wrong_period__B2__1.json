@@ -1,0 +1,54 @@
+{
+  "case_id": "ESIC-wrong_period",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:43.095785+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "READY",
+    "reasons": [
+      "The wage is 10000. Employee contribution rate from 01.07.2019 is 0.75%, resulting in 75 (10000 * 0.0075), which matches the employee_share.",
+      "Employer contribution rate from 01.07.2019 is 3.25%, resulting in 325 (10000 * 0.0325), which matches the employer_share.",
+      "Total contribution is 400 (75 + 325), which matches the challan, payment, and total values.",
+      "Identity, month, evidence, and payment are consistent and verified under the post-July 2019 rate regime."
+    ],
+    "citations": [
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period."
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"READY\",\n  \"reasons\": [\n    \"The wage is 10000. Employee contribution rate from 01.07.2019 is 0.75%, resulting in 75 (10000 * 0.0075), which matches the employee_share.\",\n    \"Employer contribution rate from 01.07.2019 is 3.25%, resulting in 325 (10000 * 0.0325), which matches the employer_share.\",\n    \"Total contribution is 400 (75 + 325), which matches the challan, payment, and total values.\",\n    \"Identity, month, evidence, and payment are consistent and verified under the post-July 2019 rate regime.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 306,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1710,
+    "traffic_type": null
+  },
+  "seconds": 1.8164183000008052,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 0.0004559999997582054,
+  "prompt_sha256": "a73b700ddff36394ce2f74100b64e2f6ce9510ce5bdd82b290d1af64bd726990"
+}

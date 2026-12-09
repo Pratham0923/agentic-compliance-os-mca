@@ -1,0 +1,29 @@
+{
+  "case_id": "EPFO-missing_payment",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B3",
+  "run": 2,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:35:18.367456+00:00",
+  "status": "ok",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "missing financial amount",
+      "linkage or legal scope unverified"
+    ],
+    "citations": [],
+    "scope": "BOUNDED_STRUCTURED_REFERENCE"
+  },
+  "seconds": 1.0100000508828089e-05,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "MCA-duplicate",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B1",
+  "run": 2,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:31.600901+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.8941204000002472,
+  "attempts": 1,
+  "preparation_seconds": 2.2399999579647556e-05,
+  "prompt_sha256": "9e7dfc40a5914028b98d873dabb4c26e6a154c2a6de8648fa7f7f84b3067f942"
+}

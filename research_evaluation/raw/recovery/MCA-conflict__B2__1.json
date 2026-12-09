@@ -1,0 +1,57 @@
+{
+  "case_id": "MCA-conflict",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:47:38.458761+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "Supplied evidence contains a material conflict and duplicate conflicting documents (FINANCIAL_STATEMENTS_3.pdf shows a conflicting company name 'Contradictory Synthetic Company' with the same CIN).",
+      "Conflict flag is explicitly set to true in the facts, indicating inconsistent and unreliable corporate evidence."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_3.pdf",
+        "page": 1,
+        "quote": "Company Name: Contradictory Synthetic Company\nCIN: U62000KA2020PTC000001"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"Supplied evidence contains a material conflict and duplicate conflicting documents (FINANCIAL_STATEMENTS_3.pdf shows a conflicting company name 'Contradictory Synthetic Company' with the same CIN).\",\n    \"Conflict flag is explicitly set to true in the facts, indicating inconsistent and unreliable corporate evidence.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_3.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Contradictory Synthetic Company\\nCIN: U62000KA2020PTC000001\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 2002
+      }
+    ],
+    "cached_content_token_count": 2002,
+    "candidates_token_count": 166,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4500,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4500
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4666,
+    "traffic_type": null
+  },
+  "seconds": 3.1194818999993004,
+  "api_cost_usd": null,
+  "attempts": 1
+}

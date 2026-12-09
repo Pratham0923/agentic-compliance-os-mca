@@ -1,0 +1,47 @@
+{
+  "case_id": "EPFO-unknown_wage",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B1",
+  "run": 0,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:44:28.809740+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "Membership, rates, ceilings, due dates and source authenticity have not been independently verified.",
+      "Matching money alone cannot establish READY as per the task instructions.",
+      "Member wage data is null, preventing verification of the ECR calculation."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"Membership, rates, ceilings, due dates and source authenticity have not been independently verified.\",\n    \"Matching money alone cannot establish READY as per the task instructions.\",\n    \"Member wage data is null, preventing verification of the ECR calculation.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 79,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 389,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 389
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 468,
+    "traffic_type": null
+  },
+  "seconds": 2.497066599999016,
+  "api_cost_usd": null,
+  "attempts": 1
+}

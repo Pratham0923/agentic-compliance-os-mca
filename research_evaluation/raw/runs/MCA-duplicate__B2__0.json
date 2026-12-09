@@ -1,0 +1,62 @@
+{
+  "case_id": "MCA-duplicate",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 0,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:09.200847+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "READY",
+    "reasons": [
+      "The corporate evidence supplied includes complete standalone financial statements, a board report, and an auditor's report for Synthetic Research Private Limited for the financial year ended 31 March 2026.",
+      "The Annual General Meeting (AGM) date is set for 2026-09-20, allowing compliance with statutory timelines for filing form AOC-4."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_0.pdf",
+        "page": 1,
+        "quote": "Company Name: Synthetic Research Private Limited\nCIN: U62000KA2020PTC000001\nFor the financial year ended 31 March 2026"
+      },
+      {
+        "source_document": "BOARD_REPORT_1.pdf",
+        "page": 1,
+        "quote": "Board's Report\nCompany Name: Synthetic Research Private Limited\nFor the financial year ended 31 March 2026"
+      },
+      {
+        "source_document": "AUDITORS_REPORT_2.pdf",
+        "page": 1,
+        "quote": "Independent Auditor's Report\nCompany Name: Synthetic Research Private Limited\nFor the financial year ended 31 March 2026"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"READY\",\n  \"reasons\": [\n    \"The corporate evidence supplied includes complete standalone financial statements, a board report, and an auditor's report for Synthetic Research Private Limited for the financial year ended 31 March 2026.\",\n    \"The Annual General Meeting (AGM) date is set for 2026-09-20, allowing compliance with statutory timelines for filing form AOC-4.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_0.pdf\",\n      \"page\": 1,\n      \"quote\": \"Company Name: Synthetic Research Private Limited\\nCIN: U62000KA2020PTC000001\\nFor the financial year ended 31 March 2026\"\n    },\n    {\n      \"source_document\": \"BOARD_REPORT_1.pdf\",\n      \"page\": 1,\n      \"quote\": \"Board's Report\\nCompany Name: Synthetic Research Private Limited\\nFor the financial year ended 31 March 2026\"\n    },\n    {\n      \"source_document\": \"AUDITORS_REPORT_2.pdf\",\n      \"page\": 1,\n      \"quote\": \"Independent Auditor's Report\\nCompany Name: Synthetic Research Private Limited\\nFor the financial year ended 31 March 2026\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 332,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4498,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4498
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4830,
+    "traffic_type": null
+  },
+  "seconds": 2.4441716999990604,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 0.05890770000041812,
+  "prompt_sha256": "cb7bbcc9b9a38e58219c260a5fece19dfabb327de8e4f9a943a4dff8d59b863f"
+}

@@ -1,0 +1,48 @@
+{
+  "case_id": "EPFO-unknown_wage",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B1",
+  "run": 2,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:36:50.854884+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "Legal scope has not been verified (legal_scope_verified is false).",
+      "Membership, rates, ceilings, due dates, and source authenticity have not been independently verified as specified in the task.",
+      "Matching money alone cannot establish READY.",
+      "Member wage details are missing (member_wage is null)."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"Legal scope has not been verified (legal_scope_verified is false).\",\n    \"Membership, rates, ceilings, due dates, and source authenticity have not been independently verified as specified in the task.\",\n    \"Matching money alone cannot establish READY.\",\n    \"Member wage details are missing (member_wage is null).\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 98,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 389,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 389
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 487,
+    "traffic_type": null
+  },
+  "seconds": 5.607036600000356,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 1.3999997463542968e-06,
+  "prompt_sha256": "2c00afc4e404e2f644c8e67aae2348e20cc16e1d3b9411ea94605c62b853fbbe"
+}

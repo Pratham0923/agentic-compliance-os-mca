@@ -1,0 +1,46 @@
+{
+  "case_id": "ESIC-missing_employee",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:50:06.531841+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "The ip_number is blank in the facts, which prevents verifying the employee's identity under ESIC.",
+      "No source documents were provided in the evidence to verify the wage, contribution amounts, or challan details."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"The ip_number is blank in the facts, which prevents verifying the employee's identity under ESIC.\",\n    \"No source documents were provided in the evidence to verify the wage, contribution amounts, or challan details.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 76,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 432,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 432
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 508,
+    "traffic_type": null
+  },
+  "seconds": 2.6773846999985835,
+  "api_cost_usd": null,
+  "attempts": 1
+}

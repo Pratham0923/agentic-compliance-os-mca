@@ -1,0 +1,19 @@
+{
+  "case_id": "MCA-conflict",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 0,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:24.677704+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.0280535000001692,
+  "attempts": 1,
+  "preparation_seconds": 0.05886589999863645,
+  "prompt_sha256": "b6af1575ff1a7681145acdd38987db420f54ab9a190f7e02bddb7d259582cb82"
+}

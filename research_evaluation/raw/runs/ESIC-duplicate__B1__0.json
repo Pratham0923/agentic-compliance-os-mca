@@ -1,0 +1,19 @@
+{
+  "case_id": "ESIC-duplicate",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 0,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:14.015024+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.0145943999996234,
+  "attempts": 1,
+  "preparation_seconds": 2.200000380980782e-06,
+  "prompt_sha256": "3ad985142b99aeffe06085fe515cb5d120a2ea5b85af10b6a65862f9ce0f34a3"
+}

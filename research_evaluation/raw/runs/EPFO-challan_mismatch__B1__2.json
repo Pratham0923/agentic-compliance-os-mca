@@ -1,0 +1,19 @@
+{
+  "case_id": "EPFO-challan_mismatch",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B1",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:21.702685+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.816609100000278,
+  "attempts": 1,
+  "preparation_seconds": 1.7000002117129043e-06,
+  "prompt_sha256": "fbe0b273105a3c7ad19f244e05425168763c09b05b075152b54ef7f6bb1acb8c"
+}

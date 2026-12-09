@@ -1,0 +1,29 @@
+{
+  "case_id": "EPFO-underpayment",
+  "domain": "EPFO",
+  "split": "development",
+  "family": "EPFO",
+  "system": "B3",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:34:47.851663+00:00",
+  "status": "ok",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "financial reconciliation mismatch",
+      "linkage or legal scope unverified"
+    ],
+    "citations": [],
+    "scope": "BOUNDED_STRUCTURED_REFERENCE"
+  },
+  "seconds": 1.320000046689529e-05,
+  "usage": {
+    "prompt_token_count": 0,
+    "candidates_token_count": 0,
+    "total_token_count": 0
+  },
+  "api_cost_usd": 0,
+  "attempts": 1
+}

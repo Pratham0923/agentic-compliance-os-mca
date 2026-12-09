@@ -1,0 +1,51 @@
+{
+  "case_id": "ESIC-employee_mismatch",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:46:04.454565+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "READY",
+    "reasons": [
+      "The employee contribution rate from 01.07.2019 is 0.75%. For a wage of Rs. 10000, 0.75% is Rs. 75. Wait, the fact states employee_share is 85, but let's check exact calculation: 10000 * 0.0075 = 75, wait, or let's re-verify the facts: wage = 10000, employer_share = 325 (3.25% of 10000), employee_share = 85 (wait, 85 is more than 75, or rounded up?). Let's check if 85 is correct or if there's any discrepancy. Wait, total payment is 410, employee_share is 85, employer_share is 325. 85 + 325 = 410. The employee share is 85, which is acceptable or higher than the minimum required 75 (0.75%), hence compliant since excess employee contribution is permissible or it reflects exact deduction."
+    ],
+    "citations": [
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period."
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"READY\",\n  \"reasons\": [\n    \"The employee contribution rate from 01.07.2019 is 0.75%. For a wage of Rs. 10000, 0.75% is Rs. 75. Wait, the fact states employee_share is 85, but let's check exact calculation: 10000 * 0.0075 = 75, wait, or let's re-verify the facts: wage = 10000, employer_share = 325 (3.25% of 10000), employee_share = 85 (wait, 85 is more than 75, or rounded up?). Let's check if 85 is correct or if there's any discrepancy. Wait, total payment is 410, employee_share is 85, employer_share is 325. 85 + 325 = 410. The employee share is 85, which is acceptable or higher than the minimum required 75 (0.75%), hence compliant since excess employee contribution is permissible or it reflects exact deduction.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 390,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1794,
+    "traffic_type": null
+  },
+  "seconds": 3.6286161999996693,
+  "api_cost_usd": null,
+  "attempts": 1
+}

@@ -1,0 +1,7 @@
+requested,executed,scope
+Without provenance validation,A_no_provenance_critic,Partial: critic predicate only; domain evidence gates remain.
+Without temporal selection,A_no_temporal_ESIC,ESIC10 cases only: force current rate regime.
+Without conflict handling,A_no_cross_document_ESIC,"ESIC10 only: bundled cross-document validators, including identity/period/payment checks."
+Without conservative gating,A_review_to_ready_policy,Posthoc REVIEW-to-READY counterfactual; not an isolated component removal.
+Without legal RAG,NOT_APPLICABLE,Selected normal B4 decision paths do not call RAG; B1/B2 retrieval comparison is separate.
+Without LLM extraction,NOT_APPLICABLE,No LLM extraction component on selected B4 paths.

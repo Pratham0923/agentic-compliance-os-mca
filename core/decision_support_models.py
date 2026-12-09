@@ -151,4 +151,5 @@ class AgenticWorkflow:
     approval_state: HumanApprovalState
     audit_trail: tuple[WorkflowAuditEvent, ...]
     report: AgenticReport | None = None
-
+    company_summary: Mapping[str, Any] | None = None
+    outdated_document_ids: tuple[str, ...] = ()

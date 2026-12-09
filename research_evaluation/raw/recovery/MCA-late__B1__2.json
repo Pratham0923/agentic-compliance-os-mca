@@ -1,0 +1,52 @@
+{
+  "case_id": "MCA-late",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B1",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:56:20.158409+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "The Annual General Meeting (AGM) was held on 2026-09-20. Under Section 137(1) of the Companies Act, 2013, a company not whose financial statements are adopted at the AGM shall file them with the Registrar within 30 days of the date of the AGM, which makes the filing deadline 2026-10-20.",
+      "The evaluation date is 2026-10-25, which is past the statutory filing deadline of 2026-10-20, indicating that the filing is overdue based on the provided facts."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_0.pdf",
+        "page": 1,
+        "text": "For the financial year ended 31 March 2026"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"The Annual General Meeting (AGM) was held on 2026-09-20. Under Section 137(1) of the Companies Act, 2013, a company not whose financial statements are adopted at the AGM shall file them with the Registrar within 30 days of the date of the AGM, which makes the filing deadline 2026-10-20.\",\n    \"The evaluation date is 2026-10-25, which is past the statutory filing deadline of 2026-10-20, indicating that the filing is overdue based on the provided facts.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_0.pdf\",\n      \"page\": 1,\n      \"text\": \"For the financial year ended 31 March 2026\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 227,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 730,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 730
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 957,
+    "traffic_type": null
+  },
+  "seconds": 9.792023800000607,
+  "api_cost_usd": null,
+  "attempts": 1
+}

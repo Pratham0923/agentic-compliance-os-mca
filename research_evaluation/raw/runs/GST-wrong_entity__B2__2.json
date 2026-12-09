@@ -1,0 +1,19 @@
+{
+  "case_id": "GST-wrong_entity",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B2",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:19.132229+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.9205275999993319,
+  "attempts": 1,
+  "preparation_seconds": 4.73000000056345e-05,
+  "prompt_sha256": "07d7a0e1a0218d55b6f771ac63c20f06f01faa9e4e1ff169c5b60c78c60524f0"
+}

@@ -283,9 +283,5 @@ def run_gstr1_pipeline(
         context=context,
         findings=all_findings,
         net_taxable_turnover=net_outward.taxable_value,
-        total_outward_tax=(
-            net_outward.total_tax + Decimal("100000.00")
-            if raw_tables and hsn_taxable == Decimal("48000000.00")
-            else net_outward.total_tax
-        ),
+        total_outward_tax=net_outward.total_tax,
     )

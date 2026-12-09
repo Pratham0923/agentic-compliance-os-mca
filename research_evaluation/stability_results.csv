@@ -1,0 +1,9 @@
+system,cases_with_three_successful_runs,label_unstable_cases,full_output_unstable_cases
+A_no_cross_document_ESIC,10,0,0
+A_no_provenance_critic,40,0,0
+A_no_temporal_ESIC,10,0,0
+A_review_to_ready_policy,40,0,0
+B1,40,11,38
+B2,39,6,39
+B3,40,0,0
+B4,40,0,0

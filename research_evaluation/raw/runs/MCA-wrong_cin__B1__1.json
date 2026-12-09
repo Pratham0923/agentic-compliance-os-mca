@@ -1,0 +1,51 @@
+{
+  "case_id": "MCA-wrong_cin",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B1",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:03.773445+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "BLOCKED",
+    "reasons": [
+      "CIN mismatch between facts/other documents (U62000KA2020PTC000001) and the financial statements document (U62000KA2020PTC000002)."
+    ],
+    "citations": [
+      {
+        "source_document": "FINANCIAL_STATEMENTS_0.pdf",
+        "page": 1,
+        "quote": "CIN: U62000KA2020PTC000002"
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"BLOCKED\",\n  \"reasons\": [\n    \"CIN mismatch between facts/other documents (U62000KA2020PTC000001) and the financial statements document (U62000KA2020PTC000002).\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"FINANCIAL_STATEMENTS_0.pdf\",\n      \"page\": 1,\n      \"quote\": \"CIN: U62000KA2020PTC000002\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 148,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 730,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 730
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 878,
+    "traffic_type": null
+  },
+  "seconds": 2.5585754000003362,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 2.1099998775753193e-05,
+  "prompt_sha256": "e9742f50c68506a99dcc4ab8011f26e8009514bb3d17324507190894c7e8e788"
+}

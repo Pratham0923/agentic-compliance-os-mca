@@ -1,0 +1,37 @@
+{
+  "required_deliverables": {
+    "architecture_audit.md": true,
+    "literature_comparison.md": true,
+    "benchmark_methodology.md": true,
+    "benchmark_results.csv": true,
+    "comparison_tables.md": true,
+    "ablation_results.csv": true,
+    "statistical_analysis.md": true,
+    "limitations.md": true,
+    "ieee_experimental_results.tex": true,
+    "reproduction_guide.md": true
+  },
+  "source_integrity": {
+    "files_checked": 745,
+    "changed_or_missing_since_initial_audit": [],
+    "scope": "Initial inventoried files only; existing dirty edits are baseline, not reverted."
+  },
+  "figures": {
+    "decision_agreement.pdf": {
+      "pages": 1,
+      "text_blocks_outside_page": 0,
+      "visually_inspected": true
+    },
+    "esic_safety_ablation.pdf": {
+      "pages": 1,
+      "text_blocks_outside_page": 0,
+      "visually_inspected": true
+    }
+  },
+  "research_integrity_tests": "6 passed; JUnit/log retained",
+  "latex_compiled": false,
+  "latex_note": "No pdflatex or tectonic available; structure/citation-key checks passed.",
+  "raw_json_files_hashed": 1016,
+  "ground_truth": "PROVISIONAL; no independent qualified legal adjudication",
+  "successful_experiments_rerun_on_resume": false
+}

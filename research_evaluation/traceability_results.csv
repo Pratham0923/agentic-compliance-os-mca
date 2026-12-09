@@ -1,0 +1,25 @@
+document,field,expected,page,extracted,verified_document_page_value
+location_0.pdf,company_name,Synthetic Provenance Company 0,1,True,True
+location_0.pdf,cin,U62000KA2020PTC000001,1,True,True
+location_0.pdf,monetary_value,1000,2,True,True
+location_0.pdf,din,00000001,2,True,True
+location_1.pdf,company_name,Synthetic Provenance Company 1,1,True,True
+location_1.pdf,cin,U62000KA2020PTC000002,1,True,True
+location_1.pdf,monetary_value,1100,2,True,True
+location_1.pdf,din,00000002,2,True,True
+location_2.pdf,company_name,Synthetic Provenance Company 2,1,True,True
+location_2.pdf,cin,U62000KA2020PTC000003,1,True,True
+location_2.pdf,monetary_value,1200,2,True,True
+location_2.pdf,din,00000003,2,True,True
+location_3.pdf,company_name,Synthetic Provenance Company 3,1,True,True
+location_3.pdf,cin,U62000KA2020PTC000004,1,True,True
+location_3.pdf,monetary_value,1300,2,True,True
+location_3.pdf,din,00000004,2,True,True
+location_4.pdf,company_name,Synthetic Provenance Company 4,1,True,True
+location_4.pdf,cin,U62000KA2020PTC000005,1,True,True
+location_4.pdf,monetary_value,1400,2,True,True
+location_4.pdf,din,00000005,2,True,True
+location_5.pdf,company_name,Synthetic Provenance Company 5,1,True,True
+location_5.pdf,cin,U62000KA2020PTC000006,1,True,True
+location_5.pdf,monetary_value,1500,2,True,True
+location_5.pdf,din,00000006,2,True,True

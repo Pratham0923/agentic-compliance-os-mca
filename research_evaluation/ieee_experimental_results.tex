@@ -1,0 +1,131 @@
+% Generated from recorded output CSVs. Replacement sections for review only.
+% Include references.bib with \bibliographystyle{IEEEtran} in the host manuscript.
+% Requires graphicx and booktabs if figures/tables are included.
+\subsection{Experimental Setup}
+We evaluated the existing ACOS working tree without changing production rules.
+The host ran Windows 11, Python 3.14.0 and 16 logical CPU threads;
+package versions, dirty-source hashes, prompts and raw outputs accompany the artifact.
+Default regression testing yielded 1,256 passes and one skip; enabling EPFO
+yielded 1,253 passes, three configuration-dependent failures and one skip.
+These counts are software checks, not compliance-accuracy observations.
+The live baselines used Gemini 3.5 Flash-Lite (observed version), temperature zero,
+JSON responses and a 2,048-output-token limit. Model aliases and provider defaults
+limit exact remote reproducibility. Each evaluation configuration had three scheduled repeats;
+B1 completed 120/120 and B2 119/120 calls successfully. B2's final failed slot had
+a JSON parsing error after its bounded recovery attempt. Its response and token
+usage were not retained by the failure handler, limiting postmortem analysis.
+First-run reporting is an exploratory convention, not a preregistered analysis.
+
+\subsection{Dataset and Ground Truth}
+The pilot contains 48 synthetic cases: 12 per domain, comprising two development
+and ten evaluation cases per domain. Evaluation labels comprise seven READY,
+19 BLOCKED and 14 REVIEW judgments. Labels and dataset hashes were frozen before
+execution and were not generated from ACOS outputs. Nevertheless, the same
+investigator designed the cases, labels and bounded rules reference; qualified
+independent adjudication was unavailable. Consequently, these are provisional
+task-label agreement results, not established legal accuracy or a final held-out benchmark.
+Four template families constrain diversity. One GST applicability label conflicts
+with its stipulated scope; an explicitly posthoc exclusion sensitivity is supplied.
+Statutory scope is limited to selected MCA deadline and ESIC contribution rules;
+GST arithmetic and EPFO reconciliation do not establish comprehensive legal coverage.
+
+\subsection{Baseline Methods}
+B1 uses an LLM with a fixed structured decision prompt. B2 uses the same prompt
+and model with up to three authoritative repository legal chunks. B3 is a small
+deterministic decision-stage reference on investigator-constructed facts;
+its perfect agreement is specification consistency, not independent validation.
+B4 executes ACOS's normal registry, selected-module pipeline, consolidation,
+critic and readiness policy. It does not call an LLM or legal retrieval on these paths.
+All systems receive the same scenarios, but MCA LLM inputs contain exact PDF
+transcripts, while B4 parses generated PDFs; the other domains use structured
+records. Legal knowledge and adapter projection differ. Thus this is a controlled-input
+pilot with explicit asymmetries, not an equal end-to-end document benchmark.
+Frozen B2 retrieval returned three chunks per MCA case, one per ESIC case, and no authoritative chunks for all ten GST and all ten EPFO cases. Thus B2 tests the available corpus, not an ideal legally complete RAG system. No published external implementation was reproduced.
+
+\subsection{Evaluation Metrics}
+We report three-class agreement, macro-F1, confusion matrices, unsafe-decision
+precision/recall, review rate, false blocking and false-ready counts.
+Non-ready ground truth includes BLOCKED and REVIEW; known-BLOCKED results are
+also recorded separately. Internal failures that yield BLOCKED are excluded from
+agreement without internal execution errors. Nominal 95\% Wilson intervals use cases, not repeats,
+as denominators. Exploratory exact paired McNemar tests, Holm correction and
+5,000 paired-case bootstrap resamples use seed 20261031. Template dependence
+and uncertain labels preclude confirmatory population inference.
+Traceability checks distinguish literal location matching from semantic entailment.
+
+\subsection{Comparative Results}
+Table~\ref{tab:acos-pilot} summarizes the common 40-case first run.
+\begin{table}[t]
+\centering
+\caption{Provisional pilot results. Agree.: raw label agreement; valid: excludes
+internal errors; FR: false-ready; FB: false blocking. B3 is a specification reference.}
+\label{tab:acos-pilot}
+\begin{tabular}{lrrrrr}
+\toprule
+System & Agree. & Valid & Macro-F1 & FR & FB \\
+\midrule
+B1 & 21/40 & 21/40 & 0.497 & 4/33 & 4/7 \\
+B2 & 20/40 & 20/40 & 0.479 & 4/33 & 4/7 \\
+B3 & 40/40 & 40/40 & 1.000 & 0/33 & 0/7 \\
+B4 & 29/40 & 23/40 & 0.649 & 0/33 & 5/7 \\
+\bottomrule
+\end{tabular}
+\end{table}
+ACOS achieved 29/40 raw agreement and 23/40 valid agreement (57.5\%; nominal Wilson interval [42.2, 71.5]\%). It produced 0/33 false-ready predictions, with a nominal upper 95\% Wilson bound of 10.4\%, and falsely blocked 5/7 READY-labeled cases. B1 and B2 each produced 4/33 false-ready predictions in the first run. Paired valid-agreement differences for ACOS versus B1 and B2 were 5.0 and 7.5 percentage points; exact McNemar $p$ values were 0.824 and 0.629, respectively. Both Holm-adjusted values were 1.000. These data establish neither superiority nor equivalence. Zero observed
+false-ready decisions do not prove zero underlying risk.
+
+Across the three technical repeats, label agreement counts were B1: 21/40, 16/40, 19/40; B2: 20/40, 19/40, 22/40. ACOS agreement without internal errors remained 23/40. Repeats do not increase independent sample size. 
+
+Successful-call latency excludes input preparation, retry waiting and human work.
+B1 median/p95 call latency across successful repeats was 2.5785/7.6856 seconds. B2 median/p95 call latency across successful repeats was 2.5850/7.9861 seconds. B4 median/p95 call latency across successful repeats was 0.0032/0.0422 seconds. Recorded live tokens totalled 300,126; standard paid-price estimated usage cost was USD 0.1697, excluding unreported failed-call usage and preflights. Actual billing was unavailable. These differing boundaries do not support an end-to-end speedup claim.
+
+\subsection{Ablation Study}
+On the ten ESIC cases, forcing the current regime reduced agreement from 8/10
+to 7/10 and produced one false-ready decision among eight non-ready cases.
+Removing the bundled cross-document checks reduced agreement to 5/10 and
+produced three false-ready decisions. These support narrow sensitivity to
+encoded temporal and reconciliation controls, not independent causal attribution
+to each check. Disabling the critic's provenance requirement alone did not
+change labels; domain evidence checks remained active. A downstream REVIEW-to-READY
+counterfactual produced 8/33 false-ready decisions, but is not a true single-component
+ablation. RAG and LLM-extraction removal were inapplicable to the selected B4 paths.
+
+\subsection{Error Analysis}
+All ten GST cases encountered a shared-registry argument mismatch and returned
+conservative BLOCKED outputs. Six coincided with expected BLOCKED labels;
+none received valid reasoning credit. MCA extraction misread company names
+and signatories and left auditor evidence unresolved. Some BLOCKED-versus-REVIEW
+disagreements reflect unresolved label policy rather than demonstrated legal mistakes.
+The native-PDF component probe correctly recovered and located 24/24 expected
+fields across six two-page synthetic documents. An image-only PDF yielded no
+observations because the default OCR provider was unavailable. Neither finding
+source-field coverage nor literal LLM quote matches establish semantic legal
+entailment. A common independently annotated finding-level traceability comparison
+remains incomplete. ACOS produced identical outputs over three repeats of all
+40 cases, including stable internal failures; repeatability is not correctness.
+
+\subsection{Threats to Validity}
+Threats include investigator-authored provisional labels, shared template families,
+same-author specification-reference bias, a disputed scope/label case, adapter
+information loss, exact-text access for LLMs, small class counts and limited
+statutory versions. Live throttling required a documented pacing change;
+all original failures remain available. One successful recovery per slot was
+used without selecting predictions by correctness. Billing, production OCR,
+expert review time and deployment-scale behavior were not measured.
+Regression tests and technical repeats are not independent legal observations.
+Confidence intervals do not incorporate annotation uncertainty or family clustering.
+
+\subsection{Discussion of Research Contributions}
+Prior work combines LLMs with formal verification~\cite{hsia2025}, explores
+LLM compliance assessment~\cite{hassani2024}, and analyzes regulatory
+changes~\cite{abualhaija2024}. LegalBench-RAG evaluates precise retrieval
+as a preprint~\cite{pipitone2024}; ContractNLI and LexGLUE provide evidence
+and evaluation methodologies~\cite{koreeda2021,chalkidis2022}. Their published
+scores concern different tasks and datasets and are not performance comparators here.
+This artifact contributes a transparent audit, frozen synthetic pilot, executable
+baselines, failure accounting and narrowly scoped ablation evidence. It does not
+establish a new reasoning method, superior legal accuracy or production safety.
+The present evidence supports an engineering prototype evaluation and an
+architecture-paper foundation. A strong empirical IEEE submission requires repaired
+adapters, independently adjudicated fresh cases, broader document distributions,
+verified statutory versions and appropriately powered paired evaluation.

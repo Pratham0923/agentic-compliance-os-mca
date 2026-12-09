@@ -1,0 +1,47 @@
+{
+  "case_id": "GST-small_exact",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 2,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:53:02.251064+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "READY",
+    "reasons": [
+      "The invoice taxable value of 1000 and tax of 180 match the summary taxable value of 1000 and summary tax of 180.",
+      "The tax rate of 18% applied to the taxable value of 1000 correctly yields 180 in tax.",
+      "All structured record fields for domestic B2B GSTR-1 invoice-to-summary consistency are consistent."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"READY\",\n  \"reasons\": [\n    \"The invoice taxable value of 1000 and tax of 180 match the summary taxable value of 1000 and summary tax of 180.\",\n    \"The tax rate of 18% applied to the taxable value of 1000 correctly yields 180 in tax.\",\n    \"All structured record fields for domestic B2B GSTR-1 invoice-to-summary consistency are consistent.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 123,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 391,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 391
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 514,
+    "traffic_type": null
+  },
+  "seconds": 2.636190199998964,
+  "api_cost_usd": null,
+  "attempts": 1
+}

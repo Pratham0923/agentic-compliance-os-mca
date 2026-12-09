@@ -1,0 +1,46 @@
+{
+  "case_id": "MCA-future_date",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 1,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:50:24.720426+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": false,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "The provided legal retrieval results do not contain specific statutory provisions or rules regarding the exact filing deadline for Form AOC-4 under the Companies Act, 2013, preventing a definitive authoritative verification of the timeline.",
+      "Although corporate evidence documents (financial statements, board report, and auditor's report) appear complete and consistent for Synthetic Research Private Limited, external verification of filing rules is missing from the retrieved context."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"The provided legal retrieval results do not contain specific statutory provisions or rules regarding the exact filing deadline for Form AOC-4 under the Companies Act, 2013, preventing a definitive authoritative verification of the timeline.\",\n    \"Although corporate evidence documents (financial statements, board report, and auditor's report) appear complete and consistent for Synthetic Research Private Limited, external verification of filing rules is missing from the retrieved context.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 115,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4375,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4375
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 4490,
+    "traffic_type": null
+  },
+  "seconds": 2.863458099998752,
+  "api_cost_usd": null,
+  "attempts": 1
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "ESIC-version_boundary",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 0,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:10.238770+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.9282041000005847,
+  "attempts": 1,
+  "preparation_seconds": 0.000421200000346289,
+  "prompt_sha256": "fa766341b0ba8a2e88eb3a0962ff1f08b2dc3402aa0602a0a8ebfabb37e1e68c"
+}

@@ -24,6 +24,10 @@ class ToolExecutionError(RuntimeError):
     pass
 
 
+class OutdatedAssessmentError(ToolExecutionError):
+    pass
+
+
 @dataclass(frozen=True)
 class AssessComplianceInput:
     domain: str = "MCA"
@@ -191,9 +195,13 @@ class AssessmentStore:
 
     def get(self, assessment_id: str) -> AgenticWorkflow:
         try:
-            return self.workflows[assessment_id]
+            workflow = self.workflows[assessment_id]
         except KeyError:
             raise ToolExecutionError(f"Assessment not found: {assessment_id}") from None
+        if getattr(workflow, "outdated_document_ids", ()):
+            raise OutdatedAssessmentError(
+                "Assessment is outdated because a document was removed. Run a new assessment.")
+        return workflow
 
 
 @dataclass

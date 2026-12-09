@@ -1,0 +1,19 @@
+{
+  "case_id": "GST-large_exact",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B2",
+  "run": 1,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:15.145000+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.022691300000588,
+  "attempts": 1,
+  "preparation_seconds": 3.590000051190145e-05,
+  "prompt_sha256": "f9748666685dd68758d7aeb4f160f86e8cb178011f554d93f6de517d87faa88b"
+}

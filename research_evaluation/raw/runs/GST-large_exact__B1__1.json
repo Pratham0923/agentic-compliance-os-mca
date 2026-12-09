@@ -1,0 +1,45 @@
+{
+  "case_id": "GST-large_exact",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 1,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:51.699695+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "No source documents were provided in the evidence to verify the invoice-to-summary consistency check."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"No source documents were provided in the evidence to verify the invoice-to-summary consistency check.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 49,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 395,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 395
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 444,
+    "traffic_type": null
+  },
+  "seconds": 1.2261911999994481,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 1.2999989849049598e-06,
+  "prompt_sha256": "677bcbf49092abac765d41701754096763e5280f7834d627afce9b46be2c6cb8"
+}

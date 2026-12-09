@@ -1,0 +1,19 @@
+{
+  "case_id": "ESIC-wrong_entity",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 1,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:33.778390+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.0752470000006724,
+  "attempts": 1,
+  "preparation_seconds": 1.8999999156221747e-06,
+  "prompt_sha256": "04fe6f1a7647c8225a0684076a758b8f85142e36b40bff8c6fe6aa36d877f7f4"
+}

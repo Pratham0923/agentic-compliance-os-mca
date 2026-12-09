@@ -1,0 +1,30 @@
+{
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "ok": true
+  },
+  "raw_text": "{\"ok\": true}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 5,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 20,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 20
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 25,
+    "traffic_type": null
+  },
+  "seconds": 1.1464255999999295,
+  "api_cost_usd": null,
+  "attempts": 1
+}

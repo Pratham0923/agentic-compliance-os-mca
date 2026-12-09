@@ -1,0 +1,61 @@
+{
+  "case_id": "ESIC-version_boundary",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B2",
+  "run": 1,
+  "expected": "READY",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:47:21.052212+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "READY",
+    "reasons": [
+      "The employee share rate of 0.75% applied to a wage of 10,000 gives 75, which matches the recorded employee_share.",
+      "The employer share rate of 3.25% applied to a wage of 10,000 gives 325, which matches the recorded employer_share.",
+      "The total contribution of 400 matches the sum of employee and employer shares (75 + 325 = 400) and the payment amount.",
+      "The payment date (2019-08-10) is within 15 days of the last day of the contribution month (2019-07), complying with the statutory deadline.",
+      "The period is July 2019, which falls under the verified post-July 1, 2019 rate regime.",
+      "Establishment and employee identifiers match across employer_code, payment_employer_code, and ip_number, and register presence is confirmed."
+    ],
+    "citations": [
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period."
+      },
+      {
+        "source_document": "ESIC-CONTRIBUTION-RATES",
+        "page": null,
+        "quote": "An employer is liable to pay his contribution in respect of every employee and deduct employees contribution from wages bill and shall pay these contributions at the above specified rates to the Corporation within 15 days of the last day of the Calendar month in which the contributions fall due."
+      }
+    ]
+  },
+  "raw_text": "{\n  \"label\": \"READY\",\n  \"reasons\": [\n    \"The employee share rate of 0.75% applied to a wage of 10,000 gives 75, which matches the recorded employee_share.\",\n    \"The employer share rate of 3.25% applied to a wage of 10,000 gives 325, which matches the recorded employer_share.\",\n    \"The total contribution of 400 matches the sum of employee and employer shares (75 + 325 = 400) and the payment amount.\",\n    \"The payment date (2019-08-10) is within 15 days of the last day of the contribution month (2019-07), complying with the statutory deadline.\",\n    \"The period is July 2019, which falls under the verified post-July 1, 2019 rate regime.\",\n    \"Establishment and employee identifiers match across employer_code, payment_employer_code, and ip_number, and register presence is confirmed.\"\n  ],\n  \"citations\": [\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"Currently, the employee's contribution rate (w.e.f. 01.07.2019) is 0.75% of the wages and that of employer's is 3.25% of the wages paid/payable in respect of the employees in every wage period.\"\n    },\n    {\n      \"source_document\": \"ESIC-CONTRIBUTION-RATES\",\n      \"page\": null,\n      \"quote\": \"An employer is liable to pay his contribution in respect of every employee and deduct employees contribution from wages bill and shall pay these contributions at the above specified rates to the Corporation within 15 days of the last day of the Calendar month in which the contributions fall due.\"\n    }\n  ]\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 448,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1404,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1404
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 1852,
+    "traffic_type": null
+  },
+  "seconds": 3.7180989000007685,
+  "api_cost_usd": null,
+  "attempts": 1
+}

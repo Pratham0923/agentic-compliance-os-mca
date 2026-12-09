@@ -1,0 +1,19 @@
+{
+  "case_id": "EPFO-overpayment",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B2",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:10.945736+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.9177880999995978,
+  "attempts": 1,
+  "preparation_seconds": 4.5700000555370934e-05,
+  "prompt_sha256": "2aa895e00241b37ad4e92c8257065d94cf577628963190af7d73cfbf9fd3606e"
+}

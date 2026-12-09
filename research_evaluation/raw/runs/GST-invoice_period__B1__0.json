@@ -1,0 +1,19 @@
+{
+  "case_id": "GST-invoice_period",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:36:45.135671+00:00",
+  "status": "error",
+  "error_type": "ServerError",
+  "http_code": 503,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 1.0203165000002627,
+  "attempts": 1,
+  "preparation_seconds": 1.8000009731622413e-06,
+  "prompt_sha256": "8a940036149d4d4ae632a7780ed43dc85338a29091a66478c77feedc745e51dc"
+}

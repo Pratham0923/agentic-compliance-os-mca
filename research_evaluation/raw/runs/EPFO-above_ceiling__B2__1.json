@@ -1,0 +1,19 @@
+{
+  "case_id": "EPFO-above_ceiling",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B2",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:27.735719+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.9127466999998433,
+  "attempts": 1,
+  "preparation_seconds": 2.5499999537714757e-05,
+  "prompt_sha256": "43012df0a0067752198a698c44aca8271b451fcc84faf47fd938f40b931a2d89"
+}

@@ -1,0 +1,47 @@
+{
+  "case_id": "GST-unknown_applicability",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B1",
+  "run": 0,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:36:45.238424+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "READY",
+    "reasons": [
+      "The invoice taxable value of 10000 matches the summary taxable value of 10000.",
+      "The invoice tax amount of 1800 (calculated at 18% on 10000) matches the summary tax amount of 1800.",
+      "No discrepancies found between the invoice records and summary data for the domestic B2B 18% rate scope."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"READY\",\n  \"reasons\": [\n    \"The invoice taxable value of 10000 matches the summary taxable value of 10000.\",\n    \"The invoice tax amount of 1800 (calculated at 18% on 10000) matches the summary tax amount of 1800.\",\n    \"No discrepancies found between the invoice records and summary data for the domestic B2B 18% rate scope.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 120,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 394,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 394
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 514,
+    "traffic_type": null
+  },
+  "seconds": 5.154952799999592,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 1.5000005078036338e-06,
+  "prompt_sha256": "69caf23c292f32a68b90459139c23b79a61894acfab709f931c4afa67cc8698c"
+}

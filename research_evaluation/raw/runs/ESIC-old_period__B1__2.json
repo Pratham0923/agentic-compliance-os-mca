@@ -1,0 +1,19 @@
+{
+  "case_id": "ESIC-old_period",
+  "domain": "ESIC",
+  "split": "evaluation",
+  "family": "ESIC",
+  "system": "B1",
+  "run": 2,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:18.926527+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.918198500001381,
+  "attempts": 1,
+  "preparation_seconds": 1.7000002117129043e-06,
+  "prompt_sha256": "f8e25bb8b71a0e533d2a65d59929e370719fa8b26fa01782229785f8bdae4d7a"
+}

@@ -51,6 +51,13 @@ def record_human_action(state: HumanApprovalState, *, action: ReviewerAction | s
     requested_evidence = tuple(requested_evidence)
     if action is ReviewerAction.REQUEST_MORE_EVIDENCE and not requested_evidence:
         raise ValueError("REQUEST_MORE_EVIDENCE requires requested_evidence")
+    if state.decisions:
+        last = state.decisions[-1]
+        if (last.action == action and last.reviewer_id == reviewer_id.strip()
+                and last.recorded_at == recorded_at and last.reason == reason.strip()
+                and last.affected_modules == tuple(sorted(set(affected_modules)))
+                and last.requested_evidence == tuple(sorted(set(requested_evidence)))):
+            return state
     previous, resulting = state.workflow_status, _resulting_state(action)
     decision = HumanDecision(action, reviewer_id.strip(), recorded_at, reason.strip(),
                              tuple(sorted(set(affected_modules))), tuple(sorted(set(requested_evidence))),
@@ -70,4 +77,3 @@ def record_human_action(state: HumanApprovalState, *, action: ReviewerAction | s
 class HumanApprovalService:
     request_review = staticmethod(request_human_review)
     record_action = staticmethod(record_human_action)
-

@@ -1,0 +1,19 @@
+{
+  "case_id": "EPFO-missing_payment",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B1",
+  "run": 1,
+  "expected": "REVIEW",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:38:17.560791+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.980156800000259,
+  "attempts": 1,
+  "preparation_seconds": 2.6999987312592566e-06,
+  "prompt_sha256": "ed3e6145d092c709deee549a504e2578e4f50fecd47fc4fc1a532794d96cca29"
+}

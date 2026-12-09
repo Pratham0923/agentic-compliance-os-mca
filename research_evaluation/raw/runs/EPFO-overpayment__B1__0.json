@@ -1,0 +1,47 @@
+{
+  "case_id": "EPFO-overpayment",
+  "domain": "EPFO",
+  "split": "evaluation",
+  "family": "EPFO",
+  "system": "B1",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:49.137296+00:00",
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "Membership, rates, ceilings, due dates and source authenticity have not been independently verified.",
+      "Matching money alone cannot establish READY as per the task instructions.",
+      "Legal scope has not been verified (legal_scope_verified is false)."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"Membership, rates, ceilings, due dates and source authenticity have not been independently verified.\",\n    \"Matching money alone cannot establish READY as per the task instructions.\",\n    \"Legal scope has not been verified (legal_scope_verified is false).\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 80,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 394,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 394
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 474,
+    "traffic_type": null
+  },
+  "seconds": 1.4302112999994279,
+  "api_cost_usd": null,
+  "attempts": 1,
+  "preparation_seconds": 2.499999027349986e-06,
+  "prompt_sha256": "38a9a821a5bdd0c0651079039994769b27f76644aba2ea1e5275af37a37af812"
+}

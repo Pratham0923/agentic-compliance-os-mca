@@ -1,0 +1,46 @@
+{
+  "case_id": "GST-wrong_entity",
+  "domain": "GST",
+  "split": "evaluation",
+  "family": "GST",
+  "system": "B2",
+  "run": 2,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:51:40.738493+00:00",
+  "recovery_protocol": "one worker; minimum 4.5 seconds between starts; stop after 3 consecutive errors",
+  "previous_attempt_exists": true,
+  "status": "ok",
+  "model": "gemini-flash-lite-latest",
+  "model_version": "gemini-3.5-flash-lite",
+  "output": {
+    "label": "REVIEW",
+    "reasons": [
+      "No authoritative legal corpus or source documents were retrieved to verify statutory provisions for GSTR-1 invoice-to-summary consistency.",
+      "Although the structured record shows matching taxable values and tax amounts (10000 taxable, 1800 tax at 18%), the lack of verified source documents and legal chunks necessitates manual review."
+    ],
+    "citations": []
+  },
+  "raw_text": "{\n  \"label\": \"REVIEW\",\n  \"reasons\": [\n    \"No authoritative legal corpus or source documents were retrieved to verify statutory provisions for GSTR-1 invoice-to-summary consistency.\",\n    \"Although the structured record shows matching taxable values and tax amounts (10000 taxable, 1800 tax at 18%), the lack of verified source documents and legal chunks necessitates manual review.\"\n  ],\n  \"citations\": []\n}",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 102,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 533,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 533
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 635,
+    "traffic_type": null
+  },
+  "seconds": 2.3730968999989273,
+  "api_cost_usd": null,
+  "attempts": 1
+}

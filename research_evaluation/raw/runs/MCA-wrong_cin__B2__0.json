@@ -1,0 +1,19 @@
+{
+  "case_id": "MCA-wrong_cin",
+  "domain": "MCA",
+  "split": "evaluation",
+  "family": "MCA",
+  "system": "B2",
+  "run": 0,
+  "expected": "BLOCKED",
+  "label_status": "PROVISIONAL_INVESTIGATOR_AUTHORED",
+  "utc": "2026-10-31T05:37:36.539907+00:00",
+  "status": "error",
+  "error_type": "ClientError",
+  "http_code": 429,
+  "model": "gemini-flash-lite-latest",
+  "seconds": 0.8487629999999626,
+  "attempts": 1,
+  "preparation_seconds": 0.059830000000147265,
+  "prompt_sha256": "1c776ba0b77704ffeaa7929427028b573aa5e424e1080a952198e68ef3686d64"
+}
